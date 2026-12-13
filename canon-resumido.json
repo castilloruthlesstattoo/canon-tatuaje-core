@@ -1,0 +1,2024 @@
+{
+  "version": "2026-12-12",
+  "fuente": "CANON-TATUAJE-CORE",
+  "estado": "Aprobado (nivel de verificación declarado; valores 🛠 = convención de oficio Ruthless sin validar)",
+  "uso": "Solo lectura para Tiny Ink e InkFlow. Las apps no escriben en el canon; pueden proponer cambios, que aprueba y escribe el usuario.",
+  "leyenda_verificacion": {
+    "✅": "2+ fuentes independientes",
+    "📰": "solo prensa especializada del sector",
+    "⚠️": "fuente única, comercial, vinculada o no independiente",
+    "🔎": "pendiente de verificación",
+    "🛠": "convención de oficio Ruthless sin validar",
+    "sin marca": "afirmación de la ficha sin marca propia (síntesis del canon)",
+    "[H] / [AT] / [L]": "hecho / atribución o testimonio / leyenda o etiqueta popular",
+    "validado": "true solo si el valor tiene ✅; false en todo valor 🛠 (y en ⚠️/📰)"
+  },
+  "politicas_globales": {
+    "terminos_vetados_en_prompts": [
+      "Maori tattoo",
+      "tā moko",
+      "Polynesian tribal",
+      "Samoan pe'a",
+      "Kalinga tattoo",
+      "authentic tribal",
+      "Māori-inspired",
+      "Polynesian-style",
+      "Samoan-style",
+      "Kalinga-style",
+      "Swastika"
+    ],
+    "terminos_vetados_nota": "Los 10 primeros salen de la ficha Blackwork. «Swastika» sale de la ficha Ornamental/Mandala: veto por política de prudencia, sin investigar 🔎.",
+    "no_generar_sin_contexto": [
+      "Buddha",
+      "Ganesha",
+      "Kali (u otra deidad)",
+      "Om symbol",
+      "Sri Yantra (u otro yantra con nombre)",
+      "Kalachakra mandala",
+      "sak yant",
+      "sacred mandala",
+      "spiritual mandala",
+      "healing mandala",
+      "Diseños indígenas con función genealógica, de estatus o de rango (el canon se abstiene; quien los busque, a practicantes de esa cultura)"
+    ],
+    "colocacion_prohibida_motivos_religiosos": "Ninguna imagen religiosa en pies, piernas o por debajo de la cintura. Las apps no aplican motivos religiosos por debajo de la cintura. El conflicto está documentado ✅ (Sri Lanka 2014, Tailandia 2011, India 2015); la norma la enuncian un policía indio y la prensa sobre Tailandia [AT].",
+    "lecturas_policiales_no_usar": [
+      "teardrop (como significado)",
+      "three dots (como significado)",
+      "gang (como significado)",
+      "tres puntos = vida loca",
+      "lágrima = asesinato"
+    ],
+    "lecturas_policiales_nota": "Lecturas de fuente policial o criminológica, sin código verificado [L]: no usarlas para definir el estilo ni para «leer» a un cliente (ficha Chicano).",
+    "textos_de_odio": "Revisar siempre qué dice el texto antes de generarlo. La ADL cataloga «88», «14 Words» y «Meine Ehre heißt Treue» como símbolos de odio; el uso de la gótica en tatuajes neonazis está documentado. La ADL no cataloga la letra gótica: el riesgo está en el texto, no en la tipografía (ficha Gótico/Blackletter).",
+    "tipografias": "Los caracteres tipográficos son protegibles como diseño en la UE (Reglamento 6/2002, art. 3.b) ✅. Old English Text MT es © Monotype. La licencia de Adobe prohíbe compartir archivos y que el cliente aplique la fuente a su texto en una app ⚠️. Las apps Ruthless necesitan licencia de app o fuentes OFL (🔎 pendiente de revisión jurídica). Evitar «gothic font» a secas en prompts (ficha Gótico/Blackletter).",
+    "artistas_vivos": "Este canon no autoriza la reproducción de diseños de artistas vivos. Citar siempre la fuente original."
+  },
+  "estilos": [
+    {
+      "id": "tradicional-americano",
+      "nombre": "Tradicional Americano",
+      "alias": [
+        "American Traditional",
+        "Old School"
+      ],
+      "nivel_verificacion": {
+        "global": "Medio",
+        "historia_documental": "Sólido (patentes, museos, Lodder 2015)",
+        "maestros_sailor_jerry_y_hardy": "Débil (fuentes vinculadas a la marca)",
+        "numeros": "Bajo (🛠, hipótesis de oficio sin medir)"
+      },
+      "principios": {
+        "linea": {
+          "texto": "Contorno negro grueso y continuo («thick, black lines»). Grosor uniforme, sin modulación.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Contorno negro grueso y continuo («thick, black lines»)",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Grosor uniforme, sin modulación",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "color": {
+          "texto": "Color en bloque («heavy blocks of colour»). Saturado, a capa completa. Pigmentos históricos: negro, rojo, verde, amarillo y marrón como núcleo; azul claro, violeta y blanco secundarios. La paleta del estilo es una inferencia a partir de esa disponibilidad. Se reproduce el aspecto, no la química: el Reglamento (UE) 2020/2081 restringe sustancias en tintas, entre ellas metales.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Color en bloque («heavy blocks of colour»)",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Saturado, a capa completa",
+              "verificacion": "🛠"
+            },
+            {
+              "texto": "Pigmentos históricos: negro, rojo, verde, amarillo y marrón como núcleo; azul claro, violeta y blanco secundarios",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "La paleta del estilo es una inferencia a partir de esa disponibilidad",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Se reproduce el aspecto, no la química: el Reglamento (UE) 2020/2081 restringe sustancias en tintas, entre ellas metales",
+              "verificacion": "✅"
+            }
+          ]
+        },
+        "sombreado": {
+          "texto": "Sombreado negro, corto y contenido. Técnica: whip/pepper shading.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Sombreado negro, corto y contenido",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Técnica: whip/pepper shading",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "composicion": {
+          "texto": "Motivo único y frontal, con silueta legible a distancia. Formato «badge» en el flash clásico. Arquetipos repetidos «with a reverent fidelity».",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Motivo único y frontal, con silueta legible a distancia",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "Formato «badge» en el flash clásico",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Arquetipos repetidos «with a reverent fidelity»",
+              "verificacion": "✅"
+            }
+          ]
+        },
+        "motivos": {
+          "texto": "Golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, daga, pantera, serpiente, «HOLD FAST». Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son tradición oral. Patriotismo y romance como ejes. Un motivo no prueba un significado.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, daga, pantera, serpiente, «HOLD FAST»",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son tradición oral",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Patriotismo y romance como ejes",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Un motivo no prueba un significado",
+              "verificacion": "sin marca"
+            }
+          ]
+        }
+      },
+      "define": [
+        {
+          "texto": "Contorno negro grueso y continuo que cierra cada forma",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Paleta corta de colores planos y saturados sobre base negra",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Sombreado en negro, nunca degradados de color a color",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Repertorio iconográfico clásico (náutico, patriótico, romántico, suerte)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Silueta simple y frontal; el diseño funciona en tamaño pequeño",
+          "verificacion": "sin marca"
+        }
+      ],
+      "rompe": [
+        {
+          "texto": "Línea fina o modulada como recurso principal (eso es neotradicional o fine line)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Degradados cromáticos, pasteles, realismo volumétrico",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Exceso de detalle interno",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Fondos continuos de gran escala (eso es japonés u otro estilo)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Copiar hojas con autor o con explotación comercial activa",
+          "verificacion": "sin marca"
+        }
+      ],
+      "numeros": [
+        {
+          "parametro": "grosor_linea_configuracion_aguja",
+          "valor": "Contorno con round liner 7RL–14RL; detalle con 3RL–5RL",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "porcentaje_negro",
+          "valor": "Alto, en torno al 30–50 % de la superficie del diseño",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "paleta",
+          "valor": "4–6 colores más negro (rojo, verde, amarillo, marrón; azul opcional)",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "densidad_sombreado",
+          "valor": "Media-baja",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        }
+      ],
+      "vocabulario": [
+        {
+          "en": "American traditional tattoo",
+          "es": "tatuaje tradicional americano"
+        },
+        {
+          "en": "Old school tattoo flash",
+          "es": "flash old school / hoja de diseños clásicos"
+        },
+        {
+          "en": "Bold black outline",
+          "es": "contorno negro grueso"
+        },
+        {
+          "en": "Limited color palette",
+          "es": "paleta de color limitada"
+        },
+        {
+          "en": "Solid / packed color",
+          "es": "color sólido / relleno saturado"
+        },
+        {
+          "en": "Black shading",
+          "es": "sombreado en negro"
+        },
+        {
+          "en": "Whip shading / pepper shading",
+          "es": "sombreado en látigo / punteado"
+        },
+        {
+          "en": "Flat color, no gradients",
+          "es": "color plano, sin degradados"
+        },
+        {
+          "en": "Sailor tattoo / nautical motifs",
+          "es": "tatuaje de marinero / motivos náuticos"
+        },
+        {
+          "en": "Swallow, anchor, nautical star",
+          "es": "golondrina, ancla, estrella náutica"
+        },
+        {
+          "en": "Pin-up girl / sailor girl",
+          "es": "chica pin-up / chica marinera"
+        },
+        {
+          "en": "Rose and banner",
+          "es": "rosa con banderola"
+        },
+        {
+          "en": "Dagger through heart",
+          "es": "daga atravesando corazón"
+        },
+        {
+          "en": "Readable at a distance, iconic silhouette",
+          "es": "legible a distancia, silueta icónica"
+        },
+        {
+          "en": "Vintage flash sheet, aged paper",
+          "es": "hoja de flash vintage, papel envejecido"
+        }
+      ],
+      "restricciones_estilo": [
+        "Sailor Jerry: no se reproducen sus hojas, plantillas, firma, logotipo ni trade dress; «SAILOR JERRY» es marca registrada.",
+        "Ed Hardy: artista vivo, su obra no se copia; «Ed Hardy» es marca comercial.",
+        "Colecciones (Reiter, Shaw, museos): las imágenes y las reediciones tienen derechos propios.",
+        "Los significados navales son tradición oral: no presentarlos como hechos.",
+        "El estilo es de dominio común; las piezas concretas, no."
+      ]
+    },
+    {
+      "id": "japones",
+      "nombre": "Japonés tradicional",
+      "alias": [
+        "irezumi",
+        "horimono",
+        "wabori",
+        "Japanese traditional"
+      ],
+      "nivel_verificacion": {
+        "marco_legal_1872_1948_2020": "Alto (fuente primaria o edición documental)",
+        "marco_legal_1873_1908": "Medio (una sola autora)",
+        "dato_1720": "Dos fuentes secundarias independientes",
+        "historia_y_maestros": "Medio",
+        "tecnica_simbologia_numeros": "Bajo"
+      },
+      "principios": {
+        "linea": {
+          "texto": "Contorno negro firme. En tebori, con las agujas más finas y sumi [AT]. La aguja en ángulo da un negro más suave. A mano o a máquina.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Contorno negro firme",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "En tebori, con las agujas más finas y sumi [AT]",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "La aguja en ángulo da un negro más suave",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "A mano o a máquina",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "color": {
+          "texto": "Negro sumi con grises; los colores se reservan a los motivos.",
+          "verificacion": "🛠"
+        },
+        "sombreado": {
+          "texto": "Técnica «aleteante» para fundir detalles [AT]. Hanebori en el oficio.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Técnica «aleteante» para fundir detalles [AT]",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Hanebori en el oficio",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "composicion": {
+          "texto": "Pieza unitaria de gran superficie, hecha durante meses o años. Llamas, olas, nubes, viento y hojas unen los motivos. Terminología de oficio sin fuente histórica: munewari, gaku/gakubori, nukibori, mikiri, hikae, nagasode, sujibori, bokashi.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Pieza unitaria de gran superficie, hecha durante meses o años",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Llamas, olas, nubes, viento y hojas unen los motivos",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Terminología de oficio sin fuente histórica: munewari, gaku/gakubori, nukibori, mikiri, hikae, nagasode, sujibori, bokashi",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "motivos": {
+          "texto": "Dragón: riqueza, protección contra el fuego [AT]. Koi: perseverancia, la carpa que remonta la cascada y se vuelve dragón [AT]. Tigre: pintado con bambú, emparejado con el dragón (tigre-viento / dragón-nubes) [AT]. Peonía con león (lectura yin/yang); arce = paso del tiempo; Kintarō; Fūjin [AT]. Hannya: en el teatro Nō, mujer-demonio de celos y odio; falta su lectura en el tatuaje. Héroes del Suikoden. Fudō Myōō y Kannon son imágenes devocionales vivas del budismo: tratarlas con respeto.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Dragón: riqueza, protección contra el fuego [AT]",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Koi: perseverancia, la carpa que remonta la cascada y se vuelve dragón [AT]",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Tigre: pintado con bambú, emparejado con el dragón (tigre-viento / dragón-nubes) [AT]",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Peonía con león (lectura yin/yang); arce = paso del tiempo; Kintarō; Fūjin [AT]",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Hannya: en el teatro Nō, mujer-demonio de celos y odio; falta su lectura en el tatuaje",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Héroes del Suikoden",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Fudō Myōō y Kannon son imágenes devocionales vivas del budismo: tratarlas con respeto",
+              "verificacion": "sin marca"
+            }
+          ]
+        }
+      },
+      "define": [
+        {
+          "texto": "Iconografía de raíz ukiyo-e y repertorio japonés",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Concepción unitaria: los motivos se integran en un fondo continuo",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Escala y adaptación anatómica",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Predominio del negro y contorno claro",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Coherencia simbólica y estacional",
+          "verificacion": "🛠"
+        }
+      ],
+      "rompe": [
+        {
+          "texto": "Motivos sueltos sin fondo presentados como irezumi completo",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Kanji sin contexto o falsa caligrafía",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Reducirlo a «tatuaje de mafia»",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Confundirlo con hajichi o tatuaje ainu (tradiciones distintas)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Copiar obra protegida",
+          "verificacion": "sin marca"
+        }
+      ],
+      "numeros": [
+        {
+          "parametro": "grosor_linea_configuracion_aguja",
+          "valor": "Contorno medio-grueso y constante; en tebori la configuración es secreta de cada artista",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "porcentaje_negro",
+          "valor": "Alto (cualitativo); una cifra solo podrá ser pauta interna Ruthless tras medir una muestra documentada",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "paleta",
+          "valor": "Negro, grises y pocos colores de motivo",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "densidad_sombreado",
+          "valor": "Alta en los fondos",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        }
+      ],
+      "vocabulario": [
+        {
+          "en": "Japanese traditional tattoo",
+          "es": "tatuaje japonés tradicional"
+        },
+        {
+          "en": "wabori",
+          "es": "wabori (tatuaje japonés frente al occidental)"
+        },
+        {
+          "en": "horimono",
+          "es": "horimono (obra pictórica tatuada)"
+        },
+        {
+          "en": "irezumi",
+          "es": "irezumi (término general)"
+        },
+        {
+          "en": "full body suit",
+          "es": "traje corporal completo"
+        },
+        {
+          "en": "back piece",
+          "es": "pieza de espalda"
+        },
+        {
+          "en": "tebori hand-poked",
+          "es": "tebori (tallado a mano)"
+        },
+        {
+          "en": "sumi black and grey wash",
+          "es": "negro sumi y aguada gris"
+        },
+        {
+          "en": "wind bars background",
+          "es": "fondo de viento"
+        },
+        {
+          "en": "crashing waves background",
+          "es": "fondo de olas"
+        },
+        {
+          "en": "cloud background",
+          "es": "fondo de nubes"
+        },
+        {
+          "en": "ukiyo-e woodblock style",
+          "es": "estilo de estampa ukiyo-e"
+        },
+        {
+          "en": "Suikoden warrior",
+          "es": "guerrero del Suikoden"
+        },
+        {
+          "en": "koi climbing waterfall",
+          "es": "koi remontando la cascada"
+        },
+        {
+          "en": "tiger in bamboo",
+          "es": "tigre entre bambú"
+        }
+      ],
+      "restricciones_estilo": [
+        "Fudō Myōō y Kannon son imágenes devocionales vivas: tratarlas con respeto, no solo como decoración.",
+        "La asociación con la yakuza no define el estilo: no reducirlo a «tatuaje de mafia».",
+        "No generar kanji sin contexto ni falsa caligrafía.",
+        "No confundir con hajichi ni con tatuaje ainu.",
+        "Protegidos: linaje Horiyoshi, Horihide, Horitaka, artistas de Perseverance; fotos de Fellman, Fulbeck, Kitamura.",
+        "Kuniyoshi, Kunisada y Hokusai están en dominio público: se exige atribución (grabado y colección), no licencia.",
+        "Marcas: «Sailor Jerry» y «Ed Hardy».",
+        "Ante la duda sobre el plazo de protección, tratar la obra como protegida."
+      ]
+    },
+    {
+      "id": "blackwork",
+      "nombre": "Blackwork",
+      "alias": [
+        "negro sólido",
+        "neotribal",
+        "dotwork",
+        "heavy blackwork",
+        "blackout"
+      ],
+      "nivel_verificacion": {
+        "historia_y_tradiciones": "Medio",
+        "tecnica_y_numeros": "Bajo (oficio, 🛠)"
+      },
+      "principios": {
+        "linea": {
+          "texto": "En neotribal y blackwork gráfico la forma la define el borde de masa, no un contorno; en ornamental y grabado, línea fina o media con masas.",
+          "verificacion": "🛠"
+        },
+        "color": {
+          "texto": "Solo negro; la piel sin tintar es el segundo «color». Blanco sobre negro curado es excepción documentada.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Solo negro; la piel sin tintar es el segundo «color»",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "Blanco sobre negro curado es excepción documentada",
+              "verificacion": "⚠️"
+            }
+          ]
+        },
+        "sombreado": {
+          "texto": "Negro saturado y uniforme. Un blackout uniforme lleva horas. Dotwork/stippling: tono hecho con puntos.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Negro saturado y uniforme",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Un blackout uniforme lleva horas",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Dotwork/stippling: tono hecho con puntos",
+              "verificacion": "⚠️"
+            }
+          ]
+        },
+        "composicion": {
+          "texto": "Formas que siguen la anatomía (curvas y puntas en neotribal; patrones y geometría en ornamental). Lectura a distancia por contraste. En piel oscura, elementos mayores (de ≈18 mm a ≈24–31 mm) y cuidado con los queloides [AT]. Blackout: grandes superficies, nacido como alternativa al láser.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Formas que siguen la anatomía (curvas y puntas en neotribal; patrones y geometría en ornamental)",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Lectura a distancia por contraste",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "En piel oscura, elementos mayores (de ≈18 mm a ≈24–31 mm) y cuidado con los queloides [AT]",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Blackout: grandes superficies, nacido como alternativa al láser",
+              "verificacion": "✅"
+            }
+          ]
+        },
+        "motivos": {
+          "texto": "Los significados documentados pertenecen a sus culturas (bunga terung iban; batek de Kalinga). Moko: identidad y vínculo con los antepasados, en voz de sus portadores [AT]. Las formas neotribales y ornamentales no tienen significado tradicional atribuible.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Los significados documentados pertenecen a sus culturas (bunga terung iban; batek de Kalinga)",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Moko: identidad y vínculo con los antepasados, en voz de sus portadores [AT]",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Las formas neotribales y ornamentales no tienen significado tradicional atribuible",
+              "verificacion": "sin marca"
+            }
+          ]
+        }
+      },
+      "define": [
+        {
+          "texto": "Negro como único pigmento (salvo blanco sobre negro declarado)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Contraste negro/piel como recurso principal",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Negro sólido uniforme, sin parches",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Forma adaptada a la anatomía",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Legibilidad a distancia",
+          "verificacion": "🛠"
+        }
+      ],
+      "rompe": [
+        {
+          "texto": "Gris aguado o negro irregular presentado como «sólido»",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Reproducir diseños indígenas con función genealógica o de estatus",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Llamar «tribal», «maorí» o «polinesio» a un diseño inventado, o inventarle significados",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Saturar hasta perder el espacio negativo",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Copiar flash o piezas de artistas vivos",
+          "verificacion": "sin marca"
+        }
+      ],
+      "numeros": [
+        {
+          "parametro": "grosor_linea_configuracion_aguja",
+          "valor": "Magnum (7–27 puntas) para áreas grandes según un proveedor comercial; ornamental y dotwork: línea fina o media y pocas puntas",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "porcentaje_negro",
+          "valor": "Neotribal 40–70 %; ornamental o dotwork 20–50 %; blackout 80–100 % (estimación visual)",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "paleta",
+          "valor": "1 color (negro) + piel en reserva; excepción: blanco sobre negro",
+          "verificacion": "⚠️",
+          "validado": false,
+          "nota": "fuente única, comercial o no independiente: no validado"
+        },
+        {
+          "parametro": "densidad_sombreado",
+          "valor": "Alta en neotribal y blackout; variable en dotwork",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        }
+      ],
+      "vocabulario": [
+        {
+          "en": "blackwork",
+          "es": "trabajo en negro"
+        },
+        {
+          "en": "solid black fill / saturation",
+          "es": "relleno negro sólido / saturación"
+        },
+        {
+          "en": "negative space",
+          "es": "espacio negativo"
+        },
+        {
+          "en": "neo-tribal",
+          "es": "neotribal"
+        },
+        {
+          "en": "dotwork / stippling",
+          "es": "punteado"
+        },
+        {
+          "en": "geometric blackwork",
+          "es": "blackwork geométrico"
+        },
+        {
+          "en": "ornamental blackwork",
+          "es": "blackwork ornamental"
+        },
+        {
+          "en": "mandala pattern",
+          "es": "patrón mandala"
+        },
+        {
+          "en": "heavy blackwork",
+          "es": "blackwork pesado"
+        },
+        {
+          "en": "blackout tattoo",
+          "es": "blackout (negro total)"
+        },
+        {
+          "en": "white on black",
+          "es": "blanco sobre negro"
+        },
+        {
+          "en": "bold flowing black shapes",
+          "es": "formas negras fluidas y contundentes"
+        },
+        {
+          "en": "high contrast, black ink only",
+          "es": "alto contraste, solo tinta negra"
+        },
+        {
+          "en": "woodcut / engraving style",
+          "es": "estilo xilografía / grabado"
+        }
+      ],
+      "restricciones_estilo": [
+        "«Tribal» no se usa como nombre de estilo: usar «neotribal» (estilo occidental 1980–2000), «blackwork» (paraguas del oficio) y cada tradición indígena por su nombre propio.",
+        "El canon se abstiene de reproducir o generar diseños indígenas con función genealógica, de estatus o de rango.",
+        "Las normas de las tradiciones las fija cada comunidad, no el canon.",
+        "No inventar significados a formas neotribales u ornamentales.",
+        "No copiar piezas ni flash de Zulueta, Binnie, Hooper (Book of Patterns), Jondix, Xed LeHead, Chester Lee o Hoode, ni de Black Tattoo Art o TTT; el flash neotribal con autor identificable se trata como protegido.",
+        "Salud (literatura revisada): mantener margen libre alrededor de los lunares y desaconsejar rellenos planos extensos ✅; no hay datos de resonancia para blackouts ⚠️."
+      ]
+    },
+    {
+      "id": "chicano",
+      "nombre": "Chicano",
+      "alias": [
+        "black & grey chicano",
+        "fine line chicano",
+        "Chicano style"
+      ],
+      "nivel_verificacion": {
+        "global": "Medio-bajo",
+        "historia_y_cultura": "Medio",
+        "tecnica": "Bajo (convención de oficio sin validar)"
+      },
+      "principios": {
+        "linea": {
+          "texto": "Fina, heredera de la aguja única. Configuraciones actuales.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Fina, heredera de la aguja única",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Configuraciones actuales",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "color": {
+          "texto": "Negro y diluciones, sin color por origen. Blanco de realce.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Negro y diluciones, sin color por origen",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Blanco de realce",
+              "verificacion": "⚠️"
+            }
+          ]
+        },
+        "sombreado": {
+          "texto": "Degradado por dilución del negro con agua. Técnica de sombreado actual.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Degradado por dilución del negro con agua",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Técnica de sombreado actual",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "composicion": {
+          "texto": "Sin fuente; propuesta de oficio: figura central, banda de rotulación, fondo de humo, nubes o rayos.",
+          "verificacion": "🛠"
+        },
+        "rotulacion": {
+          "texto": "Old English como letra de prestigio. «Chicano gang script» en la piel. Letras de bloque, de bucle y «homeboy».",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Old English como letra de prestigio",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "«Chicano gang script» en la piel",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Letras de bloque, de bucle y «homeboy»",
+              "verificacion": "⚠️"
+            }
+          ]
+        },
+        "motivos": {
+          "texto": "Virgen de Guadalupe: devoción y protección materna. Rosario y manos orando. Payaso / «Smile now, cry later». Calavera: Señor Suerte (Bojórquez, 1969). Calavera como talismán tatuado. Lágrima: motivo documentado; su significado es lectura externa [L]. Mujeres, rosas, iconografía precolombina. Lowriders y barrio. Temas recurrentes según Ortega: familia y apellido, religión, calle; la calle es un tema entre tres, no la definición del estilo.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Virgen de Guadalupe: devoción y protección materna",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Rosario y manos orando",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Payaso / «Smile now, cry later»",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Calavera: Señor Suerte (Bojórquez, 1969)",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Calavera como talismán tatuado",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Lágrima: motivo documentado; su significado es lectura externa [L]",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Mujeres, rosas, iconografía precolombina",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Lowriders y barrio",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Temas recurrentes según Ortega: familia y apellido, religión, calle; la calle es un tema entre tres, no la definición del estilo",
+              "verificacion": "⚠️"
+            }
+          ]
+        }
+      },
+      "define": [
+        {
+          "texto": "Monocromía en negro y diluciones de negro, con línea fina heredera de la aguja única",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Gradación suave («smooth shading»)",
+          "verificacion": "⚠️"
+        },
+        {
+          "texto": "Iconografía chicana: religiosa (Guadalupe, manos orando, rosario), de familia y apellido, y de barrio y calle (lowrider, payaso, chola, rosas)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Rotulación Old English o cholo script integrada en la pieza",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Raíz cultural mexicoamericana respetada",
+          "verificacion": "sin marca"
+        }
+      ],
+      "rompe": [
+        {
+          "texto": "Contorno grueso con relleno plano de color",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Usar códigos policiales como significado o reclamo",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Rotulación con fuentes genéricas de ordenador",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Copiar piezas o firmas de artistas vivos",
+          "verificacion": "sin marca"
+        }
+      ],
+      "numeros": [
+        {
+          "parametro": "configuracion_aguja_historica",
+          "valor": "1 aguja",
+          "verificacion": "✅",
+          "validado": true
+        },
+        {
+          "parametro": "grosor_linea_configuracion_aguja",
+          "valor": "Propuesta: 1RL–3RL para el detalle y 3RL–5RL para el contorno; magnum o curved magnum para relleno y gris",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "porcentaje_negro",
+          "valor": "Sin dato (no hay método de medición)",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "paleta",
+          "valor": "1 pigmento (negro) en diluciones, más blanco opcional",
+          "verificacion": "⚠️",
+          "validado": false,
+          "nota": "fuente única, comercial o no independiente: no validado"
+        },
+        {
+          "parametro": "numero_tonos_gris",
+          "valor": "Sin dato",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "densidad_sombreado",
+          "valor": "Sin dato",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        }
+      ],
+      "vocabulario": [
+        {
+          "en": "Black and grey",
+          "es": "negro y gris"
+        },
+        {
+          "en": "Single needle",
+          "es": "aguja única"
+        },
+        {
+          "en": "Fine line",
+          "es": "línea fina (sentido chicano, no microtatuaje)"
+        },
+        {
+          "en": "Grey wash",
+          "es": "aguada gris"
+        },
+        {
+          "en": "Soft black-and-grey realism",
+          "es": "realismo suave en negro y gris"
+        },
+        {
+          "en": "Old English lettering / blackletter",
+          "es": "rotulación gótica Old English"
+        },
+        {
+          "en": "Cholo script lettering",
+          "es": "rotulación cholo (script)"
+        },
+        {
+          "en": "Virgen de Guadalupe",
+          "es": "Virgen de Guadalupe"
+        },
+        {
+          "en": "Smile now, cry later masks",
+          "es": "máscaras «ríe ahora, llora después»"
+        },
+        {
+          "en": "Chola portrait",
+          "es": "retrato de chola"
+        },
+        {
+          "en": "Praying hands with rosary",
+          "es": "manos orando con rosario"
+        },
+        {
+          "en": "Pachuco cross",
+          "es": "cruz pachuca"
+        }
+      ],
+      "restricciones_estilo": [
+        "No usar «teardrop», «three dots» ni «gang» como significado.",
+        "Las lecturas «tres puntos = vida loca» y «lágrima = asesinato» son de fuente policial o criminológica, sin código verificado: no usarlas para definir el estilo ni para «leer» a un cliente.",
+        "Artistas vivos (no reproducir diseños ni firmas): Mister Cartoon, Chuco Moreno, Freddy e Isaiah Negrete, Chuey Quintanar, Big Sleeps, Steve Soto, Carlos Torres, Franco Vescovi, Mark Mahoney, Charlie Cartwright.",
+        "Obras con autor: Señor Suerte y Placa/Rollcall (Bojórquez); La Guadalupana (Montoya); dibujos de Teen Angels.",
+        "Guadalupe es dominio cultural, pero cada versión concreta tiene autor; no usar fotos de piel ajena.",
+        "«Fine line» aquí es el sentido chicano (aguja única, negro y gris), no el microtatuaje."
+      ]
+    },
+    {
+      "id": "gotico-blackletter",
+      "nombre": "Gótico / Blackletter",
+      "alias": [
+        "textura",
+        "rotunda",
+        "schwabacher",
+        "fraktur",
+        "Old English"
+      ],
+      "nivel_verificacion": {
+        "global": "Medio",
+        "paleografia_e_imprenta": "Alto",
+        "decreto_1941_y_apropiacion_extremista": "Alto",
+        "historia_en_tatuaje_y_musica": "Medio-bajo (prensa y testimonios)",
+        "tecnica_y_numeros": "Bajo (🛠)",
+        "propiedad_intelectual": "Medio"
+      },
+      "principios": {
+        "linea": {
+          "texto": "Contraste brusco grueso/fino, «result of pen work». Eje diagonal, propio de la pluma ancha. En aguja, el contraste se construye: grueso contorneado y relleno, fino con pocas agujas, y un solo eje de contraste.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Contraste brusco grueso/fino, «result of pen work»",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Eje diagonal, propio de la pluma ancha",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "En aguja, el contraste se construye: grueso contorneado y relleno, fino con pocas agujas, y un solo eje de contraste",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "color": {
+          "texto": "Negro sólido.",
+          "verificacion": "🛠"
+        },
+        "sombreado": {
+          "texto": "Ajeno a la letra; opcionalmente, degradado en el grueso o sombra proyectada al estilo chicano.",
+          "verificacion": "🛠"
+        },
+        "composicion": {
+          "texto": "Ritmo de «empalizada», con blancos parejos. Ligaduras históricas. Usar ligaduras solo si el cliente las lee. Los mínimos (m, n, u, i) se confunden. Mayúsculas góticas, por defecto solo como iniciales (el lettering chicano a veces compone palabras enteras en mayúsculas a propósito).",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Ritmo de «empalizada», con blancos parejos",
+              "verificacion": "🛠"
+            },
+            {
+              "texto": "Ligaduras históricas",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Usar ligaduras solo si el cliente las lee",
+              "verificacion": "🛠"
+            },
+            {
+              "texto": "Los mínimos (m, n, u, i) se confunden",
+              "verificacion": "🛠"
+            },
+            {
+              "texto": "Mayúsculas góticas, por defecto solo como iniciales (el lettering chicano a veces compone palabras enteras en mayúsculas a propósito)",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "motivos": {
+          "texto": "Autoridad y solemnidad; tradición e institución; origen litúrgico; barrio chicano; transgresión en el metal. Advertencia extremista: el riesgo está en qué dice el texto; revisarlo siempre.",
+          "verificacion": "✅",
+          "partes": [
+            {
+              "texto": "Autoridad y solemnidad; tradición e institución; origen litúrgico; barrio chicano; transgresión en el metal",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Advertencia extremista: el riesgo está en qué dice el texto; revisarlo siempre",
+              "verificacion": "✅"
+            }
+          ]
+        }
+      },
+      "define": [
+        {
+          "texto": "Contraste grueso/fino coherente con una pluma ancha imaginaria",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Estructura quebrada: ángulos en lugar de curvas, mínimos verticales, pies apuntados (textura) o planos (rotunda)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Ritmo vertical regular y espaciado compacto y parejo",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Una variante identificable, sin mezclas al azar",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Legible para el cliente a la distancia prevista",
+          "verificacion": "🛠"
+        }
+      ],
+      "rompe": [
+        {
+          "texto": "Monolínea o ejes de contraste contradictorios",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Glifos de variantes distintas en una palabra sin intención",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Hairlines y contrapunzones que se cierran con los años",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Mayúsculas góticas seguidas sin intención estilística",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Textos de odio, o fuentes comerciales sin licencia en apps",
+          "verificacion": "sin marca"
+        }
+      ],
+      "numeros": [
+        {
+          "parametro": "angulo_y_proporciones_pluma",
+          "valor": "Pluma a 35–45°, altura x de 5 plumillas, ascendentes y descendentes de 2 (fuente comercial)",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "asta_versal",
+          "valor": "2–3 plumillas en su parte más estrecha (Johnston, analogía)",
+          "verificacion": "⚠️",
+          "validado": false,
+          "nota": "fuente única, comercial o no independiente: no validado"
+        },
+        {
+          "parametro": "porcentaje_negro",
+          "valor": "Alto dentro de la letra; sin método",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "paleta",
+          "valor": "1 color (negro)",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "densidad_sombreado",
+          "valor": "Baja; media en lettering chicano",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "envejecimiento",
+          "valor": "Los detalles finos se pierden primero (~15 años)",
+          "verificacion": "✅",
+          "validado": true
+        }
+      ],
+      "vocabulario": [
+        {
+          "en": "Blackletter",
+          "es": "letra gótica / quebrada"
+        },
+        {
+          "en": "Textura (textualis quadrata)",
+          "es": "textura"
+        },
+        {
+          "en": "Rotunda",
+          "es": "rotunda"
+        },
+        {
+          "en": "Fraktur",
+          "es": "fraktur"
+        },
+        {
+          "en": "Schwabacher",
+          "es": "schwabacher"
+        },
+        {
+          "en": "Old English lettering",
+          "es": "rotulación «Old English»"
+        },
+        {
+          "en": "Cholo lettering",
+          "es": "letra chola"
+        },
+        {
+          "en": "Broad-nib pen",
+          "es": "pluma de punta ancha"
+        },
+        {
+          "en": "Pen angle",
+          "es": "ángulo de pluma"
+        },
+        {
+          "en": "Thick-thin contrast",
+          "es": "contraste grueso-fino"
+        },
+        {
+          "en": "Hairline",
+          "es": "trazo fino"
+        },
+        {
+          "en": "Minims",
+          "es": "mínimos"
+        },
+        {
+          "en": "Diamond feet",
+          "es": "pies romboidales"
+        },
+        {
+          "en": "Ligature",
+          "es": "ligadura"
+        },
+        {
+          "en": "Versal / Lombardic capital",
+          "es": "capitular gótica"
+        }
+      ],
+      "restricciones_estilo": [
+        "Evitar «gothic font» a secas (en EE. UU. también significa sin serifa).",
+        "Revisar siempre el texto contra símbolos de odio antes de generar o tatuar.",
+        "Fuentes digitales: los caracteres tipográficos son protegibles como diseño en la UE; las apps necesitan licencia de app o fuentes OFL.",
+        "No copiar lettering de autor (Bojórquez, Mister Cartoon y otros letristas vivos) ni logotipos de bandas.",
+        "Formas históricas (B42, Theuerdank): dominio público."
+      ]
+    },
+    {
+      "id": "neotradicional",
+      "nombre": "Neotradicional",
+      "alias": [
+        "Neo-traditional",
+        "Neo-trad"
+      ],
+      "nivel_verificacion": {
+        "definicion_frente_al_tradicional": "Medio-bajo",
+        "origen_y_datacion": "Bajo (sin historiografía propia)",
+        "tecnica_y_motivos": "Bajo (📰 y 🛠)",
+        "referentes": "Bajo (📰)",
+        "antecedente_hardy_y_marco_legal": "Alto"
+      },
+      "principios": {
+        "linea": {
+          "texto": "Contorno negro marcado, «even bolder» que en el tradicional. Variación de grosor (ninguna fuente la documenta).",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Contorno negro marcado, «even bolder» que en el tradicional",
+              "verificacion": "📰"
+            },
+            {
+              "texto": "Variación de grosor (ninguna fuente la documenta)",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "color": {
+          "texto": "Paleta ampliada, «packed color». Verdes ácidos, marrones y tonos sombríos. Paletas «joya» y desaturadas. UE: el pigmento azul 15:3 y el verde 7 están restringidos desde el 4-01-2023; el canon describe el aspecto del color, no los pigmentos.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Paleta ampliada, «packed color»",
+              "verificacion": "📰"
+            },
+            {
+              "texto": "Verdes ácidos, marrones y tonos sombríos",
+              "verificacion": "📰"
+            },
+            {
+              "texto": "Paletas «joya» y desaturadas",
+              "verificacion": "🛠"
+            },
+            {
+              "texto": "UE: el pigmento azul 15:3 y el verde 7 están restringidos desde el 4-01-2023; el canon describe el aspecto del color, no los pigmentos",
+              "verificacion": "✅"
+            }
+          ]
+        },
+        "sombreado": {
+          "texto": "Volumen, «not two dimensional»; degradados y transiciones de color. Luces en blanco.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Volumen, «not two dimensional»; degradados y transiciones de color",
+              "verificacion": "📰"
+            },
+            {
+              "texto": "Luces en blanco",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "composicion": {
+          "texto": "Motivo central ornamentado con flores, perlas, plumas y alas. Marco o medallón.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Motivo central ornamentado con flores, perlas, plumas y alas",
+              "verificacion": "📰"
+            },
+            {
+              "texto": "Marco o medallón",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "motivos": {
+          "texto": "Retratos realistas en «technicolor» de perros y famosos. Rostros femeninos («lady heads»), animales, felinos, aves, zorros, flores y joyería. No hay código simbólico propio documentado; función decorativa y de retrato.",
+          "verificacion": "⚠️",
+          "partes": [
+            {
+              "texto": "Retratos realistas en «technicolor» de perros y famosos",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Rostros femeninos («lady heads»), animales, felinos, aves, zorros, flores y joyería",
+              "verificacion": "📰"
+            },
+            {
+              "texto": "No hay código simbólico propio documentado; función decorativa y de retrato",
+              "verificacion": "⚠️"
+            }
+          ]
+        }
+      },
+      "define": [
+        {
+          "texto": "Contorno negro marcado que cierra las formas",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Volumen mediante sombreado y degradado",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Paleta más amplia que la del tradicional, con tonos no primarios",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Motivo protagonista (retrato femenino o animal, flor) ornamentado",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Motivo central legible a distancia media",
+          "verificacion": "🛠"
+        }
+      ],
+      "rompe": [
+        {
+          "texto": "Sin contorno, o con transiciones fotográficas sin línea (eso es realismo)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Color plano sin volumen (eso es tradicional)",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Línea fina uniforme como recurso principal (eso es fine line)",
+          "verificacion": "sin marca"
+        }
+      ],
+      "numeros": [
+        {
+          "parametro": "grosor_linea",
+          "valor": "3 grosores relativos (el exterior ≈ 2× el interior); sin configuraciones de aguja",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "porcentaje_negro",
+          "valor": "25–40 % (contorno + sombra de anclaje), medido sobre una fotografía plana del diseño",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "paleta",
+          "valor": "6–12 tonos más negro y blanco",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "densidad_sombreado",
+          "valor": "Media-alta",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        }
+      ],
+      "vocabulario": [
+        {
+          "en": "neo-traditional tattoo",
+          "es": "tatuaje neotradicional"
+        },
+        {
+          "en": "bold black outline",
+          "es": "contorno negro marcado"
+        },
+        {
+          "en": "varied line weight",
+          "es": "grosor de línea variable",
+          "verificacion": "🛠"
+        },
+        {
+          "en": "color gradient blending",
+          "es": "degradado de color"
+        },
+        {
+          "en": "jewel-tone palette",
+          "es": "paleta de tonos joya",
+          "verificacion": "🛠"
+        },
+        {
+          "en": "muted earthy palette",
+          "es": "paleta terrosa desaturada",
+          "verificacion": "🛠"
+        },
+        {
+          "en": "lady head",
+          "es": "cabeza de mujer ornamentada"
+        },
+        {
+          "en": "animal portrait",
+          "es": "retrato de animal"
+        },
+        {
+          "en": "ornamental frame / medallion",
+          "es": "marco ornamental / medallón",
+          "verificacion": "🛠"
+        },
+        {
+          "en": "pearl jewelry",
+          "es": "joyería de perlas"
+        },
+        {
+          "en": "floral ornament",
+          "es": "ornamento floral"
+        },
+        {
+          "en": "art nouveau influence",
+          "es": "influencia Art Nouveau"
+        },
+        {
+          "en": "white highlights",
+          "es": "luces en blanco",
+          "verificacion": "🛠"
+        },
+        {
+          "en": "dimensional shading",
+          "es": "sombreado con volumen"
+        },
+        {
+          "en": "illustrative tattoo",
+          "es": "tatuaje ilustrativo",
+          "verificacion": "🛠"
+        }
+      ],
+      "restricciones_estilo": [
+        "Prohibido en prompts: nombres de tatuadores vivos y «in the style of [artista]».",
+        "Mucha (m. 1939) está en dominio público en España desde el 1-01-2020, pero no las fotografías o reproducciones con derechos propios ni las marcas de terceros: reinterpretar, no calcar.",
+        "Artistas vivos (obra protegida): todos los referentes del estilo, incluido Hardy; p. ej., las «lady heads» de Valerie Vargas y los retratos femeninos de Murray y Flowers.",
+        "No atribuir significados «tradicionales» sin fuente."
+      ]
+    },
+    {
+      "id": "fine-line",
+      "nombre": "Fine Line",
+      "alias": [
+        "línea fina",
+        "single needle",
+        "micro-realismo"
+      ],
+      "nivel_verificacion": {
+        "historia_y_referentes_mahoney_woo_jonboy_doy": "Alto",
+        "mr_k": "Medio",
+        "corea": "Alto",
+        "envejecimiento": "Alto como mecanismo, nulo como predicción",
+        "tecnica_numerica": "🛠",
+        "propiedad_intelectual": "Medio"
+      },
+      "nota_sentidos": "Dos sentidos del término: A) fine line chicano / black & grey (años 70–90), ver ficha Chicano; B) fine line contemporáneo (década de 2010 a hoy), objeto de esta ficha.",
+      "principios": {
+        "linea": {
+          "texto": "Aguja única o agrupación mínima. Configuraciones 1RL–3RL.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Aguja única o agrupación mínima",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "Configuraciones 1RL–3RL",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "color": {
+          "texto": "Sobre todo negro. El color es admisible en la rama coreana («bold colours»).",
+          "verificacion": "✅",
+          "partes": [
+            {
+              "texto": "Sobre todo negro",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "El color es admisible en la rama coreana («bold colours»)",
+              "verificacion": "✅"
+            }
+          ]
+        },
+        "sombreado": {
+          "texto": "En el sentido A, grises suaves. En el sentido B a menudo hay solo trazo, sin relleno.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "En el sentido A, grises suaves",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "En el sentido B a menudo hay solo trazo, sin relleno",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "composicion": {
+          "texto": "Formato pequeño y discreto. La clientela de Doy prefiere piezas pequeñas y delicadas (no es norma del estilo).",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Formato pequeño y discreto",
+              "verificacion": "🛠"
+            },
+            {
+              "texto": "La clientela de Doy prefiere piezas pequeñas y delicadas (no es norma del estilo)",
+              "verificacion": "⚠️"
+            }
+          ]
+        },
+        "motivos": {
+          "texto": "Sin código simbólico fijo. Botánica delicada. Puntos y signos mínimos. Micro-retrato de mascotas. Lettering fino (sin fuente no sectorial).",
+          "verificacion": "🔎",
+          "partes": [
+            {
+              "texto": "Sin código simbólico fijo",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "Botánica delicada",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Puntos y signos mínimos",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Micro-retrato de mascotas",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Lettering fino (sin fuente no sectorial)",
+              "verificacion": "🔎"
+            }
+          ]
+        }
+      },
+      "define": [
+        {
+          "texto": "Aguja única o agrupación mínima, con trazo limpio y continuo",
+          "verificacion": "✅"
+        },
+        {
+          "texto": "Escala pequeña o detalle a escala reducida",
+          "verificacion": "✅"
+        },
+        {
+          "texto": "Predominio del negro; el color es opcional y siempre al servicio de la línea",
+          "verificacion": "✅"
+        },
+        {
+          "texto": "Mucha piel libre: la pieza respira",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Legible al curar, no solo en la foto fresca",
+          "verificacion": "🛠"
+        }
+      ],
+      "rompe": [
+        {
+          "texto": "Contorno grueso de tradicional",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Blowout: halo borroso alrededor del trazo",
+          "verificacion": "⚠️"
+        },
+        {
+          "texto": "Exceso de detalle en un tamaño que no lo admite",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Confundirlo con el chicano (sentido A) o venderlo como tal",
+          "verificacion": "✅"
+        },
+        {
+          "texto": "Copiar composiciones de artistas vivos",
+          "verificacion": "sin marca"
+        }
+      ],
+      "numeros": [
+        {
+          "parametro": "configuracion_aguja_historica",
+          "valor": "1 aguja",
+          "verificacion": "✅",
+          "validado": true
+        },
+        {
+          "parametro": "grosor_linea_configuracion_aguja",
+          "valor": "Rangos actuales 1RL–3RL (calibre y profundidad en mm sin fuente)",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "porcentaje_negro",
+          "valor": "Sin método publicado",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "paleta",
+          "valor": "Negro (más grises en el sentido A); color opcional en la rama coreana",
+          "verificacion": "✅",
+          "validado": true
+        },
+        {
+          "parametro": "numero_colores",
+          "valor": "Sin dato",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "densidad_sombreado",
+          "valor": "Baja o nula en el sentido B",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        }
+      ],
+      "vocabulario": [
+        {
+          "en": "fine line tattoo",
+          "es": "tatuaje de línea fina"
+        },
+        {
+          "en": "single needle",
+          "es": "aguja única"
+        },
+        {
+          "en": "black and grey",
+          "es": "negro y gris"
+        },
+        {
+          "en": "micro tattoo / tiny tattoo",
+          "es": "microtatuaje / tatuaje diminuto"
+        },
+        {
+          "en": "minimalist linework",
+          "es": "trazo minimalista"
+        },
+        {
+          "en": "delicate botanical",
+          "es": "botánica delicada"
+        },
+        {
+          "en": "micro portrait",
+          "es": "micro-retrato"
+        },
+        {
+          "en": "dotwork accent",
+          "es": "acento de puntos"
+        },
+        {
+          "en": "negative space",
+          "es": "espacio negativo"
+        },
+        {
+          "en": "thin script lettering",
+          "es": "rotulación fina caligráfica"
+        },
+        {
+          "en": "healed tattoo",
+          "es": "tatuaje curado"
+        },
+        {
+          "en": "K-tattoo, Korean fine line",
+          "es": "fine line coreano"
+        },
+        {
+          "en": "clean continuous line",
+          "es": "línea limpia continua"
+        }
+      ],
+      "restricciones_estilo": [
+        "Prohibido en prompts: «in the style of» + artista vivo.",
+        "Todos los referentes están vivos: no se copian el punto blanco de JonBoy en Kendall Jenner, las composiciones publicadas de Dr. Woo y Doy ni los micro-retratos de Mr. K. Un motivo genérico (flor, punto, línea) no es apropiable; la composición concreta, sí.",
+        "No hay estudio revisado sobre la longevidad de la línea fina: no prometer cifras de años.",
+        "No confundir con el fine line chicano (sentido A) ni venderlo como tal."
+      ]
+    },
+    {
+      "id": "ornamental-mandala",
+      "nombre": "Ornamental / Mandala",
+      "alias": [
+        "mandala",
+        "patrón geométrico y decorativo",
+        "dotwork ornamental"
+      ],
+      "nivel_verificacion": {
+        "significado_religioso_mandala_yantra_om": "Alto ✅",
+        "mehndi": "Alto ✅",
+        "casos_de_conflicto_religioso": "Alto ✅",
+        "propiedad_intelectual": "Alto ✅ (no es asesoramiento legal)",
+        "historia_del_estilo_de_tatuaje": "Bajo ⚠️/[L]: solo testimonios",
+        "tecnica_y_numeros": "Sin validar 🛠"
+      },
+      "principios": {
+        "linea": {
+          "texto": "Fina o media, en negro; líneas concéntricas y radiales. Más separación cerca del centro porque la tinta se extiende con el tiempo (fuente comercial).",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Fina o media, en negro; líneas concéntricas y radiales",
+              "verificacion": "🛠"
+            },
+            {
+              "texto": "Más separación cerca del centro porque la tinta se extiende con el tiempo (fuente comercial)",
+              "verificacion": "⚠️"
+            }
+          ]
+        },
+        "color": {
+          "texto": "Solo negro según una tatuadora del género [AT]. El color es variante.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Solo negro según una tatuadora del género [AT]",
+              "verificacion": "📰"
+            },
+            {
+              "texto": "El color es variante",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "sombreado": {
+          "texto": "Dotwork: tono por densidad de puntos, como el grabado stipple [H]. Aplicación del stipple al tatuaje.",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Dotwork: tono por densidad de puntos, como el grabado stipple [H]",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "Aplicación del stipple al tatuaje",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "composicion": {
+          "texto": "Simetría radial desde un centro; repetición de un módulo. Diseño en app de simetría (6–12 sectores) y stencil térmico. Adaptación a superficies curvas (sin fuente).",
+          "verificacion": "🛠",
+          "partes": [
+            {
+              "texto": "Simetría radial desde un centro; repetición de un módulo",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "Diseño en app de simetría (6–12 sectores) y stencil térmico",
+              "verificacion": "⚠️"
+            },
+            {
+              "texto": "Adaptación a superficies curvas (sin fuente)",
+              "verificacion": "🛠"
+            }
+          ]
+        },
+        "motivos": {
+          "texto": "Mandala de deidad, yantra, Om: significado religioso documentado. «Energía», «equilibrio», «sanación»: lectura jungiana o new age [L]. Patrón geométrico, encaje, filigrana, ornamento de henna: sin significado fijo [L].",
+          "verificacion": "✅",
+          "partes": [
+            {
+              "texto": "Mandala de deidad, yantra, Om: significado religioso documentado",
+              "verificacion": "✅"
+            },
+            {
+              "texto": "«Energía», «equilibrio», «sanación»: lectura jungiana o new age [L]",
+              "verificacion": "sin marca"
+            },
+            {
+              "texto": "Patrón geométrico, encaje, filigrana, ornamento de henna: sin significado fijo [L]",
+              "verificacion": "sin marca"
+            }
+          ]
+        }
+      },
+      "define": [
+        {
+          "texto": "Simetría radial o repetición modular exacta",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Construcción por línea fina y/o punteado",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Centro claro del que parte la composición",
+          "verificacion": "sin marca"
+        },
+        {
+          "texto": "Lectura como patrón, no como escena figurativa",
+          "verificacion": "sin marca"
+        }
+      ],
+      "rompe": [
+        {
+          "texto": "Asimetría involuntaria o stencil deformado por la curvatura",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Detalle central tan denso que se empasta",
+          "verificacion": "🛠"
+        },
+        {
+          "texto": "Llamar «henna» o «mehndi» a un tatuaje permanente",
+          "verificacion": "sin marca"
+        }
+      ],
+      "numeros": [
+        {
+          "parametro": "grosor_linea_configuracion_aguja",
+          "valor": "Sin fuente",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "porcentaje_negro",
+          "valor": "Sin método publicado",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "paleta",
+          "valor": "Negro + piel en reserva",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "densidad_sombreado",
+          "valor": "Variable; gradación por espaciado de puntos",
+          "verificacion": "🛠",
+          "validado": false,
+          "nota": "convención de oficio Ruthless sin validar"
+        },
+        {
+          "parametro": "sectores_simetria",
+          "valor": "6–12 según una fuente comercial",
+          "verificacion": "⚠️",
+          "validado": false,
+          "nota": "fuente única, comercial o no independiente: no validado"
+        }
+      ],
+      "vocabulario": [
+        {
+          "en": "ornamental tattoo",
+          "es": "tatuaje ornamental"
+        },
+        {
+          "en": "mandala pattern",
+          "es": "patrón mandala"
+        },
+        {
+          "en": "radial symmetry",
+          "es": "simetría radial"
+        },
+        {
+          "en": "dotwork / stippling",
+          "es": "punteado"
+        },
+        {
+          "en": "fine linework",
+          "es": "línea fina"
+        },
+        {
+          "en": "concentric rings",
+          "es": "anillos concéntricos"
+        },
+        {
+          "en": "geometric pattern",
+          "es": "patrón geométrico"
+        },
+        {
+          "en": "lace pattern",
+          "es": "patrón de encaje"
+        },
+        {
+          "en": "filigree ornament",
+          "es": "ornamento de filigrana"
+        },
+        {
+          "en": "jewelry-inspired ornament",
+          "es": "ornamento inspirado en joyería"
+        },
+        {
+          "en": "henna-inspired pattern (permanent tattoo)",
+          "es": "patrón inspirado en henna (tatuaje permanente)"
+        },
+        {
+          "en": "black ink only",
+          "es": "solo tinta negra"
+        },
+        {
+          "en": "negative space",
+          "es": "espacio negativo"
+        }
+      ],
+      "restricciones_estilo": [
+        "Mandala de invención, no copia de un mandala o yantra de culto.",
+        "No usar deidades, Om ni yantras con nombre como «adorno».",
+        "No inventar significados religiosos («este mandala atrae abundancia»).",
+        "Colocación: ninguna imagen religiosa en pies, piernas o por debajo de la cintura.",
+        "Dominio público no equivale a libre de carga religiosa.",
+        "No copiar piezas ni libros de Hooper (Book of Patterns), Xed LeHead o Jondix, ni cuadernillos comerciales de mehndi.",
+        "Los valores 🛠 de principios y números se exportan como convención no validada."
+      ]
+    }
+  ]
+}
