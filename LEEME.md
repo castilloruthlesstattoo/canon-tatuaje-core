@@ -20,7 +20,7 @@ Hay que respetar el `alcance` de cada política: el veto de tradiciones indígen
 
 **`validado`**
 - `true`: ese dato concreto tiene ✅ propio en su ficha.
-- `false`: todo lo demás, incluidos los valores 🛠 (convención de oficio Ruthless, sin validar) y los de fuente única ⚠️.
+- `false`: todo lo demás: los valores 🛠 (convención de oficio Ruthless, sin validar), los de fuente única ⚠️ y las mediciones propias 📏, que todavía no ha repetido nadie externo.
 - `"valor": null`: no hay valor. No lo rellenes ni lo estimes.
 
 **Avisos.** La información legal está a 23-12-2026 y no es asesoramiento legal. El canon no autoriza reproducir diseños de artistas vivos ni obra protegida.

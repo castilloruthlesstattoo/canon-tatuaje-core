@@ -28,6 +28,7 @@
 | 📰 | Solo prensa especializada del sector |
 | 🔎 | Pendiente de verificación |
 | 🛠 | Convención de oficio Ruthless, sin validar (no es dato con fuente) |
+| 📏 | Medición u observación propia de Ruthless, sin revisión externa |
 | [H] | Hecho documentado |
 | [AT] / [Atribución] | Atribución, testimonio o juicio de un tercero; no demostrado |
 | [L] | Leyenda, etiqueta popular o lectura externa sin verificar |
@@ -44,25 +45,25 @@
 **Última actualización:** 2026-12-23
 **Nivel de verificación:** Medio. Sólido: patentes, registros y museos. Débil: Sailor Jerry y Hardy (fuentes vinculadas a la marca) y los valores numéricos.
 
-> ✅ 2+ fuentes independientes, una al menos no sectorial, o documento oficial (patente, registro, norma) · ⚠️ única/vinculada · 🔎 pendiente · 🛠 convención de oficio Ruthless, sin validar · [Atribución] = no demostrado.
+> ✅ 2+ fuentes independientes, una al menos no sectorial, o documento oficial · ⚠️ única/vinculada · 🔎 pendiente · 🛠 convención de oficio Ruthless, sin validar · 📏 medición propia, sin revisión externa · [Atribución] = no demostrado.
 
 ### 1. HISTORIA Y MAESTROS (con fuentes reales)
-- **Origen:** EE. UU., 1890–1950 aprox., a partir del tatuaje de marineros (Dye 1989 ⚠️). Se consolida con la **máquina eléctrica** (patentes de 1891, 1904 y 1929), el **flash** copiado entre talleres y el **circuito de puertos, bases y ferias** de las dos guerras mundiales ✅. Chatham Square (Bowery, Nueva York) es uno de los primeros centros documentados ✅. La etiqueta «traditional / old school» es **retrospectiva**, según Lodder (2015) ⚠️; su primera aparición, 🔎.
+- **Origen:** EE. UU., 1890–1950 aprox., a partir del tatuaje de marineros (Dye 1989 ⚠️). Se consolida con la **máquina eléctrica** (patentes de 1891, 1904 y 1929), el **flash** copiado entre talleres y el **circuito de puertos, bases y ferias** de las dos guerras mundiales ✅. Chatham Square (Bowery, Nueva York) es uno de los primeros centros documentados ✅. La etiqueta «traditional / old school» es **retrospectiva** (Lodder, 2015 ⚠️).
 - **Maestros clave:**
-  - **Samuel F. O'Reilly** (m. 1909; 1908 según una placa ⚠️) — Primera patente estadounidense de máquina de tatuar (US 464,801, 1891) ✅. Según el SAAM, adaptó la pluma de Edison.
+  - **Samuel F. O'Reilly** (m. 1909; 1908 según placa ⚠️) — Primera patente estadounidense de máquina de tatuar (US 464,801, 1891) ✅. Según el SAAM, adaptó la pluma de Edison.
   - **Charlie Wagner** (m. 1953) — Patente US 768,413 (1904), solo a su nombre ✅. Heredó el local de O'Reilly ✅; unos 50 años en el Bowery ⚠️.
-  - **Lew «the Jew» Alberts** (1880–1954 ⚠️) — Diseñador de papel pintado; con Wagner. Que «rediseñara el flash» es leyenda. ✅ (biografía)
+  - **Lew «the Jew» Alberts** (1880–1954 ⚠️) — Diseñador de papel pintado; con Wagner. «Rediseñó el flash»: leyenda. ✅ (biografía)
   - **Amund Dietzel** (1891–1974 ⚠️; o 1890–1973) — Marinero noruego y tatuador de feria. En Milwaukee desde 1912–1913, estable hacia 1919. ✅ Flash náutico y patriótico en formato «badge» ⚠️.
-  - **August «Cap» Coleman** (c. 1884–1973 ⚠️) — Norfolk (Virginia), desde c. 1918 ✅. En 1936 The Mariners' Museum adquirió su material y le encargó dos dibujos (según el propio museo ⚠️).
+  - **August «Cap» Coleman** (c. 1884–1973 ⚠️) — Norfolk (Virginia), desde c. 1918 ✅. The Mariners' Museum adquirió su material en 1936 (según el museo ⚠️).
   - **Bert Grimm** (1900–1985 ⚠️, solo fuentes interesadas) — St. Louis y The Pike (Long Beach) ✅.
   - **Franklin Paul Rogers** (1905–1990) — Dibujante de flash ✅. Trabajó con Coleman y Spaulding y construyó máquinas (solo Tattoo Archive ⚠️).
-  - **Norman K. Collins, «Sailor Jerry»** (1911–1973) — Honolulu. Formó a Hardy y a Malone. ⚠️ Su relato procede sobre todo del círculo de la marca (Hardy, Malone y Grasse); la reseña de KQED se pregunta si se ha sobrevalorado. [Atribución]: la «fusión» japonesa, sus pigmentos y la esterilización. Su fama de «tatuador arquetípico» la consolidó un artículo de Hardy (*TattooTime*, 1982), según Lodder ⚠️. *Tattoo Honolulu* (2012–13) le reconoce haber consolidado la iconografía y ampliado el color ⚠️. En contra: Taylor (2021).
-  - **Don Ed Hardy** (n. 1945) — **Transmisor y editor** del archivo (Hardy Marks, *TattooTime*) ✅. [Atribución]: «primer estudio solo con cita» y acuñar «new old style». Cofundador de Sailor Jerry Ltd.: parte interesada.
+  - **Norman K. Collins, «Sailor Jerry»** (1911–1973) — Honolulu. Formó a Hardy y a Malone. ⚠️ Su relato procede sobre todo del círculo de la marca (Hardy, Malone y Grasse). [Atribución]: la «fusión» japonesa, sus pigmentos y la esterilización. Su fama de «tatuador arquetípico» la consolidó un artículo de Hardy (*TattooTime*, 1982), según Lodder ⚠️. *Tattoo Honolulu* (2012–13) le reconoce haber consolidado la iconografía y ampliado el color ⚠️. En contra: Taylor (2021).
+  - **Don Ed Hardy** (n. 1945) — **Editor** del archivo (Hardy Marks, *TattooTime*) ✅. [Atribución]: «primer estudio solo con cita» y acuñar «new old style». Cofundador de Sailor Jerry Ltd.: parte interesada.
 - **Otras figuras:** Stoney St. Clair (1912–1980 ⚠️), tatuador de circo. Percy Waters (1888–1952 ✅), fabricante (patente de 1929 ✅).
-- **Linaje:** marineros (siglo XIX) → máquina y flash en Nueva York (1891–1930) → puertos y ferias (1910–1960) → prohibiciones (Norfolk 1950, Nueva York 1961–1997, Milwaukee 1967) → diseño a medida y renaissance de clase media (DeMello, 2000) → recuperación como «traditional» (años 90) y museos (MAM 2013, N-YHS 2017, CJM 2018).
+- **Linaje:** marineros (siglo XIX) → máquina y flash en Nueva York (1891–1930) → puertos y ferias (1910–1960) → prohibiciones (Norfolk 1950, Nueva York 1961–1997, Milwaukee 1967) → diseño a medida y renaissance de clase media (DeMello, 2000) → recuperación como «traditional» (años 90) y museos (2013–2018).
 
 ### 2. PRINCIPIOS TÉCNICOS
-- **Línea:** contorno marcado ✅ (Lodder, 2015, p. 104; Osterud, PBS Wisconsin, 2026); negro y grueso («thick, black lines», Lodder, sobre su reproducción actual ⚠️). Grosor en general uniforme («generally uniform», Osterud ⚠️).
+- **Línea:** contorno marcado ✅ (Lodder, 2015; Osterud, 2026); negro y grueso («thick, black lines», Lodder, sobre su reproducción actual ⚠️). Grosor en general uniforme («generally uniform», Osterud ⚠️). En el flash de papel medido es fina, unos 0,5 mm 📏.
 - **Color:**
   - En bloque y plano: «heavy blocks of colour» (Lodder); «very flat colors» (Osterud) ✅. Saturado, a capa completa 🛠.
   - **Paleta del estilo:** limitada; verde, amarillo, rojo y azul (Osterud ⚠️).
@@ -70,8 +71,8 @@
   - Transiciones entre colores: admitidas 🛠.
   - Se reproduce el **aspecto**, no la química: el Reglamento (UE) 2020/2081 restringe sustancias en tintas (AEMPS, 2021) ✅.
 - **Sombreado:** escaso («not a lot of shading», Osterud ⚠️), sobre todo en negro 🛠. El *whip shading* es un recurso, no una norma; Lodder (pp. 115–116) lo documenta en tatuadores actuales ⚠️.
-- **Composición:** motivo único y frontal, legible a distancia 🛠. Abunda la pieza pequeña («badge», Strini, 2013 ⚠️), pero también hay diseños clásicos de espalda completa (Grimm, *Rock of Ages*; Fosdick) ✅.
-- **Motivos y simbología:** golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, pantera, serpiente, «HOLD FAST»; daga 🛠. Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son **tradición oral** («largely non-academic», NHHC) ⚠️. Patriotismo y romance como ejes: Parry (1933), vía reseña ⚠️. Un motivo no prueba un significado.
+- **Composición:** motivo único y frontal, legible a distancia 🛠. Abunda la pieza pequeña («badge», Strini, 2013 ⚠️), pero también hay espaldas completas clásicas (Grimm, *Rock of Ages*; Fosdick) ✅.
+- **Motivos y simbología:** golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, pantera, serpiente, «HOLD FAST»; daga 🛠. Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son **tradición oral** («largely non-academic», NHHC) ⚠️. Patriotismo y romance como ejes: Parry (1933), vía reseña ⚠️. Un motivo no prueba un significado. Hay caricaturas raciales de época (80.63.2) 📏: se estudian, no se reproducen.
 - **Diferencia con el Neotradicional** 🛠: línea variable, paleta ampliada y detalle ilustrativo, frente a línea uniforme y paleta corta y plana.
 
 ### 3. NORMAS
@@ -88,9 +89,10 @@
   4. Fondo continuo que integra toda la pieza; el gran formato por sí solo no cuenta 🛠.
 
 ### 4. NÚMEROS MEDIBLES
-> Sin medir.
+> 📏 = 115 diseños de dos muestrarios (SAAM 1998.84.50; The Henry Ford 80.63.2, c. 1925). Papel, no piel.
 - **Grosor de línea / configuración de aguja:** contorno 7RL–14RL; detalle 3RL–5RL 🛠.
-- **% de negro:** sin valor hasta medirlo.
+- **% de negro del diseño:** mediana 14 % y 16 %; la mitad central, 10–22 % 📏. 11 de 115 superan el 30 %.
+- **Línea en papel:** 0,5 mm; 0,6 % del lado mayor 📏. No equivale a aguja.
 - **Paleta:** verde, amarillo, rojo y azul (Osterud ⚠️), más negro. Número de colores: 4–6 🛠. Marrón: solo como pigmento disponible.
 - **Densidad de sombreado:** baja (Osterud ⚠️).
 
@@ -117,26 +119,25 @@
     - La marca «SAILOR JERRY» (USPTO reg. 2562207) la solicitó en 1999 Sailor Jerry Ltd., fundada por Hardy, Malone y Grasse. Desde 2008 pertenece a William Grant & Sons ✅.
     - Demanda de la viuda y los herederos (*N.K. Collins, LLC v. William Grant & Sons*, 2019): el 17-07-2020 el tribunal decidió que la ley de imagen de Hawái (2009) no era retroactiva, y en septiembre hubo **acuerdo confidencial** ✅. En 2021 Hawái cambió la ley: ya **cubre a fallecidos antes de 2009** (Act 37) ✅.
     - La cancelación de la marca fue **denegada** el 28-10-2020 ✅.
-    - Tras su muerte (1973), Malone adquirió el local (20.000 $) mediante un acuerdo oral con la viuda. Sigue en disputa si incluía los derechos sobre el flash 🔎.
+    - Malone compró el local a la viuda por acuerdo oral; si incluía los derechos del flash sigue en disputa 🔎.
     - **No se reproducen sus hojas, plantillas, firma, logotipo ni *trade dress*.**
-  - **Ed Hardy** (artista vivo; su obra no se copia): licencia a Audigier (2004); en 2011 Iconix compró hasta el 85 % de la licencia maestra mundial y Hardy conserva el 15 % ✅; Lancer Capital completó la compra de Iconix el 2-08-2021 ⚠️; en 2026 Ed Hardy sigue en el porfolio de Iconix (reparto actual 🔎).
+  - **Ed Hardy** (artista vivo; su obra no se copia): licencia a Audigier (2004); en 2011 Iconix compró hasta el 85 % de la licencia maestra mundial y Hardy conserva el 15 % ✅; en 2026 sigue en el porfolio de Iconix (reparto actual 🔎).
   - **Hojas con autor o en explotación comercial activa:** no se copian. **Colecciones** (Reiter, Shaw, museos): imágenes y reediciones pueden tener derechos propios.
-- **Advertencia:** Este canon no autoriza la reproducción de diseños de artistas vivos ni de fallecidos cuya obra siga protegida. El estilo no tiene dueño. Cada pieza se comprueba: algunas están en dominio público (p. ej., SAAM 1998.84.22, de 1914) y otras no. En caso de duda, no se copia. Citar siempre la fuente.
+- **Advertencia:** Este canon no autoriza la reproducción de diseños de artistas vivos ni de fallecidos cuya obra siga protegida. El estilo no tiene dueño. Cada pieza se comprueba: algunas están en dominio público (p. ej., SAAM 1998.84.22, de 1914) y otras no. En caso de duda, no se copia.
 
 ### 7. VACÍOS DE INVESTIGACIÓN (Transparencia)
 1. Origen de los términos «traditional / old school» y «flash».
 2. Innovaciones de Sailor Jerry e influencia de Coleman: solo fuentes vinculadas a la marca.
 3. Biografía académica de Collins: no se ha localizado.
 4. Dye y Parry, sin leer directamente.
-5. Fechas de O'Reilly, Grimm, Dietzel, Coleman y Alberts; año de *Flash from the Past* (1994 probable).
-6. % de negro y grosor de línea, sin medir.
+5. Fechas marcadas ⚠️ en §1; año de *Flash from the Past* (1994 probable).
+6. % de negro y línea **en piel**, sin medir.
 7. Derechos sobre el flash de Collins; reparto actual de Ed Hardy.
-8. Definición académica del neotradicional: escasa (ver su ficha).
 
 ---
 
 ### ANEXO DE FUENTES
-**Flash de museo para estudio:** [SAAM 1998.84.22 (B. King, 1914, dominio público)](https://americanart.si.edu/node/45358) · [SAAM 1998.84.50C](https://americanart.si.edu/artwork/tattoo-flash-78740) · [SAAM 1998.84.50E](https://americanart.si.edu/artwork/tattoo-flash-78742) · [c. 1925, atribuido («possibly») a Percy Waters, The Henry Ford](https://www.thehenryford.org/collections/explore/artifact/380295) · [Clark & Sellers, Met (imagen restringida)](https://www.metmuseum.org/art/collection/search/654197).
+**Flash de museo para estudio:** [SAAM 1998.84.22 (B. King, 1914, dominio público)](https://americanart.si.edu/node/45358) · [SAAM 1998.84.50C](https://americanart.si.edu/artwork/tattoo-flash-78740) · [SAAM 1998.84.50E](https://americanart.si.edu/artwork/tattoo-flash-78742) · [c. 1925, atribuido («possibly») a Percy Waters, The Henry Ford](https://www.thehenryford.org/collections/explore/artifact/380295) · [muestrario 80.63.2, «possibly» Waters o Wagner](https://www.thehenryford.org/collections/explore/artifact/380248) · [Clark & Sellers, Met (imagen restringida)](https://www.metmuseum.org/art/collection/search/654197).
 
 **Fuentes por maestro**
 - **O'Reilly:** O'Reilly, US 464,801 (1891); SAAM, *Tattoo set*; Tattoo Archive; placa de la Bowery Alliance of Neighbors, 2016 (HMDB).

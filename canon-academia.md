@@ -32,6 +32,7 @@ Estas fichas reúnen, para el estudio, el canon aprobado de Ruthless. No añaden
 | 📰 | Solo prensa especializada del sector |
 | 🔎 | Pendiente de verificación |
 | 🛠 | Convención de oficio Ruthless, sin validar (no es dato con fuente) |
+| 📏 | Medición u observación propia de Ruthless, sin revisión externa |
 | [H] | Hecho documentado |
 | [AT] / [Atribución] | Atribución, testimonio o juicio de un tercero; no demostrado |
 | [L] | Leyenda, etiqueta popular o lectura externa sin verificar |
@@ -48,23 +49,23 @@ Estas fichas reúnen, para el estudio, el canon aprobado de Ruthless. No añaden
 
 ### 1.1. Historia y maestros
 
-- **Origen:** EE. UU., 1890–1950 aprox., a partir del tatuaje de marineros (Dye 1989 ⚠️). Se consolida con la **máquina eléctrica** (patentes de 1891, 1904 y 1929), el **flash** copiado entre talleres y el **circuito de puertos, bases y ferias** de las dos guerras mundiales ✅. Chatham Square (Bowery, Nueva York) es uno de los primeros centros documentados ✅. La etiqueta «traditional / old school» es **retrospectiva**, según Lodder (2015) ⚠️; su primera aparición, 🔎.
+- **Origen:** EE. UU., 1890–1950 aprox., a partir del tatuaje de marineros (Dye 1989 ⚠️). Se consolida con la **máquina eléctrica** (patentes de 1891, 1904 y 1929), el **flash** copiado entre talleres y el **circuito de puertos, bases y ferias** de las dos guerras mundiales ✅. Chatham Square (Bowery, Nueva York) es uno de los primeros centros documentados ✅. La etiqueta «traditional / old school» es **retrospectiva** (Lodder, 2015 ⚠️).
 - **Maestros clave:**
-  - **Samuel F. O'Reilly** (m. 1909; 1908 según una placa ⚠️) — Primera patente estadounidense de máquina de tatuar (US 464,801, 1891) ✅. Según el SAAM, adaptó la pluma de Edison.
+  - **Samuel F. O'Reilly** (m. 1909; 1908 según placa ⚠️) — Primera patente estadounidense de máquina de tatuar (US 464,801, 1891) ✅. Según el SAAM, adaptó la pluma de Edison.
   - **Charlie Wagner** (m. 1953) — Patente US 768,413 (1904), solo a su nombre ✅. Heredó el local de O'Reilly ✅; unos 50 años en el Bowery ⚠️.
-  - **Lew «the Jew» Alberts** (1880–1954 ⚠️) — Diseñador de papel pintado; con Wagner. Que «rediseñara el flash» es leyenda. ✅ (biografía)
+  - **Lew «the Jew» Alberts** (1880–1954 ⚠️) — Diseñador de papel pintado; con Wagner. «Rediseñó el flash»: leyenda. ✅ (biografía)
   - **Amund Dietzel** (1891–1974 ⚠️; o 1890–1973) — Marinero noruego y tatuador de feria. En Milwaukee desde 1912–1913, estable hacia 1919. ✅ Flash náutico y patriótico en formato «badge» ⚠️.
-  - **August «Cap» Coleman** (c. 1884–1973 ⚠️) — Norfolk (Virginia), desde c. 1918 ✅. En 1936 The Mariners' Museum adquirió su material y le encargó dos dibujos (según el propio museo ⚠️).
+  - **August «Cap» Coleman** (c. 1884–1973 ⚠️) — Norfolk (Virginia), desde c. 1918 ✅. The Mariners' Museum adquirió su material en 1936 (según el museo ⚠️).
   - **Bert Grimm** (1900–1985 ⚠️, solo fuentes interesadas) — St. Louis y The Pike (Long Beach) ✅.
   - **Franklin Paul Rogers** (1905–1990) — Dibujante de flash ✅. Trabajó con Coleman y Spaulding y construyó máquinas (solo Tattoo Archive ⚠️).
-  - **Norman K. Collins, «Sailor Jerry»** (1911–1973) — Honolulu. Formó a Hardy y a Malone. ⚠️ Su relato procede sobre todo del círculo de la marca (Hardy, Malone y Grasse); la reseña de KQED se pregunta si se ha sobrevalorado. [Atribución]: la «fusión» japonesa, sus pigmentos y la esterilización. Su fama de «tatuador arquetípico» la consolidó un artículo de Hardy (*TattooTime*, 1982), según Lodder ⚠️. *Tattoo Honolulu* (2012–13) le reconoce haber consolidado la iconografía y ampliado el color ⚠️. En contra: Taylor (2021).
-  - **Don Ed Hardy** (n. 1945) — **Transmisor y editor** del archivo (Hardy Marks, *TattooTime*) ✅. [Atribución]: «primer estudio solo con cita» y acuñar «new old style». Cofundador de Sailor Jerry Ltd.: parte interesada.
+  - **Norman K. Collins, «Sailor Jerry»** (1911–1973) — Honolulu. Formó a Hardy y a Malone. ⚠️ Su relato procede sobre todo del círculo de la marca (Hardy, Malone y Grasse). [Atribución]: la «fusión» japonesa, sus pigmentos y la esterilización. Su fama de «tatuador arquetípico» la consolidó un artículo de Hardy (*TattooTime*, 1982), según Lodder ⚠️. *Tattoo Honolulu* (2012–13) le reconoce haber consolidado la iconografía y ampliado el color ⚠️. En contra: Taylor (2021).
+  - **Don Ed Hardy** (n. 1945) — **Editor** del archivo (Hardy Marks, *TattooTime*) ✅. [Atribución]: «primer estudio solo con cita» y acuñar «new old style». Cofundador de Sailor Jerry Ltd.: parte interesada.
 - **Otras figuras:** Stoney St. Clair (1912–1980 ⚠️), tatuador de circo. Percy Waters (1888–1952 ✅), fabricante (patente de 1929 ✅).
-- **Linaje:** marineros (siglo XIX) → máquina y flash en Nueva York (1891–1930) → puertos y ferias (1910–1960) → prohibiciones (Norfolk 1950, Nueva York 1961–1997, Milwaukee 1967) → diseño a medida y renaissance de clase media (DeMello, 2000) → recuperación como «traditional» (años 90) y museos (MAM 2013, N-YHS 2017, CJM 2018).
+- **Linaje:** marineros (siglo XIX) → máquina y flash en Nueva York (1891–1930) → puertos y ferias (1910–1960) → prohibiciones (Norfolk 1950, Nueva York 1961–1997, Milwaukee 1967) → diseño a medida y renaissance de clase media (DeMello, 2000) → recuperación como «traditional» (años 90) y museos (2013–2018).
 
 ### 1.2. Principios técnicos
 
-- **Línea:** contorno marcado ✅ (Lodder, 2015, p. 104; Osterud, PBS Wisconsin, 2026); negro y grueso («thick, black lines», Lodder, sobre su reproducción actual ⚠️). Grosor en general uniforme («generally uniform», Osterud ⚠️).
+- **Línea:** contorno marcado ✅ (Lodder, 2015; Osterud, 2026); negro y grueso («thick, black lines», Lodder, sobre su reproducción actual ⚠️). Grosor en general uniforme («generally uniform», Osterud ⚠️). En el flash de papel medido es fina, unos 0,5 mm 📏.
 - **Color:**
   - En bloque y plano: «heavy blocks of colour» (Lodder); «very flat colors» (Osterud) ✅. Saturado, a capa completa 🛠 *(convención de oficio, sin validar)*.
   - **Paleta del estilo:** limitada; verde, amarillo, rojo y azul (Osterud ⚠️).
@@ -72,8 +73,8 @@ Estas fichas reúnen, para el estudio, el canon aprobado de Ruthless. No añaden
   - Transiciones entre colores: admitidas 🛠 *(convención de oficio, sin validar)*.
   - Se reproduce el **aspecto**, no la química: el Reglamento (UE) 2020/2081 restringe sustancias en tintas (AEMPS, 2021) ✅.
 - **Sombreado:** escaso («not a lot of shading», Osterud ⚠️), sobre todo en negro 🛠 *(convención de oficio, sin validar)*. El *whip shading* es un recurso, no una norma; Lodder (pp. 115–116) lo documenta en tatuadores actuales ⚠️.
-- **Composición:** motivo único y frontal, legible a distancia 🛠 *(convención de oficio, sin validar)*. Abunda la pieza pequeña («badge», Strini, 2013 ⚠️), pero también hay diseños clásicos de espalda completa (Grimm, *Rock of Ages*; Fosdick) ✅.
-- **Motivos y simbología:** golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, pantera, serpiente, «HOLD FAST»; daga 🛠 *(convención de oficio, sin validar)*. Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son **tradición oral** («largely non-academic», NHHC) ⚠️. Patriotismo y romance como ejes: Parry (1933), vía reseña ⚠️. Un motivo no prueba un significado.
+- **Composición:** motivo único y frontal, legible a distancia 🛠 *(convención de oficio, sin validar)*. Abunda la pieza pequeña («badge», Strini, 2013 ⚠️), pero también hay espaldas completas clásicas (Grimm, *Rock of Ages*; Fosdick) ✅.
+- **Motivos y simbología:** golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, pantera, serpiente, «HOLD FAST»; daga 🛠 *(convención de oficio, sin validar)*. Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son **tradición oral** («largely non-academic», NHHC) ⚠️. Patriotismo y romance como ejes: Parry (1933), vía reseña ⚠️. Un motivo no prueba un significado. Hay caricaturas raciales de época (80.63.2) 📏: se estudian, no se reproducen.
 - **Diferencia con el Neotradicional** 🛠 *(convención de oficio, sin validar)*: línea variable, paleta ampliada y detalle ilustrativo, frente a línea uniforme y paleta corta y plana.
 
 ### 1.3. Rasgos habituales y señales para revisar

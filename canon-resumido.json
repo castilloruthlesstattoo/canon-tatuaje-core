@@ -32,6 +32,7 @@
     "⚠️": "fuente única o no independiente",
     "🔎": "pendiente",
     "🛠": "convención de oficio Ruthless, sin validar",
+    "📏": "medición u observación propia de Ruthless, sin revisión externa",
     "sin marca": "la ficha no le pone marca propia",
     "[H] / [AT] / [L]": "hecho / atribución o testimonio / leyenda o lectura sin verificar",
     "verificacion": "si hay partes, es la marca más débil; cada parte lleva la suya",
@@ -162,6 +163,25 @@
       "patron": "Nombre de un tatuador vivo en el prompt. El nombre basta; también «in the style of [artista]».",
       "alcance": "Prompts de generación de imágenes, en todos los estilos."
     },
+    "caricaturas_raciales": {
+      "accion": "bloquear_generacion",
+      "ficha": "tradicional-americano",
+      "terminos": [
+        "racial caricature",
+        "blackface",
+        "golliwog",
+        "racist vintage flash"
+      ],
+      "alcance": "Solo generación de imágenes.",
+      "no_filtra": [
+        "búsquedas",
+        "clases",
+        "textos educativos",
+        "archivo histórico",
+        "retratos respetuosos de personas de cualquier origen"
+      ],
+      "motivo": "Hay flash antiguo que ridiculiza a personas por su origen (visto en un muestrario de c. 1925 de The Henry Ford). El canon lo documenta y no lo ofrece como motivo."
+    },
     "obra_protegida": {
       "accion": "pasar_a_persona",
       "ficha": "las 8 (apartado de propiedad intelectual)",
@@ -285,7 +305,7 @@
           ]
         },
         "composicion": {
-          "texto": "Motivo único y frontal, legible a distancia. Abunda la pieza pequeña («badge»). También hay diseños clásicos de espalda completa (Grimm, Rock of Ages; Fosdick).",
+          "texto": "Motivo único y frontal, legible a distancia. Abunda la pieza pequeña («badge»). También hay espaldas completas clásicas (Grimm, Rock of Ages; Fosdick).",
           "verificacion": "🛠",
           "partes": [
             {
@@ -297,13 +317,13 @@
               "verificacion": "⚠️"
             },
             {
-              "texto": "También hay diseños clásicos de espalda completa (Grimm, Rock of Ages; Fosdick)",
+              "texto": "También hay espaldas completas clásicas (Grimm, Rock of Ages; Fosdick)",
               "verificacion": "✅"
             }
           ]
         },
         "motivos": {
-          "texto": "Golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, pantera, serpiente, «HOLD FAST». Daga. Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son tradición oral. Patriotismo y romance como ejes. Un motivo no prueba un significado.",
+          "texto": "Golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, pantera, serpiente, «HOLD FAST». Daga. Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son tradición oral. Patriotismo y romance como ejes. Un motivo no prueba un significado. El flash de época incluye caricaturas raciales: se estudian, no se reproducen.",
           "verificacion": "🛠",
           "partes": [
             {
@@ -325,8 +345,13 @@
             {
               "texto": "Un motivo no prueba un significado",
               "verificacion": "sin marca"
+            },
+            {
+              "texto": "El flash de época incluye caricaturas raciales: se estudian, no se reproducen",
+              "verificacion": "📏"
             }
-          ]
+          ],
+          "politica_relacionada": "caricaturas_raciales"
         }
       },
       "rasgos_habituales": [
@@ -409,10 +434,17 @@
         },
         {
           "parametro": "porcentaje_negro",
-          "valor": null,
-          "verificacion": "sin marca",
+          "valor": "Mediana 14 % y 16 % del diseño; la mitad central, 10–22 %",
+          "verificacion": "📏",
           "validado": false,
-          "nota": "sin valor hasta medirlo"
+          "nota": "medición propia sobre flash en papel (115 diseños de dos muestrarios de museo); no es piel; orientativo, 11 de 115 superan el 30 %"
+        },
+        {
+          "parametro": "linea_en_papel",
+          "valor": "0,5 mm; 0,6 % del lado mayor del diseño",
+          "verificacion": "📏",
+          "validado": false,
+          "nota": "medición propia sobre flash en papel; no equivale a aguja"
         },
         {
           "parametro": "paleta",
