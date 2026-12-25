@@ -1,0 +1,33 @@
+# Auditoría de la versión 2.0.0
+
+**25-12-2026.** Cada estilo ha pasado dos auditorías a ciegas, y la ficha base, una. Las hizo el mismo tipo de inteligencia artificial que redacta el canon, en sesiones separadas que no vieron ni el dosier ni las auditorías anteriores. Cada una comprobó en la web una muestra de afirmaciones, parte por sorteo y parte elegidas por riesgo, y puntuó seis cosas: exactitud, fuentes, separación de hecho y atribución, respeto, utilidad para el tatuador y transparencia.
+
+**No es una revisión externa.** Sirve para encontrar errores, no para avalar el canon. Falta que lo lean historiadores y tatuadores. Tampoco lo comprueba todo: parte de cada muestra quedó sin abrir, por límite de consultas o porque la página no respondía.
+
+La primera nota es de antes de corregir. La segunda, de después de corregir lo que pidió la primera. Lo que pidió la segunda también está aplicado en la versión publicada, y ninguna encontró errores graves.
+
+| Ficha | 1.ª | 2.ª | La objeción que queda | Qué la resolvería |
+|---|---|---|---|---|
+| Japonés | 7,8 | 8,7 | Los orígenes se cuentan sin haber leído los libros de referencia | Leer a Van Gulik, Poysden y Bratt, y Thompson |
+| Tradicional americano | 7,6 | 8,3 | Las láminas medidas no son de los maestros que nombra; 44 de 101 diseños son daneses | Medir flash de Coleman, Dietzel, Grimm o Collins |
+| Fine Line | 7,8 | 8,3 | Separar los dos usos del nombre es criterio del canon; nadie ha medido cuánto dura la línea | Revistas de los 70 y 80; un seguimiento en piel |
+| Blackwork | 7,3 | 8,3 | El blackwork de hoy se apoya en prensa y en un concurso | Un estudio sobre el blackwork posterior a 2000 |
+| New School | 7,6 | 8,2 | Se dice que se populariza en los 90 y no se enseña ninguna pieza de los 90 | Una revista o un catálogo de esa década con la etiqueta |
+| Cyber sigilism | 7,5 | 8,2 | Ninguna pieza fechada antes de abril de 2021; el nombre consta en noviembre de ese año | Publicaciones fechadas de 2016 a 2021 en Berlín, Los Ángeles, Nueva York y Rusia |
+| Realismo | 7,0 | 8,2 | El paso del negro y gris al fotorrealismo se apoya en una tesis | Revistas de 1980 a 2000 |
+| Trash Polka | 6,8 | 8,1 | El origen lo cuentan sus dos creadores, titulares de la marca. Ya hay prensa que los nombra desde 2008 y clientes desde 2007 | Una pieza o un documento anterior a 2007 |
+| Gótico / Blackletter | 7,5 | 8,0 | Mucha prueba sobre la letra y poca sobre el tatuaje. Ya hay flash con letra gótica de hacia 1938 | Más láminas antiguas con letra gótica |
+| Neotradicional | 7,3 | 7,8 | Tres académicos usan la palabra y cada uno define otra cosa | Friedman (2015) y *TTT* (2018); revistas de 1990 a 2010 |
+| Ornamental | 7,6 | 7,8 | Sin historia propia: nadie la ha escrito. El precedente del *kolam* está documentado en 1937 y 1901 | Etnografía tamil y entrevistas a quien lo practica |
+| Ilustrativo | 7,4 | 7,8 | Documenta una palabra, no una historia; un solo tatuador por rama | Más tatuadores por rama, con prensa ajena al sector |
+| Chicano | 7,3 | 7,8 | Cuenta East Los Angeles sin las memorias de quienes lo vivieron | Leer las memorias de Negrete y de Hardy |
+| Biomecánico | 7,2 | 7,8 | Mucho lo cuentan Giger y su museo. Ya hay piezas fechadas, de hacia 1991 a 1994 | Los tatuadores que llevaron el cuadro a la piel entre 1975 y 1988 |
+| Acuarela | 7,3 | 7,7 | La fecha de 2008 sale de lo que la propia artista cuenta | Una pieza fechada. Consta prensa de julio de 2009 y el uso de la palabra en junio de 2010 |
+| Ignorant | 6,5 | 7,7 | El origen sale de una sola persona | Un testigo independiente o un documento de los 90 |
+| *Piel y oficio* (base) | 7,9 | — | La lista de tintas autorizadas en España cambia y no se ha leído entera | Consultar el listado de la AEMPS en cada caso |
+
+**Media de los dieciséis estilos: 7,3 antes y 8,0 después.** Ninguno llega a 9.
+
+**Lo más flojo en casi todas es la utilidad para el tatuador** (entre 6 y 8). Por eso existe la ficha *Piel y oficio*. Su auditoría encontró una omisión grave: no decía que nunca se tatúa sobre la cicatriz de un melanoma, ni cerca de ella ni en la zona de su drenaje linfático. Está corregida.
+
+¿Has encontrado un error o tienes una de esas fuentes? Abre una incidencia con la plantilla **Propuesta de cambio**.

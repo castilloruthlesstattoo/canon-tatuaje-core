@@ -1,0 +1,10 @@
+muestra,familia,fecha,lamina_commons,bloque_x0_y0_x1_y1,segs,tramos,altura_x_px,trazo_px,trazo_sobre_x,q1,q3,uno_entre,hueco_sobre_trazo,densidad_pct
+Biblia de 42 líneas (columna 1),textura,c. 1455,Gutenberg Bible B42 Genesis.JPG,0.12 0.30 0.41 0.95,3,85,93,19,0.213,0.204,0.216,4.7,1.11,53.1
+Biblia de 42 líneas (columna 2),textura,c. 1455,Gutenberg Bible B42 Genesis.JPG,0.50 0.10 0.785 0.95,3,119,92,19,0.204,0.200,0.211,4.9,1.11,51.9
+Ratdolt (cuerpo grande),rotunda,1486,"Erhard Ratdolt, Index characterum diversarum manerierum impressioni paratarum, 1486.jpg",0.17 0.415 0.75 0.50,3,7,114,25,0.223,0.219,0.223,4.5,1.24,34.5
+Ratdolt (cuerpo medio),rotunda,1486,"Erhard Ratdolt, Index characterum diversarum manerierum impressioni paratarum, 1486.jpg",0.17 0.505 0.75 0.59,3,10,90,20,0.222,0.217,0.225,4.5,1.30,40.4
+Ratdolt (cuerpo pequeño),rotunda,1486,"Erhard Ratdolt, Index characterum diversarum manerierum impressioni paratarum, 1486.jpg",0.17 0.59 0.75 0.88,3,24,59,13,0.214,0.203,0.224,4.7,1.15,40.2
+Theuerdank (bloque superior),fraktur,1519,Theuerdank MET DP-15465-001.jpg,0.17 0.10 0.71 0.22,2,7,45,8,0.186,0.178,0.188,5.4,1.25,43.2
+Theuerdank (bloque inferior),fraktur,1519,Theuerdank MET DP-15465-001.jpg,0.17 0.70 0.71 0.82,2,6,46,9,0.191,0.178,0.191,5.2,1.11,37.0
+Van de Velde (línea 1),textura,1605,"Beschrijving en schrijfvoorbeeld van de Textur Letter, BI-1885-1327-78(V).jpg",0.33 0.50 0.67 0.60,1,1,91,16,0.176,,,5.7,1.75,29.1
+Van de Velde (línea 2),textura,1605,"Beschrijving en schrijfvoorbeeld van de Textur Letter, BI-1885-1327-78(V).jpg",0.33 0.65 0.67 0.75,1,1,81,13,0.160,,,6.2,1.46,33.9

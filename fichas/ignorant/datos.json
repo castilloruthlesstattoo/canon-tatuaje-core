@@ -1,0 +1,2569 @@
+{
+ "id": "ignorant",
+ "nombre": "Ignorant",
+ "alias": [
+  "ignorant style",
+  "ignorant tattoo",
+  "ignorant style tattoo",
+  "estilo ignorante"
+ ],
+ "clase": "estilo",
+ "familia": "dibujo",
+ "version_ficha": "v3",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "nombre": "Medio",
+  "historia": "Medio-bajo (los años 90 dependen del testimonio de Fuzi)",
+  "maestros": "Bajo",
+  "rasgos_visuales": "Medio",
+  "tecnica_y_numeros": "Bajo",
+  "propiedad_intelectual": "Alto en la ley"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje de trazo negro y dibujo torpe a propósito: figuras toscas o deformadas, casi sin sombra ni color, con humor o provocación. Viene del grafiti de París y bebe del tatuaje carcelario.",
+  "se_reconoce_por": [
+   "Dibujo tosco o de garabato, torpe a propósito",
+   "Trazo negro sin relleno, fino o grueso",
+   "Poca o ninguna sombra; casi nunca color",
+   "Figuras deformadas, con proporciones que no cuadran",
+   "Humor, ironía o ganas de incomodar"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "fine-line",
+    "diferencia": "Puede compartir trazo negro fino y sin sombra, pero busca limpieza y dibujo correcto."
+   },
+   {
+    "id": "tradicional-americano",
+    "diferencia": "Comparte contorno marcado y motivo suelto; usa pocos colores planos y no deforma."
+   },
+   {
+    "id": "new-school",
+    "diferencia": "También bebe del grafiti y deforma, pero con color saturado y volumen."
+   }
+  ],
+  "ojo_con": [
+   "La torpeza se pacta: enseña el dibujo final, no solo la idea.",
+   "Que parezca casero no rebaja la exigencia de higiene ni de tinta autorizada.",
+   "Sexo, violencia o burla se hablan antes. El odio y la caricatura racial quedan fuera.",
+   "Personajes y logotipos ajenos tienen dueño, aunque los deformes."
+  ]
+ },
+ "etiqueta": {
+  "texto": "La usan tres artículos académicos y prensa ajena al tatuaje. Fechas más antiguas leídas: 21-8-2010 para el grafiti y 1-9-2010 para el tatuaje; no son el origen. Hay tres versiones de dónde sale la palabra, y las tres las cuenta Fuzi; la más antigua es la del insulto.",
+  "af": [
+   "ignorant/af/001",
+   "ignorant/af/002",
+   "ignorant/af/003",
+   "ignorant/af/004"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "años 70",
+   "inicio": 1970,
+   "fin": 1979,
+   "hecho": "Grafiti neoyorquino, el modelo que declara Fuzi.",
+   "af": [
+    "ignorant/af/016"
+   ]
+  },
+  {
+   "visible": "años 90",
+   "inicio": 1990,
+   "fin": 1999,
+   "hecho": "Fuzi y UV hacen en París el grafiti que se conocerá como ignorant style.",
+   "af": [
+    "ignorant/af/009"
+   ]
+  },
+  {
+   "visible": "1996 o después",
+   "inicio": 1996,
+   "fin": 1999,
+   "hecho": "Un romano de visita en París usa la expresión, según contó Fuzi.",
+   "af": [
+    "ignorant/af/006"
+   ]
+  },
+  {
+   "visible": "c. 2000–2008",
+   "inicio": 2000,
+   "fin": 2008,
+   "hecho": "Paso al tatuaje: ensayos entre 2000 y 2005 y dedicación hacia 2004, según él; 2008, según MIMA.",
+   "af": [
+    "ignorant/af/011"
+   ]
+  },
+  {
+   "visible": "21 de agosto de 2010",
+   "inicio": 2010,
+   "fin": 2010,
+   "hecho": "Uso fechado más antiguo leído para el grafiti: Fuzi, en All City Blog.",
+   "af": [
+    "ignorant/af/002"
+   ]
+  },
+  {
+   "visible": "1 de septiembre de 2010",
+   "inicio": 2010,
+   "fin": 2010,
+   "hecho": "Uso fechado más antiguo leído para el tatuaje: Fuzi habla de su «ignorant graffiti style».",
+   "af": [
+    "ignorant/af/003"
+   ]
+  },
+  {
+   "visible": "2011",
+   "inicio": 2011,
+   "fin": 2011,
+   "hecho": "Edition Patrick Frey publica «Ma ligne», con fotos de 1996 a 2001.",
+   "af": [
+    "ignorant/af/010"
+   ]
+  },
+  {
+   "visible": "mayo y agosto de 2012",
+   "inicio": 2012,
+   "fin": 2012,
+   "hecho": "La etiqueta va ya unida al tatuaje en un titular y en el anuncio de una sesión.",
+   "af": [
+    "ignorant/af/066"
+   ]
+  },
+  {
+   "visible": "2012",
+   "inicio": 2012,
+   "fin": 2012,
+   "hecho": "Se difunde el tatuaje de una actriz famosa; Lebhaft lo cuenta entre los momentos clave.",
+   "af": [
+    "ignorant/af/012"
+   ]
+  },
+  {
+   "visible": "2013",
+   "inicio": 2013,
+   "fin": 2013,
+   "hecho": "Fuzi titula «Ignorant Style» una obra que el museo MIMA muestra en su web.",
+   "af": [
+    "ignorant/af/020"
+   ]
+  },
+  {
+   "visible": "2022",
+   "inicio": 2022,
+   "fin": 2022,
+   "hecho": "La prensa de moda y estilo de vida lo trata como tendencia.",
+   "af": [
+    "ignorant/af/014"
+   ]
+  },
+  {
+   "visible": "2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Lebhaft publica el único artículo académico localizado que se dedica al estilo.",
+   "af": [
+    "ignorant/af/001"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "FUZI UV TPK",
+   "vida": "n. 1975",
+   "papel": "Grafitero de París, cofundador de UV. Lebhaft lo llama iniciador del estilo; Complex y el museo MIMA se lo atribuyen en el grafiti. No todo el estilo sale de él.",
+   "af": [
+    "ignorant/af/021",
+    "ignorant/af/022",
+    "ignorant/af/023",
+    "ignorant/af/024"
+   ]
+  },
+  {
+   "nombre": "auto_christ",
+   "vida": "nacimiento no localizado",
+   "papel": "Ignorant en Lebhaft y en dos medios del sector.",
+   "af": [
+    "ignorant/af/026"
+   ]
+  },
+  {
+   "nombre": "Egbz",
+   "vida": "nacimiento no localizado",
+   "papel": "Solo consta en guías y galerías del sector.",
+   "af": [
+    "ignorant/af/027"
+   ]
+  },
+  {
+   "nombre": "Sean from Texas",
+   "vida": "nacimiento no localizado",
+   "papel": "Solo consta en guías y galerías del sector.",
+   "af": [
+    "ignorant/af/027"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Trazo negro que sostiene todo el dibujo, sin masas ni relleno.",
+    "af": [
+     "ignorant/af/028"
+    ]
+   },
+   {
+    "texto": "Grosor sin fijar: contorno uniforme y más bien grueso según Lebhaft; líneas finas según Force.",
+    "af": [
+     "ignorant/af/029"
+    ]
+   },
+   {
+    "texto": "También irregular o temblorosa; Lebhaft la asocia a la corriente DIY.",
+    "af": [
+     "ignorant/af/030"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Casi siempre solo negro; el color es raro o escaso.",
+    "af": [
+     "ignorant/af/031"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Mínimo o ausente.",
+    "af": [
+     "ignorant/af/032"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Forma tosca, de garabato.",
+    "af": [
+     "ignorant/af/033"
+    ]
+   },
+   {
+    "texto": "Figuras deformadas y desproporcionadas.",
+    "af": [
+     "ignorant/af/034"
+    ]
+   },
+   {
+    "texto": "Motivos independientes por el cuerpo, sin simetría.",
+    "af": [
+     "ignorant/af/035"
+    ]
+   },
+   {
+    "texto": "Predomina la pieza pequeña.",
+    "af": [
+     "ignorant/af/036"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Humor e ironía.",
+    "af": [
+     "ignorant/af/037"
+    ]
+   },
+   {
+    "texto": "Ganas de incomodar: sexo, violencia, dinero.",
+    "af": [
+     "ignorant/af/038"
+    ]
+   },
+   {
+    "texto": "Motivos triviales: personajes de dibujos animados, comida, frases al azar.",
+    "af": [
+     "ignorant/af/039"
+    ],
+    "politica_relacionada": "obra_protegida"
+   },
+   {
+    "texto": "Sin significado obligatorio.",
+    "af": [
+     "ignorant/af/040"
+    ]
+   },
+   {
+    "texto": "Texto con faltas a propósito.",
+    "af": [
+     "ignorant/af/041"
+    ]
+   },
+   {
+    "texto": "Alambre de espino y telarañas: préstamo del tatuaje carcelario, sin lectura de código.",
+    "af": [
+     "ignorant/af/042"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Dibujo tosco, torpe a propósito.",
+   "af": [
+    "ignorant/af/033",
+    "ignorant/af/043"
+   ]
+  },
+  {
+   "texto": "Trazo negro sin relleno.",
+   "af": [
+    "ignorant/af/028"
+   ]
+  },
+  {
+   "texto": "Sin sombra o casi.",
+   "af": [
+    "ignorant/af/032"
+   ]
+  },
+  {
+   "texto": "Solo negro o casi.",
+   "af": [
+    "ignorant/af/031"
+   ]
+  },
+  {
+   "texto": "Humor o provocación.",
+   "af": [
+    "ignorant/af/037",
+    "ignorant/af/038"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Trazo limpio y dibujo correcto: puede ser línea fina.",
+   "af": [
+    "ignorant/af/053"
+   ]
+  },
+  {
+   "texto": "Trazo abierto o tinta corrida: es un fallo de ejecución, no el estilo.",
+   "af": [
+    "ignorant/af/054"
+   ]
+  },
+  {
+   "texto": "Personaje, logotipo o dibujo ajeno reconocible: revisar los derechos antes de tatuar.",
+   "af": [
+    "ignorant/af/055"
+   ],
+   "politica_relacionada": "obra_protegida"
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "linea_modulacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "deformacion": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "simetria": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "cobertura": {
+   "valor": 0,
+   "base": "fuente"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "configuracion_aguja",
+   "valor": null,
+   "af": [],
+   "nota": "Sin cifra publicada para el estilo."
+  },
+  {
+   "parametro": "grosor_linea",
+   "valor": "fino o más bien grueso, según la fuente",
+   "af": [
+    "ignorant/af/029"
+   ],
+   "nota": "Sin milímetros publicados."
+  },
+  {
+   "parametro": "paleta",
+   "valor": "negro; color raro o escaso",
+   "af": [
+    "ignorant/af/031"
+   ],
+   "nota": "Ninguna fuente da un número de colores."
+  },
+  {
+   "parametro": "tamano",
+   "valor": "sobre todo pequeño",
+   "af": [
+    "ignorant/af/036"
+   ],
+   "nota": "Sin centímetros publicados."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "5–15 %",
+   "af": [
+    "ignorant/af/056"
+   ],
+   "nota": "Estimado de taller sobre foto plana, sin medir."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "ignorant style tattoo",
+   "es": "tatuaje ignorant"
+  },
+  {
+   "en": "naive line drawing",
+   "es": "dibujo lineal naíf"
+  },
+  {
+   "en": "deliberately crude",
+   "es": "tosco a propósito"
+  },
+  {
+   "en": "wonky proportions",
+   "es": "proporciones torcidas"
+  },
+  {
+   "en": "distorted figure",
+   "es": "figura deformada"
+  },
+  {
+   "en": "doodle",
+   "es": "garabato"
+  },
+  {
+   "en": "black ink only",
+   "es": "solo tinta negra"
+  },
+  {
+   "en": "no shading",
+   "es": "sin sombra"
+  },
+  {
+   "en": "uniform outline",
+   "es": "contorno uniforme"
+  },
+  {
+   "en": "shaky line",
+   "es": "línea temblorosa"
+  },
+  {
+   "en": "misspelled lettering",
+   "es": "rótulo con faltas a propósito"
+  },
+  {
+   "en": "scattered placement",
+   "es": "colocación dispersa"
+  },
+  {
+   "en": "graffiti influence",
+   "es": "influencia del grafiti"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "influido_por",
+   "con": "tradicional-americano",
+   "texto": "Toma el contorno marcado y el diseño simple; añade humor e ironía.",
+   "af": [
+    "ignorant/af/018",
+    "ignorant/af/050"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "fine-line",
+   "texto": "Pueden compartir trazo negro delgado y casi sin sombra. Los separa el dibujo: torpe a propósito en uno, limpio en la otra.",
+   "af": [
+    "ignorant/af/049"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "blackwork",
+   "texto": "Trabaja solo en negro; Force lo clasifica ahí.",
+   "af": [
+    "ignorant/af/051"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Ignorant Style",
+   "autor": "FUZI UVTPK",
+   "fecha": "2013",
+   "institucion": "MIMA, Bruselas (cerrado desde el 5 de enero de 2025)",
+   "inventario": "no consta en la ficha en línea",
+   "url": "https://www.mimamuseum.eu/works/ignorants/",
+   "derechos": "Obra de artista vivo: solo consulta. Es una pieza en tinta sobre otro soporte, no un tatuaje.",
+   "af": [
+    "ignorant/af/020"
+   ]
+  },
+  {
+   "titulo": "Ma ligne (libro, n.º 98)",
+   "autor": "FUZI UV TPK",
+   "fecha": "2011",
+   "institucion": "Edition Patrick Frey, Zúrich",
+   "inventario": "ISBN 978-3-905509-98-4",
+   "url": "https://www.editionpatrickfrey.com/en/books/ma-ligne",
+   "derechos": "Obra de artista vivo: solo consulta. Agotado. Documenta el grafiti, no el tatuaje; sin leer.",
+   "af": [
+    "ignorant/af/010"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "El estilo es libre: el derecho de autor protege la expresión concreta, no la idea ni el método (ADPIC, art. 9.2).",
+  "Cada dibujo original tiene autor. En España reproducirlo o transformarlo depende de él, durante su vida y 70 años más (TRLPI, arts. 10, 17, 18, 21 y 26).",
+  "Un dibujo simple también puede estar protegido.",
+  "La obra de Fuzi está protegida: es un artista vivo. Además asegura que cada dibujo se tatúa una sola vez.",
+  "Los personajes ajenos son motivo habitual del estilo. Deformarlos no los libera: hace falta permiso, salvo excepción legal.",
+  "La obra de los demás tatuadores citados tampoco se copia ni se calca.",
+  "Nombre: TMview no mostraba ninguna marca con «ignorant style» ni «ignorant tattoo» el 25 de diciembre de 2026.",
+  "Es orientación, no asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "media",
+  "aviso": "Toma imágenes del tatuaje hecho en prisión y de la calle: se cita la deuda, sin convertirla en código ni en disfraz. Hay piezas sexuales, violentas o sexistas: se hablan antes con el cliente. El odio y la caricatura racial quedan fuera."
+ },
+ "vacios": [
+  "Quién usó primero «ignorant» para ese grafiti: el nombre, Roma, Nueva York y la cárcel los cuenta Fuzi, de 2010 en adelante. No hay un solo documento de los años 90.",
+  "Usos impresos anteriores a agosto de 2010: no localizados en las búsquedas hechas.",
+  "Fecha del primer tatuaje de Fuzi: tres versiones y ningún documento de época.",
+  "«Ma ligne» (2011): sin leer; su ficha editorial no usa «ignorant style».",
+  "Relación con tatuajes carcelarios concretos: ninguna fuente leída enseña piezas.",
+  "Prensa francesa, suiza y española: una búsqueda por país, sin resultado.",
+  "Agujas, grosor en milímetros, tamaño y porcentaje de negro: sin cifras publicadas."
+ ],
+ "fuentes": [
+  {
+   "id": "src:lebhaft-2025",
+   "apa": "Lebhaft, K. (2025). Ignorant tattoo: Amateurism, nonconformism, deviance as an artistic strategy [En croata; se da el título inglés del resumen]. Narodna umjetnost, 62(1), 137–159. https://doi.org/10.15176/vol62no18",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica, dedicado al estilo",
+   "grupo": "lebhaft",
+   "tipo": "articulo",
+   "idioma": "hr",
+   "url": "https://ojs.srce.hr/index.php/nu/article/view/37132/17826",
+   "acceso": "2026-12-25",
+   "nota": "Tres lecturas dirigidas del PDF. Sus citas de Fuzi son transcripción propia de un vídeo de Vimeo (n. 10)."
+  },
+  {
+   "id": "src:force-2022",
+   "apa": "Force, W. R. (2022). Tattooing in the age of Instagram. Deviant Behavior, 43(4), 415–431. https://doi.org/10.1080/01639625.2020.1801176",
+   "anio": 2022,
+   "clase": "A",
+   "motivo_clase": "artículo revisado por pares; páginas de la versión en línea de 2020",
+   "grupo": "force",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doi.org/10.1080/01639625.2020.1801176",
+   "acceso": "2026-12-25",
+   "nota": "Leída la copia de academia.edu (https://www.academia.edu/68738292/Tattooing_in_the_Age_of_Instagram), 100.000 de 120.050 caracteres."
+  },
+  {
+   "id": "src:jerrentrup-2025",
+   "apa": "Jerrentrup, M. (2025). Creativity between nihilism and the search for meaning: Zeitgeist and creative innovation in body art. Creativity Studies, 18(1), 301–318. https://doi.org/10.3846/cs.2025.17458",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "artículo con revisión académica",
+   "grupo": "jerrentrup",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://journals.vilniustech.lt/index.php/CS/article/download/17458/12794",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mima-2013-ignorant-style",
+   "apa": "MIMA. (s. f.). Ignorant Style, de FUZI UVTPK (2013) [Ficha de obra en la web del museo]. Bruselas.",
+   "anio": 2013,
+   "clase": "A",
+   "motivo_clase": "ficha de obra de un museo: título, autor, fecha, técnica y medidas; no da inventario ni dice si es de la colección",
+   "grupo": "mima",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.mimamuseum.eu/works/ignorants/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, leída en copia oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25",
+   "nota": "Tomada de las lecturas de otras fichas del canon; no se reabrió para esta."
+  },
+  {
+   "id": "src:adpic-1994",
+   "apa": "Organización Mundial del Comercio. (1994). Acuerdo sobre los ADPIC (TRIPS), art. 9.2.",
+   "anio": 1994,
+   "clase": "A",
+   "motivo_clase": "tratado internacional",
+   "grupo": "omc",
+   "tipo": "ley",
+   "idioma": "en",
+   "url": "https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm",
+   "acceso": "2026-12-25",
+   "nota": "Tomado de las lecturas de otras fichas del canon; no se reabrió para esta."
+  },
+  {
+   "id": "src:tmview-2026",
+   "apa": "TMview. (2026). Búsquedas «contiene» de nombres de estilos, entre ellos «ignorant style» e «ignorant tattoo» [Consulta propia, 25 de diciembre de 2026].",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "base de marcas de la red europea de oficinas; avisa de que no es registro oficial",
+   "grupo": "tmview",
+   "tipo": "registro",
+   "idioma": "es",
+   "url": "https://www.tmdn.org/tmview/",
+   "acceso": "2026-12-25",
+   "nota": "Consulta hecha para el canon; acta en registros/marcas-2026-12-25.md."
+  },
+  {
+   "id": "src:mima-sf-fuzi",
+   "apa": "MIMA. (s. f.). FUZI UVTPK [Perfil de artista en la web del museo]. Bruselas.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página de divulgación de un museo, sin firma",
+   "grupo": "mima",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.mimamuseum.eu/?p=153",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schonberger-2011",
+   "apa": "Schonberger, N., y Choay, T. (2011, 16 de noviembre). The 25 greatest Paris graffiti writers. Complex.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "autores identificados, medio de cultura urbana ajeno al tatuaje",
+   "grupo": "complex",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.complex.com/style/a/nick-schonberger/the-25-greatest-paris-graffiti-writers",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schonberger-2012",
+   "apa": "Schonberger, N. (2012, 6 de noviembre). Scarlett Johansson gets ignorant style tattoo. Complex.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "autor identificado, medio de cultura urbana ajeno al tatuaje",
+   "grupo": "complex",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.complex.com/style/2012/11/scarlett-johansson-gets-ignorant-style-tattoo",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:silver-2014",
+   "apa": "Silver, L. (2014, 1 de abril). Watch FUZI tattoo someone at Muddguts in Brooklyn for Complex TV. Complex.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "autora identificada, medio de cultura urbana ajeno al tatuaje",
+   "grupo": "complex",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.complex.com/style/a/leigh-silver/fuzi-tattoo-interview",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mackay-2014",
+   "apa": "Mackay, R. J. (2014, 15 de abril). Tattooing with Fuzi UVTPK. Vice.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "autora identificada, medio generalista",
+   "grupo": "vice",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.vice.com/da/article/tattooing-with-fuzi-uvtpk",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:matador-2021",
+   "apa": "Juliana. (2021, 6 de diciembre). Fuzi, the world’s most famous graffiti artist and tattooist extraordinaire, is coming to Miami. Matador Network.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "medio de viajes ajeno al tatuaje; firma solo con nombre de pila",
+   "grupo": "matador",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://matadornetwork.com/read/fuzi-tattoos-graffiti-artist/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cookson-sf",
+   "apa": "Cookson, R., y Danischewski, M. (s. f.). FUZI UV TPK [Vídeo]. Vimeo.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "retrato en vídeo de dos fotógrafos identificados; leída solo su descripción",
+   "grupo": "cookson-danischewski",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "https://vimeo.com/103221913",
+   "acceso": "2026-12-25",
+   "nota": "Es la entrevista que transcribe Lebhaft (n. 10): no se usan juntas para probar lo que dice Fuzi."
+  },
+  {
+   "id": "src:marsh-2023",
+   "apa": "Marsh, M. (2023, 26 de enero). Why «ignorant style» tattoos are an act of queer defiance. Dazed.",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "autora identificada, medio de cultura ajeno al tatuaje",
+   "grupo": "dazed",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.dazeddigital.com/beauty/article/58022/1/why-ignorant-style-tattoos-are-an-act-of-queer-defiance",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:steber-2022",
+   "apa": "Steber, C. (2022, 27 de diciembre). 10 super cute «ignorant» style tattoo ideas. Bustle.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "autora identificada, prensa generalista",
+   "grupo": "bustle",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.bustle.com/style/ignorant-style-tattoo-designs",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:liang-2022",
+   "apa": "Liang, D. (2022, 17 de agosto). Why ignorant tattoos are all the rage now. L’Officiel Singapore.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "autora identificada, prensa de moda; la página solo muestra la entradilla",
+   "grupo": "lofficiel",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.lofficielsingapore.com/culture/ignorant-tattoos-are-all-the-rage-and-heres-why-fuzi-uvtpk",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:the-hundreds-sf",
+   "apa": "The Hundreds. (s. f.). FUZI UVTPK :: Devoration [Entrevista; las fotos se subieron en diciembre de 2013].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "web de una marca de ropa urbana; entrevista sin firma",
+   "grupo": "the-hundreds",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://thehundreds.com/fuzi-uvtpk-devoration/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:brooklyn-street-art-2012",
+   "apa": "Brooklyn Street Art. (2012, 30 de agosto). Citizens of Humanity presents: FUZI UV TPK. Free tattos at The Hole Shop (Manhattan, NYC) [Anuncio de una sesión].",
+   "anio": 2012,
+   "clase": "C",
+   "motivo_clase": "anuncio de los organizadores publicado en un blog de arte urbano",
+   "grupo": "brooklyn-street-art",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.brooklynstreetart.com/2012/08/30/citizens-of-humanity-presents-fuzi-uv-tpk-free-tattos-at-the-hole-shop-manhattan-nyc/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:patrick-frey-sf-fuzi",
+   "apa": "Edition Patrick Frey. (s. f.). FUZI UV TPK [Página de autor]. Zúrich.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "su editorial: parte interesada",
+   "grupo": "patrick-frey",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.editionpatrickfrey.com/en/fuzi-uv-tpk",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:patrick-frey-2011",
+   "apa": "Edition Patrick Frey. (2011). Ma ligne (n.º 98) [Ficha del libro en la web de la editorial]. Zúrich.",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "su editorial: parte interesada",
+   "grupo": "patrick-frey",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.editionpatrickfrey.com/en/books/ma-ligne",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:fuzi-2011",
+   "apa": "FUZI UV TPK. (2011). Ma ligne. Edition Patrick Frey. ISBN 978-3-905509-98-4.",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "libro del propio artista; no leído",
+   "grupo": "fuzi",
+   "tipo": "libro",
+   "idioma": "fr",
+   "url": "https://www.editionpatrickfrey.com/en/books/ma-ligne",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-ignorant",
+   "apa": "Brownholtz, M. (s. f.). [Guía de estilo: ignorant]. Tattoodo.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía de una plataforma del sector",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/ignorant",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inked-2022-ignorant",
+   "apa": "Inked Mag Staff. (2022, 5 de julio). 100 interesting ignorant style tattoos. Inked.",
+   "anio": 2022,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/original-news/ignorantstyletattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento y categorías de concurso, 12–14 de septiembre de 2025 [Documento público].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25",
+   "nota": "Tomado de las notas del proyecto; no se reabrió para esta ficha."
+  },
+  {
+   "id": "src:villain-arts-2026",
+   "apa": "Villain Arts. (2026). Tattoo contests [Lista de categorías; página modificada el 24-12-2026].",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "organizador de convenciones",
+   "grupo": "villain-arts",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://villainarts.com/tattoo-contests/",
+   "acceso": "2026-12-25",
+   "nota": "Tomada de las notas del proyecto; no se reabrió para esta ficha."
+  },
+  {
+   "id": "src:ibtimes-2012",
+   "apa": "International Business Times. (2012, 7 de noviembre). [Noticia sobre el tatuaje de una actriz hecho por Fuzi, citada por Lebhaft, 2025, nota 9].",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "prensa generalista; leída por la auditoría",
+   "grupo": "ibtimes",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://ibtimes.com/scarlett-johanssons-new-lucky-you-tattoo-draws-criticism-online-863722",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:allcityblog-2010",
+   "apa": "All City Blog. (2010, 21 de agosto). Interview Fuzi UV-TPK. https://allcityblog.fr/10559-interview-fuzi-uv-tpk/",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "blog de grafiti; entrevista con el propio interesado",
+   "grupo": "fuzi",
+   "tipo": "entrevista",
+   "idioma": "fr",
+   "url": "https://allcityblog.fr/10559-interview-fuzi-uv-tpk/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lectrics-2010",
+   "apa": "Izzywobster. (2010, 1 de septiembre). Fuzi UV TPK interview. Lectrics [Blog]. http://www.lectrics.fr/blog/fuzi-uv-tpk-interview/",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "blog; entrevista con el propio interesado",
+   "grupo": "fuzi",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "http://www.lectrics.fr/blog/fuzi-uv-tpk-interview/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schonberger-2012-mayo",
+   "apa": "Schonberger, N. (2012, 19 de mayo). Ignorant style tattoos by FUZI UV TPK. Complex. http://www.complex.com/style/2012/05/ignorant-style-tattoos-by-fuzi-uv-tpk",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "prensa cultural ajena al tatuaje",
+   "grupo": "complex",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "http://www.complex.com/style/2012/05/ignorant-style-tattoos-by-fuzi-uv-tpk",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bagot-sf-inkers",
+   "apa": "Bagot, P. (s. f.). Interview Fuzi. Inkers. https://inkers.app/fr-FR/mag/category/portraits/content/627",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkers",
+   "tipo": "entrevista",
+   "idioma": "fr",
+   "url": "https://inkers.app/fr-FR/mag/category/portraits/content/627",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "ignorant/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Ignorant style» funciona como nombre de estilo en tres artículos académicos (Force, 2022; Jerrentrup, 2025; Lebhaft, 2025) y en prensa ajena al tatuaje (Bustle, 2022; Dazed, 2023).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 140–141",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 301 y 310",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steber-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    },
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Uso fechado más antiguo leído para el grafiti: 21 de agosto de 2010, en una entrevista de All City Blog a Fuzi. No es el origen del nombre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:allcityblog-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pregunta «Pourquoi Ignorant Style ?»; fecha de publicación",
+     "interesada": true
+    },
+    {
+     "fuente": "src:schonberger-2011",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "entrada «Fuzi»: uso posterior, de noviembre de 2011"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Para el tatuaje, el uso fechado más antiguo leído es del 1 de septiembre de 2010: en el blog Lectrics, Fuzi dice que mezcla el tatuaje old school con su «ignorant graffiti style».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lectrics-2010",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "frase «mixin the old school tattoo with my ignorant graffiti style», leída en el extracto del buscador: la página no abre",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/004",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Según cuenta Fuzi, la palabra llegó de fuera: otros la usaron para lo que hacía el grupo y él la adoptó.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 143–144; se apoya en un vídeo donde habla Fuzi",
+     "interesada": true
+    },
+    {
+     "fuente": "src:the-hundreds-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el origen del nombre",
+     "interesada": true
+    },
+    {
+     "fuente": "src:matador-2021",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el nombre: habla de decisión propia",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "ignorant/af/005",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Fuzi cuenta que la palabra nació como insulto de otros grafiteros a su pintura y que él le dio la vuelta. Es la versión más antigua leída: agosto de 2010.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:allcityblog-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta a «Pourquoi Ignorant Style ?»: «qu’un acte d’ignorant»",
+     "interesada": true
+    },
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 143: recoge la misma versión, con Fuzi como fuente"
+    },
+    {
+     "fuente": "src:bagot-sf-inkers",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el nombre: devuelve la crítica a quien la hacía",
+     "interesada": true
+    },
+    {
+     "fuente": "src:the-hundreds-sf",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el origen del nombre: no lo cuenta como insulto",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "ignorant/af/006",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "A The Hundreds, Fuzi le contó que la expresión la trajo un romano de visita en París, después de un viaje del grupo a Roma en 1996.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:the-hundreds-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre 1996 y el viaje a Roma",
+     "interesada": true
+    },
+    {
+     "fuente": "src:matador-2021",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el nombre",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "ignorant/af/007",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "En 2021 Fuzi dio otro motivo a Matador Network: eligió «Ignorant» por lo que su tatuaje de línea simple tiene de arte popular.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:matador-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el nombre",
+     "interesada": true
+    },
+    {
+     "fuente": "src:the-hundreds-sf",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el origen del nombre",
+     "interesada": true
+    },
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "p. 143",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "ignorant/af/008",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Ni el reglamento de Orlando 2025 ni la lista de Villain Arts vigente en diciembre de 2026 tienen una categoría para el ignorant.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de categorías",
+     "interesada": false
+    },
+    {
+     "fuente": "src:villain-arts-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de categorías",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ignorant/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Antes que tatuaje fue grafiti: el que hacían Fuzi y el grupo UV (Ultra Violent) en París y sus trenes durante los años 90.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mima-sf-fuzi",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre mediados de los 90",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mackay-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entradilla",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cookson-sf",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción del vídeo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:the-hundreds-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas sobre UV y 1996",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/010",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El libro «Ma ligne», de Fuzi (Edition Patrick Frey, n.º 98, 2011), reúne fotografías de 1996 a 2001 de ese grafiti en la línea Saint-Lazare–Mantes-la-Jolie. Su ficha no menciona tatuajes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:patrick-frey-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del libro",
+     "interesada": true
+    },
+    {
+     "fuente": "src:fuzi-2011",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "libro entero, sin leer",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/011",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El museo MIMA fecha en 2008 el paso de Fuzi al tatuaje. Él habla de 2004 y de ensayos entre 2000 y 2005; Tattoodo, de los años 90.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mima-sf-fuzi",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre su paso al tatuaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bagot-sf-inkers",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "respuesta: «Je pense que je m’y mets en 2004»",
+     "interesada": true
+    },
+    {
+     "fuente": "src:matador-2021",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre 2000–2005",
+     "interesada": true
+    },
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "disputa",
+     "lectura": "extracto",
+     "localizador": "apartado sobre Fuzi",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "ignorant/af/012",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Lebhaft cuenta 2012 entre los momentos clave del estilo, cuando se difunde el tatuaje que Fuzi hizo a una actriz famosa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 145",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2012",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "noticia del tatuaje; no valora su efecto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/013",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Internet lo sacó de su círculo, con Instagram como escaparate.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 140, n. 4",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre su popularidad",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/014",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 2022 la prensa de moda y estilo de vida lo trataba como tendencia; gusta sobre todo a gente joven.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:liang-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y entradilla",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steber-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título de la página en buscadores",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 140",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/015",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "Dazed (2023) lo lee como gesto de desafío queer frente al gusto dominante en el tatuaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y testimonios",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/016",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Fuzi dice que su modelo fue el grafiti neoyorquino de los años 70, según lo cita Lebhaft.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 141, n. 6",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/017",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje hecho en prisión es una influencia que declara Fuzi y que Lebhaft reconoce en su obra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 141 y 143: símbolos vaciados de significado; estética carcelaria visible en Fuzi",
+     "interesada": false
+    },
+    {
+     "fuente": "src:the-hundreds-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre los tatuajes que le interesaban",
+     "interesada": true
+    },
+    {
+     "fuente": "src:bagot-sf-inkers",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre los tatuajes de bandas y de prisión: los reinterpreta «avec mon style et beaucoup d’ironie»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/018",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tradicional americano es otra raíz documentada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 141 y 143",
+     "interesada": false
+    },
+    {
+     "fuente": "src:the-hundreds-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre los tatuajes que le interesaban: los de marinero",
+     "interesada": true
+    },
+    {
+     "fuente": "src:bagot-sf-inkers",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el flash tradicional americano",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/019",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Una parte del estilo viene del hazlo tú mismo (DIY): piezas caseras, a menudo con aguja a mano.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 141",
+     "interesada": false
+    },
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de definición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/020",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El museo MIMA (Bruselas) muestra en su web «Ignorant Style» (2013), de Fuzi: «Ink on subway skin», 46 × 40 cm. El museo cerró el 5 de enero de 2025.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mima-2013-ignorant-style",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha de la obra y aviso de cierre",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/021",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Fuzi es cofundador del grupo de grafiti parisino UV (Ultra Violent).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:patrick-frey-sf-fuzi",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía",
+     "interesada": true
+    },
+    {
+     "fuente": "src:schonberger-2011",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada «Rap»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/022",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Fuzi nació en 1975.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:patrick-frey-sf-fuzi",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/023",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Lebhaft (2025) llama a Fuzi iniciador del estilo; Complex (2011) y el museo MIMA le atribuyen el ignorant style como grafiti.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Fuzi»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mima-sf-fuzi",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre mediados de los 90",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 141: lo llama iniciador del estilo; p. 143",
+     "interesada": false
+    },
+    {
+     "fuente": "src:patrick-frey-sf-fuzi",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/024",
+   "seccion": "maestros",
+   "tipo": "valoracion",
+   "texto": "No todo el estilo sale de Fuzi: Lebhaft describe otra corriente, la del DIY y el punk.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 140–141",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea: explica el estilo sin nombrar a Fuzi",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/025",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Fuzi aprendió a tatuar por su cuenta y se dio a conocer fuera del estudio, en túneles, azoteas o galerías.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:silver-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mackay-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los lugares",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brooklyn-street-art-2012",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "texto del anuncio",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/026",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "auto_christ figura como ignorant en Lebhaft, en la guía de Tattoodo y en una galería de Inked.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 151",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de artistas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2022-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "créditos de la galería",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/027",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Egbz y Sean from Texas figuran en la guía de Tattoodo y en la galería de Inked.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de artistas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2022-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "créditos de la galería",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ignorant/af/028",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El trazo negro sostiene todo el dibujo, sin masas ni relleno.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 140–141",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steber-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de una tatuadora",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/029",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El grosor no está fijado: Lebhaft ve un contorno uniforme y más bien grueso en la corriente del grafiti; Force, líneas negras finas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 140–141",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "También hay línea irregular o temblorosa; Lebhaft la asocia a la corriente DIY.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 141 y 151",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liang-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entradilla",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Se trabaja casi siempre solo en negro; el color es raro o escaso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 141",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de definición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/032",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La sombra es mínima o no existe.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 140 y 143",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de definición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steber-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de una tatuadora",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre técnica",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El dibujo tiene un aspecto tosco, de garabato.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de definición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steber-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de definición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Las figuras se deforman y pierden la proporción.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 141",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El cuerpo se va llenando de motivos independientes, colocados sin simetría.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 141",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/036",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Predominan los motivos pequeños, según Jerrentrup.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 310",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/037",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El humor y la ironía forman parte del estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 140 y 149",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre ironía",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/038",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Muchas piezas buscan incomodar; sexo, violencia y dinero están entre los temas de Fuzi.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de definición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 144",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brooklyn-street-art-2012",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "texto del anuncio",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/039",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Abundan los motivos triviales: personajes de dibujos animados, comida, frases al azar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 310",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steber-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ejemplos de diseños",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/040",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "No exige un significado detrás del dibujo, y a veces lo niega adrede.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 301",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steber-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de una tatuadora",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/041",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Cuando hay texto, la falta de ortografía puede ser parte del dibujo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 140",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/042",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Lebhaft reconoce en el alambre de espino y la telaraña motivos del tatuaje carcelario. El canon anota el préstamo y no les asigna lectura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 142",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/043",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Es torpeza elegida: la intención lo separa del tatuaje casero que sale mal.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 148 y 153–154",
+     "interesada": false
+    },
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "testimonio de una tatuadora",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/044",
+   "seccion": "tecnica",
+   "tipo": "valoracion",
+   "texto": "Hay oficio detrás: Force subraya la precisión con que se aplica; Lebhaft, el nivel que muchos de sus autores demuestran en otros estilos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 148",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "p. 310: ve a menudo mala factura",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "ignorant/af/045",
+   "seccion": "tecnica",
+   "tipo": "valoracion",
+   "texto": "También hay reparos académicos: la barrera técnica es baja, según Lebhaft, y Jerrentrup ve a menudo mala factura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 150–151",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 310",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea: lo ve ejecutado con precisión",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "ignorant/af/046",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "Parte del oficio lo mira mal: Tattoodo habla del rechazo de los tradicionalistas y Fuzi, de colegas escandalizados.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre las críticas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mackay-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre otros tatuadores",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ignorant/af/047",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "El handpoke es una técnica: aguja, tinta y mano, sin máquina. Parte del ignorant se hace así, pero no lo define.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 143, n. 7",
+     "interesada": false
+    },
+    {
+     "fuente": "src:marsh-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de definición y testimonio",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/048",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "Patchwork o sticker sleeve nombra un formato: motivos sueltos que llenan una zona. Jerrentrup encuentra ahí imágenes cercanas al ignorant.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 301, 305 y 313",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/049",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "En la descripción de Force coincide con la línea fina en el trazo negro delgado y la falta de sombra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "categoría «Fineline»: pide trazo limpio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "pp. 140–141: contorno más grueso en la corriente del grafiti",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/050",
+   "seccion": "relaciones",
+   "tipo": "valoracion",
+   "texto": "Lebhaft ve en él un eco del tradicional americano, por el contorno marcado y el diseño simple. El humor y la ironía los pone el ignorant.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lebhaft-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 143 y 149",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/051",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Force lo clasifica dentro del «black work», en el extremo opuesto a las flores finas y detalladas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/052",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Por la regla del canon es estilo: fija paleta, sombreado y forma, y la línea en parte; el tema puede cambiar.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ignorant/af/053",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Trazo limpio y dibujo correcto, sin torpeza buscada: puede ser línea fina.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ignorant/af/054",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Trazo abierto o tinta corrida: es un fallo de ejecución, no un rasgo del estilo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ignorant/af/055",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Personaje, logotipo o dibujo ajeno reconocible: revisar los derechos antes de tatuar.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ignorant/af/056",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "El negro ocupa entre el 5 y el 15 % de la superficie, estimado a ojo sobre foto plana.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ignorant/af/057",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "El Acuerdo sobre los ADPIC (art. 9.2) limita el derecho de autor a las expresiones y deja fuera las ideas, los procedimientos y los métodos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adpic-1994",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "art. 9.2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/058",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En España un dibujo original es obra protegida. Reproducirlo o transformarlo corresponde a su autor, durante su vida y 70 años más.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "arts. 10.1.e, 17, 18, 21 y 26",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/059",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Fuzi asegura que cada dibujo se tatúa una sola vez.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mackay-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los diseños",
+     "interesada": true
+    },
+    {
+     "fuente": "src:brooklyn-street-art-2012",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "texto del anuncio",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ignorant/af/060",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "El 25 de diciembre de 2026 TMview no mostraba ninguna marca que contuviera «ignorant style» o «ignorant tattoo».",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:tmview-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "búsquedas «contiene», sin resultados; acta del canon",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "ignorant/af/061",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Force relaciona el ignorant con el tatuaje de las cárceles francesas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea"
+    },
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "disputa",
+     "lectura": "extracto",
+     "localizador": "apartado sobre el origen: tradición rusa"
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "ignorant/af/062",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Tattoodo relaciona el ignorant con la tradición carcelaria rusa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ignorant",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre el origen"
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea: cárceles francesas"
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "ignorant/af/063",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Un artículo de noviembre de 2012, que Lebhaft cita para el insulto, llama al nombre «self-described»: puesto por el propio Fuzi.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ibtimes-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la noticia"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/064",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "La parodia de una obra divulgada no exige consentimiento del autor, dentro de los límites que fija el propio artículo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 39"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/065",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El temblor del trazo se decide en el calco; no se improvisa con la aguja.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ignorant/af/066",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 2012 la etiqueta ya va unida al tatuaje en público: un titular de Complex, «Ignorant Style Tattoos» (19 de mayo), y el anuncio de una sesión en Nueva York (30 de agosto).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2012-mayo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y fecha"
+    },
+    {
+     "fuente": "src:brooklyn-street-art-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto del anuncio"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ignorant/af/067",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Complex recuerda en 2011 que en el grafiti, al principio, se rieron de Fuzi.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2011",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada «Fuzi»: burlas iniciales"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/068",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El periodista Pascal Bagot, al presentar a Fuzi como tatuador, recuerda que fue ridiculizado, insultado e incomprendido.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bagot-sf-inkers",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación del periodista: «Ridiculisé, insulté, incompris»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}

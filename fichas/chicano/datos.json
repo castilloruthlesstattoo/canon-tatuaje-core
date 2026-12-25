@@ -1,0 +1,3399 @@
+{
+ "id": "chicano",
+ "nombre": "Chicano",
+ "alias": [
+  "Chicano tattooing",
+  "black & grey chicano",
+  "fine line chicano",
+  "Chicano style"
+ ],
+ "clase": "estilo",
+ "familia": "chicano",
+ "version_ficha": "v7",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "nombre": "Medio",
+  "historia": "Medio",
+  "maestros": "Medio",
+  "mujeres": "Medio-bajo",
+  "motivos": "Medio",
+  "tecnica": "Medio-bajo (aguja única y negro, medio; ejecución, 🛠)",
+  "numeros": "Bajo",
+  "legal_y_museos": "Alto"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje de raíz mexicoamericana, formado entre el barrio, la cárcel y los estudios de East Los Angeles: negro y gris, línea fina, letra propia y repertorio de fe, familia y barrio.",
+  "se_reconoce_por": [
+   "Negro y grises, sin color de base",
+   "Línea fina y sombra suave",
+   "Letra Old English o de barrio",
+   "Guadalupe, rosarios, máscaras, payasas, rosas, lowriders",
+   "Retratos y apellidos de familia"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "realismo",
+    "diferencia": "Imita una foto. El chicano comparte el gris y la aguja, pero tiene repertorio, letra e historia propios."
+   },
+   {
+    "id": "fine-line",
+    "diferencia": "Solo comparten la aguja única. El fine line actual es pequeño, minimalista y casi sin sombra."
+   },
+   {
+    "id": "gotico-blackletter",
+    "diferencia": "Solo es letra. En el chicano, la letra es parte del repertorio."
+   }
+  ],
+  "ojo_con": [
+   "Lágrimas y puntos: ni se explican con códigos policiales ni sirven para «leer» a nadie.",
+   "La Guadalupe es devoción viva, no adorno. Háblalo con el cliente.",
+   "La letra y el detalle pequeños son lo primero que se pierde."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Uso fechado más antiguo localizado: el título de un capítulo de Alan Govenar (1988). No es el origen. Antes se decía «penitentiary», «joint» o «prison style». Hoy la usan museos, radio pública y prensa. No equivale a negro y gris.",
+  "af": [
+   "chicano/af/001",
+   "chicano/af/003",
+   "chicano/af/002",
+   "chicano/af/005",
+   "chicano/af/004"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "Años 40–50",
+   "inicio": 1940,
+   "fin": 1959,
+   "hecho": "Tatuaje de pachucos y pachucas; su signo es una cruz pequeña entre el pulgar y el índice.",
+   "af": [
+    "chicano/af/006",
+    "chicano/af/007",
+    "chicano/af/008"
+   ]
+  },
+  {
+   "visible": "Años 40 o 50, según la fuente",
+   "inicio": 1940,
+   "fin": 1959,
+   "hecho": "Cárceles y correccionales de California: máquina casera, una aguja y solo tinta negra. Inicio sin documentar.",
+   "af": [
+    "chicano/af/010",
+    "chicano/af/037",
+    "chicano/af/011",
+    "chicano/af/012"
+   ]
+  },
+  {
+   "visible": "c. 1975",
+   "inicio": 1974,
+   "fin": 1976,
+   "hecho": "Abre Good Time Charlie's Tattooland en East Los Angeles.",
+   "af": [
+    "chicano/af/013",
+    "chicano/af/014"
+   ]
+  },
+  {
+   "visible": "1977",
+   "inicio": 1977,
+   "fin": 1977,
+   "hecho": "Freddy Negrete entra en el estudio, ya de Hardy, por mediación de Rudy.",
+   "af": [
+    "chicano/af/027"
+   ]
+  },
+  {
+   "visible": "Finales de los 70",
+   "inicio": 1977,
+   "fin": 1979,
+   "hecho": "El estudio es de Don Ed Hardy.",
+   "af": [
+    "chicano/af/029"
+   ]
+  },
+  {
+   "visible": "1979–1981",
+   "inicio": 1979,
+   "fin": 1981,
+   "hecho": "Nace la revista Teen Angels, con dibujo, retrato y letra de barrio.",
+   "af": [
+    "chicano/af/019"
+   ]
+  },
+  {
+   "visible": "1986",
+   "inicio": 1986,
+   "fin": 1986,
+   "hecho": "Manuel Moya dibuja el paño La Tierra Nueva en Aztlán.",
+   "af": [
+    "chicano/af/069"
+   ]
+  },
+  {
+   "visible": "1988",
+   "inicio": 1988,
+   "fin": 1988,
+   "hecho": "Alan Govenar publica «The Variable Context of Chicano Tattooing».",
+   "af": [
+    "chicano/af/001"
+   ]
+  },
+  {
+   "visible": "1991",
+   "inicio": 1991,
+   "fin": 1991,
+   "hecho": "Susan A. Phillips describe en Santa Mónica un tatuaje en «Chicano gang script».",
+   "af": [
+    "chicano/af/050"
+   ]
+  },
+  {
+   "visible": "1998",
+   "inicio": 1998,
+   "fin": 1998,
+   "hecho": "Delilah Montoya crea La Guadalupana.",
+   "af": [
+    "chicano/af/072"
+   ]
+  },
+  {
+   "visible": "2002",
+   "inicio": 2002,
+   "fin": 2002,
+   "hecho": "La NPR retrata a Mister Cartoon y su clientela del hip-hop.",
+   "af": [
+    "chicano/af/030"
+   ]
+  },
+  {
+   "visible": "2009",
+   "inicio": 2009,
+   "fin": 2009,
+   "hecho": "Xuan Santos publica su etnografía sobre las clientas chicanas de East Los Angeles.",
+   "af": [
+    "chicano/af/032"
+   ]
+  },
+  {
+   "visible": "2017–2018",
+   "inicio": 2017,
+   "fin": 2018,
+   "hecho": "El NHMLA incluye un vídeo sobre el black-and-gray en la exposición Tattoo.",
+   "af": [
+    "chicano/af/020"
+   ]
+  },
+  {
+   "visible": "2018–2019",
+   "inicio": 2018,
+   "fin": 2019,
+   "hecho": "El MOLAA expone Ink: Stories on Skin.",
+   "af": [
+    "chicano/af/021"
+   ]
+  },
+  {
+   "visible": "2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Muere Jack Rudy, según el sector.",
+   "af": [
+    "chicano/af/025"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Charlie Cartwright",
+   "vida": "",
+   "papel": "Al frente de Good Time Charlie's Tattooland. No se atribuye el auge del estilo.",
+   "af": [
+    "chicano/af/013",
+    "chicano/af/022"
+   ]
+  },
+  {
+   "nombre": "Jack Rudy",
+   "vida": "1954–2025",
+   "papel": "Con Negrete, perfeccionó el estilo en el estudio. Aprendiz o cofundador, según la fuente.",
+   "af": [
+    "chicano/af/023",
+    "chicano/af/024",
+    "chicano/af/025"
+   ]
+  },
+  {
+   "nombre": "Freddy Negrete",
+   "vida": "",
+   "papel": "Se le atribuye llevar el estilo de la prisión al público.",
+   "af": [
+    "chicano/af/026",
+    "chicano/af/023",
+    "chicano/af/027",
+    "chicano/af/028",
+    "chicano/af/080"
+   ]
+  },
+  {
+   "nombre": "Don Ed Hardy",
+   "vida": "",
+   "papel": "Dueño del estudio a finales de los 70.",
+   "af": [
+    "chicano/af/029",
+    "chicano/af/081"
+   ]
+  },
+  {
+   "nombre": "Mister Cartoon",
+   "vida": "",
+   "papel": "Une el negro y gris de tradición carcelaria y la clientela del hip-hop.",
+   "af": [
+    "chicano/af/030"
+   ]
+  },
+  {
+   "nombre": "Chuco Moreno",
+   "vida": "",
+   "papel": "Defiende el neighborhood style, de barrio.",
+   "af": [
+    "chicano/af/004"
+   ]
+  },
+  {
+   "nombre": "Tamara Santibañez",
+   "vida": "",
+   "papel": "Trabaja el estilo en la Costa Este, desde Brooklyn.",
+   "af": [
+    "chicano/af/031"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Rama de aguja única",
+    "af": [
+     "chicano/af/037"
+    ],
+    "ambito": "aguja única"
+   },
+   {
+    "texto": "De trazo más fino",
+    "af": [
+     "chicano/af/038"
+    ],
+    "ambito": "aguja única"
+   },
+   {
+    "texto": "Rama neighborhood style: más gruesa y marcada",
+    "af": [
+     "chicano/af/039"
+    ],
+    "ambito": "neighborhood style"
+   }
+  ],
+  "color": [
+   {
+    "texto": "Negro y sus grises; en prisión no había tinta de color",
+    "af": [
+     "chicano/af/040",
+     "chicano/af/011"
+    ]
+   },
+   {
+    "texto": "Blanco de realce",
+    "af": [
+     "chicano/af/042"
+    ]
+   },
+   {
+    "texto": "Un acento de color no excluye la pieza",
+    "af": [
+     "chicano/af/043"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Negro rebajado con agua",
+    "af": [
+     "chicano/af/041"
+    ]
+   },
+   {
+    "texto": "Gradación suave",
+    "af": [
+     "chicano/af/044"
+    ]
+   },
+   {
+    "texto": "Whip o pendulum shading",
+    "af": [
+     "chicano/af/045"
+    ]
+   },
+   {
+    "texto": "Magnum para sombra fina y piezas grandes (técnica general)",
+    "af": [
+     "chicano/af/046"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Figura central, banda de rotulación, fondo de humo, nubes o rayos.",
+    "af": [
+     "chicano/af/047"
+    ]
+   }
+  ],
+  "rotulacion": [
+   {
+    "texto": "Old English como letra de prestigio",
+    "af": [
+     "chicano/af/048"
+    ]
+   },
+   {
+    "texto": "Old English y letra de grafiti en la piel",
+    "af": [
+     "chicano/af/049"
+    ]
+   },
+   {
+    "texto": "«Chicano gang script» en la piel",
+    "af": [
+     "chicano/af/050"
+    ]
+   },
+   {
+    "texto": "Letras de bloque, de bucle y «homeboy»",
+    "af": [
+     "chicano/af/051"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Sin código fijo de significados",
+    "af": [
+     "chicano/af/059"
+    ]
+   },
+   {
+    "texto": "Virgen de Guadalupe: devoción y protección",
+    "af": [
+     "chicano/af/053"
+    ]
+   },
+   {
+    "texto": "Rosario y manos orando",
+    "af": [
+     "chicano/af/054"
+    ]
+   },
+   {
+    "texto": "Payaso / «Smile now, cry later»",
+    "af": [
+     "chicano/af/055"
+    ]
+   },
+   {
+    "texto": "Calavera: Señor Suerte, de Bojórquez, con autor",
+    "af": [
+     "chicano/af/056"
+    ]
+   },
+   {
+    "texto": "Calavera como protección",
+    "af": [
+     "chicano/af/057"
+    ]
+   },
+   {
+    "texto": "Lágrima, como motivo; el canon no le asigna significado",
+    "af": [
+     "chicano/af/058",
+     "chicano/af/059"
+    ],
+    "politica_relacionada": "lecturas_policiales_chicanas"
+   },
+   {
+    "texto": "Lowriders y barrio",
+    "af": [
+     "chicano/af/061"
+    ]
+   },
+   {
+    "texto": "Mujeres y rosas",
+    "af": [
+     "chicano/af/062"
+    ]
+   },
+   {
+    "texto": "Símbolos prehispánicos",
+    "af": [
+     "chicano/af/063"
+    ]
+   },
+   {
+    "texto": "La calle es un tema entre tres (familia y apellido, religión, pandilla y calle), no la definición del estilo",
+    "af": [
+     "chicano/af/052"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Negro y sus diluciones.",
+   "af": [
+    "chicano/af/040",
+    "chicano/af/041"
+   ]
+  },
+  {
+   "texto": "Línea fina en la rama de aguja única",
+   "af": [
+    "chicano/af/038"
+   ],
+   "ambito": "aguja única"
+  },
+  {
+   "texto": "Gruesa y marcada en el neighborhood style",
+   "af": [
+    "chicano/af/039"
+   ],
+   "ambito": "neighborhood style"
+  },
+  {
+   "texto": "Gradación suave; una cruz pachuca o unas letras pueden no llevarla",
+   "af": [
+    "chicano/af/044"
+   ]
+  },
+  {
+   "texto": "Iconografía religiosa, de familia y apellido, o de barrio y calle.",
+   "af": [
+    "chicano/af/052",
+    "chicano/af/053",
+    "chicano/af/061"
+   ]
+  },
+  {
+   "texto": "Rotulación Old English o cholo script, sola o con imagen.",
+   "af": [
+    "chicano/af/049"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Relleno plano de color como base de la pieza.",
+   "af": [
+    "chicano/af/064"
+   ]
+  },
+  {
+   "texto": "Rotulación con fuentes genéricas de ordenador.",
+   "af": [
+    "chicano/af/064"
+   ]
+  },
+  {
+   "texto": "Lágrimas o puntos explicados con códigos policiales.",
+   "af": [
+    "chicano/af/059"
+   ],
+   "politica_relacionada": "lecturas_policiales_chicanas"
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "linea_modulacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "deformacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 2,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "aguja_en_origen",
+   "valor": "1 aguja",
+   "af": [
+    "chicano/af/037"
+   ],
+   "nota": "En la cárcel y en Good Time Charlie's."
+  },
+  {
+   "parametro": "aguja_actual",
+   "valor": null,
+   "af": [],
+   "nota": "Sin cifra con fuente. La magnum es herramienta de sombra en cualquier estilo."
+  },
+  {
+   "parametro": "aguja_neighborhood_style",
+   "valor": null,
+   "af": [],
+   "nota": "Sin valor fijado."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "15–30 %, estimado",
+   "af": [
+    "chicano/af/065"
+   ],
+   "nota": "Estimación de taller, sin medir."
+  },
+  {
+   "parametro": "numero_tonos",
+   "valor": null,
+   "af": [],
+   "nota": "No se ha localizado dato."
+  },
+  {
+   "parametro": "densidad_sombreado",
+   "valor": null,
+   "af": [],
+   "nota": "No se ha localizado dato."
+  },
+  {
+   "parametro": "paleta",
+   "valor": "Negro en diluciones, más blanco opcional",
+   "af": [
+    "chicano/af/040",
+    "chicano/af/042"
+   ],
+   "nota": "El blanco solo consta en una revista del sector."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "Black and grey",
+   "es": "negro y gris"
+  },
+  {
+   "en": "Single needle",
+   "es": "aguja única"
+  },
+  {
+   "en": "Fine line",
+   "es": "línea fina (sentido chicano, no microtatuaje)"
+  },
+  {
+   "en": "Neighborhood style, bold line",
+   "es": "estilo de barrio, línea marcada"
+  },
+  {
+   "en": "Grey wash",
+   "es": "aguada gris"
+  },
+  {
+   "en": "Soft black-and-grey realism",
+   "es": "realismo suave en negro y gris"
+  },
+  {
+   "en": "Old English lettering / blackletter",
+   "es": "rotulación gótica"
+  },
+  {
+   "en": "Cholo script lettering",
+   "es": "rotulación chola"
+  },
+  {
+   "en": "Virgen de Guadalupe",
+   "es": "Virgen de Guadalupe"
+  },
+  {
+   "en": "Smile now, cry later masks",
+   "es": "máscaras «ríe ahora, llora después»"
+  },
+  {
+   "en": "Chola portrait",
+   "es": "retrato de chola"
+  },
+  {
+   "en": "Praying hands with rosary",
+   "es": "manos orando con rosario"
+  },
+  {
+   "en": "Pachuco cross",
+   "es": "cruz pachuca"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "realismo",
+   "texto": "La aguja única chicana está en la raíz del realismo en negro y gris. El chicano añade repertorio, letra e historia.",
+   "af": [
+    "chicano/af/074"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "fine-line",
+   "texto": "Un solo punto de contacto documentado: la aguja única.",
+   "af": [
+    "chicano/af/075",
+    "chicano/af/037"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "gotico-blackletter",
+   "texto": "El Old English es letra de prestigio en la escritura chicana y se usa en su tatuaje.",
+   "af": [
+    "chicano/af/048",
+    "chicano/af/049"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "La Tierra Nueva en Aztlán (paño, no tatuaje)",
+   "autor": "Manuel Moya",
+   "fecha": "1986",
+   "institucion": "National Museum of American History, Smithsonian Institution, Washington",
+   "inventario": "1991.0431.01",
+   "url": "https://si.edu/object/la-tierra-nueva-en-aztlan:nmah_1121879",
+   "derechos": "Obra con derechos vigentes; el museo restringe la reutilización de la imagen. Se enlaza, no se reproduce.",
+   "af": [
+    "chicano/af/069",
+    "chicano/af/071"
+   ]
+  },
+  {
+   "titulo": "Chito (paño, no tatuaje)",
+   "autor": "Sin autor en la ficha leída",
+   "fecha": "1991",
+   "institucion": "Museum of International Folk Art, Santa Fe",
+   "inventario": "A.2022.41.8",
+   "url": "https://collection.internationalfolkart.org/objects/85094/chito",
+   "derechos": "La ficha no declara derechos; se tratan como vigentes. Se enlaza, no se reproduce.",
+   "af": [
+    "chicano/af/070",
+    "chicano/af/071"
+   ]
+  },
+  {
+   "titulo": "La Guadalupana (instalación con mural fotográfico)",
+   "autor": "Delilah Montoya",
+   "fecha": "1998",
+   "institucion": "New Mexico Museum of Art, Santa Fe",
+   "inventario": "1999.7.1",
+   "url": "https://sam.nmartmuseum.org/objects/11941/la-guadalupana",
+   "derechos": "Obra con derechos vigentes. Se cita, no se reproduce.",
+   "af": [
+    "chicano/af/072"
+   ]
+  },
+  {
+   "titulo": "Placa/Rollcall (pintura con letra de barrio)",
+   "autor": "Chaz Bojórquez",
+   "fecha": "1980",
+   "institucion": "Smithsonian American Art Museum, Washington",
+   "inventario": "1992.64.1",
+   "url": "https://americanart.si.edu/artwork/placarollcall-32848",
+   "derechos": "Obra de autor vivo. Se cita, no se reproduce.",
+   "af": [
+    "chicano/af/073"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "Artistas vivos y fallecidos con derechos vigentes (ni diseños ni firmas; lista no exhaustiva): Jack Rudy, Charlie Cartwright, Freddy e Isaiah Negrete, Ed Hardy, Mister Cartoon, Chuco Moreno, Chuey Quintanar, Big Sleeps, Steve Soto, Carlos Torres, Franco Vescovi, Mark Mahoney, Tamara Santibañez.",
+  "Obras con autor: Señor Suerte y Placa/Rollcall (Bojórquez); La Guadalupana (Montoya); los paños de museo; los dibujos de Teen Angels (Holland).",
+  "De uso común: la Guadalupe y el lema «Smile now, cry later»; cada versión concreta tiene autor. No usar fotos de piel ajena.",
+  "Plazo en España: vida del autor y 70 años más, u 80 si murió antes del 7 de diciembre de 1987. Orientación, no asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "alta",
+  "aviso": "Estilo de una comunidad viva, con imágenes de devoción y una historia de estigma. La Guadalupe se trata con respeto y las lecturas policiales de lágrimas, puntos o payasos no se usan: ni para definir el estilo ni para «leer» a un cliente."
+ },
+ "notas_estilo": [
+  "Aviso al tatuador (no es un filtro): el estilo tiene raíz mexicoamericana. Conviene conocerla y hablarla con el cliente."
+ ],
+ "vacios": [
+  "Olguín (1997 y 2010), Govenar (1988), Cummings (2009) y DeMello (2000) no se han podido leer: se citan a través de otros autores. De Santos (2009) solo se ha leído el resumen y una cita literal.",
+  "No se ha localizado el nombre de ninguna tatuadora chicana anterior a 2000.",
+  "No hay documento que feche la aguja única carcelaria ni que diga cómo entra el Old English en el tatuaje.",
+  "Sin fuente fiable: el sentido del pañuelo, la difusión internacional del tatuaje chicano y el nombre exacto del estudio al abrir.",
+  "La muerte de Jack Rudy solo consta en el sector: falta una necrológica en prensa general.",
+  "Agujas actuales, tonos, diluciones y porcentaje de negro: sin medir ni publicar.",
+  "El apartado de las mujeres descansa en buena parte en una tesis de máster (Hickman, 2025), con cinco entrevistas hechas fuera de East Los Angeles.",
+  "Sin leer: las memorias de Freddy Negrete y de Don Ed Hardy."
+ ],
+ "fuentes": [
+  {
+   "id": "src:santos-2009",
+   "apa": "Santos, X. (2009). The Chicana canvas: Doing class, gender, race, and sexuality through tattooing in East Los Angeles. NWSA Journal, 21(3), 91–120.",
+   "anio": 2009,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica; solo se ve el resumen",
+   "grupo": "santos",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://muse.jhu.edu/article/369868",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:olguin-1997",
+   "apa": "Olguín, B. V. (1997). Tattoos, abjection, and the political unconscious: Toward a semiotics of the pinto visual vernacular. Cultural Critique, 37, 159–213.",
+   "anio": 1997,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica; sin leer, citado por otros",
+   "grupo": "olguin",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:olguin-2010",
+   "apa": "Olguín, B. V. (2010). La Pinta: Chicana/o prisoner literature, culture, and politics (cap. 4, pp. 118–148). University of Texas Press.",
+   "anio": 2010,
+   "clase": "A",
+   "motivo_clase": "monografía de editorial universitaria; texto cerrado, solo se ve la ficha del capítulo",
+   "grupo": "olguin",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://www.degruyterbrill.com/document/doi/10.7560/719606-007/html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:govenar-1988",
+   "apa": "Govenar, A. (1988). The variable context of Chicano tattooing. En A. Rubin (Ed.), Marks of civilization: Artistic transformations of the human body (pp. 209–217). Museum of Cultural History, UCLA.",
+   "anio": 1988,
+   "clase": "A",
+   "motivo_clase": "capítulo académico; sin leer, citado con página por Hickman (2025)",
+   "grupo": "govenar",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:demello-2000",
+   "apa": "DeMello, M. (2000). Bodies of inscription: A cultural history of the modern tattoo community. Duke University Press.",
+   "anio": 2000,
+   "clase": "A",
+   "motivo_clase": "monografía de editorial universitaria; sin leer, citada por Hickman (2025)",
+   "grupo": "demello",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://www.dukeupress.edu/bodies-of-inscription",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cummings-2009",
+   "apa": "Cummings, L. L. (2009). Pachucas and pachucos in Tucson: Situated border lives. University of Arizona Press.",
+   "anio": 2009,
+   "clase": "A",
+   "motivo_clase": "monografía de editorial universitaria; sin leer, citada con página por Hickman (2025)",
+   "grupo": "cummings",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://uapress.arizona.edu/book/pachucas-and-pachucos-in-tucson",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:phillips-2001",
+   "apa": "Phillips, S. A. (2001). Gallo’s body: Decoration and damage in the life of a Chicano gang member. Ethnography, 2(3), 357–388.",
+   "anio": 2001,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica; sin leer, citado con página por Hickman (2025)",
+   "grupo": "phillips",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:thompson-2020",
+   "apa": "Thompson, B. Y. (2020). [Capítulo sobre mujeres latinas, identidad y tatuaje]. En S. T. Kloß (Ed.), Tattoo histories: Transcultural perspectives on the narratives, practices, and representations of tattooing. Routledge.",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "capítulo académico; sin leer, citado por Hickman (2025)",
+   "grupo": "thompson-by",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://www.routledge.com/products/9780367333256",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:govenar-2019",
+   "apa": "Govenar, A. (Dir.). (2019). Tattoo uprising [Documental].",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "documental de un historiador del tatuaje; sin ver, citado por Hickman (2025)",
+   "grupo": "govenar",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aviles-rodriguez-2024",
+   "apa": "Avilés-Rodríguez, G. (2024). Lowrider legacies: Motion, identity, and resistance in Chicana/o communities. TDR: The Drama Review, 68(4), 48–63. https://doi.org/10.1017/S1054204324000443",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica",
+   "grupo": "aviles-rodriguez",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doi.org/10.1017/S1054204324000443",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nabhan-warren-2011",
+   "apa": "Nabhan-Warren, K. (2011). «La Virgen, she watches over us»: What cholos and cholas can teach us about researching and writing about religion. En S. B. Ridgely (Ed.), The study of children in religions: A methods handbook (pp. 121–135). New York University Press.",
+   "anio": 2011,
+   "clase": "A",
+   "motivo_clase": "capítulo académico; leídas las dos primeras páginas",
+   "grupo": "nabhan-warren",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://muse.jhu.edu/books/9780814777466/9780814777466-15.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:phillips-1999",
+   "apa": "Phillips, S. A. (1999). Wallbangin’: Graffiti and gangs in L.A. University of Chicago Press. (Extracto de las pp. 95–99 y 117–119).",
+   "anio": 1999,
+   "clase": "A",
+   "motivo_clase": "monografía etnográfica de editorial universitaria",
+   "grupo": "phillips",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://press.uchicago.edu/Misc/Chicago/667723.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:brugnoni-2016",
+   "apa": "Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University].",
+   "anio": 2016,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "brugnoni",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/CSGS/DLitt/2016/Brugnoni/openaccess/TBrugnoni.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hickman-2025",
+   "apa": "Hickman, R. (2025). Marks of heritage: Chicana tattoo artists navigating gender, culture, and artistic expression in “men’s work” [Tesis de máster, Illinois State University].",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "tesis de máster, no doctoral; entrevistas propias",
+   "grupo": "hickman",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://ir.library.illinoisstate.edu/etd/2060",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lopez-rivas-2020",
+   "apa": "Lopez Rivas, P. J. (2020). A critical account of Charles Bojorquez’s graffiti art in Los Angeles [Tesis de máster, University of California, San Diego]. eScholarship.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "tesis de máster, no doctoral",
+   "grupo": "lopez-rivas",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://escholarship.org/content/qt87z76047/qt87z76047.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:davalos-2013",
+   "apa": "Davalos, K. M. (2013). Charles “Chaz” Bojórquez [Entrevista de 2007] (CSRC Oral Histories Series, n.º 5). UCLA Chicano Studies Research Center Press.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "historia oral publicada por un centro universitario",
+   "grupo": "davalos",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.chicano.ucla.edu/files/05Bojorquez.pdf",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Serup, J., Kluger, N., y Bäumler, W. (Eds.). (2015). Tattooed skin and health (Current Problems in Dermatology, 48). Karger. Capítulos de F. Rosenkilde (pp. 21–30) y L. Kristensen (pp. 31–36).",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "monografía académica de dermatología",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nmah-1991-0431-01",
+   "apa": "Moya, M. (1986). La Tierra Nueva en Aztlán [Paño, tinta sobre algodón]. National Museum of American History, Smithsonian Institution, 1991.0431.01 [Ficha de colección].",
+   "anio": 1986,
+   "clase": "A",
+   "motivo_clase": "objeto de museo con ficha",
+   "grupo": "smithsonian",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://si.edu/object/la-tierra-nueva-en-aztlan:nmah_1121879",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:moifa-a-2022-41-8",
+   "apa": "Museum of International Folk Art. (s. f.). Chito [Paño de 1991, algodón, lápices de color y tinta], A.2022.41.8 [Ficha de colección].",
+   "anio": 1991,
+   "clase": "A",
+   "motivo_clase": "objeto de museo con ficha",
+   "grupo": "moifa",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://collection.internationalfolkart.org/objects/85094/chito",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nmma-1999-7-1",
+   "apa": "Montoya, D. (1998). La Guadalupana. New Mexico Museum of Art, 1999.7.1 [Ficha de colección].",
+   "anio": 1998,
+   "clase": "A",
+   "motivo_clase": "objeto de museo con ficha",
+   "grupo": "nmma",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://sam.nmartmuseum.org/objects/11941/la-guadalupana",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:saam-1992-64-1",
+   "apa": "Bojórquez, C. (1980). Placa/Rollcall. Smithsonian American Art Museum, 1992.64.1 [Ficha de colección].",
+   "anio": 1980,
+   "clase": "A",
+   "motivo_clase": "objeto de museo con ficha",
+   "grupo": "smithsonian",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://americanart.si.edu/artwork/placarollcall-32848",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:usc-2021",
+   "apa": "USC Libraries Special Collections. (2021). Finding aid for the Teen Angels magazine collection 0588 (B. Doub, proc.). Online Archive of California.",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "guía de archivo universitario",
+   "grupo": "usc",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://oac.cdlib.org/findaid/ark:/13030/c8zp4dfd",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:avila-2015",
+   "apa": "Avila, Y., Rshtouni, M., y Leach, H. M. (2015). Teen Angels. En C. Jauretche (Ed.), Los Angeles: The city and the library. UCLA Library Special Collections.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "texto divulgativo de una biblioteca universitaria sobre su colección",
+   "grupo": "ucla-library",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://citystoriesucla.github.io/lyricalmap/article/2015-09-01-teenangels2",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:nhmla-2017",
+   "apa": "Natural History Museum of Los Angeles County. (2017, 17 de noviembre). Tattoo exhibition spotlights Southern Californian artists at the Natural History Museum of Los Angeles County [Nota de prensa].",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "nota de prensa de un museo",
+   "grupo": "nhmla",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://nhm.org/press/press-tattoo-exhibition-spotlights-southern-californian-artists-natural-history-museum-los",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:molaa-2018",
+   "apa": "Museum of Latin American Art. (2018). Ink: Stories on skin [Página de exposición].",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "página de exposición de un museo",
+   "grupo": "molaa",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://molaa.org/ink",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:meraji-2018",
+   "apa": "Meraji, S. M. (2018, 12 de abril). The roots of black and gray realism tattoos. NPR (leído en WUNC).",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.wunc.org/2018-04-12/the-roots-of-black-and-gray-realism-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:meraji-2018-b",
+   "apa": "NPR Code Switch. (2018, 15 de abril). Black and gray… and brown: A tattoo style’s Chicano roots. NPR.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje de radio pública, misma autora que Meraji (2018)",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/sections/codeswitch/2018/04/15/602169159/black-and-gray-and-brown-a-tattoo-styles-chicano-roots",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:norris-2002",
+   "apa": "Norris, M. (2002, 31 de diciembre). Mister Cartoon’s growing tattoo empire. NPR. (Leído en la copia de TPR).",
+   "anio": 2002,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.tpr.org/2002-12-31/mister-cartoons-growing-tattoo-empire",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:nichols-2012",
+   "apa": "Nichols, C. (2012, 26 de diciembre). DispL.A. case #25: Black and grey tattoos. Los Angeles Magazine.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "artículo firmado en revista generalista",
+   "grupo": "la-magazine",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.lamag.com/askchris/displa-case-25-black-and-grey-tattoos/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:taylor-2024",
+   "apa": "Taylor, C. (2024, 6 de diciembre). How do you preserve tattoo history when skin and memory fail? Defector.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en medio ajeno al tatuaje",
+   "grupo": "taylor",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://defector.com/how-do-you-preserve-tattoo-history-when-skin-and-memory-fail",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:sexton-2017",
+   "apa": "Sexton, J. S. (2017, 20 de julio). Black-and-gray realism. Los Angeles Review of Books.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "reseña firmada en revista cultural",
+   "grupo": "larb",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://lareviewofbooks.org/article/black-and-gray-realism/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mifflin-2013",
+   "apa": "Mifflin, M. (2013, 25 de agosto). Hate the brand, love the man: Why Ed Hardy matters. Los Angeles Review of Books.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "reseña firmada de la autobiografía de Hardy; parafrasea su relato",
+   "grupo": "larb",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://lareviewofbooks.org/article/hate-the-brand-love-the-man-why-ed-hardy-matters/",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:sadik-ogli-2019",
+   "apa": "Sadik-Ogli, N. (2019, 15 de agosto). Deeper than skin – Ed Hardy: Art of the new tattoo. Mustekala.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "reseña firmada en revista cultural",
+   "grupo": "mustekala",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://mustekala.info/deeper-than-skin-ed-hardy-art-of-the-new-tattoo/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:simpson-2025",
+   "apa": "Simpson, E. (2025, 9 de enero). A lowrider forever: How Chicano tattooing made its mark in the Mile High City. Westword, p. 12. [Titular web: A lowrider that lasts forever: How Chicano tattooing influenced Denver].",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa general",
+   "grupo": "westword",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.westword.com/arts-culture/chicano-tattooing-in-denver-a-lowrider-that-lasts-forever-22440635/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:licon-2017",
+   "apa": "Licón, G. (2017, 8 de febrero). Pachucos: Not just Mexican-American males or juvenile delinquents. PBS SoCal / Artbound.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "artículo de un historiador en televisión pública",
+   "grupo": "pbs-socal",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://pbssocal.org/shows/artbound/the-history-of-pachuco-culture",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:clendenen-2017",
+   "apa": "Clendenen, D. (2017, 14 de agosto). Chicanx tattoos: From prison badges to venerated Latinx culture. PBS SoCal / Artbound.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en televisión pública; narra a partir de Negrete",
+   "grupo": "pbs-socal",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://pbssocal.org/shows/artbound/chicanx-tattoos-from-prison-badges-to-venerated-latinx-culture",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:guanuna-2018",
+   "apa": "Guanuna, L. (2018, 21 de septiembre). A walk through the Museum of Latin American Art’s Ink exhibit. PBS SoCal.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en televisión pública",
+   "grupo": "pbs-socal",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://pbssocal.org/arts/walk-museum-latin-american-arts-ink-exhibit",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:la-times-2023",
+   "apa": "Los Angeles Times. (2023, junio). Mister Cartoon, tattooist to the stars, draws on “memories and fantasies” for first solo show [Redifundido por AOL].",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "prensa general; firma no visible en la copia leída",
+   "grupo": "la-times",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.aol.com/news/mister-cartoon-tattooist-stars-draws-162915013.html",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:harshaw-2022",
+   "apa": "Harshaw, P. y Medina-Cadena, M. (2022, 2 de septiembre; actualizado en 2024). Miguel “Bounce” Perez’s culture flows through his ink. KQED.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "periodistas identificados; emisora pública con redacción propia, asociada a NPR",
+   "grupo": "kqed",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.kqed.org/arts/13958831/permanent-behavior-repping-cali-chicano-tattoo-style",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcgrath-2019",
+   "apa": "McGrath, K. (2019, 2 de octubre; actualizado el 20 de febrero de 2024). Brooklyn-based tattoo artist Tamara Santibañez helped bring Chicanx-style ink to the East Coast. Bustle.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "entrevista firmada en medio general",
+   "grupo": "bustle",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.bustle.com/p/brooklyn-based-tattoo-artist-tamara-santibanez-helped-bring-chicanx-style-ink-to-the-east-coast-18739258",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ap-2014",
+   "apa": "Associated Press. (2014, 4 de junio). A look at some criminal tattoos. The Washington Times.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias; recoge a criminólogos",
+   "grupo": "ap",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.washingtontimes.com/news/2014/jun/4/a-look-at-some-criminal-tattoos/",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:diaz-2022-a",
+   "apa": "Diaz, S. (2022, 2 de septiembre). These tattoo legends are teaming up to start the first national tattoo art museum in Long Beach. Signal Tribune.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa local; trata un proyecto de Cartwright",
+   "grupo": "signal-tribune",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://sigtrib.com/?p=87467",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:chesler-2015",
+   "apa": "Chesler, J. (2015, 18 de mayo). Jack Rudy on tattoos' stigma and why it's good they hurt. OC Weekly.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "entrevista firmada en prensa general; habla el interesado",
+   "grupo": "chesler",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.ocweekly.com/?p=66716",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:chesler-2016-gris",
+   "apa": "Chesler, J. (2016, 7 de diciembre). Once a style exclusive to Chicanos, black-and-gray tattoos are now taking over the world. OC Weekly.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa general; entrevista a Negrete y a Rudy",
+   "grupo": "chesler",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.ocweekly.com/once-a-style-exclusive-to-chicanos-black-and-gray-tattoos-are-now-taking-over-the-world-7728101/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:oc-weekly-2005",
+   "apa": "OC Weekly. (2005, 23 de junio). An arresting style.",
+   "anio": 2005,
+   "clase": "B",
+   "motivo_clase": "reportaje de prensa general sobre Rudy; misma cabecera que Chesler (2015): mismo grupo",
+   "grupo": "chesler",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.ocweekly.com/?p=159139",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:dkelsen-2016",
+   "apa": "dkelsen. (2016, 2 de mayo). Chuco Moreno of Zombie Tattoo explains real Chicano tattooing. OC Weekly.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "entrevista en prensa general; misma cabecera que Chesler (2015): mismo grupo",
+   "grupo": "chesler",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.ocweekly.com/?p=24170",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:arellano-2015",
+   "apa": "Arellano, G. (2015, 11 de junio). Ask a Mexican: Why do Mexicans love clowns? OC Weekly.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "columna firmada; misma cabecera que Chesler (2015): mismo grupo",
+   "grupo": "chesler",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.ocweekly.com/?p=67522",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:ogilvie-2015",
+   "apa": "Ogilvie, J. P. (2015, 6 de mayo). Hi, this is tattoo artist Dr. Woo’s office. Our next appointment is in four months. LA Weekly.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa general; leído para la ficha Fine Line",
+   "grupo": "la-weekly",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.laweekly.com/?p=50465",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:bauck-2018",
+   "apa": "Bauck, W. (2018, 13 de agosto). How Dr. Woo set the bar for a generation of tattoo artists. Fashionista.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa de moda; leído para la ficha Fine Line",
+   "grupo": "fashionista",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://fashionista.com/2018/08/dr-woo-tattoo-artist-career",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:yeoh-2026",
+   "apa": "Yeoh, B. (2026, 28 de mayo). [Entrevista a Matt Lodder]. Then Do Better.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "entrevista a un historiador del arte en medio ajeno al tatuaje; transcripción con erratas",
+   "grupo": "lodder",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.thendobetter.com/arts/2026/5/28/matt-lodder-on-tattoos-memory-and-the-history-written-on-skin",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria sobre un modelo matemático; no es un estudio con personas",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:guzman-1990",
+   "apa": "Guzman, J. (s. f., c. 1990). P.O.S.T. gang awareness course: Hispanic gang presentation. Los Angeles County Sheriff’s Department; NCJRS n.º 149225.",
+   "anio": 1990,
+   "clase": "A",
+   "motivo_clase": "documento policial de época; prueba lo que decía la policía, no lo que significa un símbolo",
+   "grupo": "lasd",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://ojp.gov/ncjrs/virtual-library/abstracts/post-gang-awareness-course-hispanic-gang-presentation",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:inked-2022",
+   "apa": "Inked Magazine Staff. (2022, 5 de mayo). Cinco de Mayo: Chicano tattoos. Inked.",
+   "anio": 2022,
+   "clase": "C",
+   "motivo_clase": "revista comercial del tatuaje",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/original-news/cincodemayo-chicanotattoos",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:wwtm-sf",
+   "apa": "World Wide Tattoo Museum. (s. f.). Jack Rudy.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "homenaje de un amigo en un museo virtual del sector",
+   "grupo": "wwtm",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://worldwidetattoomuseum.com/jackrudy/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:oslo-sf",
+   "apa": "Oslo Tattoo Convention. (s. f.). Archive.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "oslo-tattoo-convention",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://www.oslotattooconvention.no/c%C3%B3pia-archive",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual (art. 26 y disposición transitoria 4.ª). BOE n.º 97, 22 de abril de 1996.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley; leída en copia no oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.supercontable.com/informacion/ley_gestion/Art._26._R.D.Leg._1-1996-_Ley_de_Propiedad_Intelectual.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rodrigo-2015",
+   "apa": "Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. Legal Today.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "jurista identificada, medio jurídico",
+   "grupo": "legaltoday",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/nuevas-tecnologias-civil/la-proteccion-en-espana-de-las-obras-de-autores-europeos-fallecidos-antes-de-1987-2015-07-13/",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "chicano/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso fechado más antiguo de la etiqueta que el canon ha localizado es el título de un capítulo académico de Alan Govenar, «The Variable Context of Chicano Tattooing» (1988).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 20-21 (cita las pp. 210, 212 y 217) y bibliografía, pp. 122-127",
+     "interesada": false
+    },
+    {
+     "fuente": "src:govenar-1988",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "título del capítulo, pp. 209-217",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Fuera del sector, un museo (NHMLA, 2017), la radio pública (KQED, 2022) y la prensa general (Westword, 2025) hablan de tatuaje chicano como estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nhmla-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «from early Pachuco and Chicano tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:harshaw-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y entradilla: «Cali Chicano tattoo style»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:simpson-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Al negro y gris carcelario se lo ha llamado «penitentiary style» (en tono despectivo, según Taylor), «joint style» o «prison style».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:taylor-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Cartwright: «penitentiary style»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«joint-style or prison-style»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 1",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/004",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "El tatuador Chuco Moreno rechaza llamar «Chicano style» a cualquier negro y gris: para él hay varios estilos chicanos, entre ellos el neighborhood style, de barrio y «bold».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:dkelsen-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas sobre qué es el tatuaje chicano",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El negro y gris ya no es exclusivo de los chicanos: se practica en estudios de todo el mundo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chesler-2016-gris",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y cuerpo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cierre del reportaje",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/006",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El antecedente documentado del estilo es el tatuaje de los pachucos, jóvenes mexicoamericanos de los años 40 y 50.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 29",
+     "interesada": false
+    },
+    {
+     "fuente": "src:simpson-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«Pachuco counterculture of the 1940s and '50s»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nhmla-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «from early Pachuco and Chicano tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/007",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Las pachucas también se tatuaban: para una entrevistada de Cummings (2009) era uno de sus signos más visibles. Hickman sostiene que las historias del estilo lo han dejado fuera.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 38 (cita a Cummings, 2009, p. 21) y p. 114",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cummings-2009",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 21, por cita de Hickman",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/008",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La cruz pachuca, pequeña, se tatuaba en la mano, entre el pulgar y el índice.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:licon-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la cruz",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 38, «between the thumb and forefinger»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cummings-2009",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "por cita de Hickman, p. 38",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje pachuco se hacía a mano con tinta china.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:simpson-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«stabbed with a sewing needle dipped in India ink»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 29: «India ink»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/010",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En cárceles y correccionales de California se tatuaba con máquinas caseras.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nichols-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«homemade machines created behind bars»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«inmates made homemade machines»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 52",
+     "interesada": false
+    },
+    {
+     "fuente": "src:clendenen-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la máquina de motor de casete",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/011",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En prisión se tatuaba en negro porque no había tinta de color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«No color ink was available in lock up»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la técnica carcelaria",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcgrath-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/012",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El inicio del estilo carcelario no está documentado: Hickman lo lleva a los años 40 y Jack Rudy situaba la aguja única en los 50. En los 70 ya era popular, según Signal Tribune.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 2 (cita a Govenar, 2019)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:govenar-2019",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "por cita de Hickman, p. 2",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oc-weekly-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Rudy",
+     "interesada": true
+    },
+    {
+     "fuente": "src:diaz-2022-a",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "habla de cuándo se hizo popular, no del inicio",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/013",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Good Time Charlie's Tattooland, el estudio de Charlie Cartwright en East Los Angeles, abierto hacia 1975, llevó al oficio profesional la manera de tatuar de la cárcel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nichols-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Tattooland",
+     "interesada": false
+    },
+    {
+     "fuente": "src:taylor-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Cartwright",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«in the mid-1970s called Good Time Charlie's Tattooland»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:diaz-2022-a",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«opening up their shop Goodtime Charlie's in East LA in 1975»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/014",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La clientela de Good Time Charlie's, sobre todo mexicoamericana, era de hombres y de mujeres.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«primarily Mexican-American clientele, male and female»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la clientela",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/015",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "No hay inventor probado: Signal Tribune llama padre del estilo a Charlie Cartwright, Sexton se lo atribuye a Freddy Negrete y Jack Rudy decía que nació en su estudio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:diaz-2022-a",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«father of black and gray tattooing»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:sexton-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la reseña: «Negrete invented this style»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:chesler-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Rudy sobre el origen",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/016",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El historiador Matt Lodder señala que alrededor del black and grey circula una mitología sobre quién lo inventó.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yeoh-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre quién crea un estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/017",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "B. V. Olguín lee el tatuaje pinto (de presos chicanos) como una reclamación política y un lugar posible de resistencia frente a la degradación del sistema.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aviles-rodriguez-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 49 (cita a Olguín, 1997, p. 164)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lopez-rivas-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 15 (cita a Olguín, 1997)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:olguin-1997",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 164, por cita de Avilés-Rodríguez",
+     "interesada": false
+    },
+    {
+     "fuente": "src:olguin-2010",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "cap. 4, pp. 118-148",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/018",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Govenar (1988) vio en estos tatuajes devoción cristiana, compromiso político y solidaridad de comunidad.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 21 (cita literal de Govenar, 1988, p. 217)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:govenar-1988",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 217, por cita de Hickman",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/019",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La revista Teen Angels, de David Holland, publicó dibujo, retrato y rotulación de barrio. USC la fecha en 1979 y UCLA sitúa su primer número en 1981.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:usc-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota histórica y de contenido",
+     "interesada": false
+    },
+    {
+     "fuente": "src:avila-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del texto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/020",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Entre noviembre de 2017 y abril de 2018, el museo de historia natural de Los Ángeles (NHMLA) sumó a la exposición Tattoo contenido local, con un vídeo sobre la evolución del black-and-gray.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nhmla-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de prensa, párrafos sobre el contenido de Los Ángeles",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/021",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El MOLAA de Long Beach expuso Ink: Stories on Skin entre agosto de 2018 y febrero de 2019, con comisariado de Carlos Ortega.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:guanuna-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:molaa-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fechas de la exposición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/022",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Cartwright no se atribuye el auge del estilo: lo reparte entre los artistas que pasaron por su estudio y la cultura chicana.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:taylor-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Cartwright",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/023",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Jack Rudy y Freddy Negrete perfeccionaron en Good Time Charlie's el negro y gris nacido en la cárcel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nichols-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Tattooland",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 34-35",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nhmla-2017",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "los presenta entre los primeros practicantes del black-and-gray",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/024",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "No está resuelto si Rudy fue aprendiz o cofundador del estudio: él decía que aprendió con Cartwright desde 1975; Signal Tribune escribe que lo abrieron los dos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oc-weekly-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Rudy",
+     "interesada": true
+    },
+    {
+     "fuente": "src:diaz-2022-a",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«opening up their shop Goodtime Charlie's in East LA in 1975»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/025",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Jack Rudy (nacido en 1954) murió el 26 de enero de 2025, según dos fuentes del sector.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:wwtm-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de homenaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oslo-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de la convención",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "chicano/af/026",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "A Freddy Negrete se le atribuye haber llevado el negro y gris de línea fina de la prisión al público.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mifflin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Negrete, que cita el libro de Hardy",
+     "interesada": false
+    },
+    {
+     "fuente": "src:guanuna-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Negrete",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/027",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Negrete entró en Good Time Charlie's en 1977, con el estudio ya en manos de Hardy y por mediación de Rudy.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«landed a job at Good Time Charlie's in 1977»",
+     "interesada": true
+    },
+    {
+     "fuente": "src:chesler-2016-gris",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la venta a Hardy y la recomendación de Rudy"
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 53, historia oral"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/028",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Charlie Cartwright no contrató a Negrete. No se ha localizado la versión de Cartwright.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chesler-2016-gris",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el estudio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 53, historia oral",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/029",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Don Ed Hardy fue dueño del estudio a finales de los años 70.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:sexton-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«in the late 1970s it was owned by Ed Hardy»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:sadik-ogli-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Tattooland",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 53",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/030",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Mister Cartoon (Mark Machado) trabaja un negro y gris inspirado en el tatuaje de prisión y tiene clientela del hip-hop.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:la-times-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/031",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Tamara Santibañez, de Brooklyn, figura entre los nombres del estilo en la Costa Este.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcgrath-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular, presentación y respuestas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de artistas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/032",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Según la etnografía de Xuan Santos en East Los Angeles (2009), los tatuadores varones miden a sus clientas chicanas por ideas dominantes de feminidad, clase, raza y sexualidad.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:santos-2009",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen del artículo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/033",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Varios tatuadores de East Los Angeles se negaban a tatuar a chicanas en zonas visibles.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 21 (cita literal de Santos, 2009, p. 102)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:santos-2009",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 102, por cita de Hickman",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/034",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Con el tatuaje, las clientas chicanas disputan a los tatuadores la decisión sobre su cuerpo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:santos-2009",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aviles-rodriguez-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 62-63",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/035",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Cinco tatuadoras chicanas y latinas de 22 a 29 años, entrevistadas por Hickman (2025), que trabajan en Chicago y California, ninguna en East Los Angeles, describen un oficio de hombres, con filtros de entrada y burlas por ser mujeres.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 5-6, 66, 84-85 y 115",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/036",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En prisiones de mujeres también se hacía tinta con máscara de pestañas o tinte negro de pelo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 52 (cita a Phillips, 2001, p. 371)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:phillips-2001",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 371, por cita de Hickman",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/037",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La rama más documentada trabaja con una sola aguja, tanto en la cárcel como en Good Time Charlie's.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nichols-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«using only one needle»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«changed their professional tattoo machines to have a single needle»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:taylor-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«a single needle and black ink only»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:simpson-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«would use a single needle»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nhmla-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«single-needle tattoo in Western correctional facilities»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/038",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La aguja única da un trazo más fino.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«A single needle meant finer lines»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:simpson-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«body art with fine lines»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 35",
+     "interesada": false
+    },
+    {
+     "fuente": "src:demello-2000",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "pp. 84-85, por cita literal en Hickman, p. 51",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/039",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el neighborhood style la línea es más gruesa y marcada.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "chicano/af/040",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El estilo se trabaja en tinta negra y sus grises, sin color de base.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:taylor-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«a single needle and black ink only»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 51-52",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 35",
+     "interesada": false
+    },
+    {
+     "fuente": "src:demello-2000",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "pp. 84-85, por cita literal en Hickman, p. 51",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El gris se consigue rebajando la tinta negra, algo que ya se hacía con agua en prisión.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«add water to it, which would make it lighter»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la técnica carcelaria",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 88 y 474 (técnica general)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/042",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En estudio se añade blanco como punto de luz.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inked-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/043",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Un acento de color no excluye la pieza.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "chicano/af/044",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La sombra es una gradación suave.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«finer lines and subtle shading»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo: «smooth shading»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/045",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Para sombrear se usa barrido (whip) o péndulo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "chicano/af/046",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La agrupación magnum se recomienda para sombra fina y piezas grandes, en cualquier estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "Rosenkilde, p. 30",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 55-57 y 86",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/047",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Figura central, banda de rotulación y fondo de humo, nubes o rayos.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "chicano/af/048",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "En la escritura callejera chicana de Los Ángeles, el Old English era la letra de más prestigio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:davalos-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 23, testimonio de C. Bojórquez",
+     "interesada": false
+    },
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la letra Old English",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/049",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "La rotulación tatuada chicana usa Old English y letra emparentada con el grafiti.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 53",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Negrete: «Old English on the stomach»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la letra Old English",
+     "interesada": false
+    },
+    {
+     "fuente": "src:harshaw-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción: P. Harshaw",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/050",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Susan A. Phillips describe un tatuaje en «Chicano gang script» que vio en Santa Mónica en 1991. El Old English de ese extracto está en un muro, no en la piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:phillips-1999",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "extracto de las pp. 95-99 y 117-119, figs. 3.1 y 3.6",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/051",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "La letra de barrio distingue formas de bloque o cuadradas, de bucle y de punta, llamadas «homeboy».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:avila-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la letra",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/052",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "El comisario Carlos Ortega (MOLAA) señala tres temas que se repiten: la familia, con su apellido; la religión; y la cultura de pandilla y calle.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:guanuna-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Ortega",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/053",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La Virgen de Guadalupe es un motivo central, ligado a la devoción y a la protección.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nabhan-warren-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 121-122: «visual piety»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nmma-1999-7-1",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nichols-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita del Craft and Folk Art Museum",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 53 y 64-66",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/054",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El rosario y las manos orando son motivos documentados.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:phillips-1999",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "extracto: «a rosary and praying hands»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:guanuna-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Ortega",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 53",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/055",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Las máscaras y el lema «Smile now, cry later» y las figuras de payaso son motivos clásicos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:arellano-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre los payasos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:simpson-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "mención de las máscaras",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 53",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/056",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La calavera Señor Suerte es obra de Chaz Bojórquez, no un motivo libre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:davalos-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 43-44",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lopez-rivas-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/057",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Lopez Rivas documenta la calavera Señor Suerte tatuada como protección.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lopez-rivas-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 8 y 15 (cita la entrevista de Davalos)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/058",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La lágrima tatuada está documentada como motivo, también en mujeres.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nabhan-warren-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 121-122: «Cholas with teardrop tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:davalos-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 44",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 30",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/059",
+   "seccion": "motivos",
+   "tipo": "leyenda",
+   "texto": "Las equivalencias de lágrimas y puntos con delitos o bandas circulan en manuales policiales, criminología y prensa, y alguna tesis las repite. No hay código verificado y el canon no las usa como significado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ap-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de profesores de justicia penal",
+     "interesada": false
+    },
+    {
+     "fuente": "src:guzman-1990",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "láminas del curso policial",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 30 (cita a DeMello, pp. 68-69)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/060",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Quien lleva estos tatuajes carga aún con la sospecha de pertenecer a una banda: lo cuentan una mujer en un estudio de 2024 y la tesis de Hickman (2025).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aviles-rodriguez-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 57",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. iii (nota 3), pp. 22-23 y 35",
+     "interesada": false
+    },
+    {
+     "fuente": "src:thompson-2020",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "por cita de Hickman, pp. 22-23",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/061",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Los coches lowrider y la vida de barrio forman parte del repertorio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:clendenen-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aviles-rodriguez-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 49-51",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/062",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Las figuras de mujer (cholas, payasas) y las rosas forman parte del repertorio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 53",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "encargos en el estudio: «roses»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:avila-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "contenido de la revista",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de motivos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/063",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Los motivos prehispánicos, como los aztecas y mayas, forman parte del repertorio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "encargos en prisión: «Aztec and Mayan symbols»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 50 (cita a Santos, 2009)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/064",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "El relleno plano de color como base y la letra de ordenador sin retocar son señales para revisar.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "chicano/af/065",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Negro estimado entre el 15 y el 30 % de la superficie, sin medir.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "chicano/af/066",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El detalle pequeño y la línea fina pierden definición antes que la línea gruesa, según un modelo matemático y la práctica de un tatuador.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los detalles pequeños",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 72, 104, 163 y 190",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/067",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En España los derechos de explotación duran la vida del autor y 70 años más, u 80 si murió antes del 7 de diciembre de 1987.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26 y disposición transitoria 4.ª",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "conclusión (80 años)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/068",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "La guía de archivo de USC advierte de que los derechos de autor de Teen Angels no se ceden con la colección.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:usc-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "condiciones de uso",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/069",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El National Museum of American History conserva La Tierra Nueva en Aztlán (1986), paño de Manuel Moya en tinta sobre algodón, 1991.0431.01. Une imágenes aztecas y de la Revolución mexicana; la reutilización de su imagen está restringida.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nmah-1991-0431-01",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/070",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El Museum of International Folk Art de Santa Fe conserva Chito (1991), paño en algodón, lápices de color y tinta, A.2022.41.8.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:moifa-a-2022-41-8",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/071",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El paño es un dibujo sobre pañuelo hecho sobre todo en prisión, en buena parte por presos chicanos. No es un tatuaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nmah-1991-0431-01",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:moifa-a-2022-41-8",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de procedencia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/072",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El New Mexico Museum of Art conserva La Guadalupana (1998), de Delilah Montoya, 1999.7.1: instalación con un gran mural fotográfico de un hombre con la Virgen tatuada en la espalda.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nmma-1999-7-1",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/073",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El Smithsonian American Art Museum conserva Placa/Rollcall (1980), pintura con letra de barrio de Chaz Bojórquez, 1992.64.1.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:saam-1992-64-1",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/074",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El realismo en negro y gris tiene raíz en la aguja única chicana de California, cuyo detalle fino las fuentes comparan con una fotografía.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 34",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/075",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El punto de contacto con el fine line actual es la aguja única: Dr. Woo, uno de sus referentes, aprendió con Mark Mahoney, que la usaba en negro y gris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ogilvie-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Mahoney y Woo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bauck-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre su aprendizaje",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/076",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Una versión célebre de «Smile now, cry later» es de Freddy Negrete: NPR la cuenta entre sus dibujos más famosos y Hickman le atribuye la de las máscaras.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre sus dibujos"
+    },
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 53-54"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "chicano/af/077",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "De los puntos tatuados hay también una lectura recogida por una etnógrafa, Phillips (2001), citada por Hickman: no todo lo que se dice de ellos es policial. El canon no la reproduce ni la usa para leer a nadie.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hickman-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 53 (cita a Phillips, 2001, p. 361)"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/078",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En negro y gris la luz es piel sin tatuar; el whip deja grano y para la gradación suave se usan péndulo o círculos.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "chicano/af/079",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver el tamaño mínimo de letra y de cara, cuántas diluciones, qué oscuros van primero y cómo se verá el gris en piel oscura.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "chicano/af/080",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Freddy Negrete dice ser el primer chicano contratado como tatuador profesional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pódcast, declaraciones de Negrete",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/081",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Don Ed Hardy propuso decir «black-and-gray realism» en vez de «prison style».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pódcast, pasaje sobre el nombre"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}

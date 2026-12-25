@@ -1,0 +1,3424 @@
+{
+ "id": "japones",
+ "nombre": "Japonés tradicional",
+ "alias": [
+  "irezumi",
+  "horimono",
+  "wabori",
+  "Japanese traditional"
+ ],
+ "clase": "estilo",
+ "familia": "japones",
+ "version_ficha": "v6",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "marco_legal": "Alto; medio para 1870 y 1873",
+  "historia": "Medio-alto",
+  "maestros": "Medio",
+  "tecnica": "Medio",
+  "simbologia": "Medio",
+  "numeros": "Bajo"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje pictórico de gran formato nacido en el Japón urbano del siglo XIX: un solo diseño viste el cuerpo, con figuras del repertorio japonés unidas por un fondo de agua, nubes o viento.",
+  "se_reconoce_por": [
+   "Fondo continuo que une los motivos",
+   "Contorno negro",
+   "Sombra amplia",
+   "Paleta corta",
+   "Dragones, carpas, leones con peonías y héroes"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "tradicional-americano",
+    "diferencia": "Motivos sueltos, sin un fondo que los una."
+   },
+   {
+    "id": "neotradicional",
+    "diferencia": "Línea de grosor variable y paleta ampliada."
+   }
+  ],
+  "ojo_con": [
+   "Fudō Myōō y Kannon reciben devoción viva: explica su significado.",
+   "El hajichi y el tatuaje ainu son otras tradiciones y no se ofrecen.",
+   "La yakuza no define el estilo."
+  ]
+ },
+ "etiqueta": {
+  "texto": "«Irezumi» es la palabra corriente en Japón y «horimono», la obra pictórica; un glosario de 1878 ya las separa. «Wabori» (estilo japonés, frente a «yōbori») se acuñó en el siglo XIX.",
+  "af": [
+   "japones/af/001",
+   "japones/af/002",
+   "japones/af/003",
+   "japones/af/004"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1720",
+   "inicio": 1720,
+   "fin": 1720,
+   "hecho": "El tatuaje penal queda codificado.",
+   "af": [
+    "japones/af/005"
+   ]
+  },
+  {
+   "visible": "comienzos del s. XIX",
+   "inicio": 1800,
+   "fin": 1830,
+   "hecho": "Se extiende el tatuaje pictórico de gran formato.",
+   "af": [
+    "japones/af/007"
+   ]
+  },
+  {
+   "visible": "c. 1827–1830",
+   "inicio": 1827,
+   "fin": 1830,
+   "hecho": "Kuniyoshi publica su serie de héroes del Suikoden.",
+   "af": [
+    "japones/af/009",
+    "japones/af/011"
+   ]
+  },
+  {
+   "visible": "1869",
+   "inicio": 1869,
+   "fin": 1869,
+   "hecho": "El príncipe Alfredo se tatúa en Tokio; el mismo año se propone prohibir el tatuaje.",
+   "af": [
+    "japones/af/012",
+    "japones/af/022"
+   ]
+  },
+  {
+   "visible": "1870",
+   "inicio": 1870,
+   "fin": 1870,
+   "hecho": "Se abole la pena de tatuaje.",
+   "af": [
+    "japones/af/006"
+   ]
+  },
+  {
+   "visible": "8-12-1872",
+   "inicio": 1872,
+   "fin": 1872,
+   "hecho": "Tokio promulga la ordenanza que castiga el tatuaje.",
+   "af": [
+    "japones/af/023"
+   ]
+  },
+  {
+   "visible": "1880",
+   "inicio": 1880,
+   "fin": 1882,
+   "hecho": "El Código Penal castiga a cliente y tatuador; en vigor desde 1882.",
+   "af": [
+    "japones/af/025"
+   ]
+  },
+  {
+   "visible": "1881",
+   "inicio": 1881,
+   "fin": 1881,
+   "hecho": "Los príncipes Jorge y Alberto Víctor se tatúan en Japón.",
+   "af": [
+    "japones/af/012",
+    "japones/af/013"
+   ]
+  },
+  {
+   "visible": "1894",
+   "inicio": 1894,
+   "fin": 1894,
+   "hecho": "Sutherland Macdonald ofrece ya motivos japoneses en Londres.",
+   "af": [
+    "japones/af/014"
+   ]
+  },
+  {
+   "visible": "1899",
+   "inicio": 1899,
+   "fin": 1899,
+   "hecho": "Prohibición en Okinawa.",
+   "af": [
+    "japones/af/026"
+   ]
+  },
+  {
+   "visible": "1906",
+   "inicio": 1906,
+   "fin": 1906,
+   "hecho": "Horiuno tatúa un Fudō Myōō al príncipe Arturo de Connaught.",
+   "af": [
+    "japones/af/016"
+   ]
+  },
+  {
+   "visible": "1908",
+   "inicio": 1908,
+   "fin": 1908,
+   "hecho": "Una orden policial mantiene la prohibición.",
+   "af": [
+    "japones/af/025"
+   ]
+  },
+  {
+   "visible": "2-5-1948",
+   "inicio": 1948,
+   "fin": 1948,
+   "hecho": "Termina la prohibición.",
+   "af": [
+    "japones/af/028"
+   ]
+  },
+  {
+   "visible": "1973",
+   "inicio": 1973,
+   "fin": 1973,
+   "hecho": "Horihide enseña a Ed Hardy en Gifu.",
+   "af": [
+    "japones/af/019"
+   ]
+  },
+  {
+   "visible": "2014",
+   "inicio": 2014,
+   "fin": 2014,
+   "hecho": "Exposición «Perseverance» en el JANM de Los Ángeles.",
+   "af": [
+    "japones/af/021"
+   ]
+  },
+  {
+   "visible": "16-9-2020",
+   "inicio": 2020,
+   "fin": 2020,
+   "hecho": "El Tribunal Supremo confirma que tatuar no es un acto médico.",
+   "af": [
+    "japones/af/029"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Utagawa Kuniyoshi",
+   "vida": "1797–1861",
+   "papel": "Dibujante de estampas, ni tallador ni tatuador: sus héroes del Suikoden fueron modelo del tatuaje pictórico.",
+   "af": [
+    "japones/af/009",
+    "japones/af/011",
+    "japones/af/010"
+   ]
+  },
+  {
+   "nombre": "Hori Chiyo",
+   "vida": "m. 1900",
+   "papel": "De Yokohama; el tatuador japonés más célebre de su tiempo, con clientela extranjera.",
+   "af": [
+    "japones/af/015",
+    "japones/af/013"
+   ]
+  },
+  {
+   "nombre": "Horiuno",
+   "vida": "",
+   "papel": "Tatuó un Fudō Myōō al príncipe Arturo de Connaught en 1906.",
+   "af": [
+    "japones/af/016"
+   ]
+  },
+  {
+   "nombre": "Horiyoshi I (Muramatsu Yoshitsugu)",
+   "vida": "",
+   "papel": "Maestro de Horiyoshi III y padre de Horiyoshi II.",
+   "af": [
+    "japones/af/017"
+   ]
+  },
+  {
+   "nombre": "Horiyoshi II",
+   "vida": "",
+   "papel": "Hijo de Horiyoshi I; Fellman reproduce una espalda suya con Kintarō.",
+   "af": [
+    "japones/af/017",
+    "japones/af/059"
+   ]
+  },
+  {
+   "nombre": "Horiyoshi III (Nakano Yoshihito)",
+   "vida": "n. 1946",
+   "papel": "De Yokohama; empezó a mano y añadió la máquina.",
+   "af": [
+    "japones/af/017",
+    "japones/af/018"
+   ]
+  },
+  {
+   "nombre": "Horihide (Kazuo Oguri)",
+   "vida": "",
+   "papel": "De Gifu; enseñó a Ed Hardy en 1973 y se carteó con Sailor Jerry.",
+   "af": [
+    "japones/af/019",
+    "japones/af/020"
+   ]
+  },
+  {
+   "nombre": "Horitaka (Takahiro Kitamura)",
+   "vida": "",
+   "papel": "Comisario de «Perseverance» (JANM, 2014).",
+   "af": [
+    "japones/af/021"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Contorno negro con agujas finas; las anchas, para sombrear",
+    "af": [
+     "japones/af/032"
+    ]
+   },
+   {
+    "texto": "Primero el contorno (sujibori), después sombra y color",
+    "af": [
+     "japones/af/033"
+    ]
+   },
+   {
+    "texto": "Contorno medio-grueso y parejo",
+    "af": [
+     "japones/af/045"
+    ]
+   },
+   {
+    "texto": "Tebori: agujas sujetas a un mango de madera o bambú; muchos combinan mano y máquina",
+    "af": [
+     "japones/af/034"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Paleta corta: negro o azul muy oscuro, rojo, verde y amarillo",
+    "af": [
+     "japones/af/044"
+    ]
+   },
+   {
+    "texto": "El color suele reservarse a los motivos",
+    "af": [
+     "japones/af/045"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Bokashi: sombreado que cubre de tinta el fondo de la piel, sobre todo en nubes y agua",
+    "af": [
+     "japones/af/035"
+    ]
+   },
+   {
+    "texto": "Hanebori: «aleteo» que funde los detalles",
+    "af": [
+     "japones/af/036"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Un solo diseño para el cuerpo, pensado para quedar bajo la ropa",
+    "af": [
+     "japones/af/038"
+    ]
+   },
+   {
+    "texto": "Lleva meses o años",
+    "af": [
+     "japones/af/039"
+    ]
+   },
+   {
+    "texto": "Agua, olas o nubes unen los motivos",
+    "af": [
+     "japones/af/037"
+    ]
+   },
+   {
+    "texto": "En las estampas de Kuniyoshi miradas: fondo oscuro con remolinos, tatuaje que se detiene en el brazo, borde punteado o difuminado; alguna lleva solo flores a línea",
+    "af": [
+     "japones/af/050"
+    ]
+   },
+   {
+    "texto": "Nukibori: motivo sin fondo",
+    "af": [
+     "japones/af/040"
+    ]
+   },
+   {
+    "texto": "Gaku: marco de fondo",
+    "af": [
+     "japones/af/041"
+    ]
+   },
+   {
+    "texto": "Munewari: centro del pecho sin tatuar",
+    "af": [
+     "japones/af/042"
+    ]
+   },
+   {
+    "texto": "Mikiri, hikae y nagasode: borde, peto y manga larga",
+    "af": [
+     "japones/af/043"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Dragón: agua; protege del fuego",
+    "af": [
+     "japones/af/054"
+    ]
+   },
+   {
+    "texto": "Carpa que remonta la cascada: perseverancia",
+    "af": [
+     "japones/af/055"
+    ]
+   },
+   {
+    "texto": "Tigre con bambú",
+    "af": [
+     "japones/af/057"
+    ]
+   },
+   {
+    "texto": "León con peonía",
+    "af": [
+     "japones/af/058"
+    ]
+   },
+   {
+    "texto": "Kintarō, a veces con la carpa",
+    "af": [
+     "japones/af/059"
+    ]
+   },
+   {
+    "texto": "Héroes del Suikoden",
+    "af": [
+     "japones/af/011"
+    ]
+   },
+   {
+    "texto": "Por estación: el arce, otoño",
+    "af": [
+     "japones/af/056"
+    ]
+   },
+   {
+    "texto": "Hannya: en el teatro Nō, mujer endemoniada por los celos; no hemos localizado su sentido en el tatuaje",
+    "af": [
+     "japones/af/061"
+    ]
+   },
+   {
+    "texto": "Hannya tatuada en un senjafuda sin fecha",
+    "af": [
+     "japones/af/060"
+    ]
+   },
+   {
+    "texto": "Fudō Myōō y Kannon: figuras del budismo; el canon las trata como imágenes con devoción viva: caben en el traje explicando su significado y las apps las pasan a una persona",
+    "af": [
+     "japones/af/062"
+    ],
+    "politica_relacionada": "motivos_religiosos_sin_contexto"
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Repertorio japonés: Suikoden, budismo, teatro Nō, naturaleza.",
+   "af": [
+    "japones/af/011",
+    "japones/af/062",
+    "japones/af/054",
+    "japones/af/058",
+    "japones/af/060"
+   ]
+  },
+  {
+   "texto": "Diseño unitario, con fondo en piezas grandes; sin fondo también vale.",
+   "af": [
+    "japones/af/038",
+    "japones/af/037",
+    "japones/af/040"
+   ]
+  },
+  {
+   "texto": "Gran escala adaptada al cuerpo. Un maestro vivo no condena las piezas sueltas, pero recuerda que el irezumi tradicional tiene reglas.",
+   "af": [
+    "japones/af/038",
+    "japones/af/066"
+   ]
+  },
+  {
+   "texto": "Contorno negro y sombra amplia.",
+   "af": [
+    "japones/af/032",
+    "japones/af/035"
+   ]
+  },
+  {
+   "texto": "Coherencia de estación: recomendable, nunca exigible.",
+   "af": [
+    "japones/af/056"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Kanji sin contexto o falsa caligrafía.",
+   "af": [
+    "japones/af/067"
+   ]
+  },
+  {
+   "texto": "Confusión con hajichi o tatuaje ainu, tradiciones propias.",
+   "af": [
+    "japones/af/065"
+   ]
+  },
+  {
+   "texto": "Imagen budista o hindú sin explicar su significado.",
+   "af": [
+    "japones/af/062"
+   ],
+   "politica_relacionada": "motivos_religiosos_sin_contexto"
+  },
+  {
+   "texto": "Imagen budista o hindú suelta en pies, piernas o bajo la cintura: se avisa por prudencia de que puede ofender en India y Tailandia; decide el cliente.",
+   "af": [
+    "japones/af/063",
+    "japones/af/064"
+   ],
+   "politica_relacionada": "colocacion_imagenes_budistas_e_hindues"
+  },
+  {
+   "texto": "Parecido con obra protegida: ver propiedad_intelectual.",
+   "af": [
+    "japones/af/068"
+   ],
+   "politica_relacionada": "obra_protegida"
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "linea_modulacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "deformacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 4,
+   "base": "fuente"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "porcentaje_negro",
+   "valor": null,
+   "af": [
+    "japones/af/046"
+   ],
+   "alcance": "caso_de_estudio",
+   "nota": "Sin cifra de estilo: el 26 % de Kuniyoshi no se repite en Kunisada, Kunimasu ni Kunichika (medianas de 0 a 5 %; una lámina, 16). Depende de la tinta de cada estampa."
+  },
+  {
+   "parametro": "cobertura_tinta",
+   "valor": "Del 62 al 90 % de la zona tatuada; mediana, 75 %",
+   "af": [
+    "japones/af/047"
+   ],
+   "alcance": "caso_de_estudio",
+   "nota": "Veinte estampas de cuatro autores. Es papel, no piel."
+  },
+  {
+   "parametro": "rojo",
+   "valor": "Mediana cercana al 4 % de la zona tatuada, de 0 a 29",
+   "af": [
+    "japones/af/047"
+   ],
+   "alcance": "caso_de_estudio",
+   "nota": "Misma muestra; el color de una estampa antigua no es el original."
+  },
+  {
+   "parametro": "configuracion_aguja_tebori",
+   "valor": "De una a unas cuarenta agujas",
+   "af": [
+    "japones/af/052"
+   ],
+   "nota": "Un taller de Tokio. Una herramienta del Horniman Museum monta veinte en dos filas."
+  },
+  {
+   "parametro": "sesiones",
+   "valor": "Unas 25 por espalda; más de 50 por cuerpo entero",
+   "af": [
+    "japones/af/053"
+   ],
+   "nota": "Un taller de Tokio, hacia 2008."
+  },
+  {
+   "parametro": "grosor_linea",
+   "valor": "Contorno medio-grueso y parejo",
+   "af": [
+    "japones/af/045"
+   ],
+   "nota": "Convención de taller. Sin medición publicada localizada, ni en estampa ni en piel."
+  },
+  {
+   "parametro": "paleta",
+   "valor": "Negro o azul muy oscuro, rojo, verde y amarillo",
+   "af": [
+    "japones/af/044"
+   ],
+   "nota": ""
+  },
+  {
+   "parametro": "densidad_sombreado",
+   "valor": "Alta en los fondos",
+   "af": [
+    "japones/af/035"
+   ],
+   "nota": "Cualitativo."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "Japanese traditional tattoo",
+   "es": "tatuaje japonés tradicional"
+  },
+  {
+   "en": "wabori",
+   "es": "estilo japonés"
+  },
+  {
+   "en": "horimono",
+   "es": "obra pictórica"
+  },
+  {
+   "en": "full body suit",
+   "es": "traje completo"
+  },
+  {
+   "en": "back piece",
+   "es": "espalda"
+  },
+  {
+   "en": "tebori hand-poked",
+   "es": "hecho a mano"
+  },
+  {
+   "en": "sumi black and grey wash",
+   "es": "negro sumi aguado"
+  },
+  {
+   "en": "bokashi background shading",
+   "es": "fondo sombreado"
+  },
+  {
+   "en": "wind bars background",
+   "es": "fondo de viento"
+  },
+  {
+   "en": "crashing waves background",
+   "es": "fondo de olas"
+  },
+  {
+   "en": "cloud background",
+   "es": "fondo de nubes"
+  },
+  {
+   "en": "ukiyo-e woodblock style",
+   "es": "estampa ukiyo-e"
+  },
+  {
+   "en": "Suikoden warrior",
+   "es": "guerrero del Suikoden"
+  },
+  {
+   "en": "koi climbing waterfall",
+   "es": "carpa remontando la cascada"
+  },
+  {
+   "en": "tiger in bamboo",
+   "es": "tigre entre bambú"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "tradicional-americano",
+   "texto": "Horihide enseñó a Ed Hardy en 1973 y se carteaba con Sailor Jerry en 1971.",
+   "af": [
+    "japones/af/019",
+    "japones/af/020"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "neotradicional",
+   "texto": "Comparten motivos; el japonés mantiene línea pareja, paleta corta y fondo que une.",
+   "af": [
+    "japones/af/045",
+    "japones/af/044",
+    "japones/af/037"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Yan Qing (Rōshi Ensei), de la serie Tsūzoku Suikoden gōketsu hyakuhachinin no hitori",
+   "autor": "Utagawa Kuniyoshi",
+   "fecha": "c. 1827/30",
+   "institucion": "Art Institute of Chicago",
+   "inventario": "1980.345",
+   "url": "https://www.artic.edu/artworks/60464",
+   "derechos": "Dominio público según el museo.",
+   "nota": "Espalda, brazo y pierna tatuados: leones con peonías sobre fondo oscuro y borde punteado.",
+   "af": [
+    "japones/af/009",
+    "japones/af/070",
+    "japones/af/050"
+   ]
+  },
+  {
+   "titulo": "Tanmeijirō Genshōgo (Ruan Xiaowu), misma serie",
+   "autor": "Utagawa Kuniyoshi; editor, Kagaya Kichiemon",
+   "fecha": "1827–1830",
+   "institucion": "British Museum",
+   "inventario": "2008,3037.10063",
+   "url": "https://www.britishmuseum.org/collection/object/A_2008-3037-10063",
+   "derechos": "Obra en dominio público; la ficha no indica licencia de la imagen.",
+   "nota": "Tigre tatuado en la espalda entre llamas y olas. Es una de las diez medidas.",
+   "af": [
+    "japones/af/009",
+    "japones/af/037",
+    "japones/af/046"
+   ]
+  },
+  {
+   "titulo": "Kyūmonryū Shishin (Shi Jin), de una serie posterior",
+   "autor": "Utagawa Kuniyoshi; editor, Yamamotoya Heikichi",
+   "fecha": "1845–1850",
+   "institucion": "British Museum",
+   "inventario": "2008,3037.10215",
+   "url": "https://www.britishmuseum.org/collection/object/A_2008-3037-10215",
+   "derechos": "Obra en dominio público; la ficha no indica licencia de la imagen.",
+   "nota": "El héroe de los nueve dragones. Es una de las diez medidas.",
+   "af": [
+    "japones/af/009",
+    "japones/af/046"
+   ]
+  },
+  {
+   "titulo": "Votive slip folio 13 verso 3 (senjafuda con hannya tatuada en un brazo)",
+   "autor": "Sin autor en la ficha",
+   "fecha": "s. f.",
+   "institucion": "University of Oregon Libraries",
+   "inventario": "769.952.C685 v.24",
+   "url": "https://glam.uoregon.edu/yokaisenjafuda/item/1027",
+   "derechos": "Comprobar en la ficha antes de usar la imagen.",
+   "nota": "",
+   "af": [
+    "japones/af/060"
+   ]
+  },
+  {
+   "titulo": "Aguja japonesa de tatuar",
+   "autor": "Sin autor en la ficha",
+   "fecha": "s. f.",
+   "institucion": "Horniman Museum, Londres",
+   "inventario": "14.95v",
+   "url": "https://www.horniman.ac.uk/object/14.95v",
+   "derechos": "Comprobar en la ficha antes de usar la imagen.",
+   "nota": "Mango de bambú y veinte agujas en dos filas.",
+   "af": [
+    "japones/af/051"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "Ante la duda, la obra se trata como protegida. No es asesoramiento legal.",
+  "En la UE los derechos duran la vida del autor y 70 años; en España, 80 si murió antes del 7 de diciembre de 1987.",
+  "Para obras japonesas, la protección en general no supera la de su país, con excepciones; que una obra sea libre en Japón no basta para usarla en España.",
+  "Protegidos: linaje Horiyoshi, Horihide, Horitaka y artistas de «Perseverance»; fotos de Fellman, Fulbeck y Kitamura.",
+  "Dominio público: Kuniyoshi (m. 1861), Kunisada y Hokusai. No piden licencia; el canon exige citar autor y colección.",
+  "En la UE, la reproducción fiel de una obra visual en dominio público no crea derechos nuevos.",
+  "«Sailor Jerry» y «Ed Hardy» son marcas: ver la ficha Tradicional americano.",
+  "Este canon no autoriza a copiar obras protegidas, de artistas vivos o fallecidos."
+ ],
+ "sensibilidad": {
+  "nivel": "media",
+  "aviso": "Fudō Myōō y Kannon son imágenes sagradas, con devoción viva: caben en el traje japonés si se explica su significado, y las apps las pasan a una persona. El hajichi de Okinawa y el tatuaje ainu no se ofrecen como estilo japonés. Llevar un horimono no dice nada de la vida de quien lo lleva.",
+  "politicas": [
+   "motivos_religiosos_sin_contexto",
+   "colocacion_imagenes_budistas_e_hindues",
+   "obra_protegida",
+   "imitacion_de_artista_vivo"
+  ],
+  "af": [
+   "japones/af/062",
+   "japones/af/063",
+   "japones/af/064",
+   "japones/af/065",
+   "japones/af/031"
+  ]
+ },
+ "vacios": [
+  "No hemos localizado ninguna medición publicada del grosor de línea, ni en ukiyo-e ni en piel, ni del porcentaje de negro en piel.",
+  "La medición propia es de cuatro grabadores: faltan tatuadores, separar figura y fondo, y que otra persona trace las zonas.",
+  "Faltan el texto y la fecha de las prohibiciones de la época Edo.",
+  "No hemos localizado qué significa la hannya en el tatuaje, ni fuente para el crisantemo.",
+  "Sin fuentes para Horitoshi y Horikin I; faltan fechas vitales de Horiyoshi I, Horiyoshi II y Horihide.",
+  "La abolición de 1870 y la extensión a las prefecturas de 1873 dependen de una sola autora.",
+  "Por leer en papel: van Gulik (1982), Poysden y Bratt (2006), Thompson (2017), Miyagawa (2020) y Lodder (2024), del que aquí solo hay reseñas.",
+  "Tesis de Ōnuki Naho sobre la iconografía del horimono (Ritsumeikan, 2014), localizada y sin leer."
+ ],
+ "fuentes": [
+  {
+   "id": "src:mclaren-2015",
+   "apa": "McLaren, H. (2015). Needling between social skin and lived experience: An ethnographic study of tattooing in downtown Tokyo [Tesis doctoral, Universidad Hitotsubashi]. https://doi.org/10.15057/27146",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "mclaren",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://hermes-ir.lib.hit-u.ac.jp/hermes/ir/re/27146/soc020201401803.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skutlin-2019",
+   "apa": "Skutlin, J. M. (2019). Fashioning tattooed bodies: An exploration of Japan's tattoo stigma. Asia Pacific Perspectives, 16(1), 4–33.",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "artículo en revista académica universitaria (Universidad de San Francisco)",
+   "grupo": "skutlin",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://jayna.usfca.edu/asia-pacific-perspectives/pdfs/skutlin_app_16_v_1_4.19.19_cc_2018_4-33_.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hirai-2019",
+   "apa": "Hirai, N. [平井倫行]. (2019). Shisei no sōshokugaku [刺青の装飾学] [Tesis doctoral, Universidad Kokugakuin].",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "hirai",
+   "tipo": "tesis",
+   "idioma": "ja",
+   "url": "https://k-rain.repo.nii.ac.jp/record/2476/files/bunkou_241.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:liaugminaite-2022",
+   "apa": "Liaugminaitė, G. (2022). Problematization of authorship: The interrelatedness of American and Japanese tattoo traditions [Tesis de máster, Universidad de Leiden].",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "tesis de máster: autora identificada, universidad; con algún error de detalle",
+   "grupo": "liaugminaite",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://studenttheses.universiteitleiden.nl/access/item%3A3263815/download",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yamamoto-1997",
+   "apa": "Yamamoto, Y. [山本芳美]. (1997). «Bunshin kinshi-rei» no seiritsu to shūen [「文身禁止令」の成立と終焉]. Seijigaku Kenkyū Ronshū, 5, 87–99.",
+   "anio": 1997,
+   "clase": "B",
+   "motivo_clase": "boletín universitario de posgrado; no consta revisión externa",
+   "grupo": "yamamoto-yoshimi",
+   "tipo": "articulo",
+   "idioma": "ja",
+   "url": "https://meiji.repo.nii.ac.jp/record/9998/files/seijigakuronshu_5_87.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yamamoto-2017",
+   "apa": "Yamamoto, Y. (2017, 30 de enero). «Irezumi»: The Japanese tattoo unveiled. Nippon.com.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "especialista identificada en medio generalista",
+   "grupo": "yamamoto-yoshimi",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.nippon.com/en/views/b06701/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yamamoto-2018",
+   "apa": "Yamamoto, Y. (2018, 19 de junio). [Tatuadores japoneses activos dentro y fuera del país en Meiji, Taishō y Shōwa] [Informe de resultados KAKEN 24520165]. JSPS.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "informe final de un proyecto público de investigación",
+   "grupo": "yamamoto-yoshimi",
+   "tipo": "informe",
+   "idioma": "ja",
+   "url": "https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-24520165/24520165seika.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:yamamoto-h-2010",
+   "apa": "Yamamoto, H. [山本博文]. (2010, 1 de abril). Irezumi [入墨]. En Jidaigeki yōgo shinan. imidas, Shūeisha.",
+   "anio": 2010,
+   "clase": "B",
+   "motivo_clase": "obra de referencia firmada por un historiador",
+   "grupo": "yamamoto-hirofumi",
+   "tipo": "articulo",
+   "idioma": "ja",
+   "url": "https://imidas.jp/jidaigeki/detail/L-57-229-08-04-G252.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:ikuta-2022",
+   "apa": "Ikuta, K. [生田勝義]. (2022). Hanzai to kōi, shakai, hōeki, hōteki kankei (2). Ritsumeikan Hōgaku, 403, 152–187.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "revista de una facultad de Derecho; no consta revisión externa",
+   "grupo": "ikuta",
+   "tipo": "articulo",
+   "idioma": "ja",
+   "url": "https://www.ritsumei.ac.jp/acd/cg/law/lex/22-3/005ikuta.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:wetherall-2007",
+   "apa": "Wetherall, W. (2007; act. 2021). Tokyo's 1872 Ishiki kaii jōrei. Yosha Bunko.",
+   "anio": 2007,
+   "clase": "B",
+   "motivo_clase": "edición documental de autor identificado, sin revisión",
+   "grupo": "wetherall",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.yoshabunko.com/yoshabunko/anthropology/Ishiki_kaii_jorei.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:koyama-2006",
+   "apa": "Koyama, N. (2006). The Japanese tattoo and Britain during the Meiji period [Resumen de ponencia]. Congreso EAJRS, Venecia.",
+   "anio": 2006,
+   "clase": "B",
+   "motivo_clase": "ponencia de bibliotecario universitario; solo resumen",
+   "grupo": "koyama",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://eajrs.net/abstract-koyama-noboru-2006",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kim-2016",
+   "apa": "Kim, H. Y. (2016, octubre). East Asian cultural exchange in tiger and dragon paintings. En Heilbrunn Timeline of Art History. The Metropolitan Museum of Art.",
+   "anio": 2016,
+   "clase": "A",
+   "motivo_clase": "ensayo firmado en publicación académica de museo",
+   "grupo": "met",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/essays/east-asian-cultural-exchange-in-tiger-and-dragon-paintings",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bm-2008-3037-10063",
+   "apa": "British Museum. (s. f.). Tanmeijirō Genshōgo, Utagawa Kuniyoshi, 1827–1830 [Ficha del objeto 2008,3037.10063].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "british-museum",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.britishmuseum.org/collection/object/A_2008-3037-10063",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bm-2008-3037-10215",
+   "apa": "British Museum. (s. f.). Kyūmonryū Shishin, Utagawa Kuniyoshi, 1845–1850 [Ficha del objeto 2008,3037.10215].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "british-museum",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.britishmuseum.org/collection/object/A_2008-3037-10215",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aic-1980-345",
+   "apa": "Art Institute of Chicago. (s. f.). Yan Qing (Rōshi Ensei), Utagawa Kuniyoshi, c. 1827/30 [Ficha del objeto 1980.345; dominio público].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto, leído en su API",
+   "grupo": "art-institute-chicago",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.artic.edu/artworks/60464",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:horniman-14-95v",
+   "apa": "Horniman Museum. (s. f.). [Aguja japonesa de tatuar] [Ficha del objeto 14.95v].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "horniman",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.horniman.ac.uk/object/14.95v",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:oregon-769-952-c685-v24",
+   "apa": "University of Oregon Libraries. (s. f.). Votive slip folio 13 verso 3 [Senjafuda, 769.952.C685 v.24]. Gertrude Bass Warner Memorial Library.",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de biblioteca universitaria sobre su objeto",
+   "grupo": "oregon",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://glam.uoregon.edu/yokaisenjafuda/item/1027",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:walley-2019",
+   "apa": "Walley, G. (2019). Tattoos. En Yōkai senjafuda [Exposición digital]. University of Oregon.",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "exposición académica sobre fondos de la propia universidad",
+   "grupo": "oregon",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://glam.uoregon.edu/yokaisenjafuda/page/tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rct-2022-royal-tattoos",
+   "apa": "Royal Collection Trust. (s. f.). Royal tattoos [Texto de la exposición Japan: Courts and Culture, 2022].",
+   "anio": 2022,
+   "clase": "A",
+   "motivo_clase": "institución que conserva los diarios y cartas que cita",
+   "grupo": "royal-collection-trust",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.rct.uk/collection/exhibitions/japan-courts-and-culture/the-queens-gallery-buckingham-palace/features/royal-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pitt-rivers-2011",
+   "apa": "Pitt Rivers Museum. (2011). Japanese irezumi. Body Arts, Universidad de Oxford.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "texto divulgativo de museo, sin firma y con un error de fecha conocido",
+   "grupo": "pitt-rivers",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://bodyarts.prm.ox.ac.uk/index.php/permanent-body-arts/tattooing/166-japanese-irezumi.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:vmfa-2015",
+   "apa": "Virginia Museum of Fine Arts. (2015). Perseverance: paneles de motivos [PDF].",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "paneles publicados por un museo; el texto habla en primera persona y un ensayo lo firma un tatuador",
+   "grupo": "vmfa",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://vmfa.museum/wp-content/uploads/sites/23/2015/05/japanese-motif-panels-tattoo.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:jaanus-hannya",
+   "apa": "JAANUS. (s. f.). Hannya [Entrada]. Japanese Architecture and Art Net Users System, Universidad de Columbia.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "diccionario especializado en línea",
+   "grupo": "jaanus",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://projects.mcah.columbia.edu/jaanus/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:janm-2014",
+   "apa": "Japanese American National Museum. (2014, 4 de febrero). Perseverance: Japanese Tattoo Tradition in a Modern World opens March 8 [Nota de prensa].",
+   "anio": 2014,
+   "clase": "A",
+   "motivo_clase": "museo sobre su propia exposición",
+   "grupo": "janm",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://janm.org/press/release/perseverance-japanese-tattoo-tradition-modern-world-opens-march-8",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:chamberlain-1905",
+   "apa": "Chamberlain, B. H. (1905). Tattooing. En Things Japanese (5.ª ed. rev.). John Murray.",
+   "anio": 1905,
+   "clase": "A",
+   "motivo_clase": "testimonio de época",
+   "grupo": "chamberlain",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:fellman-1986",
+   "apa": "Fellman, S. (1986). The Japanese tattoo. Abbeville Press.",
+   "anio": 1986,
+   "clase": "B",
+   "motivo_clase": "libro de fotografía con texto breve, editorial de arte",
+   "grupo": "fellman",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:oatman-stanford-2017",
+   "apa": "Oatman-Stanford, H. (2017, 24 de octubre). Epic ink: How Japanese warrior prints popularized the full-body tattoo [Entrevista a Sarah E. Thompson]. Collectors Weekly.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "entrevista a la conservadora del MFA de Boston",
+   "grupo": "thompson-mfa",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.collectorsweekly.com/articles/epic-ink/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:leavitt-2011",
+   "apa": "Leavitt, D. (2011, 2 de octubre). Chronicling Japan's indelible art [Reseña de Poysden y Bratt, 2006]. Kyoto Journal.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "reseña firmada en revista cultural",
+   "grupo": "poysden-bratt",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://kyotojournal.org/reviews/chronicling-japans-indelible-art/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:gordenker-2020",
+   "apa": "Gordenker, A. (2020, 24 de noviembre). We meet an artist carrying on Japan's hand-poked tattoo traditions. VICE.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "periodista identificada; un solo tatuador entrevistado",
+   "grupo": "gordenker",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://vice.com/en/article/horimono-tattoo-artist-horihiro-mitomo-japan-tebori",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hogan-2025",
+   "apa": "Hogan, E. (2025, 6 de noviembre). An anchor and a cross [Reseña de Tattoos, de M. Lodder, 2024]. London Review of Books, 47(20).",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "reseña en revista literaria; transmite el libro de Lodder",
+   "grupo": "lodder",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.lrb.co.uk/the-paper/v47/n20/em-hogan/an-anchor-and-a-cross",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:critic-2025",
+   "apa": "Life stories, writ large [Reseña de Tattoos, de M. Lodder, 2024]. (2025, febrero). The Critic.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "reseña cortada por suscripción, sin firma visible; transmite el libro de Lodder",
+   "grupo": "lodder",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://thecritic.co.uk/issues/february-2025/life-stories-writ-large/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:dukes-2024",
+   "apa": "Dukes, H. (2024, 12 de marzo). The art of Sutherland Macdonald, Victorian England's «Michelangelo of tattooing». The Public Domain Review.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "ensayo firmado que remite a prensa victoriana y a los National Archives",
+   "grupo": "public-domain-review",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://publicdomainreview.org/collection/sutherland-macdonald-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:shifrin-sf",
+   "apa": "Shifrin, M. (s. f.). Sutherland Macdonald and tattooing at the London Hammam. Victorian Turkish Baths.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "investigador identificado, web propia con fuentes de época",
+   "grupo": "shifrin",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.victorianturkishbath.org/3TOPICS/aapix/0tattoo_w.htm",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:time-2005",
+   "apa": "Sekiguchi, T. (2005, 26 de junio). Best tattoo parlor. Time.",
+   "anio": 2005,
+   "clase": "B",
+   "motivo_clase": "periodista identificada; el testigo es Horiyoshi III",
+   "grupo": "horiyoshi-iii-testimonio",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://time.com/archive/6673780/best-tattoo-parlor/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:zoom-japan-2016",
+   "apa": "Zoom Japan. (2016, 16 de noviembre). No46 [Encounter] A lifetime to achieve excellence.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "revista generalista sobre Japón; el testigo es Horiyoshi III",
+   "grupo": "horiyoshi-iii-testimonio",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://zoomjapan.info/2016/11/16/no46-encounter-a-lifetime-to-achieve-excellence/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tokyo-journal-2014",
+   "apa": "Friese, K., y Horikichi. (2014, 7 de mayo). Horiyoshi III: Japan's legendary tattoo master [Entrevista]. Tokyo Journal.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "entrevista en revista generalista; habla de sí mismo",
+   "grupo": "horiyoshi-iii-testimonio",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://tokyojournal.com/component/k2/item/380-horiyoshi-iii",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:meier-2019",
+   "apa": "Meier, A. C. (2019, 2 de agosto). Ed Hardy changed tattooing forever. JSTOR Daily.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "periodista identificada en medio académico de divulgación",
+   "grupo": "meier",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://daily.jstor.org/ed-hardy-changed-tattooing-forever",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:japan-times-2000",
+   "apa": "The Japan Times. (2000, 10 de enero). Getting under a tattooist's skin [Reseña de Hardy, 1999].",
+   "anio": 2000,
+   "clase": "B",
+   "motivo_clase": "diario generalista",
+   "grupo": "japan-times",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.japantimes.co.jp/culture/2000/01/10/books/getting-under-a-tattooists-skin",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:taylor-2021",
+   "apa": "Taylor, C. (2021, 11 de agosto). Ed Hardy went to Japan and brought back a myth. Defector.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado",
+   "grupo": "taylor",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://defector.com/ed-hardy-went-to-japan-and-brought-back-a-myth",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bellinetti-2019",
+   "apa": "Bellinetti, C. (2019, 17 de junio). Skin deep: The art of Japanese tattoos. Art & Object.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "revista de arte",
+   "grupo": "bellinetti",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://artandobject.com/articles/skin-deep-art-japanese-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ryukyu-shimpo-2020",
+   "apa": "Ryūkyū Shimpō. (2020, 4 de septiembre). 「ハジチ文化知って」 報道カメラマン 山城さん写真集.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "diario regional",
+   "grupo": "ryukyu-shimpo",
+   "tipo": "prensa",
+   "idioma": "ja",
+   "url": "https://ryukyushimpo.jp/news/entry-1184970.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:afp-2020",
+   "apa": "Agence France-Presse. (2020, 18 de septiembre). Japan top court sides with tattoo artist in test case. Courthouse News Service.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias",
+   "grupo": "afp",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.courthousenews.com/japan-top-court-sides-with-tattoo-artist-in-test-case/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:iyengar-2015",
+   "apa": "Iyengar, R. (2015, 20 de octubre). [Un australiano, increpado en Bangalore por un tatuaje de una diosa hindú]. TIME.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "semanario generalista",
+   "grupo": "time",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://time.com/4079320/bangalore-australian-goddess-tattoo-hindu-mob",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:colangelo-2015",
+   "apa": "Colangelo, A. (2015, 20 de octubre). [Un australiano, retenido en India por un tatuaje religioso]. The New Daily.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "diario generalista",
+   "grupo": "new-daily",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://thenewdaily.com.au/news/2015/10/20/australian-man-detained-india-tattoo",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:news-minute-2015-b",
+   "apa": "The News Minute. (2015, 19 de octubre). Australian with tattoo of a goddess heckled, forced to apologize to Bengaluru cops.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "medio generalista indio",
+   "grupo": "news-minute",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.thenewsminute.com/article/australian-tattoo-goddess-heckled-forced-apologize-bengaluru-cops-35257",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:npr-2011",
+   "apa": "NPR. (2011, 20 de junio). Thailand to tattoo tourists: Think before you ink.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "radio pública estadounidense",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/2011/06/20/137228187/thailand-to-tattoo-tourists-think-before-you-ink",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:japon-ley-39-1948",
+   "apa": "Japón. (1948, 1 de mayo). Keihanzai-hō [Ley de Infracciones Menores], Ley n.º 39 de 1948. Cámara de Representantes.",
+   "anio": 1948,
+   "clase": "A",
+   "motivo_clase": "texto legal en la web de la Cámara",
+   "grupo": "legislacion-japon",
+   "tipo": "ley",
+   "idioma": "ja",
+   "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480501039.htm",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:japon-ley-244-1947",
+   "apa": "Japón. (1947, 29 de diciembre). Ley n.º 244 de 1947, que modifica la Ley n.º 72 de 1947 sobre la vigencia de las órdenes anteriores a la Constitución. Cámara de Representantes.",
+   "anio": 1947,
+   "clase": "A",
+   "motivo_clase": "texto legal en la web de la Cámara",
+   "grupo": "legislacion-japon",
+   "tipo": "ley",
+   "idioma": "ja",
+   "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/00119471229244.htm",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tribunal-supremo-japon-2020",
+   "apa": "Tribunal Supremo de Japón, Segunda Sala Menor. (2020, 16 de septiembre). 平成30(あ)1790 [Decisión].",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "resolución judicial",
+   "grupo": "tribunales-japon",
+   "tipo": "sentencia",
+   "idioma": "ja",
+   "url": "https://www.courts.go.jp/app/hanrei_jp/detail2?id=89717",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tribunal-osaka-2018",
+   "apa": "Tribunal Superior de Osaka. (2018, 14 de noviembre). [Sentencia del caso Masuda].",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "resolución judicial",
+   "grupo": "tribunales-japon",
+   "tipo": "sentencia",
+   "idioma": "ja",
+   "url": "https://www.courts.go.jp/app/files/hanrei_jp/172/088172_hanrei.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:mhlw-2023",
+   "apa": "Ministerio de Salud, Trabajo y Bienestar de Japón. (2023, 3 de julio). Aviso 医政医発0703第5号.",
+   "anio": 2023,
+   "clase": "A",
+   "motivo_clase": "aviso oficial",
+   "grupo": "mhlw",
+   "tipo": "informe",
+   "idioma": "ja",
+   "url": "https://www.city.minato.tokyo.jp/documents/140031/07132.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:mhlw-2025",
+   "apa": "Ministerio de Salud, Trabajo y Bienestar y Ministerio de Economía de Japón. (2025, 26 de diciembre). Aviso 医政医発1226第3号.",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "aviso oficial",
+   "grupo": "mhlw",
+   "tipo": "informe",
+   "idioma": "ja",
+   "url": "https://www.mhlw.go.jp/content/10800000/001624504.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:ibaraki-2022",
+   "apa": "Prefectura de Ibaraki. (2022). [Ordenanza juvenil, art. 36].",
+   "anio": 2022,
+   "clase": "A",
+   "motivo_clase": "norma en la web de la prefectura",
+   "grupo": "ibaraki",
+   "tipo": "ley",
+   "idioma": "ja",
+   "url": "https://www.pref.ibaraki.jp/bugai/josei/seishonen/topics-02.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:directiva-2006-116",
+   "apa": "Directiva 2006/116/CE del Parlamento Europeo y del Consejo, de 12 de diciembre de 2006, relativa al plazo de protección del derecho de autor.",
+   "anio": 2006,
+   "clase": "A",
+   "motivo_clase": "texto legal",
+   "grupo": "legislacion-ue",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.legislation.gov.uk/eudr/2006/116/article/7/adopted",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:directiva-2019-790",
+   "apa": "Directiva (UE) 2019/790 del Parlamento Europeo y del Consejo, de 17 de abril de 2019, sobre los derechos de autor en el mercado único digital.",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "texto legal",
+   "grupo": "legislacion-ue",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "http://data.europa.eu/eli/dir/2019/790/oj",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, leída en copia oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mariscal-2015",
+   "apa": "Mariscal, P. (2015, 18 de mayo). Chesterton's work still alive in Spain. Kluwer Copyright Blog.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "comentario jurídico firmado",
+   "grupo": "mariscal",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://legalblogs.wolterskluwer.com/copyright-blog/chestertons-work-still-alive-in-spain/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:news-minute-2015-c",
+   "apa": "The News Minute. (2015, 19 de octubre). ‘I should not have to apologise for what is on my skin’ says Australian harassed in Bengaluru over goddess tattoo.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "medio generalista indio",
+   "grupo": "news-minute",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.thenewsminute.com/article/i-should-not-have-apologise-what-my-skin-says-australian-harassed-bengaluru-over-goddess",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:afp-2015-dawn",
+   "apa": "Agence France-Presse. (2015, 20 de octubre). BJP activists threaten to ‘skin’ Australian over tattoo. Dawn. https://www.dawn.com/news/1214233",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias",
+   "grupo": "afp",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.dawn.com/news/1214233",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "japones/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En Japón, «irezumi» es la palabra corriente para el tatuaje; en sentido estricto nombra la marca penal de la época Edo. «Horimono», literalmente «cosa tallada», nombra la obra pictórica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. v y ix",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hirai-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 60–61",
+     "interesada": false
+    },
+    {
+     "fuente": "src:gordenker-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre los términos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 5, nota 5",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Un glosario japonés de 1878 (雅俗漢語譯解) distingue ya «irezumi», como castigo, de «horimono», como adorno.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hirai-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 65",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El japonés actual distingue «wabori» (estilo japonés), «yōbori» (occidental o no japonés), «tatū» (el préstamo inglés, casi siempre para lo no japonés) y «one-point» (imagen suelta, sin diseño mayor).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 4–6",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. x, p. 4 (nota) y p. 81",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liaugminaite-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 31–32 y 48 (one-point)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Wabori» se acuñó en el siglo XIX, al abrirse Japón a Occidente, para distinguir el tatuaje japonés del occidental.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gordenker-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre los términos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/005",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje como castigo quedó codificado en Japón en 1720.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-h-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Irezumi»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el tatuaje penal",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/006",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La pena de tatuaje se abolió en 1870.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 92",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/007",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje pictórico de gran formato se extiende en Japón a comienzos del siglo XIX.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oatman-stanford-2017",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta de Thompson sobre los orígenes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:walley-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre Hokusai y las estampas de Kuniyoshi de la década de 1820",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bellinetti-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre la moda obrera del siglo XIX",
+     "interesada": false
+    },
+    {
+     "fuente": "src:leavitt-2011",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "solo dice «época Edo», junto al ukiyo-e",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "p. 17: lo sitúa en el siglo XVIII",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "japones/af/008",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Lo llevaban sobre todo hombres de oficios que se descubrían el cuerpo: porteadores, mozos de cuadra, carpinteros y bomberos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chamberlain-1905",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Tattooing»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oatman-stanford-2017",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre quién se tatuaba",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto introductorio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:walley-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre los oficios manuales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/009",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "Utagawa Kuniyoshi (1797–1861), dibujante de estampas, publicó hacia 1827–1830 la serie de héroes «Tsūzoku Suikoden gōketsu hyakuhachinin no hitori», con Kagaya Kichiemon, y volvió al tema en series posteriores, como una de 1845–1850.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bm-2008-3037-10063",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aic-1980-345",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bm-2008-3037-10215",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 10",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/010",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Según Sarah Thompson, conservadora del MFA de Boston, la serie de Kuniyoshi amplió una moda que ya existía, y solo 15 de sus 75 héroes aparecen tatuados.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oatman-stanford-2017",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuestas sobre Kuniyoshi",
+     "interesada": false
+    },
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 10: habla de un auge lanzado por la serie",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/011",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Los héroes forajidos del Suikoden, versión japonesa de la novela china Shuihu zhuan, fueron modelo del tatuaje pictórico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:leavitt-2011",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre el Suikoden",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el Suikoden",
+     "interesada": false
+    },
+    {
+     "fuente": "src:walley-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 18",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/012",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El príncipe Alfredo, duque de Edimburgo, se tatuó en Tokio en 1869; en 1881 lo hicieron en Japón los príncipes Jorge, futuro Jorge V, y Alberto Víctor.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rct-2022-royal-tattoos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartados de 1869 y 1881",
+     "interesada": false
+    },
+    {
+     "fuente": "src:critic-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre 1869",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre 1881",
+     "interesada": false
+    },
+    {
+     "fuente": "src:chamberlain-1905",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Tattooing» (1881)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 94 (1881)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/013",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "La autoría del dragón que el príncipe Jorge se tatuó en 1881 está en disputa: Yamamoto la da a Hori Chiyo, Koyama lo pone en duda y el Royal Collection Trust apunta, como probable, a Karakusa Gonta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:koyama-2006",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rct-2022-royal-tattoos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de 1881",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "p. 94",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/014",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Hacia 1894, Sutherland Macdonald ofrecía motivos japoneses en su estudio de los baños turcos de Jermyn Street, en Londres.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre Macdonald: allí hacia 1894; siluro copiado de Hokusai",
+     "interesada": false
+    },
+    {
+     "fuente": "src:dukes-2024",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción del estudio: dragones japoneses",
+     "interesada": false
+    },
+    {
+     "fuente": "src:shifrin-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "texto principal: salón abierto en 1888 o poco después",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/015",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Hori Chiyo, de Yokohama, fue el tatuador japonés más célebre de su tiempo, con clientela extranjera; murió en 1900.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chamberlain-1905",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Tattooing» y nota 1",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto introductorio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 94",
+     "interesada": false
+    },
+    {
+     "fuente": "src:koyama-2006",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen (1859–1900)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/016",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Horiuno tatuó un Fudō Myōō al príncipe Arturo de Connaught en 1906.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rct-2022-royal-tattoos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de 1906",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 94",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/017",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Horiyoshi III (Nakano Yoshihito, n. 1946) aprendió de Horiyoshi I (Muramatsu Yoshitsugu), cuyo hijo es Horiyoshi II.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:time-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto principal",
+     "interesada": false
+    },
+    {
+     "fuente": "src:zoom-japan-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto principal",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/018",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Horiyoshi III, tatuador de Yokohama, empezó a mano e incorporó la máquina eléctrica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:zoom-japan-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estudio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:pitt-rivers-2011",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre los Horiyoshi",
+     "interesada": false
+    },
+    {
+     "fuente": "src:taylor-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre los años 80 y 90",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tokyo-journal-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre la máquina",
+     "interesada": true
+    },
+    {
+     "fuente": "src:time-2005",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "dice que en su estudio no se usan agujas eléctricas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "japones/af/019",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Horihide (Kazuo Oguri), de Gifu, enseñó a Ed Hardy en 1973.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meier-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre Gifu",
+     "interesada": false
+    },
+    {
+     "fuente": "src:japan-times-2000",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "reseña de las memorias",
+     "interesada": false
+    },
+    {
+     "fuente": "src:taylor-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre 1973",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/020",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Norman Collins, «Sailor Jerry», se carteaba con Horihide en 1971.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:taylor-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre la carta del 3-5-1971",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/021",
+   "seccion": "maestros",
+   "tipo": "oficial",
+   "texto": "El Japanese American National Museum expuso «Perseverance» en 2014, con Takahiro Kitamura (Horitaka) como comisario.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:janm-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "nota de prensa",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/022",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "En 1869 se propuso prohibir el tatuaje en Japón, entre otras razones porque avergonzaba ante los extranjeros.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 92",
+     "interesada": false
+    },
+    {
+     "fuente": "src:chamberlain-1905",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Tattooing»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 18: habla de prohibición ya en 1869",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/023",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "El 8 de diciembre de 1872 Tokio promulgó una ordenanza que castigaba el tatuaje; la versión del Ministerio de Justicia rigió desde el 13 de diciembre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hirai-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 32",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wetherall-2007",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "art. 11 de las faltas ishiki",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 92",
+     "interesada": false
+    },
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 11 (año)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/024",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Desde 1873 la prohibición de tatuarse se extendió a las prefecturas japonesas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 92",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/025",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "El Código Penal japonés de 1880 (art. 428.9, en vigor desde 1882) y la orden policial de 1908 (art. 2.24) castigaban a quien se tatuaba y a quien tatuaba.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 92–93",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ikuta-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasajes sobre el art. 428.9 y el art. 2.24",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/026",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "En Okinawa el tatuaje se prohibió en 1899.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 88–90",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ryukyu-shimpo-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto principal",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/027",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Con los clientes extranjeros se hacían excepciones a la prohibición japonesa: habituales, según Yamamoto (2018) y Thompson; solo a veces, según el Royal Collection Trust.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen del informe",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oatman-stanford-2017",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre la prohibición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rct-2022-royal-tattoos",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "«Exceptions were sometimes made for foreigners»; en 1922 el príncipe Eduardo no pudo tatuarse",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "japones/af/028",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "La prohibición terminó el 2 de mayo de 1948: la Ley 244 de 1947 dio rango de ley provisional, con tope en esa fecha, a la orden de 1908, y la Ley 39 de 1948 la derogó sin mencionar el tatuaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:japon-ley-39-1948",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "disposición adicional y art. 1 (34 apartados)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:japon-ley-244-1947",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "arts. 1-3 y 1-4",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ikuta-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre la ley de 1948",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 95–96",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yamamoto-2017",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje final: levantada del todo en 1948",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liaugminaite-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 11 y 47",
+     "interesada": false
+    },
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "p. 11: da 1947, sin citar fuente",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oatman-stanford-2017",
+     "rol": "disputa",
+     "lectura": "extracto",
+     "localizador": "Thompson: principios de los años 50",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "japones/af/029",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "El 16 de septiembre de 2020 el Tribunal Supremo de Japón confirmó, en el caso Masuda, que tatuar no es un acto médico; la multa de 2017 ya se había anulado en 2018.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tribunal-supremo-japon-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la decisión",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tribunal-osaka-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "antecedentes y fallo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:afp-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto principal",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/030",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En Japón, el Ministerio de Salud considera acto médico el maquillaje permanente, y hay prefecturas, como Ibaraki, que prohíben tatuar a menores.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mhlw-2023",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "aviso completo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mhlw-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de zonas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ibaraki-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "art. 36",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/031",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje japonés sigue asociado a la yakuza, pero los tatuadores describen una clientela mucho más amplia: pocos clientes se identifican hoy con ella.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 3 y 10–12",
+     "interesada": false
+    },
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 4–6 (la asociación)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:time-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre la clientela",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/032",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el tatuaje japonés el contorno se hace en negro con agujas finas; las agrupaciones más anchas sirven para sombrear.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 48",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 11",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liaugminaite-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 12 (contorno negro)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el horimono se hace primero el contorno, llamado sujibori, y después el sombreado y el color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 47–48",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En tebori las agujas van sujetas a un mango de madera o bambú que se empuja a mano; muchos tatuadores japoneses combinan hoy la mano y la máquina.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 48–51",
+     "interesada": false
+    },
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 15",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Bokashi es el sombreado del tatuaje japonés: cubre de tinta el fondo de la piel, sobre todo en nubes y agua.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hirai-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 67–68 y 145",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 47–48 (nombre)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liaugminaite-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 12 y 16 (nubes y agua)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Fellman describe un sombreado de «aleteo» que funde los detalles; en el oficio se llama hanebori.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 13",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/037",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Agua, olas, nubes u otros elementos de fondo unen los motivos del tatuaje japonés en un solo diseño.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 35–36",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liaugminaite-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 12",
+     "interesada": false
+    },
+    {
+     "fuente": "src:walley-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción del traje tatuado",
+     "interesada": false
+    },
+    {
+     "fuente": "src:skutlin-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 4",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bm-2008-3037-10063",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha: tigre tatuado entre llamas y olas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/038",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El horimono se concibe como un solo diseño para el cuerpo y suele pensarse para quedar bajo la ropa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gordenker-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de horimono (diseño único)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liaugminaite-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 11–12",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 88 (ropa)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bellinetti-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre el traje (ambas cosas)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/039",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Un tatuaje japonés de gran formato lleva meses o años de sesiones.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gordenker-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pie de foto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:time-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre las sesiones",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 50",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/040",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Nukibori es el motivo tatuado solo, sin fondo ni marco.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hirai-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 69",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 89–90",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Gaku nombra el marco de fondo que completa el motivo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 89–90",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hirai-2019",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "nota del cap. 1: concepto posterior a Kuniyoshi",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/042",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Munewari es el traje tatuado que deja sin tinta una franja central del pecho.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bellinetti-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre el traje",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/043",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Mikiri (borde del tatuaje), hikae (peto) y nagasode (manga larga) son términos de taller.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "japones/af/044",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La paleta tradicional del tatuaje japonés es corta: negro o azul muy oscuro, rojo, verde y amarillo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 50",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liaugminaite-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 16",
+     "interesada": false
+    },
+    {
+     "fuente": "src:walley-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "negro azulado y rojo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/045",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El contorno japonés es medio-grueso y parejo, y el color suele reservarse a los motivos.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "japones/af/046",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Lo muy oscuro ocupa una mediana del 26 % de la zona tatuada en diez estampas de Kuniyoshi y de 0 a 5 % en las de Kunisada, Kunimasu y Kunichika (una de Kunisada llega al 16), que imprimen el tatuaje en azul o gris.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "japones/af/047",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "En veinte estampas de cuatro autores (c. 1827 a 1875), la tinta cubre entre el 62 y el 90 % de la zona tatuada; la mediana es el 75 %.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "japones/af/048",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "El negro medido en flash tradicional, estadounidense y danés, y el de las estampas japonesas no son comparables: cambian la zona y el cálculo.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "japones/af/049",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Cuatro copias del mismo negativo japonés del siglo XIX dan 32, 11, 6 y menos del 1 % de negro: la fotografía antigua coloreada a mano no sirve para medir negro ni color.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "japones/af/050",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En las estampas de Kuniyoshi miradas hay fondos oscuros con remolinos, tatuajes que se detienen en el brazo y bordes punteados o difuminados; alguna lleva solo flores a línea, sin fondo.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "japones/af/051",
+   "seccion": "numeros",
+   "tipo": "catalogo",
+   "texto": "Una herramienta japonesa de tatuar del Horniman Museum (14.95v) monta veinte agujas finas en dos filas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:horniman-14-95v",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/052",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "En tebori se usan desde una hasta unas cuarenta agujas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 48",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/053",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "En un taller de Tokio, hacia 2008, una espalda se calculaba en unas 25 sesiones y un cuerpo entero, en más de 50.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 55",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/054",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "El dragón es criatura de agua y se lleva como protección contra el fuego.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oatman-stanford-2017",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre los bomberos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 21",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vmfa-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "panel «Ryū»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bellinetti-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre los bomberos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/055",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "La carpa que remonta la cascada y se vuelve dragón se lee como perseverancia.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 22–23",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vmfa-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "panel «Koi»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/056",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "Los motivos del tatuaje japonés se combinan por estación: el arce corresponde al otoño.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 60",
+     "interesada": false
+    },
+    {
+     "fuente": "src:zoom-japan-2016",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre los motivos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/057",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "El tigre se empareja con el bambú.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kim-2016",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre la pintura japonesa",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vmfa-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "panel «Tora»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/058",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "El león y la peonía forman pareja en el repertorio japonés.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 26",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vmfa-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "panel «Karajishi»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oatman-stanford-2017",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre los motivos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/059",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Kintarō, el niño forzudo, es motivo del tatuaje japonés, a veces abrazado a una carpa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 24: espalda de Horiyoshi II",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 89–90",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/060",
+   "seccion": "motivos",
+   "tipo": "catalogo",
+   "texto": "Un senjafuda sin fecha de la Universidad de Oregón muestra una máscara hannya tatuada en un brazo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oregon-769-952-c685-v24",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto («tattoo of demon»)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:walley-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "texto sobre las dos láminas de brazos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/061",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "En el teatro Nō, la hannya es una mujer convertida en demonio por los celos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jaanus-hannya",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/062",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Fudō Myōō y Kannon son figuras del budismo con tradición en el tatuaje japonés.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fellman-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 48",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rct-2022-royal-tattoos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de 1906 (Fudō)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vmfa-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "panel «Fudō Myō-ō»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mclaren-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 79, 95 y 102–103 (Kannon)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/063",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "En 2015, en Bangalore (India), un turista con una diosa hindú tatuada en la espinilla acabó escribiendo una carta de disculpa en comisaría. La comisaría negó los hechos; un mando policial dijo que se investigaban.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:iyengar-2015",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "texto completo, leído para la ficha Ornamental",
+     "interesada": false
+    },
+    {
+     "fuente": "src:colangelo-2015",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "texto completo, leído para la ficha Ornamental",
+     "interesada": false
+    },
+    {
+     "fuente": "src:news-minute-2015-b",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "texto completo, leído para la ficha Ornamental",
+     "interesada": false
+    },
+    {
+     "fuente": "src:news-minute-2015-c",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "párrafo de la versión policial, leído para la ficha Ornamental"
+    },
+    {
+     "fuente": "src:afp-2015-dawn",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones del subcomisario Sandeep Patil"
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "japones/af/064",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "En Tailandia puede ofender una imagen budista tatuada por debajo de la cintura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:npr-2011",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "texto completo, leído para la ficha Ornamental",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/065",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El hajichi de Okinawa y el tatuaje ainu son tradiciones propias, distintas del horimono.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre Okinawa y los ainu",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ryukyu-shimpo-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto principal (hajichi)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/066",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Horiyoshi III prefiere el diseño unitario y no condena las piezas sueltas, pero avisa de que el irezumi tradicional tiene reglas que el cliente acepta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:zoom-japan-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasajes sobre los tatuajes sueltos y sobre las reglas del irezumi tradicional",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "japones/af/067",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Los kanji sin contexto y la caligrafía falsa son señales para revisar.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "japones/af/068",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En la UE los derechos duran la vida del autor y 70 años; en España, 80 si murió antes del 7 de diciembre de 1987.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:directiva-2006-116",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 1",
+     "interesada": false
+    },
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26 y disposición transitoria 4.ª (p. 64), que remite a la ley de 1879",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mariscal-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "texto principal (los 80 años)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/069",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "Para obras de fuera de la UE, la protección no supera la del país de origen, salvo excepciones.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:directiva-2006-116",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 7.1 y 7.3",
+     "interesada": false
+    },
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 163.4 del texto consolidado en 2014 (p. 61)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/070",
+   "seccion": "propiedad_intelectual",
+   "tipo": "catalogo",
+   "texto": "Kuniyoshi murió en 1861; el Art Institute of Chicago publica como dominio público su estampa de Yan Qing (1980.345).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aic-1980-345",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/071",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En la UE, la reproducción fiel de una obra visual en dominio público no crea derechos nuevos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:directiva-2019-790",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 14",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/072",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "En el tatuaje japonés, la flor de cerezo corresponde a la primavera.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:zoom-japan-2016",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre los motivos"
+    },
+    {
+     "fuente": "src:vmfa-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "panel «Sakura Fubuki»: renacer en primavera"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "japones/af/073",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La serpiente (hebi) y el fénix (hō-ō) son motivos del tatuaje japonés que se leen como buena suerte.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:vmfa-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "paneles «Hebi» y «Hō-ō»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ],
+ "informacion_legal": {
+  "fecha": "2026-12-25",
+  "aviso": "Información a 25-12-2026; no es asesoramiento legal.",
+  "contenido": "La cronología legal japonesa está en cronologia y en las afirmaciones de la sección legal.",
+  "af": [
+   "japones/af/022",
+   "japones/af/023",
+   "japones/af/024",
+   "japones/af/025",
+   "japones/af/026",
+   "japones/af/027",
+   "japones/af/028",
+   "japones/af/029",
+   "japones/af/030"
+  ]
+ },
+ "notas_estilo": [
+  "La asociación con la yakuza no define el estilo.",
+  "La fotografía japonesa del siglo XIX coloreada a mano no sirve para medir negro ni color."
+ ]
+}

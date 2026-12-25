@@ -1,0 +1,3039 @@
+{
+ "id": "neotradicional",
+ "nombre": "Neotradicional",
+ "alias": [
+  "neo-traditional",
+  "neo-trad",
+  "neotrad",
+  "neo traditional tattoo"
+ ],
+ "clase": "estilo",
+ "familia": "tradicional",
+ "version_ficha": "v6",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "etiqueta": "Medio",
+  "historia": "Bajo (de quién y cuándo) · medio (de dónde sale)",
+  "maestros": "Medio-bajo: prueba la etiqueta, no el magisterio",
+  "rasgos_visuales": "Medio",
+  "numeros": "Bajo (🛠)",
+  "propiedad_intelectual": "Alto en la ley"
+ },
+ "nota_sentidos": "El nombre tiene dos usos. Estricto: un estilo propio, con volumen, paleta amplia y adorno; es el que usa esta ficha. Amplio: todo el old school renovado, con más trabajo a medida (Martin, 2018).",
+ "en_10_segundos": {
+  "que_es": "Tatuaje que parte del tradicional americano: conserva el contorno negro y grueso y le suma volumen, más tonos, adorno y temas cercanos al realismo.",
+  "se_reconoce_por": [
+   "Contorno negro y grueso, heredado del tradicional",
+   "Varios grosores de línea en la misma pieza",
+   "Sombra y transiciones de color que dan volumen",
+   "Paleta amplia, con tonos ácidos, profundos o sombríos",
+   "Figura central adornada con flores o joyas"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "tradicional-americano",
+    "diferencia": "Un solo grosor, pocos colores planos y motivo sencillo. El neotradicional modela y adorna."
+   },
+   {
+    "id": "new-school",
+    "diferencia": "Deforma la figura con lenguaje de dibujo animado. El neotradicional adorna y es más comedido."
+   },
+   {
+    "id": "realismo",
+    "diferencia": "Se apoya en el tono. En el neotradicional manda el contorno."
+   },
+   {
+    "id": "ilustrativo",
+    "diferencia": "Imita el dibujo: boceto, trama, punteado. El neotradicional parte del contorno del tradicional."
+   }
+  ],
+  "ojo_con": [
+   "Hay quien llama así a todo el old school renovado: pide referencias antes de dibujar.",
+   "Cabezas con tocado: evita el tópico de un pueblo real.",
+   "La obra de tatuadores vivos no se copia. Mucha se reinterpreta, no se calca.",
+   "Azules y verdes: en la UE, tinta conforme al Reglamento 2020/2081."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Lo usan tatuadores, revistas y concursos y, fuera del sector, un artículo académico y dos tesis. El uso fechado más antiguo leído es una entrevista de abril de 2011; no es el origen. También circula un sentido amplio: el old school renovado.",
+  "af": [
+   "neotradicional/af/001",
+   "neotradicional/af/002",
+   "neotradicional/af/004",
+   "neotradicional/af/005",
+   "neotradicional/af/007"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1896–1898",
+   "inicio": 1896,
+   "fin": 1898,
+   "hecho": "Carteles de Alphonse Mucha que hoy son referente gráfico. No son tatuajes.",
+   "af": [
+    "neotradicional/af/069",
+    "neotradicional/af/070",
+    "neotradicional/af/071"
+   ]
+  },
+  {
+   "visible": "finales de los 80 – primeros 90",
+   "inicio": 1987,
+   "fin": 1993,
+   "hecho": "Origen según Tattoo History Atlas. Sin documentos.",
+   "af": [
+    "neotradicional/af/014"
+   ]
+  },
+  {
+   "visible": "principios de los 2000",
+   "inicio": 2000,
+   "fin": 2004,
+   "hecho": "Gana popularidad según iNKPPL. Sin documentos.",
+   "af": [
+    "neotradicional/af/013"
+   ]
+  },
+  {
+   "visible": "abril de 2007",
+   "inicio": 2007,
+   "fin": 2007,
+   "hecho": "Una lista de tatuadores de aficionados usa «new school» y no «neo-traditional».",
+   "af": [
+    "neotradicional/af/003"
+   ]
+  },
+  {
+   "visible": "abril de 2011",
+   "inicio": 2011,
+   "fin": 2011,
+   "hecho": "Uso fechado más antiguo leído: entrevista de Jinxi Boo a Jim Sylvia.",
+   "af": [
+    "neotradicional/af/002"
+   ]
+  },
+  {
+   "visible": "2015",
+   "inicio": 2015,
+   "fin": 2015,
+   "hecho": "El término aparece en el título de un libro, The New Old School.",
+   "af": [
+    "neotradicional/af/006"
+   ]
+  },
+  {
+   "visible": "2016–2017",
+   "inicio": 2016,
+   "fin": 2017,
+   "hecho": "iNKPPL e Inked presentan a Emily Rose Murray como neotradicional.",
+   "af": [
+    "neotradicional/af/030"
+   ]
+  },
+  {
+   "visible": "2017",
+   "inicio": 2017,
+   "fin": 2017,
+   "hecho": "Categoría de concurso en Tattoofest Cracovia.",
+   "af": [
+    "neotradicional/af/005"
+   ]
+  },
+  {
+   "visible": "2017",
+   "inicio": 2017,
+   "fin": 2017,
+   "hecho": "Obra neotradicional en 100 Hands (National Maritime Museum Cornwall), según la revista de su comisaria.",
+   "af": [
+    "neotradicional/af/025"
+   ]
+  },
+  {
+   "visible": "2018–2022",
+   "inicio": 2018,
+   "fin": 2022,
+   "hecho": "Dos tesis y un artículo revisado por pares usan el nombre.",
+   "af": [
+    "neotradicional/af/001"
+   ]
+  },
+  {
+   "visible": "abril de 2019",
+   "inicio": 2019,
+   "fin": 2019,
+   "hecho": "Force lo ve entre lo más tatuado en una convención de Scranton (Pensilvania).",
+   "af": [
+    "neotradicional/af/026"
+   ]
+  },
+  {
+   "visible": "4 de enero de 2023",
+   "inicio": 2023,
+   "fin": 2023,
+   "hecho": "La UE restringe los pigmentos azul 15:3 y verde 7.",
+   "af": [
+    "neotradicional/af/042"
+   ]
+  },
+  {
+   "visible": "septiembre de 2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Categoría propia en el Orlando Tattoo Show.",
+   "af": [
+    "neotradicional/af/005"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Hannah Flowers",
+   "vida": "nacimiento no localizado",
+   "papel": "Australia y Reino Unido. Retrato de mujer. Etiqueta en una tesis y en dos revistas.",
+   "af": [
+    "neotradicional/af/028"
+   ]
+  },
+  {
+   "nombre": "Jen Tonic",
+   "vida": "nacimiento no localizado",
+   "papel": "Berlín. Etiqueta en una tesis y en dos revistas.",
+   "af": [
+    "neotradicional/af/029"
+   ]
+  },
+  {
+   "nombre": "Emily Rose Murray",
+   "vida": "nacimiento no localizado",
+   "papel": "Melbourne. Retrato de mujer. Etiqueta en tres revistas, desde 2016.",
+   "af": [
+    "neotradicional/af/030"
+   ]
+  },
+  {
+   "nombre": "Daniels Bauti",
+   "vida": "nacimiento no localizado",
+   "papel": "Mallorca. Etiqueta en dos revistas; él mismo usa el nombre.",
+   "af": [
+    "neotradicional/af/031",
+    "neotradicional/af/004"
+   ]
+  },
+  {
+   "nombre": "Oash",
+   "vida": "nacimiento no localizado",
+   "papel": "Madrid. Etiqueta en dos revistas.",
+   "af": [
+    "neotradicional/af/031"
+   ]
+  },
+  {
+   "nombre": "Krish Trece",
+   "vida": "nacimiento no localizado",
+   "papel": "Nueva York. Etiqueta en dos revistas.",
+   "af": [
+    "neotradicional/af/031"
+   ]
+  },
+  {
+   "nombre": "Chris Primm",
+   "vida": "nacimiento no localizado",
+   "papel": "San Diego. Etiqueta en dos revistas.",
+   "af": [
+    "neotradicional/af/031"
+   ]
+  },
+  {
+   "nombre": "Debora Cherrys",
+   "vida": "nacimiento no localizado",
+   "papel": "Madrid. Etiqueta en una sola revista.",
+   "af": [
+    "neotradicional/af/032"
+   ]
+  },
+  {
+   "nombre": "Mitchell Allenden",
+   "vida": "nacimiento no localizado",
+   "papel": "Reino Unido. Etiqueta en una sola revista.",
+   "af": [
+    "neotradicional/af/032"
+   ]
+  },
+  {
+   "nombre": "Sam Clark",
+   "vida": "nacimiento no localizado",
+   "papel": "Etiqueta en una sola revista.",
+   "af": [
+    "neotradicional/af/032"
+   ]
+  },
+  {
+   "nombre": "Valerie Vargas",
+   "vida": "nacimiento no localizado",
+   "papel": "Londres. Conocida por sus «lady heads»; la fuente no le da la etiqueta.",
+   "af": [
+    "neotradicional/af/033"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Contorno negro y grueso, heredado del tradicional.",
+    "af": [
+     "neotradicional/af/034"
+    ]
+   },
+   {
+    "texto": "Aún más marcado que en el tradicional, según Tattoo Life.",
+    "af": [
+     "neotradicional/af/035"
+    ]
+   },
+   {
+    "texto": "Varios grosores en la misma pieza.",
+    "af": [
+     "neotradicional/af/036"
+    ]
+   },
+   {
+    "texto": "Jerarquía de tres grosores: el exterior, alrededor del doble que el interior.",
+    "af": [
+     "neotradicional/af/037"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Paleta más amplia que la del tradicional.",
+    "af": [
+     "neotradicional/af/038"
+    ]
+   },
+   {
+    "texto": "Verdes ácidos, marrones y tonos sombríos.",
+    "af": [
+     "neotradicional/af/039"
+    ]
+   },
+   {
+    "texto": "Paleta «joya», de terciopelo y gema.",
+    "af": [
+     "neotradicional/af/040"
+    ]
+   },
+   {
+    "texto": "También en negro y gris.",
+    "af": [
+     "neotradicional/af/041"
+    ]
+   },
+   {
+    "texto": "En la UE, tinta conforme al Reglamento 2020/2081. El canon describe el aspecto, no los pigmentos.",
+    "af": [
+     "neotradicional/af/042"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Sombra y transiciones de color que dan volumen.",
+    "af": [
+     "neotradicional/af/043"
+    ]
+   },
+   {
+    "texto": "Sombra pensada según la fuente de luz.",
+    "af": [
+     "neotradicional/af/044"
+    ]
+   },
+   {
+    "texto": "Hay composiciones bidimensionales: el volumen no es obligatorio.",
+    "af": [
+     "neotradicional/af/045"
+    ]
+   },
+   {
+    "texto": "Luces en blanco para perlas, ojos y metal.",
+    "af": [
+     "neotradicional/af/049"
+    ]
+   },
+   {
+    "texto": "Orden de trabajo general: línea, negro y sombra, color.",
+    "af": [
+     "neotradicional/af/046"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Motivo principal adornado, sobre todo con flores y perlas.",
+    "af": [
+     "neotradicional/af/047"
+    ]
+   },
+   {
+    "texto": "Marcos ornamentales.",
+    "af": [
+     "neotradicional/af/048"
+    ]
+   },
+   {
+    "texto": "Medallón.",
+    "af": [
+     "neotradicional/af/049"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Rostros de mujer, animales y flores.",
+    "af": [
+     "neotradicional/af/050"
+    ]
+   },
+   {
+    "texto": "Mitología y fantasía.",
+    "af": [
+     "neotradicional/af/051"
+    ]
+   },
+   {
+    "texto": "Temas y retratos cercanos al realismo.",
+    "af": [
+     "neotradicional/af/016"
+    ]
+   },
+   {
+    "texto": "Retratos de perros y de famosos en color vivo.",
+    "politica_relacionada": "obra_protegida",
+    "af": [
+     "neotradicional/af/052"
+    ]
+   },
+   {
+    "texto": "Calaveras.",
+    "af": [
+     "neotradicional/af/053"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Contorno negro y grueso.",
+   "af": [
+    "neotradicional/af/034"
+   ]
+  },
+  {
+   "texto": "Varios grosores de línea.",
+   "af": [
+    "neotradicional/af/036"
+   ]
+  },
+  {
+   "texto": "Volumen mediante sombra y transiciones de color.",
+   "af": [
+    "neotradicional/af/043"
+   ]
+  },
+  {
+   "texto": "También hay piezas planas.",
+   "af": [
+    "neotradicional/af/045"
+   ]
+  },
+  {
+   "texto": "Paleta más amplia que la del tradicional.",
+   "af": [
+    "neotradicional/af/038"
+   ]
+  },
+  {
+   "texto": "También en negro y gris.",
+   "af": [
+    "neotradicional/af/041"
+   ]
+  },
+  {
+   "texto": "Motivo protagonista, a menudo adornado.",
+   "af": [
+    "neotradicional/af/047"
+   ]
+  },
+  {
+   "texto": "Con poco adorno también vale; el motivo central se lee a media distancia.",
+   "af": [
+    "neotradicional/af/054"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Grosor único, pocos colores y aspecto plano: puede ser tradicional americano.",
+   "af": [
+    "neotradicional/af/062"
+   ]
+  },
+  {
+   "texto": "Figura deformada o de dibujo animado: puede ser new school.",
+   "af": [
+    "neotradicional/af/060"
+   ]
+  },
+  {
+   "texto": "Sin contorno, con transiciones de foto: puede ser realismo.",
+   "af": [
+    "neotradicional/af/062"
+   ]
+  },
+  {
+   "texto": "Línea fina y pareja como recurso principal: puede ser fine line.",
+   "af": [
+    "neotradicional/af/055"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "linea_modulacion": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "negro": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "deformacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 2,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "configuracion_aguja",
+   "valor": "Ejemplo publicado: 9RL para lo grueso y 5RL para lo fino",
+   "af": [
+    "neotradicional/af/073"
+   ],
+   "nota": "Un solo ejemplo de un tatuador-investigador; no es norma."
+  },
+  {
+   "parametro": "grosor_linea",
+   "valor": "varios grosores en la misma pieza",
+   "af": [
+    "neotradicional/af/036"
+   ],
+   "nota": "Sin milímetros publicados."
+  },
+  {
+   "parametro": "jerarquia_linea",
+   "valor": "3 grosores relativos (exterior ≈ 2× interior)",
+   "af": [
+    "neotradicional/af/037"
+   ],
+   "nota": "Convención de taller, sin validar."
+  },
+  {
+   "parametro": "separacion_entre_lineas",
+   "valor": "1,5 mm o más",
+   "af": [
+    "neotradicional/af/058"
+   ],
+   "nota": "Convención general de diseño para piel; no es propia del estilo ni está medida."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": null,
+   "af": [],
+   "nota": "Sin medir. El 25–40 % anterior era una estimación a ojo y se retira."
+  },
+  {
+   "parametro": "paleta",
+   "valor": "6–12 tonos más negro y blanco",
+   "af": [
+    "neotradicional/af/057"
+   ],
+   "nota": "Convención de taller, sin validar."
+  },
+  {
+   "parametro": "densidad_sombreado",
+   "valor": "Media-alta",
+   "af": [
+    "neotradicional/af/056"
+   ],
+   "nota": "Convención de taller, sin validar."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "neo-traditional tattoo",
+   "es": "tatuaje neotradicional"
+  },
+  {
+   "en": "bold black outline",
+   "es": "contorno negro marcado"
+  },
+  {
+   "en": "varied line weight",
+   "es": "grosor de línea variable"
+  },
+  {
+   "en": "dimensional shading",
+   "es": "sombreado con volumen"
+  },
+  {
+   "en": "color gradient blending",
+   "es": "degradado de color"
+  },
+  {
+   "en": "jewel-tone palette",
+   "es": "paleta de tonos joya"
+  },
+  {
+   "en": "muted earthy palette",
+   "es": "paleta terrosa apagada"
+  },
+  {
+   "en": "white highlights",
+   "es": "luces en blanco"
+  },
+  {
+   "en": "lady head",
+   "es": "cabeza de mujer ornamentada"
+  },
+  {
+   "en": "animal portrait",
+   "es": "retrato de animal"
+  },
+  {
+   "en": "floral ornament",
+   "es": "ornamento floral"
+  },
+  {
+   "en": "pearl jewelry",
+   "es": "joyería de perlas"
+  },
+  {
+   "en": "ornamental frame / medallion",
+   "es": "marco ornamental / medallón"
+  },
+  {
+   "en": "art nouveau influence",
+   "es": "influencia art nouveau"
+  },
+  {
+   "en": "illustrative tattoo",
+   "es": "tatuaje ilustrativo"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "deriva_de",
+   "con": "tradicional-americano",
+   "texto": "Conserva el contorno negro y grueso; añade grosores, volumen, tonos y adorno.",
+   "af": [
+    "neotradicional/af/011",
+    "neotradicional/af/034"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "new-school",
+   "texto": "Los dos usan contorno grueso y varios grosores. El new school deforma; el neotradicional adorna.",
+   "af": [
+    "neotradicional/af/059",
+    "neotradicional/af/060",
+    "neotradicional/af/047"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "ilustrativo",
+   "texto": "La ilustración clásica está entre sus influencias, según iNKPPL; un tatuador llama «illustrative traditional» a lo suyo.",
+   "af": [
+    "neotradicional/af/063",
+    "neotradicional/af/009"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "realismo",
+   "texto": "Comparten volumen y temas; el neotradicional conserva el contorno marcado.",
+   "af": [
+    "neotradicional/af/016",
+    "neotradicional/af/034"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Zodiaque (La Plume)",
+   "autor": "Alphonse Mucha",
+   "fecha": "1896–97",
+   "institucion": "Art Institute of Chicago",
+   "inventario": "1925.844",
+   "url": "https://www.artic.edu/artworks/111986",
+   "derechos": "Dominio público según la ficha del museo; en España, desde el 1-1-2020.",
+   "nota": "Referente gráfico, no tatuaje.",
+   "af": [
+    "neotradicional/af/069"
+   ]
+  },
+  {
+   "titulo": "The Seasons (cuatro paneles)",
+   "autor": "Alphonse Mucha",
+   "fecha": "1897",
+   "institucion": "Art Institute of Chicago",
+   "inventario": "1982.435",
+   "url": "https://www.artic.edu/artworks/97439",
+   "derechos": "Dominio público según la ficha del museo; en España, desde el 1-1-2020.",
+   "nota": "Referente gráfico, no tatuaje.",
+   "af": [
+    "neotradicional/af/070"
+   ]
+  },
+  {
+   "titulo": "Sarah Bernhardt",
+   "autor": "Alphonse Mucha",
+   "fecha": "c. 1898",
+   "institucion": "Art Institute of Chicago",
+   "inventario": "1965.236",
+   "url": "https://www.artic.edu/artworks/23078",
+   "derechos": "Dominio público según la ficha del museo; en España, desde el 1-1-2020.",
+   "nota": "Referente gráfico, no tatuaje.",
+   "af": [
+    "neotradicional/af/071"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "En España los derechos duran la vida del autor y 70 años; 80 si murió antes del 7 de diciembre de 1987.",
+  "Mucha murió en 1939: su obra es libre en España desde el 1 de enero de 2020. Las fotos y reproducciones pueden tener derechos propios. Se reinterpreta, no se calca.",
+  "MUCHA se ha solicitado como marca en el Reino Unido; en 2024 se denegó para una parte de los productos y servicios. España y UE, sin comprobar.",
+  "La obra de los tatuadores citados, incluido Ed Hardy, está protegida: no se copia ni se calca. El estilo es libre; la pieza, no.",
+  "Retratos de famosos: además del autor de la foto, cuenta el derecho a la propia imagen (ver ficha Realismo).",
+  "«Neo traditional» como marca: la búsqueda en TMview da unas ochenta con palabras parecidas, sin revisar una a una.",
+  "Es orientación, no asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "baja",
+  "aviso": "Las cabezas de mujer con tocado pueden caer en el tópico de un pueblo real (gitano, nativo americano). Mejor un personaje inventado, sin símbolos de una cultura viva como adorno."
+ },
+ "vacios": [
+  "Quién puso el nombre y quién empezó: sin prueba independiente.",
+  "Primer uso del nombre anterior a 2011: cuatro búsquedas y dos lecturas, sin resultado.",
+  "Localizados y sin poder abrir: un artículo de Juxtapoz sobre Emily Rose Murray y un hilo del foro alemán Tattooscout sobre Lars Uwe.",
+  "Sin leer: DeMello (2014), Schultz (2015), Rubin (1988) y las revistas de 1990 a 2010.",
+  "La influencia del art nouveau y de Mucha: solo la afirma el sector; ningún estudio localizado compara obras.",
+  "Influencia japonesa directa: no localizada; el sector solo habla de una indirecta.",
+  "Si un contorno de color, no negro, sigue siendo neotradicional: ninguna fuente leída lo aclara.",
+  "Código simbólico propio: no localizado.",
+  "Agujas, número de tonos y porcentaje de negro: sin cifras publicadas.",
+  "Marcas MUCHA en España y en la UE: sin comprobar."
+ ],
+ "notas_estilo": [
+  "No atribuir significados «tradicionales» a un motivo sin fuente.",
+  "La etiqueta de un tatuador dice cómo lo clasifica una publicación, no que sea maestro ni fundador.",
+  "En este estilo, «manga» como influencia es el cómic japonés, no la manga de brazo."
+ ],
+ "fuentes": [
+  {
+   "id": "src:force-2022",
+   "apa": "Force, W. R. (2022). Tattooing in the age of Instagram. Deviant Behavior, 43(4), 415–431. https://doi.org/10.1080/01639625.2020.1801176",
+   "anio": 2022,
+   "clase": "A",
+   "motivo_clase": "artículo revisado por pares; páginas de la versión en línea de 2020",
+   "grupo": "force",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doi.org/10.1080/01639625.2020.1801176",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:martin-2018",
+   "apa": "Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral de sociología",
+   "grupo": "martin",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lodder-2015",
+   "apa": "Lodder, M. (2015). The new old style: Tradition, archetype and rhetoric in contemporary Western tattooing. En A. Lepine, M. Lodder y R. McKever (Eds.), Revival: Memories, identities, utopias (pp. 103–119). Courtauld Books Online.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo académico con notas, editado por The Courtauld",
+   "grupo": "lodder",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://repository.essex.ac.uk/17169/1/8.%20LODDER.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:demello-2014",
+   "apa": "DeMello, M. (2014). Inked: Tattoos and body art around the world (2 vols.). ABC-CLIO. ISBN 978-1-61069-075-1.",
+   "anio": 2014,
+   "clase": "A",
+   "motivo_clase": "obra de referencia de una antropóloga; no leída, solo por la cita de Martin (2018)",
+   "grupo": "demello",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://perlego.com/book/4199089/inked-tattoos-and-body-art-around-the-world-2-volumes-pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Kristensen, L. (2015). The technique and craftsmanship of tattooing in the professional tattoo parlour. En J. Serup, N. Kluger y W. Bäumler (Eds.), Tattooed skin and health (pp. 31–36). Karger.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo de un tatuador en un libro académico de acceso abierto: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2021",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2021, 3 de diciembre). Entrada en aplicación del Reglamento 2020/2081 que restringe el uso de determinadas sustancias en tintas para tatuaje o maquillaje permanente (COS 9/2021).",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "nota de la autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/notasinformativas/cosmeticos-cuidado-personal/entrada-en-aplicacion-del-reglamento-2020-2081-que-restringe-el-uso-de-determinadas-sustancias-en-tintas-para-tatuaje-o-maquillaje-permanente/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE n.º 97, 22 de abril de 1996.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, leída en la copia de la Universitat de València",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.uv.es/777Ahc6PCcjNw8=/materiales/jornada2/rdl1_1996.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:ukipo-2024-mucha",
+   "apa": "UK Intellectual Property Office. (2024, 4 de noviembre). Decision O/1040/24 [Marca MUCHA, solicitud n.º 3596663].",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "resolución de la oficina británica de marcas",
+   "grupo": "ukipo",
+   "tipo": "registro",
+   "idioma": "en",
+   "url": "https://www.ipo.gov.uk/tm/t-decisionmaking/t-challenge/t-challenge-decision-results/o104024.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:aic-1925-844",
+   "apa": "Art Institute of Chicago. (s. f.). Zodiaque (La Plume), Alphonse Mucha, 1896–97 [Ficha del objeto 1925.844; dominio público].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "art-institute-chicago",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.artic.edu/artworks/111986",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aic-1982-435",
+   "apa": "Art Institute of Chicago. (s. f.). The Seasons, Alphonse Mucha, 1897 [Ficha del objeto 1982.435; dominio público].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "art-institute-chicago",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.artic.edu/artworks/97439",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aic-1965-236",
+   "apa": "Art Institute of Chicago. (s. f.). Sarah Bernhardt, Alphonse Mucha, c. 1898 [Ficha del objeto 1965.236; dominio público].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "art-institute-chicago",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.artic.edu/artworks/23078",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland]. SURE.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis doctoral de un tatuador-investigador: práctica publicada, sin medición",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:meier-2019",
+   "apa": "Meier, A. C. (2019, 2 de agosto). Ed Hardy changed tattooing forever. JSTOR Daily.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "periodista cultural identificada, revista de divulgación académica",
+   "grupo": "meier",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://daily.jstor.org/ed-hardy-changed-tattooing-forever",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:famsf-2019-exposicion",
+   "apa": "Fine Arts Museums of San Francisco. (2019). Ed Hardy: Deeper than skin [Página de la exposición, de Young, 13 de julio a 6 de octubre de 2019].",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "página de exposición de un museo",
+   "grupo": "famsf",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.famsf.org/exhibitions/ed-hardy",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:fjellstad-sf",
+   "apa": "Fjellstad, L. H. (s. f.). Alfons Mucha. En Store norske leksikon.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "enciclopedia nacional noruega, entrada firmada",
+   "grupo": "snl",
+   "tipo": "articulo",
+   "idioma": "no",
+   "url": "https://snl.no/Alfons_Mucha",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:spencer-sf-mucha",
+   "apa": "Spencer Museum of Art, University of Kansas. (s. f.). Alphonse Mucha, 1860–1939 [Ficha de artista].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página de un museo universitario sobre un artista; las versiones anteriores no guardaron la dirección",
+   "grupo": "spencer-museum",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:rodrigo-2015",
+   "apa": "Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. Legal Today.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "jurista identificada, medio jurídico",
+   "grupo": "legaltoday",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/nuevas-tecnologias-civil/la-proteccion-en-espana-de-las-obras-de-autores-europeos-fallecidos-antes-de-1987-2015-07-13/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:civil-mercantil-2015",
+   "apa": "Civil-Mercantil. (2015, 24 de abril). [Reseña de la sentencia del Tribunal Supremo, Sala Primera, ponente I. Sancho Gargallo: Royal Literary Fund, obras de G. K. Chesterton; ref. NCJ059715].",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "portal jurídico, reseña de una sentencia",
+   "grupo": "civil-mercantil",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.civil-mercantil.com/node/1471",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:vice-2012",
+   "apa": "VICE Staff. (2012, 12 de septiembre). Valerie Vargas, part 1 [Serie Tattoo Age]. VICE.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "revista generalista",
+   "grupo": "vice",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.vice.com/en/article/valerie-vargas-part-1",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:sinclair-2017",
+   "apa": "Sinclair, J. (2017, 27 de abril). Tattoo: British tattoo art revealed, National Maritime Museum Cornwall, Falmouth [Reseña]. Museums Journal.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "reseña firmada en la revista de la asociación británica de museos",
+   "grupo": "museums-journal",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.museumsassociation.org/museums-journal/reviews/2017/04/01052017-tattoo-british-tattoo-art-revealed-national-maritime-museum-cornwall-falmouth/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:elprogreso-2023",
+   "apa": "El Progreso. (2023, 3 de agosto). Tatuajes: un arte que viaja en la piel y que hace viajar a las personas.",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "diario generalista de Lugo; sin firma y con aire promocional (elogia a un tatuador y nombra una plataforma de reservas): sus citas cuentan como parte interesada",
+   "grupo": "el-progreso",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.elprogreso.es/articulo/sociedad/tatuajes-arte-que-viaja-piel-que-hace-viajar-personas/202308031112181683796.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento y categorías de concurso, 12–14 de septiembre de 2025 [Documento público].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:jinxi-boo-2011",
+   "apa": "Jinxi Boo. (2011, 15 de abril, según la dirección web). Jinxi’s interview with neo-traditional tattoo artist Jim Sylvia [Blog].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "blog de una periodista del sector; aquí es documento de época sobre el uso del nombre",
+   "grupo": "jinxi-boo",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "http://www.jinxiboo.com/blog/2011/4/15/jinxis-interview-with-neo-traditional-tattoo-artist-jim-sylv.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schwarz-2007",
+   "apa": "Schwarz, S. (Mant.). (2007, 20 de abril). rec.arts.bodyart: Tattoo FAQ 5/9 — Artist list. faqs.org.",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados, con reseñas fechadas",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "http://www.faqs.org/faqs/bodyart/tattoo-faq/part5/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schiffer-sf-schultz",
+   "apa": "Schiffer Publishing. (s. f.). The new old school: Exploring the modern renaissance of old school & neo-traditional tattooing [Ficha editorial del libro de J. Schultz, 2015; ISBN 978-0-7643-4936-2].",
+   "anio": 2015,
+   "clase": "C",
+   "motivo_clase": "ficha de la editorial que vende el libro; prueba el título, no el contenido, que no se ha leído",
+   "grupo": "schiffer",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.schifferbooks.com/the-new-old-school-exploring-the-modern-renaissance-of-old-school-neo-traditional-tattooing-5757",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:tattoodo-sf-neotradicional",
+   "apa": "Tattoodo. (s. f.). Neo-traditional [Guía de estilos].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía de una plataforma comercial de reservas",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/neo-traditional",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mayo-2026",
+   "apa": "Mayo, J. J., III. (2026). Neo-traditional tattoo style. Tattoo History Atlas.",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "guía web del sector, de un solo editor y sin revisión",
+   "grupo": "tattoo-history-atlas",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattoohistoryatlas.com/styles/neo-traditional/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:things-ink-2017",
+   "apa": "Things&Ink. (2017, 6 de abril). #100hands NMMC.",
+   "anio": 2017,
+   "clase": "C",
+   "motivo_clase": "revista del sector, dirigida por la comisaria del proyecto",
+   "grupo": "things-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.th-ink.co.uk/?p=15383",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:inked-2017-murray",
+   "apa": "Inked Mag Staff. (2017, 28 de julio). The beautiful neo-traditional women of Emily Rose Murray. Inked.",
+   "anio": 2017,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/culture/the-beautiful-neo-traditional-women-of-emily-rose-murray",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:preston-2019",
+   "apa": "Preston, D. (2019, 30 de abril). 20 most sought-after tattoo styles of all time. Inked.",
+   "anio": 2019,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/?p=9535",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inked-2020-neotradicional",
+   "apa": "Inked Mag Staff. (2020, 15 de septiembre). [Galería de tatuajes neotradicionales]. Inked.",
+   "anio": 2020,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/original-news/neotraditionaltattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inked-2021-tonic",
+   "apa": "Inked Mag Staff. (2021, 31 de marzo). Tattoo Tonic [Entrevista a Jen Tonic]. Inked.",
+   "anio": 2021,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://inkedmag.com/original-news/jentonic",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:inked-2021-mucha",
+   "apa": "Inked Mag Staff. (2021, 1 de diciembre). Alphonse Mucha tattoos. Inked.",
+   "anio": 2021,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/original-news/alphonse-mucha-tattoos",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:ledovskikh-2016",
+   "apa": "Ledovskikh, V. (2016, 2 de marzo). Neotraditional tattoos from Australia: Emily Rose Murray. iNKPPL Tattoo Magazine.",
+   "anio": 2016,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/tattoo-artists/neotraditional-tattoos-from-australia-emily-rose-murray",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:novikov-2017-neotrad",
+   "apa": "Novikov, A. (2017, 20 de octubre). Precise neo trad by Jason James Smith. iNKPPL Tattoo Magazine.",
+   "anio": 2017,
+   "clase": "C",
+   "motivo_clase": "revista del sector; etiqueta editorial, imagen no vista",
+   "grupo": "inkppl",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/tattoos/precise-neotrad-by-jason-james-smith",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:inkppl-2017-tattoofest",
+   "apa": "iNKPPL Tattoo Magazine. (2017). 12.ª convención Tattoofest en Cracovia, Polonia [Ficha del evento].",
+   "anio": 2017,
+   "clase": "C",
+   "motivo_clase": "revista del sector, ficha de una convención",
+   "grupo": "inkppl",
+   "tipo": "convencion",
+   "idioma": "es",
+   "url": "https://inkppl.com/es/magazine/events/12-convencion-tattoofest-en-cracovia-polonia",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:green-2018",
+   "apa": "Green, Y. (2018, 8 de junio). Charming women of Hannah Flowers. iNKPPL Tattoo Magazine.",
+   "anio": 2018,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/tattoo-artists/charming-women-of-hannah-flowers",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:novikov-2024-neotradicional",
+   "apa": "Novikov, A. (2024, 10 de marzo). Tatuaje neotradicional: qué es, origen y rasgos del estilo. iNKPPL Tattoo Magazine.",
+   "anio": 2024,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "es",
+   "url": "https://inkppl.com/es/magazine/styles/neo-traditional",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inkppl-sf-estilos",
+   "apa": "iNKPPL. (s. f.). Tattoo styles [Guía de estilos].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/styles",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:novikov-2023-machete",
+   "apa": "Novikov, A. (2023, 28 de abril). [Entrevista a Adriaan Machete]. iNKPPL Tattoo Magazine.",
+   "anio": 2023,
+   "clase": "C",
+   "motivo_clase": "entrevista; mismo testigo que De Barros (2022), por eso comparten grupo",
+   "grupo": "adriaan-machete",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/intervyu/adriaan-machete-every-artist-that-has-a-unique-art-has-always-a-time-in-their-life-that-i-call-the-divine-timing",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:de-barros-2022",
+   "apa": "De Barros, A. (2022, 27 de diciembre). [Entrevista a Adriaan Machete]. Scene360.",
+   "anio": 2022,
+   "clase": "C",
+   "motivo_clase": "entrevista; mismo testigo que Novikov (2023), por eso comparten grupo",
+   "grupo": "adriaan-machete",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://scene360.com/art/129072/adriaan-machete-tattoo/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattoo-life-2021-cherrys",
+   "apa": "Tattoo Life Crew. (2021, 24 de marzo). Neo traditional girls by Debora Cherrys. Tattoo Life.",
+   "anio": 2021,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "tattoo-life",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.tattoolife.com/neo-traditional-girls-by-debora-cherrys/",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:tattoo-life-2021-trece",
+   "apa": "Tattoo Life Crew. (2021, 22 de marzo). Krish Trece and the colours of nature. Tattoo Life.",
+   "anio": 2021,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "tattoo-life",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://tattoolife.com/krish-trece-and-the-colours-of-nature",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattoo-life-2021-bauti",
+   "apa": "Tattoo Life Crew. (2021, 4 de noviembre). Daniels Bauti, a happy tattoo artist on the sunny island of Mallorca. Tattoo Life.",
+   "anio": 2021,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "tattoo-life",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://tattoolife.com/daniels-bauti-a-happy-tattoo-artist-on-the-sunny-island-of-mallorca",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattoo-life-2021-galeria",
+   "apa": "Tattoo Life Crew. (2021, 7 de diciembre). The neo traditional tattoo gallery. Tattoo Life.",
+   "anio": 2021,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "tattoo-life",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.tattoolife.com/the-neo-traditional-tattoo-gallery/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-life-2022",
+   "apa": "Tattoo Life Crew. (2022, 26 de abril). The riveting imagery of the neo traditional tattoo style. Tattoo Life.",
+   "anio": 2022,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "tattoo-life",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.tattoolife.com/the-riveting-imagery-of-the-neo-traditional-tattoo-style/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:villain-arts-2026",
+   "apa": "Villain Arts. (2026). Tattoo contests [Lista de categorías; página modificada el 24-12-2026].",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "organizador de convenciones",
+   "grupo": "villain-arts",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://villainarts.com/tattoo-contests/",
+   "acceso": "2026-12-25",
+   "nota": "Tomada de las notas del proyecto; no se reabrió para esta ficha."
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "neotradicional/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Neo-traditional» es nombre de estilo de tatuaje también fuera de las revistas del sector: lo usan un artículo revisado por pares (Force, 2022) y dos tesis doctorales (Martin, 2018; McDade, 2021). Cada uno define otra cosa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 6, 11 y 13 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 100, 102 (tabla 4.1) y 149",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:elprogreso-2023",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Jay B.",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso fechado más antiguo leído es la entrevista del blog de Jinxi Boo al «Neo-Traditional Tattoo Artist» Jim Sylvia. La fecha, 15 de abril de 2011, sale de la dirección web y el texto encaja. No es el origen del nombre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jinxi-boo-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título; dirección web /2011/4/15/; frase «I have a couple planned for 2011»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La lista de tatuadores del FAQ de rec.arts.bodyart (versión del 20 de abril de 2007) recoge un tatuaje «new school» de 2006 y no usa «neo-traditional» en ninguna entrada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schwarz-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto completo, leído en dos tramos; entrada de Upland (California), 08/2006",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Hay tatuadores que usan el nombre al hablar de su propio trabajo: Jim Sylvia (2011), Jen Tonic y Daniels Bauti (2021).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jinxi-boo-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Sylvia sobre su especialidad",
+     "interesada": true
+    },
+    {
+     "fuente": "src:inked-2021-tonic",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Tonic sobre el estilo",
+     "interesada": true
+    },
+    {
+     "fuente": "src:tattoo-life-2021-bauti",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Bauti sobre su estilo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Es categoría de concurso: la tuvo Tattoofest Cracovia en 2017 y la tiene el Orlando Tattoo Show de 2025, que la juzga aparte del tradicional americano y del new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inkppl-2017-tattoofest",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de categorías",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categorías del sábado 13 y del domingo 14-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/006",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Un libro de 2015 lleva el término en el título: The New Old School: Exploring the Modern Renaissance of Old School & Neo-Traditional Tattooing, de J. Schultz (Schiffer).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schiffer-sf-schultz",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y subtítulo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/007",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Martin (2018), que remite a DeMello (2014), da al nombre un sentido amplio: el old school de hoy, con menos flash, más trabajo a medida, línea más precisa y color más vivo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 100 y 102 (tabla 4.1, fila «Old School/Neo-Traditional»)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:demello-2014",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "obra citada por Martin, p. 100",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/008",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Martin (2018) sostiene que el término se usa más en el ámbito académico que en el estudio. Tatuadores y concursos que lo emplean apuntan lo contrario.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 102 (tabla 4.1)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jinxi-boo-2011",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "Sylvia lo usa para su trabajo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2021-bauti",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "Bauti lo usa para su trabajo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "disputa",
+     "lectura": "extracto",
+     "localizador": "categoría de concurso",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "neotradicional/af/009",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Force (2022) encontró a los tatuadores reacios a adoptar las viejas etiquetas de estilo; uno prefería llamar a lo suyo «illustrative traditional».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/010",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Lodder (2015) explica que un revival nunca repite sin más: añade una capa a la historia a la que remite. Su capítulo trata la vuelta del tradicional y no usa «neo-traditional».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 112; término buscado en todo el texto, sin resultados",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/011",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El neotradicional parte del tradicional americano y lo amplía.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea: «another extension of the old ways»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 102 (tabla 4.1)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2020-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/012",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Force (2022) distingue dos continuaciones del tradicional: el New American Traditional, de línea gruesa, cientos de tonos y cualquier tema, y el neotradicional, de retratos vivos y realistas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/013",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "iNKPPL (2024) dice que el estilo empezó a ganar popularidad a principios de los años 2000. No cita documentos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mayo-2026",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "apartado de origen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/014",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Tattoo History Atlas (2026) sitúa su origen entre finales de los años 80 y principios de los 90 y remite a guías del sector que no identifica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mayo-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/015",
+   "seccion": "historia",
+   "tipo": "leyenda",
+   "texto": "El tatuador Adriaan Machete atribuye el nacimiento del estilo a Lars Uwe (2023) o a Lars Uwe y Jurgen Eckel (2022). Es un solo testigo con dos versiones, sin confirmación en lo leído.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2023-machete",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el origen del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:de-barros-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el origen del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mayo-2026",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "dice que no hay un creador único",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "neotradicional/af/016",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Se acerca al realismo en los temas y en el retrato.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre los temas y el realismo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:green-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de Hannah Flowers",
+     "interesada": false
+    },
+    {
+     "fuente": "src:elprogreso-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición del estilo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/017",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Las bellas artes figuran entre sus fuentes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2017-murray",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de influencias",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/018",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "La prensa y las guías del sector dan el art nouveau como influencia del estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inked-2017-murray",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2020-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de influencias",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el art nouveau",
+     "interesada": false
+    },
+    {
+     "fuente": "src:elprogreso-2023",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "lo dice de la obra de un tatuador, no del estilo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/019",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Inked (2017, 2020 y 2021) atribuye a las litografías de Alphonse Mucha una gran influencia en el neotradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inked-2017-murray",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Mucha",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2020-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2021-mucha",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/020",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "La influencia japonesa sería indirecta: según Inked y Tattoodo, llega a través del art nouveau, que bebió del grabado japonés.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inked-2017-murray",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el art nouveau y el grabado japonés",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el ukiyo-e y el art nouveau",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/021",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "McDade (2021) señala como influencias el manga, el cómic japonés, y los movimientos arts and crafts. No nombra el art nouveau.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/022",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Force (2022) añade la cultura del grafiti a sus fuentes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/023",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Don Ed Hardy (n. 1945) se formó en bellas artes e impulsó el diseño a medida.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meier-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre su formación y el trabajo a medida",
+     "interesada": false
+    },
+    {
+     "fuente": "src:famsf-2019-exposicion",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/024",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En las fuentes leídas hasta el 25 de diciembre de 2026 no hay un estudio académico dedicado al neotradicional, ni un código simbólico propio, ni quien llame a Ed Hardy su precursor.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "neotradicional/af/025",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El proyecto 100 Hands, expuesto en 2017 en el National Maritime Museum Cornwall, incluía obra neotradicional, según la revista de su comisaria.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:things-ink-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación del proyecto",
+     "interesada": true
+    },
+    {
+     "fuente": "src:sinclair-2017",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "describe los cien brazos; no nombra el estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/026",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En una convención de Scranton (Pensilvania), en abril de 2019, Force vio a la gran mayoría trabajando en New American Traditional o en neotradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 13 de la versión en línea",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/027",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Alphonse Mucha (Ivančice, 1860 – Praga, 1939) fue cartelista del art nouveau, no tatuador.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fjellstad-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada completa",
+     "interesada": false
+    },
+    {
+     "fuente": "src:spencer-sf-mucha",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha de artista",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aic-1925-844",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "autoría y fecha del cartel",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/028",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Hannah Flowers, entre Australia y el Reino Unido, figura como tatuadora neotradicional en una tesis y en dos revistas del sector.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:green-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2020-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "crédito de la galería",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/029",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Jen Tonic, de Berlín, figura como tatuadora neotradicional en una tesis y en dos revistas del sector.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2021-tonic",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de la entrevista",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "créditos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/030",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Emily Rose Murray, de Melbourne, figura como tatuadora neotradicional en tres revistas del sector: iNKPPL (2016), Inked (2017) y Tattoo Life (2022).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ledovskikh-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2017-murray",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "créditos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/031",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Daniels Bauti (Mallorca), Oash (Madrid), Krish Trece (Nueva York) y Chris Primm (San Diego) figuran como neotradicionales en Inked y en Tattoo Life.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inked-2020-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "créditos de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "créditos: Bauti, Oash y Primm",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2021-trece",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de Trece",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2021-bauti",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de Bauti",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/032",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Debora Cherrys (Madrid), Mitchell Allenden (Reino Unido) y Sam Clark figuran como neotradicionales en una sola revista del sector, Tattoo Life.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-life-2021-cherrys",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2021-galeria",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "créditos: Clark y Allenden",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "créditos: Clark",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/033",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "VICE (2012) presenta a Valerie Vargas, de Frith Street Tattoo (Londres), como conocida por sus «lady heads», cabezas de mujer. No la llama neotradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:vice-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación del episodio",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Conserva el contorno negro y grueso del tradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2020-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el contorno",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «Neotraditional» del domingo 14-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el contorno",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Tattoo Life (2022) ve el contorno aún más marcado que en el tradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «the outlines are even bolder»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Combina varios grosores de línea en la misma pieza.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «Neotraditional», 13 y 14-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el contorno",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mayo-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «more internal line variation»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:elprogreso-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición del estilo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/037",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: tres grosores, con el exterior alrededor del doble que el interior.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "neotradicional/af/038",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La paleta es más amplia que la del tradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el color",
+     "interesada": false
+    },
+    {
+     "fuente": "src:elprogreso-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición del estilo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/039",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Tattoo Life (2022) señala verdes ácidos, marrones y tonos intensos y sombríos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el color",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/040",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Tattoodo compara sus colores con terciopelos victorianos y gemas: la paleta «joya».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el color",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "También se hace en negro y gris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «Neotraditional», 13 y 14-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2017-neotrad",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "etiquetas de la pieza",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/042",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En la UE, el Reglamento 2020/2081 limita las sustancias de las tintas desde el 4 de enero de 2022; para los pigmentos azul 15:3 y verde 7, desde el 4 de enero de 2023.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de fechas de aplicación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/043",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La sombra y las transiciones de color dan volumen.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frases sobre el sombreado",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de degradados",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2021-galeria",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "habla de composiciones bidimensionales en su galería",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/044",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade (2021) describe la sombra pensada según la fuente de luz.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, tabla 2, fila «Neo-traditional»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/045",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El volumen no es obligatorio: Tattoo Life (2021) habla de composiciones bidimensionales en su galería neotradicional, aunque en 2022 dice que el estilo no es bidimensional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-life-2021-galeria",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «a symphony of two-dimensional compositions»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "frase «it is not two dimensional»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/046",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El orden de trabajo publicado es línea, negro y sombra, y color al final. Es técnica general, no propia del estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 54–57 y 80–89",
+     "interesada": false
+    },
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 33, fig. 3",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/047",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El motivo principal se adorna, sobre todo con flores y perlas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-life-2021-galeria",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre flores, hojas y collares de perlas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre perlas y encaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "patrones florales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/048",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Tattoo History Atlas (2026) cita marcos ornamentales entre sus recursos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mayo-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de rasgos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/049",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: luces en blanco para perlas, ojos y metal, y composición en medallón.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "neotradicional/af/050",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Los motivos más repetidos son rostros de mujer, animales y flores.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-life-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre la imaginería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2021-galeria",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre los motivos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de motivos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/051",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "También hay mitología y fantasía.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de motivos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2020-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pies de foto: valquiria y rostros mitológicos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "neotradicional/af/052",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Force (2022) destaca los retratos realistas y de color vivo de perros y de famosos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/053",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Tattoo Life (2021) incluye calaveras en su galería neotradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-life-2021-galeria",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/054",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: el motivo central se lee a media distancia y puede llevar poco adorno.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "neotradicional/af/055",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: si la línea fina y pareja es el recurso principal, puede ser fine line.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "neotradicional/af/056",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Estimación de taller, sin medir: sombreado de densidad media-alta.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "neotradicional/af/057",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: de 6 a 12 tonos por pieza, además de negro y blanco, a menudo apagados.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "neotradicional/af/058",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "McDade recoge la convención de separar las líneas del diseño 1,5 mm o más. Vale para cualquier estilo y no es una medición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 163",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/059",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Una tesis (McDade, 2021) y un concurso (Orlando, 2025) tratan neotradicional y new school como estilos distintos, aunque McDade los iguala en el contorno grueso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 102, tabla 4.1: una sola fila «Old School/Neo-Traditional»; separa el old school",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, filas separadas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categorías separadas del sábado 13-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/060",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "La exageración y la deformación de la figura son rasgo del new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «New School/Cartoon»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/061",
+   "seccion": "relaciones",
+   "tipo": "atribucion",
+   "texto": "iNKPPL (2024) describe el neotradicional como más comedido y elegante que el new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación con el new school",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/062",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El reglamento de Orlando (2025) pide al tradicional americano grosor constante, paleta corta y aspecto plano; al neotradicional, contorno negro marcado y varios grosores; al realismo, que no abuse de la línea.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categorías «American Traditional», «Neotraditional» y de realismo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/063",
+   "seccion": "relaciones",
+   "tipo": "atribucion",
+   "texto": "iNKPPL (2024) cita la ilustración clásica entre las influencias del estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de influencias",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/064",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En España los derechos duran la vida del autor y 70 años más; 80 si murió antes del 7 de diciembre de 1987.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 26 y 30 y disposición transitoria 4.ª",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el plazo de 80 años",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/065",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "El Tribunal Supremo aplicó en 2015 el plazo de 80 años a la obra de G. K. Chesterton (m. 1936) sin exigir que estuviera registrada en España.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comentario de la sentencia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:civil-mercantil-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reseña de la sentencia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/066",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Mucha murió en 1939: su obra está en dominio público en España, como muy tarde, desde el 1 de enero de 2020.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 30 y disposición transitoria 4.ª",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "plazo de 80 años para autores europeos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fjellstad-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fecha de la muerte",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/067",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En 2024 la oficina británica de marcas rechazó la marca MUCHA, pedida por el Mucha Trust, solo para unos pocos productos y servicios; el resto puede seguir su registro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ukipo-2024-mucha",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "parte dispositiva",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/068",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Consulta propia en TMview (25 de diciembre de 2026): «neo traditional» da unas ochenta marcas con palabras parecidas, no revisadas una a una.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "neotradicional/af/069",
+   "seccion": "relaciones",
+   "tipo": "catalogo",
+   "texto": "Zodiaque (La Plume), cartel de Alphonse Mucha de 1896–97, está en el Art Institute of Chicago con el número 1925.844; la ficha lo da como dominio público.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aic-1925-844",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/070",
+   "seccion": "relaciones",
+   "tipo": "catalogo",
+   "texto": "The Seasons, cuatro paneles de Alphonse Mucha de 1897, está en el Art Institute of Chicago con el número 1982.435; la ficha lo da como dominio público.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aic-1982-435",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/071",
+   "seccion": "relaciones",
+   "tipo": "catalogo",
+   "texto": "Sarah Bernhardt, de Alphonse Mucha, c. 1898, está en el Art Institute of Chicago con el número 1965.236; la ficha la da como dominio público.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aic-1965-236",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "neotradicional/af/072",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Villain Arts, organizador de convenciones, no tiene categoría neotradicional en su lista de concursos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:villain-arts-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de categorías, leída entera"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/073",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade da un ejemplo de 9RL para lo grueso y 5RL para lo fino.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 54–55, tatuaje 62"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}

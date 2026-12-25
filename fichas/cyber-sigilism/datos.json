@@ -1,0 +1,2559 @@
+{
+ "id": "cyber-sigilism",
+ "nombre": "Cyber sigilism",
+ "alias": [
+  "cybersigilism",
+  "cyber-sigilism",
+  "cybersigil",
+  "nu-tribal",
+  "post-tribal",
+  "post-human tattoo",
+  "gen Z tribal",
+  "spiky tribal",
+  "neo-tribal"
+ ],
+ "clase": "estilo",
+ "familia": "negro",
+ "version_ficha": "v4",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "nombre": "Medio",
+  "historia": "Medio-bajo",
+  "maestros": "Bajo",
+  "rasgos_visuales": "Medio",
+  "tecnica_y_numeros": "Bajo",
+  "propiedad_intelectual": "Alto en la ley; medio en su aplicación al tatuaje"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje abstracto de línea fina y afilada, en negro o gris, que recorre el cuerpo como una vena o una espina. Junta signos de aire antiguo y estética digital.",
+  "se_reconoce_por": [
+   "Líneas finas que acaban en punta",
+   "Curvas que siguen el cuerpo",
+   "Piel libre entre líneas, como parte del dibujo",
+   "Formas abstractas, entre lo orgánico y lo mecánico",
+   "Simetría frecuente, no obligatoria"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "blackwork",
+    "diferencia": "El movimiento occidental de los 80 y 90 trabaja con masas gruesas de negro. Aquí mandan la línea y la punta."
+   },
+   {
+    "id": "biomecanico",
+    "diferencia": "Modela volumen y finge carne o máquina. Aquí se dibuja con línea y piel libre."
+   },
+   {
+    "id": "fine-line",
+    "diferencia": "Busca trazo limpio y delicado, con flores, letra o figura pequeña. Aquí la línea es agresiva y abstracta."
+   },
+   {
+    "id": "gotico-blackletter",
+    "diferencia": "La letra gótica se lee. Aquí las puntas no forman palabras."
+   }
+  ],
+  "ojo_con": [
+   "Si piden «un tribal moderno», aclara qué quieren. No mezcles motivos de pueblos vivos.",
+   "Con los años, los huecos muy estrechos se distinguen peor: deja aire.",
+   "Logotipos de grupos, símbolos de videojuegos y obra de Giger tienen dueño."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Lo usan la prensa ajena al tatuaje, el sector y un concurso (2025). Uso fechado más antiguo localizado: 10-11-2021, en TikTok. Aingelblood reivindica haberlo acuñado, sin fecha. Según 032c, la mayoría de los artistas asociados no se identifica con él.",
+  "af": [
+   "cyber-sigilism/af/001",
+   "cyber-sigilism/af/067",
+   "cyber-sigilism/af/002",
+   "cyber-sigilism/af/005",
+   "cyber-sigilism/af/006"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "principios de los 2000",
+   "inicio": 2000,
+   "fin": 2004,
+   "hecho": "Aingelblood sitúa aquí la estética, sobre todo en los videojuegos.",
+   "af": [
+    "cyber-sigilism/af/017"
+   ]
+  },
+  {
+   "visible": "finales de los 2010",
+   "inicio": 2017,
+   "fin": 2019,
+   "hecho": "Arranque en los clubes de Berlín, según 032c. Lugar discutido: también se dice Los Ángeles y Nueva York, y se supone Rusia.",
+   "af": [
+    "cyber-sigilism/af/011",
+    "cyber-sigilism/af/010",
+    "cyber-sigilism/af/012",
+    "cyber-sigilism/af/013",
+    "cyber-sigilism/af/068"
+   ]
+  },
+  {
+   "visible": "hacia 2020",
+   "inicio": 2019,
+   "fin": 2021,
+   "hecho": "Fecha que da el Design Museum Den Bosch, sin ciudad.",
+   "af": [
+    "cyber-sigilism/af/010"
+   ]
+  },
+  {
+   "visible": "abril de 2021",
+   "inicio": 2021,
+   "fin": 2021,
+   "hecho": "Pieza fechada más antigua que citan las fuentes: una espalda de Tweakt con Nusi Quero, en tinta blanca.",
+   "af": [
+    "cyber-sigilism/af/018"
+   ]
+  },
+  {
+   "visible": "10 de noviembre de 2021",
+   "inicio": 2021,
+   "fin": 2021,
+   "hecho": "La etiqueta #cybersigilism, en una publicación de TikTok de Aingelblood: uso fechado más antiguo localizado.",
+   "af": [
+    "cyber-sigilism/af/067"
+   ]
+  },
+  {
+   "visible": "2 de marzo de 2022",
+   "inicio": 2022,
+   "fin": 2022,
+   "hecho": "Dazed describe la tendencia y la llama «post-human» o «nu-tribal».",
+   "af": [
+    "cyber-sigilism/af/003"
+   ]
+  },
+  {
+   "visible": "13 de enero de 2023",
+   "inicio": 2023,
+   "fin": 2023,
+   "hecho": "The Daily Beast titula con «cybersigilism»: el uso en prensa más antiguo leído.",
+   "af": [
+    "cyber-sigilism/af/002"
+   ]
+  },
+  {
+   "visible": "abril–agosto de 2023",
+   "inicio": 2023,
+   "fin": 2023,
+   "hecho": "Exposición «Post-Tribal» en el Design Museum Den Bosch.",
+   "af": [
+    "cyber-sigilism/af/019"
+   ]
+  },
+  {
+   "visible": "12 de septiembre de 2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Categoría de concurso propia en el Orlando Tattoo Show.",
+   "af": [
+    "cyber-sigilism/af/020"
+   ]
+  },
+  {
+   "visible": "28 de mayo de 2026",
+   "inicio": 2026,
+   "fin": 2026,
+   "hecho": "Matt Lodder dice que no ha encontrado a quien lo empezó, y lo ve muy de moda entre jóvenes.",
+   "af": [
+    "cyber-sigilism/af/016",
+    "cyber-sigilism/af/021"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Aingelblood",
+   "vida": "nacimiento no localizado",
+   "papel": "Los Ángeles. Dice que el nombre salió de un proyecto suyo; la plataforma que gestiona sus reservas se lo atribuye. Rechaza «neo-tribal». No consta que fundara el estilo.",
+   "af": [
+    "cyber-sigilism/af/022",
+    "cyber-sigilism/af/005",
+    "cyber-sigilism/af/009"
+   ]
+  },
+  {
+   "nombre": "Giuliano Bolivar",
+   "vida": "nacimiento no localizado",
+   "papel": "Ámsterdam. Participó en la exposición «Post-Tribal» (2023).",
+   "af": [
+    "cyber-sigilism/af/023"
+   ]
+  },
+  {
+   "nombre": "Yatzil Ramirez",
+   "vida": "nacimiento no localizado",
+   "papel": "Ciudad de México. Relaciona el nombre con la magia, no con la tecnología. Fuente única.",
+   "af": [
+    "cyber-sigilism/af/024",
+    "cyber-sigilism/af/007"
+   ]
+  },
+  {
+   "nombre": "Jumi Su",
+   "vida": "nacimiento no localizado",
+   "papel": "Berlín. 032c cuenta con su voz; dice que el cybersigilism no define su obra. Fuente única.",
+   "af": [
+    "cyber-sigilism/af/024"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Fina.",
+    "af": [
+     "cyber-sigilism/af/026"
+    ]
+   },
+   {
+    "texto": "Afilada, acabada en punta.",
+    "af": [
+     "cyber-sigilism/af/027"
+    ]
+   },
+   {
+    "texto": "Cambia de grosor de golpe.",
+    "af": [
+     "cyber-sigilism/af/028"
+    ]
+   },
+   {
+    "texto": "La línea fina, en general, es más propensa al blowout.",
+    "af": [
+     "cyber-sigilism/af/035"
+    ]
+   },
+   {
+    "texto": "Demasiado hondo, contorno borroso; demasiado superficial, color perdido (técnica general).",
+    "af": [
+     "cyber-sigilism/af/036"
+    ]
+   },
+   {
+    "texto": "Antes de tatuar, resuelve cómo sale la aguja para cerrar la punta y dónde engorda el trazo.",
+    "af": [
+     "cyber-sigilism/af/066"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Negro o grises; hay casos en blanco y en rojo.",
+    "af": [
+     "cyber-sigilism/af/029"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "De la línea limpia, sin relleno, a la aguada gris o el brillo metálico.",
+    "af": [
+     "cyber-sigilism/af/030"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Avanza en curvas y sigue el contorno del cuerpo.",
+    "af": [
+     "cyber-sigilism/af/031"
+    ]
+   },
+   {
+    "texto": "La piel libre forma parte del dibujo.",
+    "af": [
+     "cyber-sigilism/af/032"
+    ]
+   },
+   {
+    "texto": "Simetría frecuente, pero opcional.",
+    "af": [
+     "cyber-sigilism/af/033"
+    ]
+   },
+   {
+    "texto": "Zonas: parte baja de la espalda, esternón, columna, clavícula y brazo.",
+    "af": [
+     "cyber-sigilism/af/034"
+    ]
+   },
+   {
+    "texto": "Lo pequeño se pierde antes: los huecos estrechos piden aire.",
+    "af": [
+     "cyber-sigilism/af/037"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Forma abstracta, a veces con iconos sueltos.",
+    "af": [
+     "cyber-sigilism/af/038"
+    ]
+   },
+   {
+    "texto": "Aspecto de vena.",
+    "af": [
+     "cyber-sigilism/af/039"
+    ]
+   },
+   {
+    "texto": "Mezcla de orgánico y mecánico.",
+    "af": [
+     "cyber-sigilism/af/040"
+    ]
+   },
+   {
+    "texto": "Trazo de circuito, opcional.",
+    "af": [
+     "cyber-sigilism/af/041"
+    ]
+   },
+   {
+    "texto": "Significado abierto.",
+    "af": [
+     "cyber-sigilism/af/042"
+    ]
+   },
+   {
+    "texto": "Una revista describe también motivos de inspiración nórdica, polinesia y celta: con los de un pueblo vivo, se para y se aclara.",
+    "af": [
+     "cyber-sigilism/af/063"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Línea fina y afilada.",
+   "af": [
+    "cyber-sigilism/af/026",
+    "cyber-sigilism/af/027"
+   ]
+  },
+  {
+   "texto": "Negro o grises.",
+   "af": [
+    "cyber-sigilism/af/029"
+   ]
+  },
+  {
+   "texto": "Forma abstracta, con aire orgánico y mecánico.",
+   "af": [
+    "cyber-sigilism/af/038",
+    "cyber-sigilism/af/040"
+   ]
+  },
+  {
+   "texto": "Dibujo que sigue el cuerpo.",
+   "af": [
+    "cyber-sigilism/af/031"
+   ]
+  },
+  {
+   "texto": "Piel libre entre líneas.",
+   "af": [
+    "cyber-sigilism/af/032"
+   ]
+  },
+  {
+   "texto": "Simetría, opcional.",
+   "af": [
+    "cyber-sigilism/af/033"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Masas negras gruesas, sin puntas finas: puede ser blackwork.",
+   "af": [
+    "cyber-sigilism/af/045"
+   ]
+  },
+  {
+   "texto": "Volumen modelado y materia fingida: puede ser biomecánico.",
+   "af": [
+    "cyber-sigilism/af/046"
+   ]
+  },
+  {
+   "texto": "Patrón repetido, geometría o mandala: puede ser ornamental.",
+   "af": [
+    "cyber-sigilism/af/047"
+   ]
+  },
+  {
+   "texto": "Huecos muy estrechos: revisar la separación entre líneas.",
+   "af": [
+    "cyber-sigilism/af/037",
+    "cyber-sigilism/af/043"
+   ]
+  },
+  {
+   "texto": "Motivo reconocible de una tradición viva: parar y aclararlo con el cliente.",
+   "af": [
+    "cyber-sigilism/af/048"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "linea_modulacion": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "negro": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "deformacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 2,
+   "base": "fuente"
+  },
+  "cobertura": {
+   "valor": 2,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "configuracion_aguja",
+   "valor": null,
+   "af": [],
+   "nota": "Sin cifra publicada para el estilo."
+  },
+  {
+   "parametro": "grosor_linea",
+   "valor": "fina",
+   "af": [
+    "cyber-sigilism/af/026"
+   ],
+   "nota": "Sin milímetros publicados."
+  },
+  {
+   "parametro": "separacion_entre_lineas",
+   "valor": "1,5 mm o más",
+   "af": [
+    "cyber-sigilism/af/043"
+   ],
+   "nota": "Convención general de diseño para piel; no es propia del estilo ni está medida."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "15–30 %",
+   "af": [
+    "cyber-sigilism/af/044"
+   ],
+   "nota": "Estimado en taller sobre foto plana, sin medir."
+  },
+  {
+   "parametro": "paleta",
+   "valor": "negro y grises",
+   "af": [
+    "cyber-sigilism/af/029"
+   ],
+   "nota": "Blanco y rojo, en casos sueltos."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "cyber sigilism tattoo",
+   "es": "tatuaje cyber sigilism"
+  },
+  {
+   "en": "sharp tapered lines",
+   "es": "líneas afiladas que acaban en punta"
+  },
+  {
+   "en": "fine black linework",
+   "es": "trazo fino en negro"
+  },
+  {
+   "en": "spiky organic forms",
+   "es": "formas orgánicas con pinchos"
+  },
+  {
+   "en": "vein-like branching",
+   "es": "ramificación en forma de vena"
+  },
+  {
+   "en": "negative space",
+   "es": "espacio negativo"
+  },
+  {
+   "en": "body-contour flow",
+   "es": "dibujo que sigue el cuerpo"
+  },
+  {
+   "en": "mirrored symmetry",
+   "es": "simetría en espejo"
+  },
+  {
+   "en": "abstract sigil shape",
+   "es": "forma abstracta de sigilo"
+  },
+  {
+   "en": "organic-mechanical hybrid",
+   "es": "híbrido orgánico y mecánico"
+  },
+  {
+   "en": "circuit-style linework",
+   "es": "trazo de circuito"
+  },
+  {
+   "en": "chrome highlights",
+   "es": "brillos de cromo"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "influido_por",
+   "con": "biomecanico",
+   "texto": "Toma recursos del lenguaje de Giger, con línea y piel libre en lugar de volumen.",
+   "af": [
+    "cyber-sigilism/af/049",
+    "cyber-sigilism/af/050"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "blackwork",
+   "texto": "Se lee como regreso del estilo occidental de los 90; los separa el trazo, fino aquí y grueso allí.",
+   "af": [
+    "cyber-sigilism/af/052",
+    "cyber-sigilism/af/053",
+    "cyber-sigilism/af/054"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "fine-line",
+   "texto": "Comparten la línea fina; Orlando 2025 los juzga aparte.",
+   "af": [
+    "cyber-sigilism/af/026",
+    "cyber-sigilism/af/020"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "gotico-blackletter",
+   "texto": "Los acerca el logotipo de metal, hecho de puntas.",
+   "af": [
+    "cyber-sigilism/af/051"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "ornamental-mandala",
+   "texto": "Los dos pueden ser simétricos y seguir el cuerpo; el ornamental repite patrón.",
+   "af": [
+    "cyber-sigilism/af/047",
+    "cyber-sigilism/af/033"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Post-Tribal (exposición)",
+   "autor": "Diecisiete participantes, entre ellos Giuliano Bolivar",
+   "fecha": "2023-04-01 a 2023-08-13",
+   "institucion": "Design Museum Den Bosch (Países Bajos)",
+   "inventario": "exposición temporal; no es pieza de colección",
+   "url": "https://designmuseum.nl/tentoonstellingen/post-tribal/",
+   "derechos": "Imágenes y obras con derechos: solo consulta.",
+   "af": [
+    "cyber-sigilism/af/019",
+    "cyber-sigilism/af/023"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "El estilo es libre: el derecho de autor protege expresiones concretas, no ideas ni métodos (ADPIC, art. 9.2).",
+  "La pieza no lo es: el dibujo es obra, y reproducirlo o transformarlo corresponde a su autor durante su vida y 70 años más (TRLPI, arts. 10, 17, 18, 21 y 26).",
+  "Logotipos de grupos de metal y emblemas de videojuegos: son dibujos con dueño y pueden ser además marca. No se copian ni se calcan.",
+  "La obra de H. R. Giger está protegida en España hasta el 31 de diciembre de 2084.",
+  "La obra de los tatuadores citados no se copia.",
+  "Nombre: TMview no mostraba ninguna marca con «cybersigilism» o «cyber sigilism» el 25 de diciembre de 2026. Repetir la consulta en la revisión de 2027.",
+  "Es orientación, no asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "media",
+  "aviso": "Se vende a menudo como «el tribal de la generación Z». El canon no lo llama así: no procede de una tradición viva ni la sustituye. Los motivos māori, polinesios o de otros patrimonios no se mezclan aquí; quien los busque, a un practicante de esa cultura.",
+  "af": [
+   "cyber-sigilism/af/004",
+   "cyber-sigilism/af/008",
+   "cyber-sigilism/af/009",
+   "cyber-sigilism/af/055",
+   "cyber-sigilism/af/056"
+  ]
+ },
+ "notas_estilo": [
+  "Fecha de revisión: diciembre de 2027. Es un estilo joven: nombre, lugar de origen y límites siguen discutidos.",
+  "Clase «estilo» 🛠: fija línea, paleta y forma, y aguanta un cambio de tema. Con blackwork comparte solo el negro.",
+  "«Nu-tribal», «post-tribal» y «gen Z tribal» son solo alias de búsqueda; el canon no los usa como nombre.",
+  "Aingelblood rechaza «neo-tribal», no «cybersigilism».",
+  "Berlín es la versión con más indicios, no probada. Esquire India e iNKPPL la repiten sin prueba nueva."
+ ],
+ "vacios": [
+  "Quién lo empezó y dónde: Berlín, Los Ángeles, Nueva York y Rusia tienen una sola fuente propia cada una.",
+  "Usos del nombre anteriores a noviembre de 2021. Un boletín del sector dice reproducir la primera publicación con la etiqueta, solo para suscriptores.",
+  "Magia del caos: ninguna fuente leída la relaciona con el estilo.",
+  "No se ha localizado ningún trabajo académico dedicado al estilo.",
+  "No se ha localizado ningún tatuaje de este estilo catalogado por un museo.",
+  "Fecha de los artículos de 032c y Miami New Times.",
+  "Agujas, grosor, porcentaje de negro y envejecimiento: sin cifras publicadas.",
+  "Instagram entre 2016 y 2021, sin revisar: ahí deberían estar las primeras piezas fechadas de Berlín, Nueva York o Rusia."
+ ],
+ "fuentes": [
+  {
+   "id": "src:george-sf-032c",
+   "apa": "George, C. (s. f.). Cybersigilism: The forever trend. 032c.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, revista de cultura y moda ajena al tatuaje; sin fecha visible, posterior a abril de 2023 porque da por pasada una exposición abierta ese mes",
+   "grupo": "032c",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://032c.com/magazine/cybersigilism-the-forever-trend",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yalcinkaya-2022",
+   "apa": "Yalcinkaya, G. (2022, 2 de marzo). Grimes’ «alien scars» are fuelling the post-human tattoo trend. Dazed.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, revista de cultura ajena al tatuaje",
+   "grupo": "dazed",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.dazeddigital.com/beauty/article/55568/1/grimes-alien-scars-fuel-the-post-human-tattoo-trend",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:meehan-2025",
+   "apa": "Meehan, T. (2025, 13 de mayo; act. 26-02-2026). Tattoo inspiration: 7 cybersigilism artists to follow now. Dazed.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, revista de cultura ajena al tatuaje",
+   "grupo": "dazed",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.dazeddigital.com/beauty/article/65676/1/tattoo-inspiration-7-cybersigilism-artists-follow-nu-tribal-giger-y2k-instagram",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:holmes-2023",
+   "apa": "Holmes, H. (2023, 13 de enero). Tattooing’s biggest trend is spooky, sensual cybersigilism. The Daily Beast.",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, medio generalista",
+   "grupo": "daily-beast",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.thedailybeast.com/tattooings-biggest-trend-is-spooky-sensual-cybersigilism/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:in-the-know-sf",
+   "apa": "In The Know by Yahoo. (s. f.). What is a cybersigilism tattoo? Some love it, and some say this new tattoo style is «tribal tattoos on keto».",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "medio generalista; sin firma ni fecha visibles, posterior a diciembre de 2022 por lo que cita; sin autor identificado, baja a C (auditoría 2.0)",
+   "grupo": "yahoo",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://sg.news.yahoo.com/cybersigilism-tattoo-love-tattoo-style-171720879.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kato-sf",
+   "apa": "Kato, B. (s. f.). Gen Z’s replaces millennial tribal tattoo trend with cybersigilism — what is it? New York Post. (Leído en la reproducción de AOL).",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, diario generalista; sin fecha visible en la copia leída",
+   "grupo": "new-york-post",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.aol.com/gen-z-replaces-millennial-tribal-171104607.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:miami-new-times-sf",
+   "apa": "Miami New Times. (s. f.). Are cybersigilism tattoos Gen Z’s tribal trend?",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "semanario local generalista, con entrevistas propias; sin firma ni fecha visibles; sin autor identificado, baja a C (auditoría 2.0)",
+   "grupo": "miami-new-times",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.miaminewtimes.com/?p=40476200",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:oregan-reidy-2024",
+   "apa": "O’Regan-Reidy, E. (2024, 8 de diciembre). Why Gen Z is obsessed with cyber sigilism tattoos and their mystical origins. Screenshot.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, medio de cultura juvenil ajeno al tatuaje",
+   "grupo": "screenshot",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://screenshot-media.com/the-future/trends/cyber-sigilism-tattoos-origins",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tarafdar-2026",
+   "apa": "Tarafdar, A. (2026; act. 14-01-2026). Why is cybersigilism everywhere? Here’s all you need to know. Esquire India.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, revista de moda ajena al tatuaje; no cita fuentes",
+   "grupo": "esquire-india",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.esquireindia.co.in/amp/story/style/just-landed/why-is-cybersigilism-everywhere-heres-all-you-need-to-know",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:design-museum-2023",
+   "apa": "Design Museum Den Bosch. (2023). Post-Tribal [Exposición, 1 de abril a 13 de agosto de 2023].",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "página de exposición de un museo de diseño",
+   "grupo": "design-museum-den-bosch",
+   "tipo": "museo",
+   "idioma": "nl",
+   "url": "https://designmuseum.nl/tentoonstellingen/post-tribal/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yeoh-2026-lodder",
+   "apa": "Yeoh, B. (2026, 28 de mayo). Matt Lodder on tattoos, memory and the history written on skin [Entrevista; transcripción retocada con IA]. Then Do Better.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "entrevista a un historiador del arte especializado en tatuaje, en un medio ajeno al sector; la página avisa de posibles errores de transcripción",
+   "grupo": "lodder",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.thendobetter.com/arts/2026/5/28/matt-lodder-on-tattoos-memory-and-the-history-written-on-skin",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bernstein-2023",
+   "apa": "Bernstein, J. (2023, 19 de mayo). Cool tribal tattoo. Is it from the ’90s? The New York Times. (Leído en la reproducción de Artdaily).",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "periodista identificado, prensa generalista de referencia",
+   "grupo": "nyt",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://artdaily.com/news/157587/Cool-tribal-tattoo--Is-it-from-the--90s-",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento y categorías de concurso, 12–14 de septiembre de 2025 [Documento público].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:novikov-2026-cyber-sigilism",
+   "apa": "Novikov, A. (2026, 10 de diciembre; act. 12-12-2026). Cyber sigilism: The tattoo style explained. iNKPPL Tattoo Magazine.",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/styles/cyber-sigilism",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cocreate-2025",
+   "apa": "CO:CREATE. (2025, 12 de enero). The roots and aesthetics of cybersigilism tattoos.",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "plataforma comercial de reservas de tatuaje, que gestiona citas de Aingelblood; artículo sin firma",
+   "grupo": "cocreate",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://cocreate.ink/post/cybersigilism-tattoo-style",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cocreate-sf-aingelblood",
+   "apa": "CO:CREATE. (s. f.). Aingelblood [Perfil de reservas].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "perfil comercial de la propia persona",
+   "grupo": "cocreate",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://www.cocreate.ink/@cybersigilism",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Kristensen, L. (2015). The technique and craftsmanship of tattooing in the professional tattoo parlour. En J. Serup, N. Kluger y W. Bäumler (Eds.), Tattooed skin and health (pp. 31–36). Karger.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo de un tatuador en un libro académico de acceso abierto: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria firmada sobre un modelo matemático; no es un estudio con personas",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adpic-1994",
+   "apa": "Organización Mundial del Comercio. (1994). Acuerdo sobre los ADPIC (TRIPS), art. 9.2.",
+   "anio": 1994,
+   "clase": "A",
+   "motivo_clase": "tratado internacional",
+   "grupo": "omc",
+   "tipo": "ley",
+   "idioma": "en",
+   "url": "https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, leída en copia oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ap-2014-giger",
+   "apa": "Associated Press. (2014, 13 de mayo). H.R. Giger, «Alien» artist, dies at 74. CBS News.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias, ajena al tatuaje",
+   "grupo": "associated-press",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.cbsnews.com/amp/news/h-r-giger-alien-artist-dies-at-74",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tmview-2026",
+   "apa": "TMview. (2026). Búsqueda «contiene» de «cybersigilism» y «cyber sigilism» [Consulta propia del 25 de diciembre de 2026].",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "base de marcas de la red europea de oficinas; avisa de que no es registro oficial",
+   "grupo": "tmview",
+   "tipo": "registro",
+   "idioma": "es",
+   "url": "https://www.tmdn.org/tmview/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:underblast-2025",
+   "apa": "Berg, R. C., y Fields, C. (2025, 23 de mayo). Underground tattoo takes over the world: Eurotrash vs. cybersigilism. Underblast [Boletín en Substack].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "boletín de dos tatuadores; defiende el origen en Los Ángeles",
+   "grupo": "underblast",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://underblast.substack.com/p/underground-tattoo-takes-over-the",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:dazed-2021",
+   "apa": "Dazed. (2021, 12 de abril). Grimes has tattooed «painful, beautiful alien scars» across her whole back.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "revista cultural ajena al tatuaje",
+   "grupo": "dazed",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.dazeddigital.com/beauty/article/52462/1/grimes-has-tattooed-painful-beautiful-alien-scars-across-her-whole-back",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "cyber-sigilism/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Cybersigilism» o «cyber sigilism» funciona como nombre de estilo en prensa ajena al tatuaje (The Daily Beast, 2023; Dazed, 2025; 032c, sin fecha) y en un concurso del sector (Orlando Tattoo Show, 2025).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:holmes-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y párrafo inicial",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Cybersigilism», viernes 12-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En prensa, el uso fechado más antiguo leído de «cybersigilism» es del 13 de enero de 2023 (The Daily Beast). Yahoo remite a otro de diciembre de 2022, que no se ha podido leer.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:holmes-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y fecha de publicación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:in-the-know-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "remisión a un artículo de diciembre de 2022 con la tatuadora Alissa Jung",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El mismo aspecto circula como «post-human» y «nu-tribal»: así lo llama Dazed en 2022 y en 2025, y así lo recoge el Design Museum Den Bosch en 2023, que no escribe «cybersigilism».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yalcinkaya-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo que da nombre a la tendencia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:design-museum-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular e introducción: iguala los dos nombres"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Parte de la prensa lo presenta como el «tribal» de la generación Z.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora: «Gen Z tribal», como nombre coloquial",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miami-new-times-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kato-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/005",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Aingelblood, que tatúa en Los Ángeles, reivindica haber acuñado el término, nacido de un proyecto propio. No da fecha.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Aingelblood sobre el término",
+     "interesada": true
+    },
+    {
+     "fuente": "src:cocreate-sf-aingelblood",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "texto de presentación; es la misma voz y no suma como segundo apoyo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/006",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Según 032c, la mayoría de los artistas asociados al término «cybersigilism» nunca se identificó con él o ha dejado de hacerlo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/007",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Yatzil Ramirez (Ciudad de México) y Lua Hills (Miami), que tatúan, relacionan el nombre con la magia: «sigil» es, en inglés, un signo mágico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Yatzil Ramirez",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miami-new-times-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Lua Hills",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/008",
+   "seccion": "etiqueta",
+   "tipo": "valoracion",
+   "texto": "La historiadora Anna Felicity Friedman y Aingelblood cuestionan por separado que «tribal» dé nombre a un estilo occidental.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Friedman",
+     "interesada": false
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Aingelblood sobre «neo-tribal»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/009",
+   "seccion": "etiqueta",
+   "tipo": "valoracion",
+   "texto": "Aingelblood rechaza la etiqueta «neo-tribal» y pide reservar «tribal» a las culturas que lo practican con significado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Aingelblood sobre «neo-tribal»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/010",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El estilo toma forma entre finales de la década de 2010, según 032c, y hacia 2020, según el Design Museum Den Bosch, que lo describe sin nombrarlo «cybersigilism».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora, párrafo sobre Berlín",
+     "interesada": false
+    },
+    {
+     "fuente": "src:design-museum-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tarafdar-2026",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el origen: década de 2010",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/011",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "La periodista Cassidy George sitúa el arranque del cyber sigilism en los clubes de Berlín.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora, párrafo sobre Berlín",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tarafdar-2026",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "repite Berlín sin citar fuente; independencia no probada",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miami-new-times-sf",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el origen: Nueva York",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "cyber-sigilism/af/012",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Miami New Times sitúa el origen en la escena del tatuaje de Nueva York, unos cuatro años antes de un artículo sin fecha visible.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:miami-new-times-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora, párrafo sobre Berlín",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "cyber-sigilism/af/013",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "Matt Lodder, historiador del tatuaje, conjetura que el cyber sigilism pudo venir de Rusia. Lo presenta como suposición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yeoh-2026-lodder",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre estilos recientes",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/014",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Esquire India (2026) repite el origen berlinés sin citar fuente y comparte muchos ejemplos con 032c.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tarafdar-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el origen y ejemplos de moda y música",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/015",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La guía de iNKPPL (2026) toma el origen berlinés de una wiki que remite a 032c.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/016",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El cyber sigilism no tiene iniciador identificado: Lodder lo buscó sin encontrarlo e iNKPPL deja la pregunta abierta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yeoh-2026-lodder",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre estilos recientes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:underblast-2025",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "atribuye el origen a Aingelblood"
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "cyber-sigilism/af/017",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Aingelblood remonta la estética a principios de los 2000, sobre todo a la cultura del videojuego.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Aingelblood sobre la estética",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/018",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La pieza fechada más antigua que citan las fuentes leídas es de abril de 2021: la espalda de la cantante Grimes, de Tweakt con Nusi Quero, en tinta blanca.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:dazed-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "noticia del 12-04-2021: autores y tinta blanca"
+    },
+    {
+     "fuente": "src:yalcinkaya-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tatuaje de 2021",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miami-new-times-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "la nombra como ejemplo del estilo, sin fecha",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/019",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El Design Museum Den Bosch (Países Bajos) expuso «Post-Tribal» del 1 de abril al 13 de agosto de 2023: tatuaje, cerámica, mueble, joya y diseño digital.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:design-museum-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición y fechas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pregunta a Giuliano Bolivar sobre la exposición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/020",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El Orlando Tattoo Show (12-9-2025) lo juzga aparte de «Tribal», «Blackwork», «Fineline» y biomecánico. Pide negro marcado, espacio negativo o geometría y aspecto «futuristic or coded»; no nombra la línea fina ni las puntas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Cybersigilism», viernes 12-09-2025, y lista de categorías",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/021",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "En 2026 Lodder lo ve popular y muy de moda entre jóvenes, y cree que Instagram ha reducido la vida de las tendencias de una década a un par de años.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yeoh-2026-lodder",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre estilos recientes",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/022",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "CO:CREATE, la plataforma que gestiona sus reservas, atribuye a Aingelblood el origen del término.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cocreate-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el origen del término",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/023",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Giuliano Bolivar, que tatúa en Ámsterdam, participó en la exposición «Post-Tribal».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de Giuliano Bolivar y pregunta sobre la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:design-museum-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de participantes",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/024",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "032c entrevista a Yatzil Ramirez (Ciudad de México) y a Jumi Su (Berlín), artistas visuales y del tatuaje. Su dice que el cybersigilism no es el marco que define su obra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Yatzil Ramirez y de Jumi Su",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/025",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Dazed (2025) recomienda a siete artistas que trabajan en Londres, París, Montreal, Berlín, Los Ángeles, Nueva York y Seúl. Ninguno se pronuncia ahí sobre la etiqueta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de los siete artistas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/026",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El cyber sigilism se dibuja con línea fina.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Kimberly Baltzer-Jaray",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yalcinkaya-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de los tatuajes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:in-the-know-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación con el «tribal»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kato-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/027",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El trazo del cyber sigilism es afilado y acaba en punta: las fuentes hablan de lanzas, pinchos y extremos agudos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:holmes-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fichas de Kyle y de Yuki",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kato-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:in-the-know-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de rasgos visuales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/028",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el cyber sigilism el grosor de la línea cambia de golpe.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de rasgos visuales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/029",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El cyber sigilism se hace en negro o en grises; hay casos en blanco y en rojo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yalcinkaya-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de los tatuajes; pieza en tinta blanca",
+     "interesada": false
+    },
+    {
+     "fuente": "src:in-the-know-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oregan-reidy-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kato-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo; pieza roja",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Cybersigilism», viernes 12-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de rasgos visuales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La sombra varía en el cyber sigilism: de la línea limpia, sin relleno, a la aguada gris o el brillo metálico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oregan-reidy-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pie de foto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cocreate-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartados sobre sombra y color",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miami-new-times-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del trabajo de Navii",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El dibujo del cyber sigilism avanza en curvas y sigue el contorno del cuerpo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yalcinkaya-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de los tatuajes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oregan-reidy-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita de Axiom Tattoo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de rasgos visuales",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cocreate-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre composición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/032",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el cyber sigilism la piel libre entre las líneas forma parte del dibujo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Cybersigilism», viernes 12-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de rasgos visuales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "cyber-sigilism/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La simetría es frecuente en el cyber sigilism, pero opcional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Cybersigilism», viernes 12-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de rasgos visuales",
+     "interesada": false
+    },
+    {
+     "fuente": "src:holmes-2023",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo: da la simetría por rasgo propio",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "cyber-sigilism/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El cyber sigilism se coloca a menudo en la parte baja de la espalda; también en esternón, columna, clavícula y brazo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oregan-reidy-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre zonas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre colocación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade ve la línea fina más propensa a emborronarse (blowout). Habla de la línea fina en general, no de este estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 190",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Si la aguja entra demasiado, el contorno queda borroso; si se queda corta, el color se pierde. Es técnica general.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "Kristensen, p. 34",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/037",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Lo pequeño se pierde antes: lo calcula un modelo matemático (Eames, 2011), e iNKPPL lo aplica a los huecos estrechos del cyber sigilism. No hay seguimiento medido en personas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «the small details in a tattoo…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre curación y paso del tiempo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/038",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La forma del cyber sigilism es sobre todo abstracta, a veces con iconos: corazones, estrellas, alas, cruces, mariposas o dagas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Cybersigilism», viernes 12-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora, párrafo sobre motivos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cocreate-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre figuras ocultas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tarafdar-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/039",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La comparación más repetida al describir el cyber sigilism es la vena: la usan 032c, Dazed, The Daily Beast y Yahoo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yalcinkaya-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de los tatuajes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:holmes-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:in-the-know-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/040",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El cyber sigilism mezcla aspecto orgánico y mecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora",
+     "interesada": false
+    },
+    {
+     "fuente": "src:design-museum-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición: naturaleza y técnica",
+     "interesada": false
+    },
+    {
+     "fuente": "src:holmes-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/041",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El trazo de circuito es un recurso opcional del cyber sigilism.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Cybersigilism», viernes 12-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oregan-reidy-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita de Mantle Tattoo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tarafdar-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/042",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Su significado es abierto: Miami New Times lo contrasta con la carga cultural e histórica de los tatuajes de tradición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:miami-new-times-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación con tatuajes hawaianos y samoanos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/043",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "McDade recoge la convención de separar las líneas del diseño 1,5 mm o más. Vale para cualquier estilo y no es una medición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 163",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/044",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "En el cyber sigilism el negro ocupa entre el 15 y el 30 % del dibujo, estimado sobre foto plana.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "cyber-sigilism/af/045",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Una pieza de masas negras gruesas, sin puntas finas, se acerca al blackwork.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "cyber-sigilism/af/046",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Una pieza con volumen modelado y materia fingida se acerca al biomecánico.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "cyber-sigilism/af/047",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Una pieza de patrón repetido, geometría o mandala se acerca al ornamental.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "cyber-sigilism/af/048",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "Para iNKPPL, el debate sobre apropiación se vuelve concreto cuando la referencia trae un motivo reconocible de una tradición viva.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre apropiación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/049",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El cyber sigilism toma recursos del lenguaje visual de H. R. Giger.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora, párrafo sobre influencias",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yalcinkaya-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de los tatuajes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre referencias visuales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/050",
+   "seccion": "relaciones",
+   "tipo": "valoracion",
+   "texto": "Kimberly Baltzer-Jaray, profesora de filosofía y estudiosa del tatuaje, ve el cyber sigilism como evolución de la idea de lo biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Kimberly Baltzer-Jaray",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/051",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Al cyber sigilism se le reconoce parentesco con los logotipos de grupos de metal.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora, párrafo sobre influencias",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre referencias visuales",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tarafdar-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/052",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Se lee como regreso transformado del estilo occidental que en los 90 se llamó «tribal», con nostalgia Y2K.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:design-museum-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Kimberly Baltzer-Jaray",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kato-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y comparación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/053",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Al cyber sigilism lo separa del estilo occidental de los 90 el trazo: línea fina en lugar de masas y líneas gruesas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:design-museum-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:in-the-know-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación con el «tribal»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miami-new-times-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación con el «tribal»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/054",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "032c define el cybersigilism como una forma de blackwork.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo inicial",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/055",
+   "seccion": "relaciones",
+   "tipo": "valoracion",
+   "texto": "El Design Museum Den Bosch recuerda que la mezcla de motivos maoríes, hawaianos y aztecas de los 90 se ve hoy a menudo como apropiación cultural; Baltzer-Jaray extiende la crítica a buena parte del tatuaje occidental.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:design-museum-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Kimberly Baltzer-Jaray",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/056",
+   "seccion": "relaciones",
+   "tipo": "valoracion",
+   "texto": "La crítica alcanza al cyber sigilism: Esquire India (2026) habla de estética indígena tomada sin contexto y un tatuador de Denver, en Dazed (2022), avisa de la moda de reinterpretar lo «tribal».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tarafdar-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre apropiación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yalcinkaya-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Daniel, de Sinkhole",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oregan-reidy-2024",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "cita de Rebecca Mitchell, de ELLE Australia, que lo ve libre de apropiación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "cyber-sigilism/af/057",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "El 25 de diciembre de 2026 TMview no mostraba ninguna marca que contuviera «cybersigilism» o «cyber sigilism».",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:tmview-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "búsqueda «contiene» hecha para el canon; nota registros/marcas-2026-12-25.md",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "cyber-sigilism/af/058",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "El Acuerdo sobre los ADPIC (art. 9.2) limita el derecho de autor a las expresiones y deja fuera las ideas, los procedimientos y los métodos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adpic-1994",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 9.2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/059",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "La ley española protege el dibujo como obra y reserva a su autor reproducirlo y transformarlo durante su vida y 70 años más.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 10.1.e, 17, 18, 21 y 26",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/060",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "La obra de H. R. Giger está protegida en España hasta el 31 de diciembre de 2084, por el plazo general de setenta años tras su muerte.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 26 y 30",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ap-2014-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fecha de la muerte",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/061",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "The New York Times (2023) retrata en Berlín a dos tatuadores de la vuelta del estilo que en los 90 se llamó «tribal».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasajes sobre los dos tatuadores de Berlín"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/062",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El estilo occidental que Tattootime llamó «New Tribalism» en 1982 y que en los 90 se llamó «tribal» tiene en Leo Zulueta a su pionero y divulgador reconocido en Estados Unidos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de Zulueta"
+    },
+    {
+     "fuente": "src:novikov-2026-cyber-sigilism",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "mención de Zulueta en el apartado de antecedentes"
+    },
+    {
+     "fuente": "src:cocreate-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "mención de Zulueta"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "cyber-sigilism/af/063",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Esquire India describe también, dentro de este estilo, motivos de inspiración nórdica, polinesia y celta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tarafdar-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del repertorio"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/064",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "032c cita los logotipos de metal de Christophe Szpajdel como referencia del estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los logotipos de metal"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/065",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En programación, «sigil» es un prefijo que marca un nombre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cocreate-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el origen del término"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/066",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver cómo sale la aguja para cerrar la punta, dónde engorda el trazo, el calco con el cliente de pie si la pieza es simétrica y si el gris claro o el blanco se verán en esa piel.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "cyber-sigilism/af/067",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso fechado más antiguo localizado del nombre es del 10 de noviembre de 2021: la etiqueta #cybersigilism en una publicación de TikTok de Aingelblood, que reproduce el boletín Underblast.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:underblast-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pie de la captura: publicación de @cybersigils del 10-11-2021"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "cyber-sigilism/af/068",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Underblast sitúa el origen del estilo en Los Ángeles, con Aingelblood, y dice que Aingelblood se hizo viral en TikTok en 2020.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:underblast-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre el origen y sobre 2020"
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo, voz de la autora, párrafo sobre Berlín"
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  }
+ ]
+}

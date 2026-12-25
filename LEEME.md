@@ -1,26 +1,41 @@
-# CANON-TATUAJE-CORE · Exportación para apps (2026-12-23)
+# Para las apps · versión 2.0.0 (25-12-2026)
 
-> **Atención: el esquema de `canon-resumido.json` cambia respecto al del 12-12-2026.** Una app hecha para el anterior debe adaptarse antes de usar este. Los cambios están en el campo `esquema`.
+> **La versión 2.0.0 conserva las claves de la del 23-12-2026 y añade otras.** Dos avisos si ya leías la anterior: en Blackwork, `rasgos_habituales` pasa de objeto a lista, como en los demás; y en `numeros` la rama ya no va en el nombre del parámetro (`porcentaje_negro_blackout`), sino en `ambito`. El resto está en el campo `esquema` del JSON.
 
 **Qué lee cada app**
-- `canon-resumido.json` → Tiny Ink e InkFlow.
-- `canon-completo.md` → TattooVault: las 8 fichas completas con sus fuentes.
-- `canon-academia.md` → Ruthless Academy: fichas didácticas.
-- Las apps **solo leen**: nunca escriben en estos archivos ni en el canon. Pueden proponer cambios.
+- `canon-resumido.json` → Tiny Ink e InkFlow. Su forma está descrita en `esquema/canon-resumido.schema.json`.
+- `canon-completo.md` → TattooVault: las fichas completas con sus fuentes.
+- `canon-academia.md` → Ruthless Academy: las mismas fichas, ordenadas para estudiar.
+- `datos/` → el detalle de cada frase y de cada fuente, para quien quiera enseñarlo.
 
-**`uso_normas`: orientativas.** `rasgos_habituales` (antes `define`) y `senales_para_revisar` (antes `rompe`) nunca sirven para rechazar un diseño. En Blackwork, los rasgos van por subestilo.
+Las apps **solo leen**. Pueden proponer cambios; nunca escriben aquí.
 
-**`politicas_globales`: lo único que se aplica como regla.** Cada política lleva su `accion`:
+**Dirección fija:** `https://raw.githubusercontent.com/castilloruthlesstattoo/canon-tatuaje-core/main/canon-resumido.json`. Guarda una copia en la app y compara `version` una vez al día.
+
+**Normas que orientan.** `rasgos_habituales` y `senales_para_revisar` nunca sirven para rechazar un diseño.
+
+**`politicas_globales`: lo único que se aplica como regla.** Cada una lleva su `accion`:
 - `bloquear_generacion`: la app no genera la imagen y explica por qué.
 - `pasar_a_persona`: no decide la app; lo revisa una persona del estudio.
 - `avisar_cliente`: se informa y decide el cliente; no bloquea.
 - `no_usar_como_significado`: no se ofrece esa lectura; el motivo no se bloquea.
+- `orientar_tatuador`: consejo de oficio para quien tatúa; no se enseña al cliente como un problema.
 
-Hay que respetar el `alcance` de cada política: el veto de tradiciones indígenas, por ejemplo, no filtra búsquedas, clases, textos ni perfiles.
+Respeta el `alcance` de cada política. El veto de tradiciones indígenas, por ejemplo, es solo para generar imágenes: no filtra búsquedas, clases ni textos.
 
-**`validado`**
-- `true`: ese dato concreto tiene ✅ propio en su ficha.
-- `false`: todo lo demás: los valores 🛠 (convención de oficio Ruthless, sin validar), los de fuente única ⚠️ y las mediciones propias 📏, que todavía no ha repetido nadie externo.
-- `"valor": null`: no hay valor. No lo rellenes ni lo estimes.
+**Lo nuevo por estilo**
+- `en_10_segundos`: qué es, cómo se reconoce, con qué se confunde y con qué hay que tener cuidado.
+- `perfil_visual`: diez ejes de 0 a 4 para comparar estilos. `base` dice si sale de una fuente, de una medición o del taller. Sirve para ordenar y sugerir, no para aprobar.
+- `relaciones`: con qué estilos se confunde, de cuáles viene, con cuáles comparte recursos.
+- `cronologia`, `maestros`, `piezas_de_referencia`, `sensibilidad` y `vacios`.
+- `af`: identificadores de las afirmaciones que respaldan cada dato.
 
-**Avisos.** La información legal está a 23-12-2026 y no es asesoramiento legal. El canon no autoriza reproducir diseños de artistas vivos ni obra protegida.
+**`base_comun`: lo que vale para todos los estilos.** Piel, envejecimiento, zonas, piel oscura, reacciones, curación, tintas y ley en España. Trae `avisos_para_apps`: cuándo saltar, qué decir y con qué `accion`. Ninguno bloquea. El color de la piel nunca es motivo para negar un diseño.
+
+**Lo nuevo en general:** `base_comun`, `familias`, `clave_identificacion` (ocho preguntas para reconocer un estilo) y `regla_de_clasificacion`.
+
+**Números.** Un mismo `parametro` puede repetirse con distinto `ambito`: vale solo para esa rama. `validado: true` solo si todas sus pruebas son ✅. `alcance` dice si una medición es un caso de estudio o un rango provisional. `"valor": null` significa que no hay valor: no lo rellenes ni lo estimes.
+
+**Maestros.** Sus nombres son para contar historia. No van en prompts ni en búsquedas de «al estilo de».
+
+**Avisos.** La información legal está a 25-12-2026 y no es asesoramiento legal. El canon no autoriza a reproducir diseños de artistas vivos ni obra protegida.

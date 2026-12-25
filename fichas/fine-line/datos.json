@@ -1,0 +1,3192 @@
+{
+ "id": "fine-line",
+ "nombre": "Fine Line",
+ "alias": [
+  "línea fina",
+  "fineline",
+  "single needle",
+  "aguja única"
+ ],
+ "clase": "estilo",
+ "familia": "fine-line",
+ "version_ficha": "v5",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "nombre": "Medio-alto",
+  "historia": "Medio-alto",
+  "referentes": "Medio-alto",
+  "corea": "Alto",
+  "rasgos_visuales": "Medio",
+  "tecnica": "Medio",
+  "envejecimiento": "Medio como mecanismo; nulo como plazo",
+  "numeros": "Bajo",
+  "propiedad_intelectual": "Alto en la ley; medio en su aplicación"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje de trazo muy fino y limpio, hecho con una sola aguja o una agrupación mínima. Suele ser pequeño, negro y casi sin sombra. Hereda la aguja única del tatuaje chicano y carcelario de California.",
+  "se_reconoce_por": [
+   "Línea muy fina, pareja y limpia",
+   "Tamaño pequeño y motivo suelto",
+   "Negro; a veces, color",
+   "Sombra mínima o ninguna",
+   "Flores, letra fina y signos mínimos"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "chicano",
+    "diferencia": "Comparten la aguja única. El chicano tiene repertorio, letra, gris suave e historia propios."
+   },
+   {
+    "id": "realismo",
+    "diferencia": "Construye con sombra. El microrrealismo es subestilo suyo, aunque comparta tamaño."
+   },
+   {
+    "id": "cyber-sigilism",
+    "diferencia": "Su línea también es fina, pero afilada, agresiva y abstracta."
+   },
+   {
+    "id": "ignorant",
+    "diferencia": "Puede compartir trazo fino y sin sombra; su dibujo es torpe a propósito."
+   },
+   {
+    "id": "ilustrativo",
+    "diferencia": "Imita una técnica de dibujo y construye con trama, punto o boceto."
+   }
+  ],
+  "ojo_con": [
+   "La línea engorda con facilidad si la aguja entra de más.",
+   "Manos, dedos, pies y cara interna del muslo conservan peor el trazo.",
+   "Enseña piezas curadas: en Instagram casi todas están recién hechas."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Dos usos. De origen: la aguja única chicana y carcelaria de los 70. Actual: la pieza pequeña y limpia de la década de 2010; uso fechado más antiguo leído, febrero de 2014. Un estudio de Albuquerque ya llevaba «Fine Line» en el nombre hacia 1986.",
+  "af": [
+   "fine-line/af/001",
+   "fine-line/af/005",
+   "fine-line/af/003",
+   "fine-line/af/006",
+   "fine-line/af/007",
+   "fine-line/af/008"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1891",
+   "inicio": 1891,
+   "fin": 1891,
+   "hecho": "La patente de O’Reilly admite una máquina con una sola aguja.",
+   "af": [
+    "fine-line/af/013"
+   ]
+  },
+  {
+   "visible": "c. 1975",
+   "inicio": 1974,
+   "fin": 1976,
+   "hecho": "Good Time Charlie’s lleva la aguja única carcelaria al estudio, en East Los Angeles.",
+   "af": [
+    "fine-line/af/002"
+   ]
+  },
+  {
+   "visible": "1976–1997",
+   "inicio": 1976,
+   "fin": 1997,
+   "hecho": "En Nueva York, Mike Bakaty tatúa a escondidas y abre a la calle en 1997 como Fineline Tattoo.",
+   "af": [
+    "fine-line/af/004",
+    "fine-line/af/003"
+   ]
+  },
+  {
+   "visible": "c. 1986",
+   "inicio": 1985,
+   "fin": 1987,
+   "hecho": "Brian Everett abre Route 66 Fine Line Tattoo en Albuquerque.",
+   "af": [
+    "fine-line/af/005"
+   ]
+  },
+  {
+   "visible": "1992",
+   "inicio": 1992,
+   "fin": 1992,
+   "hecho": "El Supremo de Corea trata como acto médico el tatuaje de cejas y pestañas.",
+   "af": [
+    "fine-line/af/030"
+   ]
+  },
+  {
+   "visible": "años 90",
+   "inicio": 1990,
+   "fin": 1999,
+   "hecho": "Tatuajes diminutos de Anil Gupta en Nueva York, según el recuerdo de otro tatuador.",
+   "af": [
+    "fine-line/af/027"
+   ]
+  },
+  {
+   "visible": "diciembre de 2002",
+   "inicio": 2002,
+   "fin": 2002,
+   "hecho": "NPR llama «fine-line» a la técnica carcelaria del negro rebajado.",
+   "af": [
+    "fine-line/af/006"
+   ]
+  },
+  {
+   "visible": "década de 2010",
+   "inicio": 2010,
+   "fin": 2019,
+   "hecho": "La pieza pequeña de línea fina se populariza con Instagram.",
+   "af": [
+    "fine-line/af/026"
+   ]
+  },
+  {
+   "visible": "febrero de 2014",
+   "inicio": 2014,
+   "fin": 2014,
+   "hecho": "Uso fechado más antiguo leído para el estilo actual: Into The Gloss, con Dr. Woo.",
+   "af": [
+    "fine-line/af/007",
+    "fine-line/af/008"
+   ]
+  },
+  {
+   "visible": "marzo de 2022",
+   "inicio": 2022,
+   "fin": 2022,
+   "hecho": "El Constitucional de Corea mantiene la prohibición de tatuar, por cinco a cuatro.",
+   "af": [
+    "fine-line/af/031"
+   ]
+  },
+  {
+   "visible": "septiembre de 2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "«Fineline» es categoría en el Orlando Tattoo Show.",
+   "af": [
+    "fine-line/af/010"
+   ]
+  },
+  {
+   "visible": "octubre de 2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Corea promulga la Ley del Tatuador: licencia y local registrado desde octubre de 2027.",
+   "af": [
+    "fine-line/af/032"
+   ]
+  },
+  {
+   "visible": "mayo de 2026",
+   "inicio": 2026,
+   "fin": 2026,
+   "hecho": "El Supremo de Corea deja de tratar el tatuaje habitual como medicina ilegal.",
+   "af": [
+    "fine-line/af/033"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Mark Mahoney",
+   "vida": "nacimiento no localizado",
+   "papel": "Hollywood. Tenido por pionero de la aguja única en negro y gris; maestro de Dr. Woo.",
+   "af": [
+    "fine-line/af/015",
+    "fine-line/af/016"
+   ]
+  },
+  {
+   "nombre": "Dr. Woo (Brian Woo)",
+   "vida": "nacimiento no localizado",
+   "papel": "Los Ángeles. Línea fina de aguja única; enlace documentado con el negro y gris.",
+   "af": [
+    "fine-line/af/017",
+    "fine-line/af/019",
+    "fine-line/af/008",
+    "fine-line/af/018"
+   ]
+  },
+  {
+   "nombre": "JonBoy (Jonathan Valena)",
+   "vida": "nacimiento no localizado",
+   "papel": "Nueva York. Piezas diminutas; se dio a conocer por Instagram.",
+   "af": [
+    "fine-line/af/020",
+    "fine-line/af/021"
+   ]
+  },
+  {
+   "nombre": "Eva Krbdk (Havva Karabudak)",
+   "vida": "nacimiento no localizado",
+   "papel": "Nueva York. Línea fina a color y piezas diminutas.",
+   "af": [
+    "fine-line/af/022"
+   ]
+  },
+  {
+   "nombre": "Doy (Kim Do-yoon)",
+   "vida": "nacimiento no localizado",
+   "papel": "Corea del Sur. Conocido por su línea fina y por la campaña para legalizar el oficio.",
+   "af": [
+    "fine-line/af/023",
+    "fine-line/af/024"
+   ]
+  },
+  {
+   "nombre": "Mr. K (Sanghyuk Ko)",
+   "vida": "nacimiento no localizado",
+   "papel": "Nueva York. Retratos diminutos de mascotas con aguja única; en el canon, frontera con el microrrealismo.",
+   "af": [
+    "fine-line/af/025"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Aguja única o agrupación fina de contorno.",
+    "af": [
+     "fine-line/af/036"
+    ]
+   },
+   {
+    "texto": "La aguja única da un trazo más fino.",
+    "af": [
+     "fine-line/af/037"
+    ]
+   },
+   {
+    "texto": "Limpia, precisa y delicada.",
+    "af": [
+     "fine-line/af/038"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Base negra.",
+    "af": [
+     "fine-line/af/039"
+    ]
+   },
+   {
+    "texto": "El color cabe.",
+    "af": [
+     "fine-line/af/040"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Mínimo, sin zonas pesadas, en el reglamento de Orlando.",
+    "af": [
+     "fine-line/af/041"
+    ]
+   },
+   {
+    "texto": "Grises suaves en el sentido histórico.",
+    "ambito": "sentido histórico (chicano)",
+    "af": [
+     "fine-line/af/042"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Formato pequeño.",
+    "af": [
+     "fine-line/af/043"
+    ]
+   },
+   {
+    "texto": "Mucha piel libre.",
+    "af": [
+     "fine-line/af/062"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Flores y plantas.",
+    "af": [
+     "fine-line/af/044"
+    ]
+   },
+   {
+    "texto": "Puntos, cruces y otros signos mínimos.",
+    "af": [
+     "fine-line/af/045"
+    ]
+   },
+   {
+    "texto": "Letra fina.",
+    "af": [
+     "fine-line/af/046"
+    ]
+   },
+   {
+    "texto": "Microilustración, según Orlando.",
+    "af": [
+     "fine-line/af/047"
+    ]
+   },
+   {
+    "texto": "Sin código simbólico propio localizado.",
+    "af": [
+     "fine-line/af/048"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Aguja única o agrupación mínima, con trazo limpio.",
+   "af": [
+    "fine-line/af/036",
+    "fine-line/af/038"
+   ]
+  },
+  {
+   "texto": "Tamaño pequeño.",
+   "af": [
+    "fine-line/af/043"
+   ]
+  },
+  {
+   "texto": "Negro como base; color opcional.",
+   "af": [
+    "fine-line/af/039",
+    "fine-line/af/040"
+   ]
+  },
+  {
+   "texto": "Sombra mínima.",
+   "af": [
+    "fine-line/af/041"
+   ]
+  },
+  {
+   "texto": "Mucha piel libre.",
+   "af": [
+    "fine-line/af/062"
+   ]
+  },
+  {
+   "texto": "Se juzga curada, no en la foto del primer día.",
+   "af": [
+    "fine-line/af/063"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Línea gruesa o zonas muy sombreadas.",
+   "af": [
+    "fine-line/af/041"
+   ]
+  },
+  {
+   "texto": "Halo borroso alrededor del trazo (blowout).",
+   "af": [
+    "fine-line/af/051"
+   ]
+  },
+  {
+   "texto": "Demasiado detalle para el tamaño.",
+   "af": [
+    "fine-line/af/053",
+    "fine-line/af/052"
+   ]
+  },
+  {
+   "texto": "Presentarla como chicana, o al revés: comparten la aguja, no el repertorio.",
+   "af": [
+    "fine-line/af/001",
+    "fine-line/af/019"
+   ]
+  },
+  {
+   "texto": "Retrato en miniatura hecho con sombra: puede ser microrrealismo.",
+   "af": [
+    "fine-line/af/067"
+   ]
+  },
+  {
+   "texto": "Composición de un artista vivo.",
+   "politica_relacionada": "obra_protegida",
+   "af": [
+    "fine-line/af/071"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "linea_modulacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "deformacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 0,
+   "base": "fuente"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "aguja_historica",
+   "valor": "1 aguja",
+   "af": [
+    "fine-line/af/002"
+   ],
+   "nota": "Tatuaje carcelario y chicano de California."
+  },
+  {
+   "parametro": "aguja_actual",
+   "valor": "1 aguja o agrupación fina de contorno",
+   "af": [
+    "fine-line/af/036"
+   ],
+   "nota": "Ninguna fuente fija el número de agujas de la agrupación."
+  },
+  {
+   "parametro": "agrupacion_minima_publicada",
+   "valor": "3 agujas",
+   "af": [
+    "fine-line/af/058",
+    "fine-line/af/075"
+   ],
+   "nota": "Contorno en general, no propio del estilo."
+  },
+  {
+   "parametro": "calibre_aguja",
+   "valor": "0,30 mm (n.º 10) y 0,35 mm (n.º 12)",
+   "af": [
+    "fine-line/af/059"
+   ],
+   "nota": "Dato general del oficio. Para línea fina se venden también de 0,25 mm (n.º 8, bugpin): costumbre de taller, sin norma."
+  },
+  {
+   "parametro": "separacion_entre_lineas",
+   "valor": "1,5 mm o más",
+   "af": [
+    "fine-line/af/060"
+   ],
+   "nota": "Convención general de diseño para piel, sin medir."
+  },
+  {
+   "parametro": "profundidad_mm",
+   "valor": null,
+   "af": [],
+   "nota": "Sin cifra publicada para el estilo."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "menos del 15 %",
+   "af": [
+    "fine-line/af/061"
+   ],
+   "nota": "Estimado sobre foto plana, sin medir."
+  },
+  {
+   "parametro": "paleta_base",
+   "valor": "Negro (más grises en el sentido histórico)",
+   "af": [
+    "fine-line/af/039",
+    "fine-line/af/042"
+   ],
+   "nota": ""
+  },
+  {
+   "parametro": "paleta_color",
+   "valor": "Color opcional",
+   "af": [
+    "fine-line/af/040"
+   ],
+   "nota": ""
+  },
+  {
+   "parametro": "numero_colores",
+   "valor": null,
+   "af": [],
+   "nota": "Sin dato publicado."
+  },
+  {
+   "parametro": "densidad_sombreado",
+   "valor": "Mínima",
+   "af": [
+    "fine-line/af/041"
+   ],
+   "nota": "Según el reglamento de un concurso."
+  },
+  {
+   "parametro": "anios_de_duracion",
+   "valor": null,
+   "af": [
+    "fine-line/af/054"
+   ],
+   "nota": "No se publica ninguna cifra: no hay estudio que la mida."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "fine line tattoo",
+   "es": "tatuaje de línea fina"
+  },
+  {
+   "en": "single needle",
+   "es": "aguja única"
+  },
+  {
+   "en": "clean continuous line",
+   "es": "línea limpia continua"
+  },
+  {
+   "en": "minimalist linework",
+   "es": "trazo minimalista"
+  },
+  {
+   "en": "black and grey",
+   "es": "negro y gris"
+  },
+  {
+   "en": "tiny tattoo",
+   "es": "tatuaje diminuto"
+  },
+  {
+   "en": "delicate botanical",
+   "es": "botánica delicada"
+  },
+  {
+   "en": "thin script lettering",
+   "es": "letra script fina"
+  },
+  {
+   "en": "micro-illustration",
+   "es": "microilustración"
+  },
+  {
+   "en": "dotwork accent",
+   "es": "acento de puntos"
+  },
+  {
+   "en": "minimal shading",
+   "es": "sombra mínima"
+  },
+  {
+   "en": "negative space",
+   "es": "espacio negativo"
+  },
+  {
+   "en": "healed tattoo",
+   "es": "tatuaje curado"
+  },
+  {
+   "en": "Korean fine line",
+   "es": "línea fina coreana"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "chicano",
+   "texto": "Un solo punto de contacto documentado: la aguja única, por Mark Mahoney y su aprendiz Dr. Woo.",
+   "af": [
+    "fine-line/af/019"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "realismo",
+   "texto": "El microrrealismo, subestilo de Realismo, comparte escala y aguja. Los separa la sombra.",
+   "af": [
+    "fine-line/af/067",
+    "fine-line/af/025",
+    "fine-line/af/041"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "cyber-sigilism",
+   "texto": "Comparten la línea fina. La del cyber sigilism es afilada, agresiva y abstracta.",
+   "af": [
+    "fine-line/af/064"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "ignorant",
+   "texto": "Pueden compartir trazo negro delgado y casi sin sombra. Los separa el dibujo: limpio aquí, torpe a propósito allí.",
+   "af": [
+    "fine-line/af/065",
+    "fine-line/af/038"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "ilustrativo",
+   "texto": "Orlando admite microilustración en línea fina. El ilustrativo construye con trama, punto o boceto.",
+   "af": [
+    "fine-line/af/066",
+    "fine-line/af/047"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "ornamental-mandala",
+   "texto": "La línea fina. Al ornamental lo define el patrón.",
+   "af": [
+    "fine-line/af/066"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Tattooing-machine (patente; admite una sola aguja)",
+   "autor": "Samuel F. O’Reilly",
+   "fecha": "1891-12-08",
+   "institucion": "United States Patent Office",
+   "inventario": "US 464,801",
+   "url": "https://patents.google.com/patent/US464801",
+   "derechos": "Patente caducada; documento público.",
+   "af": [
+    "fine-line/af/013"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "El estilo es libre; la pieza, no: el derecho de autor protege la expresión concreta.",
+  "Los derechos duran la vida del autor y 70 años más; 80 si murió antes del 7 de diciembre de 1987.",
+  "No se copian las composiciones publicadas de Mark Mahoney, Dr. Woo, JonBoy, Eva Krbdk, Doy ni Mr. K.",
+  "Motivos mínimos (inferencia del canon, no jurisprudencia): un punto o una flor genérica difícilmente alcanzan la protección; una composición concreta, sí puede.",
+  "Un motivo mínimo hecho famoso por un tatuador no se vende como diseño suyo.",
+  "En Estados Unidos el oficio copia el flash y respeta el diseño a medida; es costumbre, no ley.",
+  "«Fine line» como marca registrada: sin consultar.",
+  "Es orientación, no asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "baja",
+  "aviso": "No es una tradición cerrada. El cuidado está en el nombre: la línea fina de aguja única viene del tatuaje chicano y carcelario, y conviene decirlo. No se presenta una pieza minimalista como chicana."
+ },
+ "vacios": [
+  "Ningún estudio mide en personas cuánto se ensancha o cuánto dura una línea fina.",
+  "Quién llamó «fine line» al estilo actual, y si hay usos anteriores a febrero de 2014.",
+  "Por qué se llama así Fineline Tattoo y si ya usaba el nombre antes de 1997.",
+  "Anil Gupta y el tatuaje diminuto de los 90: un solo testimonio.",
+  "Agujas por agrupación, profundidad en milímetros y porcentaje de negro: sin fuente propia del estilo.",
+  "Fechas exactas de Mahoney en East Los Angeles: después de 1980, según él.",
+  "Corea: las penas constan solo por prensa y el reglamento de la ley está en borrador.",
+  "Ningún tatuaje de línea fina actual localizado en un catálogo de museo.",
+  "Jurisprudencia española sobre copia de tatuajes: no localizada.",
+  "«Fine line» como marca registrada: sin consultar."
+ ],
+ "informacion_legal": {
+  "fecha": "2026-12-25",
+  "aviso": "Información a 25-12-2026; no es asesoramiento legal.",
+  "contenido": "Corea del Sur. Desde el 21-5-2026 el tatuaje habitual hecho por no médicos no se trata como ejercicio ilegal de la medicina. Desde el 29-10-2027 harán falta licencia de tatuador y local registrado (Ley n.º 21070). El reglamento está en borrador.",
+  "af": [
+   "fine-line/af/030",
+   "fine-line/af/031",
+   "fine-line/af/032",
+   "fine-line/af/033",
+   "fine-line/af/034",
+   "fine-line/af/035"
+  ]
+ },
+ "notas_estilo": [
+  "No se ha localizado ningún estudio revisado sobre la longevidad de la línea fina: no se publican cifras de años.",
+  "El microrrealismo es subestilo de Realismo por decisión del canon (25-12-2026). Aquí queda como relación, no como parte del nombre."
+ ],
+ "nota_sentidos": "Dos usos del mismo nombre; separarlos es criterio del canon: (a) línea fina de aguja única del tatuaje chicano y carcelario (desde los años 70), ver Chicano; (b) línea fina actual (década de 2010 a hoy), tema de este estilo, que hereda de la primera la aguja única.",
+ "fuentes": [
+  {
+   "id": "src:force-2022",
+   "apa": "Force, W. R. (2022). Tattooing in the age of Instagram. Deviant Behavior, 43(4), 415–431. https://doi.org/10.1080/01639625.2020.1801176",
+   "anio": 2022,
+   "clase": "A",
+   "motivo_clase": "artículo revisado por pares; páginas de la versión en línea de 2020, leída en la copia de academia.edu",
+   "grupo": "force",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doi.org/10.1080/01639625.2020.1801176",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:jerrentrup-2025",
+   "apa": "Jerrentrup, M. (2025). Creativity between nihilism and the search for meaning: Zeitgeist and creative innovation in body art. Creativity Studies, 18(1), 301–318. https://doi.org/10.3846/cs.2025.17458",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica; aquí, solo para comprobar que no usa el nombre",
+   "grupo": "jerrentrup",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://journals.vilniustech.lt/index.php/CS/article/download/17458/12794",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:brugnoni-2016",
+   "apa": "Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University].",
+   "anio": 2016,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "brugnoni",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/CSGS/DLitt/2016/Brugnoni/openaccess/TBrugnoni.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:oreilly-1891",
+   "apa": "O’Reilly, S. F. (1891). Tattooing-machine (U.S. Patent No. 464,801). U.S. Patent Office.",
+   "anio": 1891,
+   "clase": "A",
+   "motivo_clase": "patente",
+   "grupo": "uspto",
+   "tipo": "patente",
+   "idioma": "en",
+   "url": "https://patents.google.com/patent/US464801",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Serup, J., Kluger, N., y Bäumler, W. (Eds.). (2015). Tattooed skin and health (Current Problems in Dermatology, 48). Karger. Capítulos de F. Rosenkilde (pp. 21–30) y L. Kristensen (pp. 31–36).",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "monografía académica de dermatología; los dos capítulos son de profesionales del oficio: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cao-2023",
+   "apa": "Cao, E. M., DiLeo, M., Nelson, E. E., Rousseau, M. A., y Rashid, R. M. (2023). An atypical migration pattern of tattoo pigment. Cureus, 15(6), e40640. https://doi.org/10.7759/cureus.40640",
+   "anio": 2023,
+   "clase": "A",
+   "motivo_clase": "caso clínico con revisión de la literatura",
+   "grupo": "cao",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10355335/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:chalarca-2024",
+   "apa": "Chalarca-Cañas, D., Caviedes-Cleves, M. A., Correa-Londoño, L. A., Ospina-Gómez, J. P., y Velásquez-Lopera, M. M. (2024). Tattoos: Risks and complications, clinical and histopathological approach. Anais Brasileiros de Dermatologia, 99(4), 491–502. https://doi.org/10.1016/j.abd.2023.07.004",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "revisión médica con revisión por pares; no se apoya en Cao",
+   "grupo": "chalarca",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11221160",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:stockton-brown-2023",
+   "apa": "Stockton-Brown, M. (2023). Inking cultures: Authorship, AI-generated art and copyright law in tattooing. International Journal for the Semiotics of Law, 36, 2037–2065. https://doi.org/10.1007/s11196-023-10024-z",
+   "anio": 2023,
+   "clase": "A",
+   "motivo_clase": "artículo revisado por pares",
+   "grupo": "stockton-brown",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://link.springer.com/article/10.1007/s11196-023-10024-z",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:perzanowski-2013",
+   "apa": "Perzanowski, A. (2013). Tattoos & IP norms. Minnesota Law Review, 98, 511–590.",
+   "anio": 2013,
+   "clase": "A",
+   "motivo_clase": "artículo en revista jurídica universitaria, con entrevistas a tatuadores; aquí, solo por cita de Stockton-Brown",
+   "grupo": "perzanowski",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.minnesotalawreview.org/wp-content/uploads/2013/12/Perzanowski_MLR.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE n.º 97, de 22 de abril de 1996.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adpic-1994",
+   "apa": "Organización Mundial del Comercio. (1994). Acuerdo sobre los ADPIC (TRIPS), art. 9.2.",
+   "anio": 1994,
+   "clase": "A",
+   "motivo_clase": "tratado internacional",
+   "grupo": "omc",
+   "tipo": "ley",
+   "idioma": "en",
+   "url": "https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kr-supremo-1992",
+   "apa": "대법원 [Tribunal Supremo de Corea]. (1992, 22 de mayo). Sentencia 91도3219. [Texto en nepla.ai].",
+   "anio": 1992,
+   "clase": "A",
+   "motivo_clase": "sentencia, leída en una base jurídica privada",
+   "grupo": "supremo-corea",
+   "tipo": "sentencia",
+   "idioma": "ko",
+   "url": "https://www.nepla.ai/case/대법원/91도3219",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kr-supremo-2026-15611",
+   "apa": "대법원 [Tribunal Supremo de Corea, pleno]. (2026, 21 de mayo). Sentencia 2021도15611. law.go.kr.",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "sentencia en la base oficial",
+   "grupo": "supremo-corea",
+   "tipo": "sentencia",
+   "idioma": "ko",
+   "url": "https://www.law.go.kr/LSW//precInfoP.do?precSeq=622115",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kr-supremo-2026-13370",
+   "apa": "대법원 [Tribunal Supremo de Corea, pleno]. (2026, 21 de mayo). Sentencia 2022도13370. scourt.go.kr.",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "sentencia en la web del tribunal",
+   "grupo": "supremo-corea",
+   "tipo": "sentencia",
+   "idioma": "ko",
+   "url": "https://www.scourt.go.kr/sjudge/1779357947729_190547.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kr-ley-21070-2025",
+   "apa": "법제처 [Ministerio de Legislación de Corea]. (2025, 28 de octubre). 문신사법 [Ley del Tatuador], Ley n.º 21070, en vigor el 29 de octubre de 2027. law.go.kr.",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "ley en la base oficial",
+   "grupo": "ley-corea",
+   "tipo": "ley",
+   "idioma": "ko",
+   "url": "https://www.law.go.kr/LSW/lsRvsRsnListP.do?lsId=014953",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kr-sanidad-2026",
+   "apa": "보건복지부 [Ministerio de Sanidad y Bienestar de Corea]. (2026, 16 de diciembre). [Preparación de la entrada en vigor de la Ley del Tatuador; nota de prensa en KDI].",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "nota oficial del ministerio que prepara el reglamento",
+   "grupo": "sanidad-corea",
+   "tipo": "informe",
+   "idioma": "ko",
+   "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291518",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria sobre un modelo matemático; no es un estudio con personas",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:meraji-2018",
+   "apa": "Meraji, S. M. (2018, 12 de abril). The roots of black and gray realism tattoos. NPR (leído en WUNC).",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.wunc.org/2018-04-12/the-roots-of-black-and-gray-realism-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:meraji-2018-b",
+   "apa": "NPR Code Switch. (2018, 15 de abril). Black and gray… and brown: A tattoo style’s Chicano roots. NPR.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje de Shereen Marisol Meraji en radio pública; leído para la ficha Chicano",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/sections/codeswitch/2018/04/15/602169159/black-and-gray-and-brown-a-tattoo-styles-chicano-roots",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:norris-2002",
+   "apa": "Norris, M. (2002, 31 de diciembre). Mister Cartoon’s growing tattoo empire. NPR. (Leído en la copia de TPR).",
+   "anio": 2002,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.tpr.org/2002-12-31/mister-cartoons-growing-tattoo-empire",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:kuhn-2025",
+   "apa": "Kuhn, A. (2025, octubre). After years of operating underground, South Korea’s tattoo artists can breathe easy. NPR [Transcripción].",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "corresponsal identificado, radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/transcripts/nx-s1-5558080",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:mifflin-2013",
+   "apa": "Mifflin, M. (2013, 25 de agosto). Hate the brand, love the man: Why Ed Hardy matters. Los Angeles Review of Books.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "reseña firmada de la autobiografía de Hardy; parafrasea su relato",
+   "grupo": "larb",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://lareviewofbooks.org/article/hate-the-brand-love-the-man-why-ed-hardy-matters/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:nichols-2012",
+   "apa": "Nichols, C. (2012, 26 de diciembre). DispL.A. case #25: Black and grey tattoos. Los Angeles Magazine.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "artículo firmado en revista generalista",
+   "grupo": "la-magazine",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.lamag.com/askchris/displa-case-25-black-and-grey-tattoos/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lopez-2014",
+   "apa": "Lopez, M. (2014). Fine lines and flesh: A brief history of tattooing in the Duke City. Weekly Alibi (Albuquerque). [Año deducido del calendario del evento que anuncia].",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa general; leído para la ficha Realismo",
+   "grupo": "alibi",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://alibi.com/?p=49800",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:irish-2016",
+   "apa": "Irish, A. (2016, 27 de agosto). The owner of New York’s oldest tattoo shop says the industry «exploded overnight». VICE.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en revista generalista",
+   "grupo": "vice",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.vice.com/en/article/how-ink-has-evolved-according-to-the-owner-of-the-oldest-tattoo-shop-in-nyc",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hobbs-2016",
+   "apa": "Hobbs, A. (2016, 16 de agosto). Manhattan’s oldest tattoo shop celebrates 40th anniversary. DNAinfo.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "prensa local de Nueva York, con firma; título tomado de la dirección",
+   "grupo": "dnainfo",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.dnainfo.com/new-york/20160816/east-village/manhattans-oldest-tattoo-shop-celebrates-40th-anniversary-east-village",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kreighbaum-2014",
+   "apa": "Kreighbaum, A. (2014, febrero). Dr. Woo’s tattoo basics [Entrevista]. Into The Gloss.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "medio de belleza ajeno al tatuaje, con firma; mes y año tomados de la dirección",
+   "grupo": "into-the-gloss",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://intothegloss.com/2014/02/tattoo-basics",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yoo-2015",
+   "apa": "Yoo, A. (2015, 22 de abril). Geometric fine line tattoos by LA’s famous Dr. Woo. My Modern Met.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "revista de arte y cultura visual, con firma",
+   "grupo": "my-modern-met",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://mymodernmet.com/dr-woo-tattoo-artist-monochromatic-geometric",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ogilvie-2015",
+   "apa": "Ogilvie, J. P. (2015, 6 de mayo). Hi, this is tattoo artist Dr. Woo’s office. Our next appointment is in four months. LA Weekly.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa general",
+   "grupo": "la-weekly",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.laweekly.com/?p=50465",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:bauck-2018",
+   "apa": "Bauck, W. (2018, 13 de agosto). How Dr. Woo set the bar for a generation of tattoo artists. Fashionista.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa de moda",
+   "grupo": "fashionista",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://fashionista.com/2018/08/dr-woo-tattoo-artist-career",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:moma-2013-mahoney",
+   "apa": "Museum of Modern Art. (2013). Mark Mahoney [Biografía de colaborador]. En Design and Violence.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "página divulgativa de un museo; es la biografía de un colaborador, no un juicio curatorial",
+   "grupo": "moma",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.moma.org/interactives/exhibitions/2013/designandviolence/author/mmahoney/",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:schonberger-sf-mahoney",
+   "apa": "Schonberger, N. (s. f.). Mark Mahoney – Humanity. Citizens of Humanity.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "perfil firmado en la revista de una marca de moda; se apoya en lo que cuenta Mahoney, igual que Bedwell: mismo grupo",
+   "grupo": "testimonio-mahoney",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://mag.citizensofhumanity.com/?p=829",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:bedwell-sf",
+   "apa": "Bedwell, W. (s. f.). Mark Mahoney spills the ink. At Large.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "entrevista: habla Mahoney",
+   "grupo": "testimonio-mahoney",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://atlargemagazine.com/?p=3262",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:nyt-2016-jonboy",
+   "apa": "The New York Times. (2016, 4 de diciembre). [Perfil de JonBoy; reproducido en Malay Mail como «Tattoo artist JonBoy on how a white dot on Kendall Jenner’s finger changed his…»].",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "prensa generalista, leída en una reproducción",
+   "grupo": "nyt",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.malaymail.com/news/life/2016/12/04/tattoo-artist-jonboy-on-how-a-white-dot-on-kendall-jenners-finger-changed-h/1264561",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:scott-2017",
+   "apa": "Scott, K. (2017, 28 de julio). Meet JonBoy: The tattoo artist who’s tattooed Justin Bieber and many other celebrities. Global News.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "prensa generalista, con firma",
+   "grupo": "global-news",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://globalnews.ca/news/3632298/jonboy-tattoo/",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:tietjen-2019",
+   "apa": "Tietjen, A. (2019, febrero). Influence peddler: JonBoy, tattoo artist to the fashion crowd. WWD (leído en Yahoo Life).",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "prensa de moda, con firma",
+   "grupo": "wwd",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.yahoo.com/lifestyle/influence-peddler-jonboy-tattoo-artist-200054511.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:cnbc-2020",
+   "apa": "CNBC. (2020, 17 de enero). How Instagram revolutionized the tattoo industry.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "medio económico generalista; sin firma visible, fecha tomada de la dirección",
+   "grupo": "cnbc",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.cnbc.com/2020/01/17/how-instagram-revolutionized-the-tattoo-industry.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ebert-2021",
+   "apa": "Ebert, G. (2021, 3 de mayo). Miniature scenes, cross-stitch flowers, and works from art history nestle into Eva Krbdk’s tiny tattoos. Colossal.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "revista de arte, artículo firmado",
+   "grupo": "colossal",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.thisiscolossal.com/2021/05/eva-krbdk-tattoos/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kimball-2016",
+   "apa": "Kimball, C. (2016, 12 de julio). Micro pet portrait tattoos by Sanghyuk Ko. Design Milk.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "revista de diseño, artículo firmado",
+   "grupo": "design-milk",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://design-milk.com/micro-pet-portrait-tattoos-by-sanghyuk-ko/",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:pantin-2017",
+   "apa": "Pantin, L. (2017, 3 de enero). [Entrevista a Mr. K, Bang Bang]. Coveteur.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "revista de moda, entrevista firmada",
+   "grupo": "coveteur",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://coveteur.com/2017/01/03/bang-bang-tattoo-artist-mr-k-interview",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:steinkopf-2022",
+   "apa": "Steinkopf-Frank, H. (2022, 25 de mayo; act. 20-2-2024). A fine line: Why low-commitment tattoos are everywhere. Mic.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "medio generalista, reportaje firmado",
+   "grupo": "mic",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.mic.com/identity/micro-tattoos-fine-line-artists-fading",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:reuters-2022",
+   "apa": "Reuters. (2022, 31 de marzo). S. Korean court upholds tattooing ban. (Leído en Cyprus Mail).",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias",
+   "grupo": "reuters",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.cyprus-mail.com/2022/03/31/s-korean-court-upholds-tattooing-ban",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:foley-2022",
+   "apa": "Foley, D. (2022, 2 de abril). South Korea court upholds ban on tattooing. JURIST.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "servicio de noticias jurídicas de una facultad de Derecho",
+   "grupo": "jurist",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.jurist.org/news/2022/04/south-korea-court-upholds-ban-on-tattooing",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:japan-times-2022",
+   "apa": "The Japan Times. (2022, 14 de mayo). [Tatuadores surcoreanos y estigma; sin firma visible].",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "prensa generalista; podría ser un despacho de agencia",
+   "grupo": "japan-times",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://japantimes.co.jp/news/2022/05/14/asia-pacific/south-korea-tattoo-artists-stigma",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:han-2025",
+   "apa": "Han, J. (2025, 27 de septiembre). Banned at home, Korean tattoo artists thrive abroad. The Korea Times. [Dirección no guardada].",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "prensa generalista, con firma; la versión anterior no guardó la dirección",
+   "grupo": "korea-times",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.koreatimes.co.kr/amp/southkorea/society/20250927/banned-at-home-korean-tattoo-artists-thrive-abroad",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:choi-2026",
+   "apa": "Choi, J. (2026, 22 de mayo). Landmark Supreme Court ruling says tattooing by nondoctors is legal. The Korea Herald.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "prensa generalista, con firma",
+   "grupo": "korea-herald",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.koreaherald.com/article/10743812",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kim-2026",
+   "apa": "Kim, J. (2026, 21 de mayo). 대법 «미용문신 시술은 무면허 의료 아니다»…34년만 판례 변경 [El Supremo: el tatuaje cosmético no es medicina sin licencia]. Newsis.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias, con firma",
+   "grupo": "newsis",
+   "tipo": "prensa",
+   "idioma": "ko",
+   "url": "https://www.newsis.com/view/NISX20260521_0003639969",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:jung-2026-penas",
+   "apa": "Jung, S. (2026, 23 de mayo). [El Ministerio estudia modificar la Ley del Tatuador tras el fallo del Supremo]. Money Today.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "diario económico, con firma",
+   "grupo": "money-today",
+   "tipo": "prensa",
+   "idioma": "ko",
+   "url": "https://www.mt.co.kr/thebio/2026/05/23/2026052220345411857",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:george-sf-032c",
+   "apa": "George, C. (s. f.). Cybersigilism: The forever trend. 032c.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, revista de cultura y moda; sin fecha visible, posterior a abril de 2023",
+   "grupo": "032c",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://032c.com/magazine/cybersigilism-the-forever-trend",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rodrigo-2015",
+   "apa": "Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. Legal Today.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "jurista identificada, medio jurídico",
+   "grupo": "legaltoday",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/nuevas-tecnologias-civil/la-proteccion-en-espana-de-las-obras-de-autores-europeos-fallecidos-antes-de-1987-2015-07-13/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento de los concursos [12–14 de septiembre de 2025].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "reglamento de una convención",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:villain-arts-2026",
+   "apa": "Villain Arts. (2026). Tattoo contests [Lista de categorías; página modificada el 24-12-2026].",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "circuito de convenciones; leída para otras fichas",
+   "grupo": "villain-arts",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://villainarts.com/tattoo-contests/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-life-2018-mahoney",
+   "apa": "Tattoo Life Crew. (2018, 20 de agosto). Mark Mahoney: From the Pike to Beverly Hills. Tattoo Life. [Dirección no guardada].",
+   "anio": 2018,
+   "clase": "C",
+   "motivo_clase": "revista del sector; la versión anterior no guardó la dirección",
+   "grupo": "tattoo-life",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://tattoolife.com/mark-mahoney-from-the-pike-to-beverly-hills",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:inked-2022",
+   "apa": "Inked Magazine Staff. (2022, 5 de mayo). Cinco de Mayo: Chicano tattoos. Inked.",
+   "anio": 2022,
+   "clase": "C",
+   "motivo_clase": "revista del sector; leída para la ficha Chicano",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/original-news/cincodemayo-chicanotattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-realismo",
+   "apa": "Tattoodo. (s. f.). Style guide: Realism [Guía de estilo; sin firma ni fecha].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía del sector",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/realism",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tjue-2019-cofemel",
+   "apa": "Tribunal de Justicia de la Unión Europea. (2019, 12 de septiembre). Cofemel, asunto C-683/17 [Sentencia]. EUR-Lex 62017CJ0683.",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "sentencia",
+   "grupo": "tjue",
+   "tipo": "sentencia",
+   "idioma": "en",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0683",
+   "acceso": "2026-12-23"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "fine-line/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Fine line» se usa para dos cosas: la línea fina de aguja única del tatuaje chicano y carcelario de los años 70 y la pieza pequeña y limpia que se populariza en la década de 2010.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mifflin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sentido (a): «black and gray fine line tattooing», sobre Negrete",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sentido (a): «A single needle meant finer lines»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sentido (b): «the fine-line fashion tats of right now»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sentido (b): «single-needle, fine-line tattooing»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:scott-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sentido (b): «minimalistic, fine line tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En su sentido histórico es la línea de aguja única hecha en cárceles de California, que Good Time Charlie’s Tattooland llevó al estudio en East Los Angeles hacia 1975.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nichols-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Tattooland: «using only one needle»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Good Time Charlie’s",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 34–35",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1997 abre a la calle, en el East Village de Nueva York, el estudio Fineline Tattoo. Lo leído no explica el nombre ni dice si se usaba antes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hobbs-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el local del 21 de First Avenue",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Mike Bakaty, fundador de Fineline Tattoo, tatuaba a escondidas en un loft del Bowery desde 1976.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hobbs-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Mehai Bakaty",
+     "interesada": false
+    },
+    {
+     "fuente": "src:irish-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«illegally set up a shop in a loft on the Bowery in 1976»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Brian Everett, retratista de línea fina, abrió hacia 1986 en Albuquerque un estudio llamado Route 66 Fine Line Tattoo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lopez-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Everett",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/006",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En diciembre de 2002 la radio pública NPR llama «fine-line» a la técnica carcelaria de sombrear con negro rebajado. Es el texto fechado más antiguo leído con esa expresión, no el origen.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la técnica carcelaria",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/007",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Para el estilo actual, el uso fechado más antiguo leído es de febrero de 2014, fecha que solo consta en la dirección web: Into The Gloss habla de los tatuajes «fine-line» de moda y entrevista a Dr. Woo. No es el origen del nombre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción: «the fine-line fashion tats of right now»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/008",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En esa entrevista, Dr. Woo llama «fine line» al trabajo de su maestro, Mark Mahoney, y también a lo que a él le pedían los clientes que lo seguían en Instagram.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas de Dr. Woo sobre Mahoney y sobre sus clientes",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/009",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La prensa ajena al tatuaje usa «fine line» para el estilo actual: My Modern Met (2015), The New York Times (2016), Global News (2017), CNBC (2020), Reuters (2022) y Mic (2022).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yoo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«single-needle, fine-line tattooing»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:scott-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«minimalistic, fine line tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cnbc-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«fine-line color tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reuters-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los «K-tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/010",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Es categoría de concurso en el Orlando Tattoo Show de 2025, con el nombre «Fineline». La lista de Villain Arts de diciembre de 2026 no la tiene.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Fineline», viernes 12 (n.º 5) y domingo 14-09-2025 (n.º 15)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:villain-arts-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de categorías",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "fine-line/af/011",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Consulta propia: no hemos encontrado el nombre «fine line» en lo leído de tres textos académicos recientes sobre tatuaje: McDade (2021), Force (2022) y Jerrentrup (2025).",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "todos los tramos con texto; notas de lectura del proyecto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto completo de la copia, en dos tramos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto completo del PDF",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "fine-line/af/012",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Force (2022) dice que las líneas negras finas se asociaban sobre todo a estilos de clase baja: el tatuaje carcelario y el de estudio chicano.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea: «these thin black lines»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/013",
+   "seccion": "historia",
+   "tipo": "oficial",
+   "texto": "La patente de la máquina de tatuar de Samuel O’Reilly (Estados Unidos, n.º 464,801, 8 de diciembre de 1891) ya admite que el útil lleve una sola aguja.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oreilly-1891",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción: «may consist only of a single needle»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/014",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Consulta propia: ninguna fuente leída señala a un inventor del estilo actual.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "fine-line/af/015",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "A Mark Mahoney, dueño del Shamrock Social Club de Hollywood, se le tiene por pionero de la aguja única en negro y gris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ogilvie-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Mahoney: «pioneer of the single-needle style»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-life-2018-mahoney",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:moma-2013-mahoney",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/016",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Mahoney cuenta que en 1980 se mudó a Long Beach, que empezó el negro y gris en el Pike, con una máquina de una aguja que le montó Colonel Todd, y que después trabajó en East Los Angeles con Mike Brown y Jack Rudy.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-sf-mahoney",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«Tattooland in East L.A.»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bedwell-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas sobre el Pike («set up a single needle machine for me»), 1980 y East L.A.",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/017",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Dr. Woo (Brian Woo) aprendió con Mahoney y se especializó en líneas finas de aguja única en negro y gris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ogilvie-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre su aprendizaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bauck-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«a specialty in single-needle fine lines»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yoo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre su estilo y su aprendizaje",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/018",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Dr. Woo cuenta que pasó de ocho agujas, para un tatuaje más tradicional, a una sola, siguiendo a Mahoney.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre su aprendizaje",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/019",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El paso documentado del sentido histórico al actual es la aguja única: Dr. Woo, conocido por el estilo de hoy, aprendió con Mark Mahoney, que la usaba en negro y gris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ogilvie-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Mahoney y Woo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bauck-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre su aprendizaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«My mentor, Mark Mahoney, is known for his fine line»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/020",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "JonBoy (Jonathan Valena), de Nueva York, se dio a conocer por piezas diminutas de aguja única y línea fina.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del perfil: «tiny tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:scott-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«minimalistic, fine line tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tietjen-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/021",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "JonBoy se declara inspirado por Dr. Woo. Ninguna fuente leída habla de aprendizaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tietjen-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«inspired by fellow artist Dr. Woo»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bauck-2018",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "Woo como referencia que citan otros, como Jonboy",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/022",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Havva Karabudak, que firma Eva Krbdk y trabaja en Nueva York, consta en prensa por su línea fina a color (CNBC, 2020) y por sus tatuajes diminutos (Colossal, 2021).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cnbc-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«a Brooklyn-based artist who does fine-line color tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ebert-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y cuerpo del artículo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/023",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Doy (Kim Do-yoon), tatuador de Corea del Sur conocido por su línea fina, ha tatuado al actor Brad Pitt.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:japan-times-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Doy",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kuhn-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«Doy has inked celebrities, including actor Brad Pitt»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/024",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "En 2022 Doy dirigía un sindicato de 650 tatuadores que pedía legalizar el oficio en Corea del Sur.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:reuters-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el sindicato: «A union of 650 tattoo artists»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/025",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Mr. K (Sanghyuk Ko), del estudio Bang Bang de Nueva York, hace retratos diminutos de mascotas con aguja única.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kimball-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:pantin-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas sobre su técnica",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/026",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El estilo se populariza en la década de 2010, con la foto de Instagram como escaparate.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción y pregunta sobre Instagram",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«One Instagram post later…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:scott-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«into a popular style»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje: populares en los últimos años",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/027",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El tatuaje diminuto ya existía antes: el tatuador Jon Mesa recuerda los de Anil Gupta en Nueva York en los años 90.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Jon Mesa",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/028",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Instagram cambió la manera de trabajar y de encontrar clientela en todo el oficio, no solo en este estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "conclusión, p. 14: «reshaped the work of tattooists»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cnbc-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«more than 70% of their clients»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/029",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Los tatuadores surcoreanos se hicieron conocidos fuera por la línea fina y el detalle delicado: son los «K-tattoos».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:reuters-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«fine-line designs, delicate details»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kuhn-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«inked a fine line to global success»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:han-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«already known for delicate line work»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/030",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "El 22 de mayo de 1992 el Tribunal Supremo de Corea trató como acto médico el tatuaje de cejas y pestañas (91도3219). En 2004 aplicó el criterio al tatuaje artístico (2004도673).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kr-supremo-1992",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fallo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kr-supremo-2026-13370",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre los precedentes de 1992 y 2004",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/031",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "El 31 de marzo de 2022 el Tribunal Constitucional de Corea mantuvo la prohibición por cinco votos a cuatro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:reuters-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el fallo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:foley-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la votación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/032",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Corea del Sur promulgó el 28 de octubre de 2025 la Ley del Tatuador (n.º 21070). Desde el 29 de octubre de 2027 harán falta licencia y local registrado, con un régimen provisional de hasta dos años.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kr-ley-21070-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 4, 11 y 12; fechas de promulgación y vigencia; disposiciones adicionales",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kr-sanidad-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "calendario de preparación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/033",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "El 21 de mayo de 2026 el pleno del Tribunal Supremo de Corea, por unanimidad, dejó de tratar como medicina ilegal el tatuaje habitual hecho por no médicos. Anuló dos condenas y devolvió los casos; no absolvió.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kr-supremo-2026-15611",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fallo (tatuaje cosmético)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kr-supremo-2026-13370",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fallo (tatuaje artístico, un rótulo)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:choi-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la noticia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/034",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Tras el fallo de 2026 siguen siendo punibles en Corea las lesiones por negligencia y las faltas de higiene.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kim-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la noticia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:choi-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la noticia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/035",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Tatuar sin licencia o fuera de un local autorizado se castigará en Corea con hasta un año de prisión o diez millones de wones, según la prensa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jung-2026-penas",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre las penas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Se trabaja con una sola aguja o con una agrupación fina de contorno.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Fineline», viernes 12 (n.º 5) y domingo 14-09-2025 (n.º 15): «single-needle or fine liner grouping»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«single-needle»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:yoo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«single-needle style pieces»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ogilvie-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de la aguja única",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kimball-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«single-needle micro tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/037",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La aguja única da un trazo más fino.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«A single needle meant finer lines»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea, sobre el tatuaje carcelario",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ogilvie-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«such fine black lines that they appear gray»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/038",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Se busca un trazo limpio, preciso y delicado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Fineline», viernes 12 (n.º 5) y domingo 14-09-2025 (n.º 15): trazo delicado, limpio y preciso",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción: «delicate, precise»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:han-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«delicate line work»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reuters-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«delicate details»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/039",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El negro es la base del estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción: «delicate, precise black-and-grey designs»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bauck-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«a black-and-gray tattooist»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ogilvie-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«fine black lines»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/040",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El color cabe: lo usan Havva Karabudak y parte de los tatuadores coreanos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cnbc-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«fine-line color tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reuters-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«use of bold colours»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El reglamento de Orlando pide sombra mínima y excluye las líneas gruesas y las zonas muy sombreadas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Fineline», viernes 12 (n.º 5) y domingo 14-09-2025 (n.º 15): «Minimal shading»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/042",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el sentido histórico, la línea fina va con sombra suave de grises.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«finer lines and subtle shading»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo: «smooth shading»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/043",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El formato es pequeño.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«tiny tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kuhn-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«small, delicate tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ebert-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular: «tiny tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Dr. Woo: «lots of small ones»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/044",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Flores y plantas forman parte del repertorio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:japan-times-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«a delicate wildflower sweeping over a forearm»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«hearts and flowers»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Fineline», viernes 12 (n.º 5) y domingo 14-09-2025 (n.º 15): flores",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ebert-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular: flores en punto de cruz",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/045",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "También los signos mínimos: un punto, una cruz, un corazón.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre el punto blanco, la cruz y los corazones",
+     "interesada": false
+    },
+    {
+     "fuente": "src:scott-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la cruz",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/046",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "También la letra fina: textos cortos y script pequeño.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nyt-2016-jonboy",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre las letras en las manos de Justin Bieber",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Dr. Woo: «small scripts»",
+     "interesada": true
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Fineline», viernes 12 (n.º 5) y domingo 14-09-2025 (n.º 15): script",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/047",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El reglamento de Orlando admite la microilustración en la categoría de línea fina.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Fineline», viernes 12 (n.º 5) y domingo 14-09-2025 (n.º 15): «microillustration»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/048",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Consulta propia: en las fuentes leídas hasta el 25 de diciembre de 2026 no hay un código simbólico propio del estilo.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "fine-line/af/049",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Si la aguja entra demasiado, el contorno se emborrona; si se queda corta, la tinta se pierde.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "Kristensen, p. 34",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Younggi Jo sobre la aguja única",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/050",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade ve la línea fina más propensa al blowout: queda más gruesa de lo previsto. Habla de la línea fina en general, no de este estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 190: «smaller lines are more prone»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/051",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El blowout es un halo borroso alrededor del trazo. Suele aparecer pronto y se atribuye a pigmento demasiado hondo, en la grasa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cao-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción y discusión",
+     "interesada": false
+    },
+    {
+     "fuente": "src:chalarca-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre blowout",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 102: tinta que aparece alrededor del tatuaje",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/052",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "El detalle pequeño y la línea fina pierden definición antes que la línea gruesa, según un modelo matemático y la práctica de un tatuador.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «the small details in a tattoo are lost first»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 163–164, tabla 10; también pp. 72 y 104",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase de la autora sobre la línea fina de aguja única",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/053",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Cuanto más pequeña es la pieza, menos detalle admite si se quiere que se lea con los años.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 164, tabla 10, «Size»; también p. 142",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/054",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Consulta propia: no se ha localizado ningún estudio que mida en personas cuánto se ensancha o cuánto dura una línea fina.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "fine-line/af/055",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Manos, dedos y pies conservan peor el dibujo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 102 y 142–143",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la dermatóloga Mara Weinstein Velez: «hands, feet»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Dr. Woo sobre los dedos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/056",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Nombres, fechas y símbolos necesitan un tamaño suficiente; mucho texto en poco sitio puede volverse ilegible con los años.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 117: tamaño suficiente",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 492: texto ilegible, por las notas del proyecto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/057",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Instagram enseña sobre todo tatuajes recién hechos y pocos curados, según un reportaje de Mic.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase de la autora: «full of freshly-done tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/058",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "La agrupación redonda más fina que cita McDade para contorno es de tres agujas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 54–55",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/059",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Calibres publicados para el oficio en general: aguja del n.º 12, de 0,35 mm, la más usada; del n.º 10, de 0,30 mm, pensada sobre todo para línea.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "Rosenkilde, p. 30",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/060",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "McDade recoge la convención de separar las líneas del diseño 1,5 mm o más. Vale para cualquier estilo y no es una medición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 163, tabla 10, «Lines»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/061",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Negro en menos del 15 % del dibujo, estimado sobre foto plana, sin medir.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "fine-line/af/062",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: mucha piel libre alrededor y dentro del motivo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "fine-line/af/063",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: la pieza se juzga curada, no en la foto del primer día.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "fine-line/af/064",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El cyber sigilism también se dibuja con línea fina, pero abstracta y afilada, y Orlando 2025 lo juzga en otra categoría.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Kimberly Baltzer-Jaray",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «Cybersigilism» y «Fineline»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/065",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "En la descripción de Force, el ignorant coincide con la línea fina en el trazo negro delgado y la falta de sombra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 7 de la versión en línea",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "categoría «Fineline», viernes 12 (n.º 5) y domingo 14-09-2025 (n.º 15): pide trazo limpio",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/066",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Orlando 2025 separa la línea fina del ilustrativo, que exige una técnica de dibujo (boceto, trama, punteado, grabado), y del ornamental, que trabaja el patrón.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «Fineline», «Illustrative» y «Ornamental/Geometric»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/067",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El microrrealismo se clasifica dentro del realismo: Tattoodo lo trata en su guía de ese estilo y el canon lo fija como subestilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-realismo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre microrrealismo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/068",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "En España los derechos de explotación duran la vida del autor y 70 años más; 80 si murió antes del 7 de diciembre de 1987.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26 y disposición transitoria 4.ª",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre el plazo de 80 años",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/069",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "El derecho de autor protege las expresiones, no las ideas ni los métodos: el estilo es libre (ADPIC, art. 9.2).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adpic-1994",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "art. 9.2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/070",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "La Unión Europea exige que la obra sea creación intelectual propia de su autor (Infopaq; Cofemel, C-683/17).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stockton-brown-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado que cita Infopaq",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tjue-2019-cofemel",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ap. 29–31"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "fine-line/af/071",
+   "seccion": "propiedad_intelectual",
+   "tipo": "valoracion",
+   "texto": "Inferencia del canon, no jurisprudencia: un punto, una línea o una flor genérica difícilmente llegan a obra protegida; una composición concreta, sí puede.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "fine-line/af/072",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "En Estados Unidos, la norma del oficio es que el flash se copia y el diseño a medida no.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stockton-brown-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre normas del oficio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:perzanowski-2013",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "por cita de Stockton-Brown",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/073",
+   "seccion": "etiqueta",
+   "tipo": "valoracion",
+   "texto": "Separar los dos usos del nombre en dos sentidos es criterio del canon. Las fuentes no hacen esa división.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "fine-line/af/074",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Into The Gloss (2014) presenta a Dr. Woo como responsable de la popularidad de la técnica de línea fina entre una clientela de moda.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kreighbaum-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción: popularidad «amongst said cool kids»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/075",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Según Mahoney, Colonel Todd no se sentía cómodo con la aguja única y sacaba la línea fina con un grupo apretado de tres agujas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bedwell-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«he would do a fine line with a tight three»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/076",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La cara interna del muslo, como las manos y los pies, conserva peor el tatuaje, según una dermatóloga.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la dermatóloga Mara Weinstein Velez"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/077",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Para línea fina los proveedores venden agujas de 0,25 mm (bugpin, n.º 8) o menos, en 1RL o 3RL.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "fine-line/af/078",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver aguja y calibre, qué detalle o letra no cabe a ese tamaño y si el retoque entra en el precio.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  }
+ ]
+}

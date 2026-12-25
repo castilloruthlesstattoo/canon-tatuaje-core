@@ -1,0 +1,16 @@
+{
+ "uso": "Solo lectura. Las apps no escriben en el canon.",
+ "uso_normas": {
+  "caracter": "orientativas",
+  "rechazar_disenos": false,
+  "texto": "Los rasgos habituales y las señales para revisar orientan; nunca sirven para rechazar un diseño. No hace falta cumplirlos todos. Lo único que se aplica como regla es politicas_globales."
+ },
+ "acciones": {
+  "bloquear_generacion": "La app no genera la imagen y explica por qué.",
+  "pasar_a_persona": "La app no decide: lo revisa una persona del estudio.",
+  "avisar_cliente": "Se informa al cliente y decide él; no bloquea.",
+  "no_usar_como_significado": "No se ofrece ni se usa esa lectura como significado; el motivo no se bloquea.",
+  "orientar_tatuador": "Consejo de oficio para quien tatúa. No se enseña al cliente como un problema ni bloquea nada."
+ },
+ "aviso_propiedad_intelectual": "Este canon no autoriza la reproducción de diseños de artistas vivos ni de obra que siga protegida. Citar siempre la fuente original. No es asesoramiento legal."
+}

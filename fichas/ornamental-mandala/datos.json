@@ -1,0 +1,3476 @@
+{
+ "id": "ornamental-mandala",
+ "nombre": "Ornamental",
+ "alias": [
+  "ornamental",
+  "ornamental tattoo",
+  "mandala",
+  "mandala tattoo",
+  "geométrico",
+  "geometric tattoo",
+  "encaje",
+  "patrón geométrico y decorativo"
+ ],
+ "clase": "familia",
+ "familia": "ornamento",
+ "version_ficha": "v5",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "significado_religioso_mehndi_y_casos_de_conflicto": "Alto ✅",
+  "propiedad_intelectual": "Medio-alto (no es asesoramiento legal)",
+  "historia_del_estilo": "Bajo: fuentes del sector, testimonios y una pieza de museo",
+  "tecnica_y_numeros": "Técnica, medio-bajo; números, bajo (ejemplos sueltos y 🛠)"
+ },
+ "nota_sentidos": "Cuatro palabras que no son lo mismo. Ornamental es la familia; geométrico, una rama; mandala, un motivo; dotwork, una técnica.",
+ "en_10_segundos": {
+  "que_es": "Familia de tatuaje en la que manda el ornamento: patrón geométrico, mandala, encaje, filigrana. Lo ordenan la simetría y la repetición.",
+  "se_reconoce_por": [
+   "Patrón en lugar de figura",
+   "Simetría, radial o de espejo",
+   "Un módulo que se repite",
+   "Mucho detalle, en línea o en puntos",
+   "Dibujo que sigue las curvas del cuerpo"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "blackwork",
+    "diferencia": "Lo define el negro; al ornamental, el patrón. Una pieza puede ser las dos cosas."
+   },
+   {
+    "id": "fine-line",
+    "diferencia": "Comparte la línea fina, pero dibuja motivos sueltos y no un patrón."
+   },
+   {
+    "id": "cyber-sigilism",
+    "diferencia": "Trazo afilado que fluye, sin módulo que se repita."
+   }
+  ],
+  "ojo_con": [
+   "Mandala de culto, yantra, Om y deidades son religión viva: con contexto, nunca de adorno.",
+   "La henna (mehndi) no es un tatuaje.",
+   "Deja aire en el centro: el detalle pequeño se pierde antes que la línea gruesa."
+  ]
+ },
+ "etiqueta": {
+  "texto": "«Ornamental» es etiqueta del sector: Inked, Skin Deep, Tattoodo, concurso de Orlando. «Geometric» la usa también la prensa general, desde 2015 en lo leído. Como estilos de una lista, las dos salen en 2019. «Mandala», en un tatuaje, 2011: es un motivo, no un estilo.",
+  "af": [
+   "ornamental-mandala/af/001",
+   "ornamental-mandala/af/009",
+   "ornamental-mandala/af/004",
+   "ornamental-mandala/af/002",
+   "ornamental-mandala/af/003",
+   "ornamental-mandala/af/005",
+   "ornamental-mandala/af/006",
+   "ornamental-mandala/af/007",
+   "ornamental-mandala/af/012",
+   "ornamental-mandala/af/008"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1524",
+   "inicio": 1524,
+   "fin": 1524,
+   "hecho": "Libro de patrones de Johann Schönsperger el Joven (Met, 29.71). Repertorio, no tatuaje.",
+   "af": [
+    "ornamental-mandala/af/021"
+   ]
+  },
+  {
+   "visible": "1597",
+   "inicio": 1597,
+   "fin": 1597,
+   "hecho": "Libro de patrones de Johann Sibmacher (Met, 20.16). Repertorio, no tatuaje.",
+   "af": [
+    "ornamental-mandala/af/021"
+   ]
+  },
+  {
+   "visible": "1856",
+   "inicio": 1856,
+   "fin": 1856,
+   "hecho": "Owen Jones publica The grammar of ornament. Repertorio, no tatuaje.",
+   "af": [
+    "ornamental-mandala/af/022"
+   ]
+  },
+  {
+   "visible": "1904 y 1916",
+   "inicio": 1904,
+   "fin": 1916,
+   "hecho": "Muestrarios de tatuadores korava del sur de la India, con dibujos geométricos de línea continua.",
+   "af": [
+    "ornamental-mandala/af/075",
+    "ornamental-mandala/af/076"
+   ]
+  },
+  {
+   "visible": "1982",
+   "inicio": 1982,
+   "fin": 1982,
+   "hecho": "Cliff Raven escribe en Tattootime n.º 1 sobre el tatuaje negro geométrico, según Lodder.",
+   "af": [
+    "ornamental-mandala/af/006"
+   ]
+  },
+  {
+   "visible": "1993",
+   "inicio": 1993,
+   "fin": 1993,
+   "hecho": "Alex Binnie abre Into You en Londres. McDade (2021) da 1990, sin citar fuente.",
+   "af": [
+    "ornamental-mandala/af/013"
+   ]
+  },
+  {
+   "visible": "1999–2000",
+   "inicio": 1999,
+   "fin": 2000,
+   "hecho": "Autorretrato de Lee Wagstaff, tatuado a partir de símbolos y patrones religiosos (V&A).",
+   "af": [
+    "ornamental-mandala/af/014"
+   ]
+  },
+  {
+   "visible": "c. 2002",
+   "inicio": 2002,
+   "fin": 2002,
+   "hecho": "Xed LeHead tatúa en Into You, según el testimonio de Touka Voodoo.",
+   "af": [
+    "ornamental-mandala/af/015"
+   ]
+  },
+  {
+   "visible": "25-1-2011",
+   "inicio": 2011,
+   "fin": 2011,
+   "hecho": "Un reportaje de The Guardian (leído en el Taipei Times) describe mandalas en la obra de Thomas Hooper: uso más antiguo de «mandala» que hemos leído.",
+   "af": [
+    "ornamental-mandala/af/007",
+    "ornamental-mandala/af/018"
+   ]
+  },
+  {
+   "visible": "22-4-2015",
+   "inicio": 2015,
+   "fin": 2015,
+   "hecho": "My Modern Met titula «Geometric fine line tattoos» un artículo sobre Dr. Woo.",
+   "af": [
+    "ornamental-mandala/af/003",
+    "ornamental-mandala/af/062"
+   ]
+  },
+  {
+   "visible": "30-4-2019",
+   "inicio": 2019,
+   "fin": 2019,
+   "hecho": "Inked lista «Ornamental» entre los estilos: uso fechado más antiguo que hemos leído.",
+   "af": [
+    "ornamental-mandala/af/002"
+   ]
+  },
+  {
+   "visible": "2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "El concurso de Orlando juzga «Ornamental/Geometric» como categoría.",
+   "af": [
+    "ornamental-mandala/af/008",
+    "ornamental-mandala/af/010"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Thomas Hooper",
+   "vida": "31 años en enero de 2011",
+   "papel": "Mandalas, geometría, acanto e imaginería oriental. Cita el arte budista tibetano y a William Morris.",
+   "af": [
+    "ornamental-mandala/af/018",
+    "ornamental-mandala/af/019"
+   ]
+  },
+  {
+   "nombre": "Xed LeHead",
+   "vida": "fallecido antes de febrero de 2025, según prensa local",
+   "papel": "Dotwork geométrico en Londres: Into You y Divine Canvas. «Pionero», según dos tatuadores de su entorno.",
+   "af": [
+    "ornamental-mandala/af/016",
+    "ornamental-mandala/af/015",
+    "ornamental-mandala/af/017"
+   ]
+  },
+  {
+   "nombre": "Jondix",
+   "vida": "",
+   "papel": "Patrones de influencia oriental, deidades y objetos rituales, también en grabado.",
+   "af": [
+    "ornamental-mandala/af/020"
+   ]
+  }
+ ],
+ "subestilos": [
+  {
+   "ambito": "geométrico",
+   "nombre": "Geométrico (geometric)",
+   "clase": "rama",
+   "alias_busqueda": [
+    "geometric tattoo",
+    "geometría",
+    "pattern work"
+   ],
+   "texto": "Retículas, círculos y polígonos que siguen el cuerpo. Concreta las dos variables que fija la familia, forma y composición; no llega a tres por sí sola.",
+   "af": [
+    "ornamental-mandala/af/047",
+    "ornamental-mandala/af/048",
+    "ornamental-mandala/af/011"
+   ]
+  },
+  {
+   "ambito": "encaje y joyería",
+   "nombre": "Encaje, joyería y filigrana",
+   "clase": "rama",
+   "alias_busqueda": [
+    "lace tattoo",
+    "jewelry tattoo",
+    "filigree tattoo"
+   ],
+   "texto": "Ornamento decorativo que recuerda al encaje, la bisutería o la talla. Admite color y negro y gris.",
+   "af": [
+    "ornamental-mandala/af/049",
+    "ornamental-mandala/af/011",
+    "ornamental-mandala/af/043"
+   ]
+  },
+  {
+   "ambito": "ornamental en negro",
+   "nombre": "Ornamental en negro",
+   "clase": "rama",
+   "ver_ficha": "blackwork",
+   "texto": "La misma pieza cabe en las dos fichas: aquí manda el patrón; allí, el negro.",
+   "af": [
+    "ornamental-mandala/af/061"
+   ]
+  }
+ ],
+ "terminos_relacionados": [
+  {
+   "termino": "mandala",
+   "clase": "tema",
+   "texto": "Motivo circular con centro. Sale en blackwork, ornamental, tradicional americano y neotradicional. El de culto tiene reglas propias.",
+   "af": [
+    "ornamental-mandala/af/012",
+    "ornamental-mandala/af/023",
+    "ornamental-mandala/af/024"
+   ]
+  },
+  {
+   "termino": "dotwork / punteado",
+   "clase": "tecnica",
+   "texto": "Imagen o sombra hecha con puntos. Sirve a varios estilos.",
+   "af": [
+    "ornamental-mandala/af/044"
+   ]
+  },
+  {
+   "termino": "mehndi / henna",
+   "clase": "no es tatuaje",
+   "texto": "Tinte vegetal que se queda en la superficie de la piel y se va.",
+   "af": [
+    "ornamental-mandala/af/036"
+   ]
+  },
+  {
+   "termino": "geometría sagrada",
+   "clase": "etiqueta comercial",
+   "texto": "La usa el concurso de Orlando sin definirla. El canon no la usa como categoría histórica ni religiosa.",
+   "af": [
+    "ornamental-mandala/af/010"
+   ]
+  }
+ ],
+ "tradiciones_vivas": {
+  "aviso": "No son subestilos ni maestros del ornamental. Se nombran para distinguirlas; no se ofrecen como repertorio.",
+  "sobre_el_origen": {
+   "texto": "Entre los pueblos indígenas, el tatuaje solo ornamental fue más excepción que regla, según el antropólogo Lars Krutak, citado por Tattoodo.",
+   "af": [
+    "ornamental-mandala/af/034"
+   ]
+  },
+  "lista": [
+   {
+    "pueblo": "India (santal y otros pueblos)",
+    "nombre": "khoda, godna y otros nombres locales",
+    "nota": "Puntos, líneas, flores y animales. En lo leído no hay mandalas ni yantras.",
+    "af": [
+     "ornamental-mandala/af/077",
+     "ornamental-mandala/af/032",
+     "ornamental-mandala/af/031"
+    ]
+   },
+   {
+    "pueblo": "Sur de la India (korava, tatuadoras korathi)",
+    "nombre": "pacchai kuthu",
+    "nota": "Dibujos de línea continua como los kolam del umbral, documentados a principios del siglo XX. El censo de 1901 los une a Ganesha y al mal de ojo. Es el precedente indio más cercano al tatuaje de patrón; no son mandalas.",
+    "af": [
+     "ornamental-mandala/af/075",
+     "ornamental-mandala/af/076",
+     "ornamental-mandala/af/083",
+     "ornamental-mandala/af/084"
+    ]
+   },
+   {
+    "pueblo": "Sudeste Asiático",
+    "nombre": "sak yant",
+    "nota": "Tatuaje ritual con yantras, con maestros propios. La única fuente leída defiende que en clientes occidentales puede hablarse de participación cultural.",
+    "af": [
+     "ornamental-mandala/af/033"
+    ]
+   },
+   {
+    "pueblo": "Norte de la India y otras regiones",
+    "nombre": "mehndi",
+    "nota": "Arte corporal femenino con henna; no es tatuaje.",
+    "af": [
+     "ornamental-mandala/af/040",
+     "ornamental-mandala/af/036"
+    ]
+   },
+   {
+    "pueblo": "Croatas",
+    "nombre": "tatuaje tradicional croata",
+    "nota": "Tattoodo lo cuenta como ornamental. El canon lo separa: tiene su propio contexto religioso.",
+    "af": [
+     "ornamental-mandala/af/035"
+    ]
+   },
+   {
+    "pueblo": "India",
+    "nombre": "loto y Om",
+    "nota": "Una figura de ocho lados con un círculo representa el loto, asiento de Lakshmi; los mer de Guyarat se tatúan el Om, según Krutak.",
+    "af": [
+     "ornamental-mandala/af/078"
+    ]
+   }
+  ]
+ },
+ "principios": {
+  "linea": [
+   {
+    "texto": "Fina o media y pareja; en el mandala, concéntrica y radial.",
+    "af": [
+     "ornamental-mandala/af/041"
+    ]
+   },
+   {
+    "texto": "Más espacio cerca del centro del mandala: el detalle pequeño se pierde antes que la línea gruesa.",
+    "af": [
+     "ornamental-mandala/af/052",
+     "ornamental-mandala/af/053"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Sobre todo negro.",
+    "af": [
+     "ornamental-mandala/af/042"
+    ]
+   },
+   {
+    "texto": "También en color o en negro y gris.",
+    "ambito": "encaje y joyería",
+    "af": [
+     "ornamental-mandala/af/043"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Dotwork: la imagen o la sombra se hacen con puntos.",
+    "af": [
+     "ornamental-mandala/af/044"
+    ]
+   },
+   {
+    "texto": "Se puntea con agujas redondas a voltaje bajo.",
+    "af": [
+     "ornamental-mandala/af/045"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Simetría y repetición de un módulo.",
+    "af": [
+     "ornamental-mandala/af/046"
+    ]
+   },
+   {
+    "texto": "El dibujo sigue las curvas del cuerpo.",
+    "af": [
+     "ornamental-mandala/af/048"
+    ]
+   },
+   {
+    "texto": "Retículas combinadas con círculos, hexágonos y pentágonos.",
+    "ambito": "geométrico",
+    "af": [
+     "ornamental-mandala/af/047"
+    ]
+   },
+   {
+    "texto": "La simetría se dibuja también con ayuda digital.",
+    "af": [
+     "ornamental-mandala/af/050"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Encaje, filigrana, joya.",
+    "af": [
+     "ornamental-mandala/af/049"
+    ]
+   },
+   {
+    "texto": "Mandala de deidad, yantra, Om: significado religioso documentado.",
+    "af": [
+     "ornamental-mandala/af/023",
+     "ornamental-mandala/af/026",
+     "ornamental-mandala/af/027"
+    ]
+   },
+   {
+    "texto": "Jung leyó el mandala como símbolo del sí-mismo: es psicología, no budismo.",
+    "af": [
+     "ornamental-mandala/af/028"
+    ]
+   },
+   {
+    "texto": "Patrón y mandala de invención: sin significado asignado.",
+    "af": [
+     "ornamental-mandala/af/060"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Simetría o repetición de un módulo.",
+   "af": [
+    "ornamental-mandala/af/046"
+   ]
+  },
+  {
+   "texto": "Predomina el patrón, aunque conviva con figuras.",
+   "af": [
+    "ornamental-mandala/af/057"
+   ]
+  },
+  {
+   "texto": "Línea fina o media, o punteado.",
+   "af": [
+    "ornamental-mandala/af/041",
+    "ornamental-mandala/af/044"
+   ]
+  },
+  {
+   "texto": "El dibujo sigue las curvas del cuerpo.",
+   "af": [
+    "ornamental-mandala/af/048"
+   ]
+  },
+  {
+   "texto": "Centro claro.",
+   "ambito": "mandala",
+   "nota": "Encaje, cenefa y filigrana pueden no tenerlo.",
+   "af": [
+    "ornamental-mandala/af/058"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Asimetría involuntaria, o calco deformado por la curva del cuerpo.",
+   "af": [
+    "ornamental-mandala/af/059"
+   ]
+  },
+  {
+   "texto": "Centro tan denso que puede empastarse.",
+   "af": [
+    "ornamental-mandala/af/053",
+    "ornamental-mandala/af/052"
+   ]
+  },
+  {
+   "texto": "Llamar «henna» o «mehndi» a un tatuaje permanente.",
+   "af": [
+    "ornamental-mandala/af/036"
+   ]
+  },
+  {
+   "texto": "Vender el mandala como tradición india antigua.",
+   "af": [
+    "ornamental-mandala/af/081",
+    "ornamental-mandala/af/031"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "linea_modulacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "detalle": {
+   "valor": 4,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "deformacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "cobertura": {
+   "valor": 2,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "separacion_entre_lineas",
+   "valor": "1,5 mm o más al diseñar",
+   "af": [
+    "ornamental-mandala/af/054"
+   ],
+   "nota": "convención general publicada, sin medir"
+  },
+  {
+   "parametro": "sectores_simetria",
+   "valor": "6–12",
+   "ambito": "mandala",
+   "af": [
+    "ornamental-mandala/af/051"
+   ],
+   "nota": "una web comercial"
+  },
+  {
+   "parametro": "grosor_linea_y_aguja",
+   "valor": "9RL en un mandala de muñeca",
+   "ambito": "mandala",
+   "af": [
+    "ornamental-mandala/af/055"
+   ],
+   "nota": "un solo ejemplo publicado; no es norma"
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "15–30 %",
+   "af": [
+    "ornamental-mandala/af/056"
+   ],
+   "nota": "estimado a ojo, sin medir"
+  },
+  {
+   "parametro": "paleta",
+   "valor": "Negro y piel en reserva; color o grises en encaje y joyería",
+   "af": [
+    "ornamental-mandala/af/042",
+    "ornamental-mandala/af/043"
+   ],
+   "nota": ""
+  },
+  {
+   "parametro": "densidad_sombreado",
+   "valor": "Variable, por densidad de puntos",
+   "af": [
+    "ornamental-mandala/af/044"
+   ],
+   "nota": "sin cifras publicadas"
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "ornamental tattoo",
+   "es": "tatuaje ornamental"
+  },
+  {
+   "en": "geometric pattern",
+   "es": "patrón geométrico"
+  },
+  {
+   "en": "mandala pattern",
+   "es": "patrón mandala"
+  },
+  {
+   "en": "radial symmetry",
+   "es": "simetría radial"
+  },
+  {
+   "en": "mirror symmetry",
+   "es": "simetría de espejo"
+  },
+  {
+   "en": "concentric rings",
+   "es": "anillos concéntricos"
+  },
+  {
+   "en": "dotwork / stippling",
+   "es": "punteado (técnica)"
+  },
+  {
+   "en": "fine linework",
+   "es": "línea fina"
+  },
+  {
+   "en": "lace pattern",
+   "es": "patrón de encaje"
+  },
+  {
+   "en": "filigree ornament",
+   "es": "ornamento de filigrana"
+  },
+  {
+   "en": "jewelry-inspired ornament",
+   "es": "ornamento inspirado en joyería"
+  },
+  {
+   "en": "henna-inspired pattern (permanent tattoo)",
+   "es": "patrón inspirado en henna (tatuaje permanente)"
+  },
+  {
+   "en": "black ink only",
+   "es": "solo tinta negra"
+  },
+  {
+   "en": "negative space",
+   "es": "espacio negativo"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "blackwork",
+   "texto": "Geometría, patrón y punteado. El blackwork se define por el negro; el ornamental, por el patrón. Una pieza puede ser las dos cosas.",
+   "af": [
+    "ornamental-mandala/af/061"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "fine-line",
+   "texto": "Geometría y línea fina se cruzan. Al fine line lo definen el trazo y el tamaño; al ornamental, el patrón.",
+   "af": [
+    "ornamental-mandala/af/062"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "cyber-sigilism",
+   "texto": "También negro y a veces simétrico, pero de trazo afilado que fluye, sin módulo repetido.",
+   "af": [
+    "ornamental-mandala/af/063"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "biomecanico",
+   "texto": "Los dos siguen el cuerpo. El ornamental repite patrón; lo biomecánico finge profundidad.",
+   "af": [
+    "ornamental-mandala/af/048"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Ein new Modelbuch",
+   "autor": "Johann Schönsperger el Joven",
+   "fecha": "1524",
+   "institucion": "The Metropolitan Museum of Art, Nueva York",
+   "inventario": "29.71(1-31)",
+   "url": "https://www.metmuseum.org/art/collection/search/354660",
+   "derechos": "Dominio público según el museo.",
+   "nota": "Libro de patrones textiles: roleos vegetales en línea negra, en xilografía.",
+   "af": [
+    "ornamental-mandala/af/021"
+   ]
+  },
+  {
+   "titulo": "Schön neues Modelbuch",
+   "autor": "Johann Sibmacher",
+   "fecha": "1597",
+   "institucion": "The Metropolitan Museum of Art, Nueva York",
+   "inventario": "20.16(1-43)",
+   "url": "https://www.metmuseum.org/art/collection/search/357195",
+   "derechos": "Dominio público según el museo.",
+   "nota": "Libro de patrones textiles: bandas geométricas en cuadrícula, al aguafuerte.",
+   "af": [
+    "ornamental-mandala/af/021"
+   ]
+  },
+  {
+   "titulo": "The grammar of ornament",
+   "autor": "Owen Jones (1809–1874)",
+   "fecha": "1856",
+   "institucion": "The Metropolitan Museum of Art, Nueva York (biblioteca)",
+   "inventario": "NK1510 .J7 1856 Folio",
+   "url": "https://www.metmuseum.org/art/collection/search/814025",
+   "derechos": "Dominio público según el museo.",
+   "nota": "Láminas en color. Las que reúnen patrones de pueblos indígenas, con títulos coloniales, no se usan de modelo.",
+   "af": [
+    "ornamental-mandala/af/022"
+   ]
+  },
+  {
+   "titulo": "Head foreshortened",
+   "autor": "Lee Wagstaff; impresor, Robin Smart",
+   "fecha": "1999–2000",
+   "institucion": "Victoria and Albert Museum, Londres",
+   "inventario": "E.1204-2000",
+   "url": "https://api.vam.ac.uk/v2/object/O103165",
+   "derechos": "Autor con derechos vigentes: solo se cita.",
+   "nota": "Autorretrato del artista tatuado, nacido en 1969. Es la única pieza de museo que hemos localizado con este tipo de tatuaje.",
+   "af": [
+    "ornamental-mandala/af/014"
+   ]
+  },
+  {
+   "titulo": "Mandala of Jnanadakini",
+   "autor": "Tíbet",
+   "fecha": "finales del siglo XIV",
+   "institucion": "The Metropolitan Museum of Art, Nueva York",
+   "inventario": "1987.16",
+   "url": "https://www.metmuseum.org/art/collection/search/37802",
+   "derechos": "Dominio público según el museo.",
+   "nota": "Imagen de culto: solo como referencia respetuosa, no como modelo.",
+   "af": [
+    "ornamental-mandala/af/025"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "Plazo en España: vida del autor y 70 años; 80 si murió antes del 7-12-1987.",
+  "Originalidad: decisiones libres que reflejen al autor. Combinar formas conocidas puede ser original; lo que dictan unas reglas sin margen creativo, no.",
+  "Dominio público: formas tradicionales (círculo con cuadrado, loto, triángulos de yantra) y láminas antiguas (Schönsperger, Sibmacher, Owen Jones). No equivale a libre de carga religiosa.",
+  "No se copian piezas ni libros de Hooper (Book of Patterns), Xed LeHead o Jondix, ni cuadernillos comerciales de mehndi.",
+  "Este canon no autoriza la reproducción de diseños de artistas vivos. No es asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "alta",
+  "aviso": "El mandala de deidad, el yantra, la sílaba Om, las deidades y la esvástica son iconografía religiosa viva. Sin contexto, la app no los genera y lo pasa a una persona.",
+  "politicas": [
+   "motivos_religiosos_sin_contexto",
+   "esvastica",
+   "colocacion_imagenes_budistas_e_hindues",
+   "obra_protegida",
+   "imitacion_de_artista_vivo"
+  ],
+  "af": [
+   "ornamental-mandala/af/023",
+   "ornamental-mandala/af/026",
+   "ornamental-mandala/af/027",
+   "ornamental-mandala/af/029",
+   "ornamental-mandala/af/064",
+   "ornamental-mandala/af/065",
+   "ornamental-mandala/af/066",
+   "ornamental-mandala/af/080"
+  ]
+ },
+ "informacion_legal": {
+  "fecha": "2026-12-25",
+  "aviso": "No es asesoramiento legal.",
+  "datos": [
+   {
+    "texto": "España: vida del autor y 70 años; 80 si murió antes del 7 de diciembre de 1987.",
+    "af": [
+     "ornamental-mandala/af/070"
+    ]
+   },
+   {
+    "texto": "Cofemel (2019), Football Dataco (2012) y Mio/konektra (2025), del Tribunal de Justicia de la UE, fijan qué es original.",
+    "af": [
+     "ornamental-mandala/af/071",
+     "ornamental-mandala/af/072",
+     "ornamental-mandala/af/073"
+    ]
+   },
+   {
+    "texto": "Inferencia del canon: la simetría automática aporta poca originalidad; la elección de motivos y su composición, sí puede.",
+    "af": [
+     "ornamental-mandala/af/074"
+    ]
+   },
+   {
+    "texto": "España prohíbe la PPD para uso directo sobre la piel.",
+    "af": [
+     "ornamental-mandala/af/037"
+    ]
+   },
+   {
+    "texto": "Alemania y otros países europeos restringen los símbolos nazis; de ahí la cautela con la esvástica.",
+    "af": [
+     "ornamental-mandala/af/030"
+    ]
+   },
+   {
+    "texto": "Sri Lanka, 2014: deportación por un Buda en el brazo, sin base legal según el Supremo (2017).",
+    "af": [
+     "ornamental-mandala/af/067"
+    ]
+   },
+   {
+    "texto": "Tailandia, 2011: petición del Ministerio de Cultura a los estudios; no era ilegal.",
+    "af": [
+     "ornamental-mandala/af/068"
+    ]
+   },
+   {
+    "texto": "India, 2015: carta de disculpa por una imagen hindú en la pierna. La comisaría negó los hechos; un mando policial dijo que se investigaban.",
+    "af": [
+     "ornamental-mandala/af/064",
+     "ornamental-mandala/af/069"
+    ]
+   }
+  ]
+ },
+ "salud_informacion_cliente": {
+  "caracter": "Información para el cliente.",
+  "datos": [
+   {
+    "texto": "La «henna negra» suele llevar PPD, prohibida en España para uso directo sobre la piel.",
+    "af": [
+     "ornamental-mandala/af/037"
+    ]
+   },
+   {
+    "texto": "La henna natural deja un color rojo castaño y dura tres o cuatro días, según la AEMPS.",
+    "af": [
+     "ornamental-mandala/af/038"
+    ]
+   },
+   {
+    "texto": "En Estados Unidos, la henna solo está aprobada como tinte para el pelo.",
+    "af": [
+     "ornamental-mandala/af/039"
+    ]
+   }
+  ]
+ },
+ "notas_estilo": [
+  "Norma ética del canon: mandala de invención, no copia de uno de culto; no usar deidades, Om ni yantras con nombre como «adorno»; no inventar significados religiosos.",
+  "El nombre de la ficha une una familia (ornamental) y un motivo (mandala). Se conserva porque las apps lo usan.",
+  "Las apps no preguntan ni guardan la religión de nadie."
+ ],
+ "vacios": [
+  "Quién hizo el primer tatuaje ornamental o de mandala en Occidente, y cuándo: sin historiografía propia.",
+  "Primer uso de cada nombre: los dados aquí son solo los más antiguos que hemos leído.",
+  "El capítulo de Lars Krutak sobre los naga (Kloß, 2020) no se ha leído. Que el mandala no salga en cuatro trabajos no prueba que nunca se tatuara en la India.",
+  "Técnica en cuerpo curvo, punteado a mano (handpoke) y envejecimiento del punteado: sin fuente.",
+  "Porcentaje de negro, agujas y tamaño mínimo: sin medir.",
+  "Paso del mehndi al tatuaje permanente: sin fuente.",
+  "Tatuaje del sur de la India (pachai kuthu): falta leer etnografía tamil y el censo de Mysore de 1901."
+ ],
+ "fuentes": [
+  {
+   "id": "src:acm-1996-00494",
+   "apa": "Asian Civilisations Museum. (s. f.). Shri Yantra on Kurma (1996-00494) [Ficha de colección]. Roots, National Heritage Board.",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de un museo",
+   "grupo": "acm",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://roots.gov.sg/Collection-Landing/listing/1108581",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:aemps-2015-henna",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2015, 10 de junio). [Tatuajes de henna], COS 2/2015 [Nota informativa].",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "agencia oficial",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/notasinformativas/cosmeticos-cuidado-personal/2015/cos_2-2015-tatuajes_henna/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:aemps-2021-henna",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2021, 1 de junio). Recomendaciones de la AEMPS sobre los riesgos asociados a los tatuajes de henna negra, COS 1/2021 [Nota informativa].",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "agencia oficial",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/notasinformativas/cosmeticos-cuidado-personal/recomendaciones-de-la-aemps-sobre-los-riesgos-asociados-a-los-tatuajes-de-henna-negra/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:agnsw-sf",
+   "apa": "Art Gallery of New South Wales. (s. f.). Yantras [Página de la sección «Beliefs & practices»].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página de divulgación de un museo",
+   "grupo": "agnsw",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://archive.artgallery.nsw.gov.au/sub/goddess/yantras",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:asia-society-1997",
+   "apa": "Asia Society. (1997). Mandala: The architecture of enlightenment [Exposición, 24-9-1997 a 4-1-1998].",
+   "anio": 1997,
+   "clase": "B",
+   "motivo_clase": "página de exposición de una institución cultural",
+   "grupo": "asia-society",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://asiasociety.org/mandala-architecture-enlightenment",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:balbir-sf",
+   "apa": "Balbir, N. (s. f.). Eight auspicious symbols. JAINpedia.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "especialista identificada, portal de divulgación",
+   "grupo": "jainpedia",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://jainpedia.org/themes/principles/holy-symbols/eight-auspicious-symbols",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:bm-1880-0709-57",
+   "apa": "British Museum. (s. f.). Buddhapada, Amaravati, siglo II (1880,0709.57) [Ficha de colección].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de un museo",
+   "grupo": "british-museum",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.britishmuseum.org/collection/object/A_1880-0709-57",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:bowker-sf",
+   "apa": "Bowker, J. (Ed.). (s. f.). Om. En The concise Oxford dictionary of world religions. Oxford University Press (vía Encyclopedia.com).",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "diccionario de referencia",
+   "grupo": "bowker",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:colangelo-2015",
+   "apa": "Colangelo, A. (2015, 20 de octubre). [Un australiano, retenido en India por un tatuaje religioso]. The New Daily.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "diario generalista",
+   "grupo": "new-daily",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://thenewdaily.com.au/news/2015/10/20/australian-man-detained-india-tattoo",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:daily-ft-2017",
+   "apa": "Daily FT. (2017, 16 de noviembre). Ordeal of British lady with Buddha tattoo: SC awards Rs. 600,000 as compensation.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "diario generalista de Sri Lanka",
+   "grupo": "daily-ft",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://ft.lk/news/Ordeal-of-British-lady-with-Buddha-tattoo-SC-awards-Rs-600-000-as-compensation/56-643469",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria firmada sobre un modelo publicado en Mathematics Today; el artículo no se leyó",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:esnoul-1987",
+   "apa": "Esnoul, A. M. (1987/2005). Om. En Encyclopedia of religion (2.ª ed.). Macmillan Reference USA (vía Encyclopedia.com).",
+   "anio": 1987,
+   "clase": "A",
+   "motivo_clase": "entrada firmada en enciclopedia académica",
+   "grupo": "macmillan-er",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:fda-2024",
+   "apa": "U.S. Food and Drug Administration. (2024, 15 de octubre). Temporary tattoos, henna/mehndi, and «black henna»: Fact sheet.",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "agencia oficial",
+   "grupo": "fda",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.fda.gov/cosmetics/cosmetic-products/temporary-tattoos-hennamehndi-and-black-henna-fact-sheet",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:fitzwilliam-sf",
+   "apa": "Fitzwilliam Museum. (s. f.). Stipple (printmaking process) [Término AAT 300053239].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "vocabulario de un museo",
+   "grupo": "fitzwilliam",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:harris-2011",
+   "apa": "Harris, P. (2011, 25 de enero). Needles and skins. Taipei Times, p. 16 (reproduce un artículo de The Guardian).",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "periodista identificado, diario generalista",
+   "grupo": "guardian",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.taipeitimes.com/News/feat/archives/2011/01/25/2003494351",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:henss-2023",
+   "apa": "Henss, M., con P. N. Thaye. (2023). Ritual symbolism and artistic aspects of three-dimensional mandalas in tantric Tibetan Buddhism. Project Himalayan Art, Rubin Museum of Art.",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "ensayo firmado en la web de un museo",
+   "grupo": "rubin",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://projecthimalayanart.rubinmuseum.org/essays/the-kalachakra-mandala-in-the-potala-palace/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:hypebeast-2017",
+   "apa": "Hypebeast. (2017). Renowned tattoo artist Thomas Hooper on the psychology of ink. Hypebeast Magazine, 16.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "revista de cultura urbana; habla el artista",
+   "grupo": "hypebeast",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://hypebeast.com/2017/4/thomas-hooper-tattoo-artist-hypebeast-magazine-interview",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:iyengar-2015",
+   "apa": "Iyengar, R. (2015, 20 de octubre). [Un australiano, increpado en Bangalore por un tatuaje de una diosa hindú]. TIME.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "semanario generalista",
+   "grupo": "time",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://time.com/4079320/bangalore-australian-goddess-tattoo-hindu-mob",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:jain-2020",
+   "apa": "Jain, J. E. (2020). Mehandi in the marketplace: Tradition, training, and innovation in the henna artistry of contemporary Jaipur, India. Museum Anthropology Review, 14(1–2), 18–107. https://doi.org/10.14434/mar.v14i1-2.5180",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "artículo académico",
+   "grupo": "jain",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doi.org/10.14434/mar.v14i1-2.5180",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:jardin-2009",
+   "apa": "Jardin, X. (2009, 18 de diciembre). Black Tattoo Art: Modern expressions of the tribal. Boing Boing. (Incluye respuesta por correo de Marisa Kakoulas).",
+   "anio": 2009,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, medio ajeno al tatuaje",
+   "grupo": "boingboing",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://boingboing.net/2009/12/18/black-tattoo-art-mod.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:jerrentrup-2024",
+   "apa": "Jerrentrup, M. T. (2024). The body, the spirit, and the other: Yantras as embodied cultural integration. Social Sciences, 13(1), 34. https://doi.org/10.3390/socsci13010034",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "artículo revisado por pares",
+   "grupo": "jerrentrup",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doi.org/10.3390/socsci13010034",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kamal-alam-2025",
+   "apa": "Kamal, V., y Alam, S. (2025). Inked narratives and symbolic expressions in Indigenous tattoo practices. ShodhKosh: Journal of Visual and Performing Arts, 6(2), 230–243. https://doi.org/10.29121/shodhkosh.v6.i2.2025.6615",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "revista académica de acceso abierto; revisión por pares no comprobada",
+   "grupo": "shodhkosh",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.granthaalayahpublication.org/Arts-Journal/ShodhKosh/article/download/6615/6216/35455",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kaviani-2017",
+   "apa": "Kaviani, F. (2017, 2 de marzo). [Entrevista a la tatuadora Touka Voodoo]. Dazed.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "revista de cultura, autor identificado; habla una colega",
+   "grupo": "dazed",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.dazeddigital.com/artsandculture/article/34929/1/touka-voodoo-the-human-hybrid-tattoos-gender",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kingham-2025",
+   "apa": "Kingham, V. (2025, 12 de febrero). The art of tattoo and after. Hastings Independent Press.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "prensa local, autora identificada",
+   "grupo": "hastings-independent",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.hastingsindependentpress.co.uk/articles/culture/arts/the-art-of-tattoo-and-after/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kloss-2020",
+   "apa": "Kloß, S. T. (Ed.). (2020). Tattoo histories: Transcultural perspectives on the narratives, practices, and representations of tattooing. Routledge. ISBN 978-0-367-33325-6.",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "libro académico; leído solo el índice de la editorial",
+   "grupo": "kloss",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://www.routledge.com/products/9780367333256",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lodder-2011",
+   "apa": "Lodder, M. (2011). The myths of modern primitivism. European Journal of American Culture, 30(2), 99–111. https://doi.org/10.1386/ejac.30.2.99_1",
+   "anio": 2011,
+   "clase": "A",
+   "motivo_clase": "artículo en revista académica",
+   "grupo": "lodder",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://core.ac.uk/download/16395629.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lodder-2015",
+   "apa": "Lodder, M. (2015). The new old style: Tradition, archetype and rhetoric in contemporary Western tattooing. En A. Lepine, M. Lodder y R. McKever (Eds.), Revival: Memories, identities, utopias (pp. 103–119). Courtauld Books Online.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo académico de historia del arte",
+   "grupo": "lodder",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://repository.essex.ac.uk/17169/1/8.%20LODDER.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual (art. 26 y disposición transitoria 4.ª). BOE n.º 97, 22 de abril de 1996.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, texto consolidado del BOE",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mallick-2020",
+   "apa": "Mallick, A. (2020). The custom of marking the body among the Santals of India. En S. T. Kloß (Ed.), Tattoo histories: Transcultural perspectives on the narratives, practices, and representations of tattooing (pp. 176–189). Routledge.",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "capítulo de libro académico; copia subida por el autor",
+   "grupo": "mallick",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://www.academia.edu/43756714/The_Custom_of_Marking_the_Body_among_the_Santals_of_India",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:martin-2018",
+   "apa": "Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "martin",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:met-1987-16",
+   "apa": "The Metropolitan Museum of Art. (s. f.). Mandala of Jnanadakini, Tíbet, finales del siglo XIV (1987.16) [Ficha de colección].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de un museo",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/37802",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:met-20-16",
+   "apa": "Sibmacher, J. (1597). Schön neues Modelbuch [Libro de patrones]. The Metropolitan Museum of Art, 20.16(1-43) [Ficha y datos abiertos].",
+   "anio": 1597,
+   "clase": "A",
+   "motivo_clase": "objeto de museo con ficha",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/357195",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:met-2024-mandalas",
+   "apa": "Metropolitan Museum of Art. (2024). Mandalas: Mapping the Buddhist art of Tibet [Exposición, 2024–2025].",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "página de exposición de un museo",
+   "grupo": "met",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/exhibitions/mandalas-mapping-the-buddhist-art-of-tibet",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:met-29-71",
+   "apa": "Schönsperger, J., el Joven. (1524). Ein new Modelbuch [Libro de patrones]. The Metropolitan Museum of Art, 29.71(1-31) [Ficha y datos abiertos].",
+   "anio": 1524,
+   "clase": "A",
+   "motivo_clase": "objeto de museo con ficha",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/354660",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:met-814025",
+   "apa": "Jones, O. (1856). The grammar of ornament. The Metropolitan Museum of Art, NK1510 .J7 1856 Folio [Ficha y datos abiertos].",
+   "anio": 1856,
+   "clase": "A",
+   "motivo_clase": "ejemplar de la biblioteca de un museo, con ficha",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/814025",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:molenaar-2022",
+   "apa": "Molenaar, N. (2022, 1 de noviembre; act. 26-11-2022). How to design a mandala tattoo: Patterns & symmetry. Tattooing 101.",
+   "anio": 2022,
+   "clase": "C",
+   "motivo_clase": "web comercial de cursos de tatuaje",
+   "grupo": "tattooing-101",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattooing101.com/learn/guides/how-to-design-a-mandala-tattoo/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nbc-ap-2011",
+   "apa": "NBC News / Associated Press. (2011). Thailand seeks to ban tourists’ Buddha tattoos.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias",
+   "grupo": "ap",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.nbcnews.com/id/wbna43249699",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:news-minute-2015-b",
+   "apa": "The News Minute. (2015, 19 de octubre). Australian with tattoo of a goddess heckled, forced to apologize to Bengaluru cops.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "medio generalista indio",
+   "grupo": "news-minute",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.thenewsminute.com/article/australian-tattoo-goddess-heckled-forced-apologize-bengaluru-cops-35257",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:news-minute-2015-c",
+   "apa": "The News Minute. (2015, 19 de octubre). ‘I should not have to apologise for what is on my skin’ says Australian harassed in Bengaluru over goddess tattoo.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "medio generalista indio",
+   "grupo": "news-minute",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.thenewsminute.com/article/i-should-not-have-apologise-what-my-skin-says-australian-harassed-bengaluru-over-goddess",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:npr-2011",
+   "apa": "NPR. (2011, 20 de junio). Thailand to tattoo tourists: Think before you ink.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "radio pública estadounidense",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/2011/06/20/137228187/thailand-to-tattoo-tourists-think-before-you-ink",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:npr-2014",
+   "apa": "NPR. (2014, 22 de abril). Tattoo of Buddha gets British tourist thrown out of Sri Lanka. The Two-Way.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "radio pública estadounidense",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/sections/thetwo-way/2014/04/22/305899590/tattoo-of-buddha-gets-british-tourist-thrown-out-of-sri-lanka",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento de los concursos [12–14 de septiembre de 2025].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "reglamento de una convención",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:parent-sf",
+   "apa": "Parent, B. G. (s. f.). Mandala: The perfect circle [Reseña de exposición, 2009–2010]. ARAS.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "analista junguiano, archivo especializado",
+   "grupo": "aras",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://aras.org/documents/mandala-perfect-circle",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:pitt-rivers-2011",
+   "apa": "Pitt Rivers Museum. (2011). Burmese tattooing. Body Arts.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "página de divulgación de un museo",
+   "grupo": "pitt-rivers",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://bodyarts.prm.ox.ac.uk/index.php/permanent-body-arts/tattooing/172-burmese-tattooing.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:preston-2019",
+   "apa": "Preston, D. (2019, 30 de abril). 20 most sought-after tattoo styles of all time. Inked.",
+   "anio": 2019,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/?p=9535",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rack-2014",
+   "apa": "Rack, Y. (2014, 4 de abril). Into You: Getting inked in Clerkenwell. stjohnstreet.co.uk.",
+   "anio": 2014,
+   "clase": "C",
+   "motivo_clase": "web local; el año lo da el propio Binnie",
+   "grupo": "stjohnstreet",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://stjohnstreet.co.uk/into-you-getting-inked-in-clerkenwell",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:rimmer-sf",
+   "apa": "Rimmer, B. (s. f.). Weird science. Skin Deep, 274.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.magzter.com/stories/Art/Skin-Deep/Weird-Science",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rodrigo-2015",
+   "apa": "Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. Legal Today.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "jurista identificada, medio jurídico",
+   "grupo": "legaltoday",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/nuevas-tecnologias-civil/la-proteccion-en-espana-de-las-obras-de-autores-europeos-fallecidos-antes-de-1987-2015-07-13/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:rubin-2022",
+   "apa": "Rubin Museum of Art, Project Himalayan Art. (2022, 10 de noviembre). Mandala [Glosario].",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "página de divulgación de un museo",
+   "grupo": "rubin",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://rubinmuseum.org/projecthimalayanart/glossary/mandala",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:scc-2017",
+   "apa": "SCC Times. (2017, 29 de noviembre). [Sentencia S.C. (FR) 136/2014 del Tribunal Supremo de Sri Lanka].",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "medio jurídico",
+   "grupo": "scc-online",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.scconline.com/blog/post/2017/11/29/british-woman-deported-buddha-tattoo-wins-compensation-sri-lankan-supreme-court-gross-violation-fundamental-rights-officials/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:schonberger-2013",
+   "apa": "Schonberger, N. (2013, 12 de abril). Raking Lights Project launches new print exhibition series with groundbreaking work by Jondix. Complex.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "revista de cultura urbana, autor identificado",
+   "grupo": "complex",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.complex.com/style/2013/04/raking-lights-project-launches-new-print-exhibition-series-with-groundbreaking-work-by-jondix",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:speelberg-2018",
+   "apa": "Speelberg, F., y Fleming, R. (2018, 3 de octubre). [The grammar of ornament]. The Met, Perspectives.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "página de divulgación de un museo",
+   "grupo": "met",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/perspectives/grammar-of-ornament",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:spurlock-2026",
+   "apa": "Wise, M. (2026). Tattooing in Myanmar [Blog]. Spurlock Museum.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "blog de un museo; autora estudiante",
+   "grupo": "spurlock",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.spurlock.illinois.edu/blog/p/tattooing-in-myanmar/499",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattoodo-sf-blackwork",
+   "apa": "Tattoodo. (s. f.). Blackwork [Guía de estilos].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía comercial del sector, sin autor ni fecha",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattoodo.com/guides/styles/blackwork",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-ornamental",
+   "apa": "Brownholtz, M. (s. f.). Style guide: Ornamental tattooing. Tattoodo.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía comercial del sector, firmada",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/ornamental",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tci-sf-hooper",
+   "apa": "The Creative Independent. (s. f.). Thomas Hooper [Entrevista].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "medio cultural ajeno al tatuaje; habla el artista",
+   "grupo": "tci",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://thecreativeindependent.com/people/thomas-hooper/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:timeout-2012",
+   "apa": "Time Out London. (2012, 20 de junio). Into You [Ficha de estudio].",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "guía urbana generalista, sin firma",
+   "grupo": "timeout",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.timeout.com/london/shopping/into-you",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tjue-2012-football-dataco",
+   "apa": "Tribunal de Justicia de la Unión Europea. (2012, 1 de marzo). Football Dataco y otros, asunto C-604/10 [Sentencia]. EUR-Lex 62010CJ0604.",
+   "anio": 2012,
+   "clase": "A",
+   "motivo_clase": "sentencia",
+   "grupo": "tjue",
+   "tipo": "sentencia",
+   "idioma": "en",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62010CJ0604",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tjue-2019-cofemel",
+   "apa": "Tribunal de Justicia de la Unión Europea. (2019, 12 de septiembre). Cofemel, asunto C-683/17 [Sentencia]. EUR-Lex 62017CJ0683.",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "sentencia",
+   "grupo": "tjue",
+   "tipo": "sentencia",
+   "idioma": "en",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0683",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:trapova-2026",
+   "apa": "Trapova, A. (2026, 17 de marzo). Author's own personality reflected in works of applied art? CJEU rules on subsistence and infringement in Mio/konektra. Kluwer Copyright Blog.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "comentario firmado por una profesora de Derecho",
+   "grupo": "kluwer-copyright",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://legalblogs.wolterskluwer.com/copyright-blog/authors-own-personality-reflected-in-works-of-applied-art-cjeu-rules-on-subsistence-and-infringement-in-miokonektra/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ue-ip-helpdesk-2025",
+   "apa": "European Innovation Council and SMEs Executive Agency. (2025, 5 de diciembre). CJEU confirms utilitarian objects are subject to the same originality requirements as any other work [Asuntos C-580/23 y C-795/23]. European IP Helpdesk.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "nota informativa de un organismo de la UE",
+   "grupo": "ue-eismea",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/cjeu-confirms-utilitarian-objects-are-subject-same-originality-requirements-any-other-work-2025-12-05_en",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ushmm-2025",
+   "apa": "United States Holocaust Memorial Museum. (2025). History of the swastika. Holocaust Encyclopedia.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "página de divulgación de un museo",
+   "grupo": "ushmm",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/history-of-the-swastika",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:vam-2000-wagstaff",
+   "apa": "Victoria and Albert Museum. (s. f.). Head foreshortened, Lee Wagstaff, 1999–2000 (E.1204-2000) [Ficha de colección, API].",
+   "anio": 2000,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de un museo",
+   "grupo": "vam",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://api.vam.ac.uk/v2/object/O103165",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:vam-2024-jones",
+   "apa": "Victoria and Albert Museum. (2024). Owen Jones and The grammar of ornament [Artículo; act. 17-4-2024].",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "página de divulgación de un museo",
+   "grupo": "vam",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.vam.ac.uk/articles/owen-jones-and-the-grammar-of-ornament",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:villain-arts-2026",
+   "apa": "Villain Arts. (2026). Tattoo contests [Categorías de concurso, página vigente en diciembre de 2026].",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "villain-arts",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://villainarts.com/tattoo-contests/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yogo-2001",
+   "apa": "Yogo, R. (2001). Jung and Buddhism: A hermeneutical engagement with the Tibetan and Zen Buddhist traditions [Tesis doctoral, University of Kent].",
+   "anio": 2001,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "yogo",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://kar.kent.ac.uk/86247/1/365210.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:yoo-2015",
+   "apa": "Yoo, A. (2015, 22 de abril). Geometric fine line tattoos by LA’s famous Dr. Woo. My Modern Met.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "revista de arte y cultura visual, con firma",
+   "grupo": "my-modern-met",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://mymodernmet.com/dr-woo-tattoo-artist-monochromatic-geometric",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:layard-1937",
+   "apa": "Layard, J. (1937). Labyrinth ritual in South India: Threshold and tattoo designs. Folklore, 48(2), 115–182. https://www.jstor.org/stable/1257243",
+   "anio": 1937,
+   "clase": "A",
+   "motivo_clase": "artículo académico",
+   "grupo": "layard",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://bpb-us-e1.wpmucdn.com/sites.psu.edu/dist/f/2996/files/2022/09/Layard-Malakula-Tattoos-and-Kolams.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:krutak-2022-india",
+   "apa": "Krutak, L. (2022). India: Land of eternal ink (ed. revisada; original de 2009). larskrutak.com. https://larskrutak.com/india-land-of-eternal-ink/",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "antropólogo especializado; artículo en su web, sin revisión por pares",
+   "grupo": "krutak",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://larskrutak.com/india-land-of-eternal-ink/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:afp-2015-dawn",
+   "apa": "Agence France-Presse. (2015, 20 de octubre). BJP activists threaten to ‘skin’ Australian over tattoo. Dawn. https://www.dawn.com/news/1214233",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias",
+   "grupo": "afp",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.dawn.com/news/1214233",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:circle-of-life-sf",
+   "apa": "Circle of Life Studio. (s. f.). Pacchai kuthu. Tattoo cultures of India. https://circleoflife-studio.com/traditions/pacchai-kuthu",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "web de un estudio de tatuaje indio",
+   "grupo": "circle-of-life",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://circleoflife-studio.com/traditions/pacchai-kuthu",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "ornamental-mandala/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Ornamental» es nombre de estilo o de categoría en el sector del tatuaje: lo usan las revistas Inked (2019) y Skin Deep, la guía de Tattoodo y el concurso de Orlando (2025).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Ornamental»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rimmer-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaración de Chris Bintt",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y definición inicial",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Ornamental/Geometric», 12 y 14-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ornamental-mandala/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso fechado más antiguo de «ornamental» como nombre de estilo de tatuaje que hemos leído es del 30 de abril de 2019, en Inked. No es el origen: Skin Deep n.º 274, sin fecha visible, también lo usa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entradas «Geometric» y «Ornamental»; fecha de la página",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rimmer-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "n.º 274, sin mes ni año en la página",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Geometric» se lee antes en prensa ajena al tatuaje: «Geometric fine line tattoos», en My Modern Met (22 de abril de 2015), y «geometric dotwork tattooing», en Dazed (2 de marzo de 2017).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yoo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular; leído para la ficha Fine line",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kaviani-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Touka Voodoo sobre 2002",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El tatuador Chris Bintt nombra su trabajo con dudas, «I guess it’s called ornamental», y mete ahí el dotwork, el blackwork y lo geométrico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rimmer-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Chris Bintt a la primera pregunta",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Tres trabajos académicos que describen estilos del tatuaje occidental, los de Lodder (2015), Martin (2018) y McDade (2021), no recogen «ornamental» como estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto del capítulo: el término no aparece (dos consultas)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "tabla 4.1, pp. 102–106: seis filas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "tabla 2, pp. 58–64: nueve estilos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/006",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1982, en Tattootime n.º 1, Cliff Raven ya escribía sobre el tatuaje negro geométrico, según Matt Lodder (2011). La palabra «geometric» es de Lodder.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104: «geometric black tattoos»; referencia de Raven, pp. 10–11 de la reimpresión de 1988",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/007",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso fechado más antiguo de «mandala» como motivo de un tatuaje que hemos leído es del 25 de enero de 2011: un reportaje de The Guardian sobre Thomas Hooper, leído en el Taipei Times.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:harris-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de los tatuajes de Hooper",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/008",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Los concursos no agrupan igual: Orlando (2025) juzga «Ornamental/Geometric» y el circuito Villain Arts (2026), «Geometric/Tribal».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Ornamental/Geometric»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:villain-arts-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de categorías: «Geometric/Tribal»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ornamental-mandala/af/009",
+   "seccion": "etiqueta",
+   "tipo": "valoracion",
+   "texto": "Con las definiciones leídas, el ornamental fija dos de cinco variables, la forma y la composición; línea, paleta y sombreado quedan abiertos. Por la regla del canon es familia, no estilo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/010",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Orlando pide elementos decorativos, de geometría sagrada o simétricos; pone de ejemplo mandalas, dotwork, filigrana, encaje y patrón de línea, y excluye la figura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Ornamental/Geometric»: «Must feature decorative, sacred geometry, or symmetrical elements»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/011",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Tattoodo separa dentro de lo ornamental un trabajo de patrón, más geométrico, y otro decorativo, que recuerda al ganchillo, el encaje o la talla de madera.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre «pattern work» y ornamento decorativo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/012",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El mandala aparece como motivo en varios estilos: en el blackwork, según McDade; en el ornamental, según Orlando; y en el tradicional americano o el neotradicional, según la web Tattooing 101.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 59",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Ornamental/Geometric»: «Mandalas, dotwork, filigree, lace…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:molenaar-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre estilos y sombreado",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/013",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Alex Binnie abrió Into You, su estudio de Londres, en 1993.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:timeout-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del estudio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rack-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaración de Binnie",
+     "interesada": true
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "disputa",
+     "lectura": "extracto",
+     "localizador": "p. 32: da 1990, sin citar fuente",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "ornamental-mandala/af/014",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El V&A conserva un autorretrato litográfico de Lee Wagstaff, de 1999–2000 (E.1204-2000), con la cabeza y los hombros tatuados. Según el museo, sus tatuajes parten de símbolos y patrones religiosos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:vam-2000-wagstaff",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción física y resumen: «religious symbols and patterns»; leído dos veces",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/015",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "La tatuadora Touka Voodoo sitúa a Xed LeHead en Into You en 2002 y cuenta que en 2009 abrió Divine Canvas con Mad Alan.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kaviani-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas de Touka Voodoo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/016",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Dos tatuadores de su entorno llaman pionero a Xed LeHead: Touka Voodoo, del dotwork geométrico (Dazed, 2017), y Jondix (Complex, 2013).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kaviani-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas de Touka Voodoo",
+     "interesada": true
+    },
+    {
+     "fuente": "src:schonberger-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas de Jondix",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ornamental-mandala/af/017",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Xed LeHead ha fallecido, según un periódico local de Hastings del 12 de febrero de 2025, que no da la fecha.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kingham-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre sus últimas pinturas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/018",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "La prensa describe en la obra de Thomas Hooper mandalas, patrones geométricos, hojas de acanto e imaginería religiosa oriental.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:harris-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de sus tatuajes: «skulls, acanthus leaves and mandalas»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hypebeast-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción editorial",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/019",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Thomas Hooper cita entre sus influencias el arte budista tibetano y a William Morris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hypebeast-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas de Hooper",
+     "interesada": true
+    },
+    {
+     "fuente": "src:tci-sf-hooper",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ornamental-mandala/af/020",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Jondix expuso en 2013, en Los Ángeles, grabados con patrones de influencia oriental, deidades y objetos rituales.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de la exposición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/021",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El Met conserva, en dominio público, los libros de patrones de Johann Schönsperger el Joven (1524, 29.71) y de Johann Sibmacher (1597, 20.16).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:met-29-71",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha y datos abiertos del objeto, abiertos el 25-12-2026",
+     "interesada": false
+    },
+    {
+     "fuente": "src:met-20-16",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha y datos abiertos del objeto, abiertos el 25-12-2026",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/022",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "The grammar of ornament (Owen Jones, 1856), con láminas en dominio público en el Met, reúne ornamento de muchas culturas y épocas para extraer principios de diseño.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:met-814025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha y datos abiertos del ejemplar, abiertos el 25-12-2026",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vam-2024-jones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:speelberg-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "artículo: láminas y proposiciones",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/023",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "En el budismo tántrico, el mandala es un diagrama sagrado del universo que se usa en la iniciación, la visualización y la meditación.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rubin-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Mandala»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:met-2024-mandalas",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:asia-society-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de la exposición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/024",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El mandala budista muestra la morada de una deidad: a menudo un círculo con un cuadrado inscrito, y la deidad en su palacio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rubin-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Mandala»: «a cosmic abode of a deity»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:henss-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "glosario y cuerpo del ensayo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/025",
+   "seccion": "motivos",
+   "tipo": "catalogo",
+   "texto": "El Mandala de Jnanadakini, pintura tibetana de finales del siglo XIV (Met, 1987.16), tiene a la diosa en el centro, rodeada de ocho emanaciones, entre círculos concéntricos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:met-1987-16",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/026",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El yantra hindú es un diagrama ritual de formas geométricas que recibe ofrendas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:agnsw-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "página «Yantras»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:acm-1996-00494",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/027",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Om es la sílaba más sagrada en la tradición hindú.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:esnoul-1987",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "inicio de la entrada",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bowker-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de la entrada",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/028",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Carl Jung leyó el mandala como símbolo del sí-mismo, una lectura psicológica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yogo-2001",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 3–4 y 19–20",
+     "interesada": false
+    },
+    {
+     "fuente": "src:parent-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje que cita a Jung",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/029",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La esvástica es un signo sagrado en el hinduismo, el budismo y el jainismo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ushmm-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:balbir-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «svastika»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bm-1880-0709-57",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/030",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Alemania y otros países europeos restringen por ley los símbolos nazis, entre ellos su esvástica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ushmm-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el uso actual",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/031",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Consulta propia: cuatro trabajos sobre tatuaje tradicional de la India, los de Layard (1937), Krutak (2022), Mallick (2020) y Kamal y Alam (2025), no nombran mandalas ni yantras como tatuaje.",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:mallick-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 181–184; p. 182: «no specific design or figure to be tattooed»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kamal-alam-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 233–239: repaso de godna",
+     "interesada": false
+    },
+    {
+     "fuente": "src:layard-1937",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto completo de la copia: el Sri-chakram de la p. 170 es un dibujo mágico, no un tatuaje"
+    },
+    {
+     "fuente": "src:krutak-2022-india",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "artículo entero: ninguna de las dos palabras"
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "ornamental-mandala/af/032",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "Tattoo histories (Kloß, ed., 2020) dedica a la India dos capítulos: uno a los santal, de Ata Mallick, y otro a los naga, de Lars Krutak.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kloss-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "índice de la editorial, caps. 10 y 11",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/033",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El sak yant, tatuaje ritual con yantras del Sudeste Asiático, es una tradición viva.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jerrentrup-2024",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen del artículo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/034",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El antropólogo Lars Krutak, citado por Tattoodo, dice que entre los pueblos indígenas el tatuaje puramente ornamental fue más excepción que regla.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita de Krutak: «more the exception than the rule»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/035",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Tattoodo incluye en lo ornamental el tatuaje tradicional croata, que mezcla motivos cristianos y paganos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el tatuaje croata",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/036",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El mehndi es un tinte vegetal de henna sobre la piel; no es un tatuaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fda-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de henna",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aemps-2015-henna",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la nota",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/037",
+   "seccion": "salud",
+   "tipo": "oficial",
+   "texto": "En España, la PPD, habitual en la «henna negra», está prohibida para uso directo sobre la piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2015-henna",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la nota",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aemps-2021-henna",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "recomendaciones",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/038",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Según la AEMPS, la henna natural deja un color rojo castaño y dura tres o cuatro días.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2015-henna",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la nota",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/039",
+   "seccion": "salud",
+   "tipo": "oficial",
+   "texto": "En Estados Unidos, la henna solo está aprobada como tinte para el pelo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fda-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«approved only for use as a hair dye»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/040",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El mehndi es arte corporal femenino vivo en el norte de la India y en otras regiones.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jain-2020",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen del artículo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Línea fina o media y pareja; en el mandala, concéntrica y radial.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/042",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El ornamental se trabaja sobre todo en negro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción: sombra negra o puntillismo delicado",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rimmer-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Jessi James: «solely black ink»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ornamental-mandala/af/043",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La rama de encaje y joyería también se hace en color o en negro y gris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Ornamental»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/044",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El dotwork o punteado hace la imagen o la sombra con puntos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jardin-2009",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el capítulo de «stippling»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción: «delicate pointillism»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fitzwilliam-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "definición de stipple en el grabado",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/045",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Para puntear se usan agujas redondas a voltaje bajo, según McDade (2021), que lo describe en el blackwork.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 59",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/046",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La simetría y la repetición de un módulo ordenan la pieza.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Ornamental/Geometric»: elementos simétricos, equilibrio y repetición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«typically emphasize geometry, symmetry»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ornamental-mandala/af/047",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el trabajo geométrico, el patrón se monta sobre retículas y se combina con círculos, hexágonos y pentágonos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre «pattern work»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/048",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El diseño sigue las curvas del cuerpo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Ornamental/Geometric»: «body flow»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Geometric»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ornamental-mandala/af/049",
+   "seccion": "motivos",
+   "tipo": "tecnica",
+   "texto": "Encaje, filigrana y joya son recursos habituales.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Ornamental/Geometric»: filigrana y encaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Ornamental»: bisutería, filigrana y gemas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ornamental",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre ornamento decorativo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ornamental-mandala/af/050",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La simetría se dibuja también con ayuda digital: programa de dibujo, vector que se repite o app que refleja el trazo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 72",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hypebeast-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas de Hooper sobre su proceso",
+     "interesada": true
+    },
+    {
+     "fuente": "src:molenaar-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre la app de simetría radial",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/051",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Una web comercial de cursos recomienda dividir el mandala en 6 a 12 sectores.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:molenaar-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«we recommend between 6 and 12»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/052",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La misma web aconseja dejar más espacio entre líneas cerca del centro del mandala.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:molenaar-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«enough space between lines that it won’t all bleed together»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/053",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El detalle pequeño se pierde antes que la línea gruesa: lo calcula un modelo matemático y lo asume en su práctica un tatuador-investigador. No hay medición en personas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «the small details in a tattoo…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 72, 104 y 163–164",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/054",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "McDade recoge la convención de separar las líneas del diseño 1,5 mm o más. Vale para cualquier estilo y no es una medición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 163",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/055",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "McDade tatuó un mandala en una muñeca con una aguja redonda de nueve puntas (9RL). Es un ejemplo, no una norma.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 95–96",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/056",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "A ojo, el negro de una pieza ornamental ocupa entre el 15 y el 30 % del dibujo: estimado, sin medir.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/057",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Predomina el patrón, aunque conviva con figuras.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/058",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "El mandala tiene un centro claro; el encaje, la cenefa y la filigrana pueden no tenerlo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/059",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "La simetría se rompe sin querer cuando el calco se deforma con la curva del cuerpo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/060",
+   "seccion": "motivos",
+   "tipo": "valoracion",
+   "texto": "El canon no asigna significado a un patrón ni a un mandala de invención. «Energía», «equilibrio» o «sanación», dichas de un mandala así, son lecturas populares.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/061",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "La frontera con el blackwork es borrosa: Tattoodo cuenta la geometría como blackwork, y McDade, los mandalas; Orlando juzga aparte «Blackwork» y «Ornamental/Geometric».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-blackwork",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de variantes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 59",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «Blackwork» y «Ornamental/Geometric»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/062",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Geometría y línea fina se cruzan: My Modern Met titula «Geometric fine line tattoos» un artículo sobre Dr. Woo (2015). Orlando (2025) las juzga aparte: «Fineline» y «Ornamental/Geometric».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yoo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular; leído para la ficha Fine line",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «Fineline» y «Ornamental/Geometric»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/063",
+   "seccion": "relaciones",
+   "tipo": "valoracion",
+   "texto": "El cyber sigilism también es negro y a veces simétrico, pero su trazo es afilado y fluye; el ornamental repite un módulo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/064",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "En 2015, en Bangalore (India), un turista con una diosa hindú tatuada en la espinilla acabó escribiendo una carta de disculpa en comisaría. La comisaría negó los hechos; un mando policial dijo que se investigaban.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:iyengar-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:colangelo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:news-minute-2015-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:news-minute-2015-c",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "párrafo de la versión policial: «denied such a thing happened»"
+    },
+    {
+     "fuente": "src:afp-2015-dawn",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones del subcomisario Sandeep Patil"
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "ornamental-mandala/af/065",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "En Tailandia puede ofender una imagen budista tatuada por debajo de la cintura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:npr-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo: «below the waist»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/066",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "Los shan de Birmania se tatuaban de la cintura a la rodilla.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:pitt-rivers-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tatuaje «pantalón»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:spurlock-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los shan",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/067",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Sri Lanka, 2014: una turista británica fue detenida y deportada por un Buda tatuado en el brazo. En 2017 el Supremo dijo que el magistrado no podía ordenarlo y la indemnizó.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:npr-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:daily-ft-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen de la sentencia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:scc-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen de la sentencia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/068",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Tailandia, 2011: el Ministerio de Cultura pidió a los estudios que dejaran de tatuar imágenes budistas a turistas; no era ilegal.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nbc-ap-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:npr-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/069",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Dos mandos de la comisaría de Bangalore negaron que aquello ocurriera, según un diario citado por The News Minute.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:news-minute-2015-c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de la versión policial: «denied such a thing happened»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/070",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España los derechos de autor duran la vida del autor y 70 años; 80 si murió antes del 7 de diciembre de 1987.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26; disposición transitoria 4.ª, que remite a la ley de 1879",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo: 80 años",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/071",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Cofemel (TJUE, C-683/17, 2019) pide dos condiciones: creación original, con decisiones libres que reflejen al autor, y elementos que la expresen.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tjue-2019-cofemel",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ap. 29–31",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/072",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Football Dataco (TJUE, C-604/10, 2012): no es original lo dictado por reglas que no dejan margen creativo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tjue-2012-football-dataco",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ap. 38–39",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/073",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Mio/konektra (TJUE, C-580/23 y C-795/23, 2025): combinar formas conocidas puede ser original, y hay copia si se reconocen los elementos creativos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ue-ip-helpdesk-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre originalidad e infracción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:trapova-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comentario sobre originalidad e infracción",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/074",
+   "seccion": "propiedad_intelectual",
+   "tipo": "valoracion",
+   "texto": "Una simetría generada por una app aporta poca originalidad; la elección de motivos y su composición, sí puede aportarla. Es inferencia del canon, no jurisprudencia.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/075",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "A principios del siglo XX, en el sur de la India, los tatuadores korava usaban muestrarios con dibujos geométricos de línea continua, muchos iguales a los kolam que se trazan en el umbral de la casa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:layard-1937",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 119: «many of the tattoo patterns are identical with the threshold designs»; pp. 161–164"
+    },
+    {
+     "fuente": "src:krutak-2022-india",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre los kolam y las tatuadoras korathi; pies de foto «Tamil kolam tattoos»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/076",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Los dos muestrarios que estudia Layard se consiguieron en Salem (1904) y en North Arcot (1916). El censo de Mysore de 1901, que él cita, dice que quienes tatuaban eran siempre mujeres.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:layard-1937",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 119 y 161, notas 26 y 27"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/077",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje tradicional que describen Mallick (2020) y Kamal y Alam (2025) en la India usa puntos, líneas, flores y animales.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mallick-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 181–184"
+    },
+    {
+     "fuente": "src:kamal-alam-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 233–239: repaso de godna"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ornamental-mandala/af/078",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "En la India, una figura de ocho lados con un círculo en medio representa el loto, asiento de Lakshmi, según Krutak. Entre los mer de Gujarat, el tatuaje tradicional incluye el signo Om.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:krutak-2022-india",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre el loto y sobre los mer"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/079",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "De los tatuajes de los shan en general se ha sugerido que mezclan elementos budistas y animistas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:pitt-rivers-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«it has been suggested that their tattoos incorporate both Buddhist and animist elements»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/080",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Por prudencia, el canon avisa en India y Tailandia para imágenes budistas e hindúes en pies, piernas o bajo la cintura. Es criterio propio: las fuentes prueban un caso hindú en India y otro budista en Tailandia.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/081",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "No se presenta el tatuaje de mandala como tradición india antigua: nada de lo leído lo sostiene.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/082",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver dónde va el centro, comprobar la simetría con el cliente de pie y decidir si el calco va en una pieza o por zonas.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ornamental-mandala/af/083",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El censo de Mysore de 1901, citado por Layard, une los dibujos tatuados, como los del umbral, a Ganesha y a la protección contra el mal de ojo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:layard-1937",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 161: «connected with Ganesa and with averting the evil eye»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/084",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje a mano del sur de la India se conoce como pacchai kuthu; un estudio indio lo da por amenazado, con unos pocos practicantes en ferias y fiestas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:circle-of-life-sf",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada «Pacchai Kuthu»: «Endangered»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}

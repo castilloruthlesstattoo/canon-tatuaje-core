@@ -1,0 +1,2513 @@
+{
+ "id": "trash-polka",
+ "nombre": "Trash Polka",
+ "alias": [
+  "Realistic Trash Polka",
+  "trashpolka",
+  "Polka Style",
+  "Graphic Realism"
+ ],
+ "clase": "estilo",
+ "familia": "pictorica",
+ "version_ficha": "v3",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "historia": "Medio-bajo",
+  "maestros": "Bajo",
+  "tecnica": "Medio",
+  "marca_registrada": "Alto",
+  "marco_legal": "Alto"
+ },
+ "en_10_segundos": {
+  "que_es": "Collage sobre la piel: una imagen realista cortada por pinceladas, manchas y letra, casi siempre en negro con acentos rojos.",
+  "se_reconoce_por": [
+   "Negro dominante con acentos rojos",
+   "Una imagen realista reconocible",
+   "Pinceladas, manchas y formas abstractas",
+   "Letra integrada en el dibujo",
+   "Formato grande"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "realismo",
+    "diferencia": "El realismo busca fidelidad en toda la pieza; aquí mancha, trazo y letra interrumpen la imagen."
+   },
+   {
+    "id": "acuarela",
+    "diferencia": "La acuarela pide borde suave y degradado; aquí mandan el negro, el rojo y la tipografía."
+   }
+  ],
+  "ojo_con": [
+   "Sus autores tienen el nombre por marca y han pedido registrarlo otra vez: no lo uses para vender.",
+   "El rojo es el pigmento con más reacciones descritas: avisar al cliente.",
+   "Fotos y tipografías ajenas necesitan permiso o licencia."
+  ]
+ },
+ "etiqueta": {
+  "texto": "La pusieron Simone Pfaff y Volker Merschky (Buena Vista Tattoo Club, Wurzburgo), primero como «Realistic Trash Polka». Uso fechado más antiguo leído: 11-4-2010, en un foro alemán. El 1998 que circula es, según su web, el año de apertura del estudio.",
+  "af": [
+   "trash-polka/af/003",
+   "trash-polka/af/065",
+   "trash-polka/af/005",
+   "trash-polka/af/052"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "finales de los años noventa",
+   "inicio": 1995,
+   "fin": 1999,
+   "hecho": "Comienzo del estilo según Tattoodo; sin documento de época.",
+   "af": [
+    "trash-polka/af/010"
+   ]
+  },
+  {
+   "visible": "hacia 2000 o después",
+   "inicio": 2000,
+   "fin": 2003,
+   "hecho": "Comienzo según Merschky, que hablaba de quince años en un texto de 2015 o posterior.",
+   "af": [
+    "trash-polka/af/011"
+   ]
+  },
+  {
+   "visible": "1998",
+   "inicio": 1998,
+   "fin": 1998,
+   "hecho": "Abre el Buena Vista Tattoo Club en Wurzburgo, según su propia web.",
+   "af": [
+    "trash-polka/af/005"
+   ]
+  },
+  {
+   "visible": "marzo de 2007",
+   "inicio": 2007,
+   "fin": 2007,
+   "hecho": "Clientes de un foro alemán hablan ya del estudio y de su lista de espera.",
+   "af": [
+    "trash-polka/af/066"
+   ]
+  },
+  {
+   "visible": "septiembre de 2008 y abril de 2009",
+   "inicio": 2008,
+   "fin": 2009,
+   "hecho": "TattooFest y Total Tattoo incluyen al estudio.",
+   "af": [
+    "trash-polka/af/067"
+   ]
+  },
+  {
+   "visible": "11-4-2010",
+   "inicio": 2010,
+   "fin": 2010,
+   "hecho": "Hilo «Realistic Trash Polka Tattoos» en Tattooscout: uso fechado más antiguo leído.",
+   "af": [
+    "trash-polka/af/065"
+   ]
+  },
+  {
+   "visible": "8-8-2010",
+   "inicio": 2010,
+   "fin": 2010,
+   "hecho": "Una foto de Flickr lleva en el título «realistic trash polka piece».",
+   "af": [
+    "trash-polka/af/001"
+   ]
+  },
+  {
+   "visible": "13-12-2010",
+   "inicio": 2010,
+   "fin": 2010,
+   "hecho": "Die Welt kompakt publica «Trash und Polka»; sin leer.",
+   "af": [
+    "trash-polka/af/006"
+   ]
+  },
+  {
+   "visible": "21-10-2011",
+   "inicio": 2011,
+   "fin": 2011,
+   "hecho": "Solicitud de la marca alemana «Realistic Trash Polka», también para servicios de tatuaje.",
+   "af": [
+    "trash-polka/af/052"
+   ]
+  },
+  {
+   "visible": "25-1-2012",
+   "inicio": 2012,
+   "fin": 2012,
+   "hecho": "Culture Tatouage usa «realistic trash polka».",
+   "af": [
+    "trash-polka/af/002"
+   ]
+  },
+  {
+   "visible": "junio-julio de 2014",
+   "inicio": 2014,
+   "fin": 2014,
+   "hecho": "La FHWS de Wurzburgo expone fotografías de sus tatuajes con el título «Trash Polka».",
+   "af": [
+    "trash-polka/af/012"
+   ]
+  },
+  {
+   "visible": "7-10-2014",
+   "inicio": 2014,
+   "fin": 2014,
+   "hecho": "Solicitud de la marca de la UE para las clases 18, 25 y 44.",
+   "af": [
+    "trash-polka/af/049"
+   ]
+  },
+  {
+   "visible": "2015",
+   "inicio": 2015,
+   "fin": 2015,
+   "hecho": "Merschky y Pfaff, en la exposición «Tattoo» del Museum für Kunst und Gewerbe de Hamburgo.",
+   "af": [
+    "trash-polka/af/023"
+   ]
+  },
+  {
+   "visible": "2018-2019",
+   "inicio": 2018,
+   "fin": 2019,
+   "hecho": "Segunda marca de la UE, solo para instrumentos musicales.",
+   "af": [
+    "trash-polka/af/051"
+   ]
+  },
+  {
+   "visible": "7-10-2024",
+   "inicio": 2024,
+   "fin": 2024,
+   "hecho": "Vence la marca de la UE de 2014, que cubría tatuar; no se renueva.",
+   "af": [
+    "trash-polka/af/050"
+   ]
+  },
+  {
+   "visible": "12-9-2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Categoría propia en el concurso del Orlando Tattoo Show.",
+   "af": [
+    "trash-polka/af/015"
+   ]
+  },
+  {
+   "visible": "10-10-2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Nueva solicitud de marca en Alemania para las clases 16, 25 y 44; sin registrar a 25-12-2026.",
+   "af": [
+    "trash-polka/af/060"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Simone Pfaff",
+   "vida": "n. 1973",
+   "papel": "Tatuadora alemana a la que, junto con Merschky, se atribuye el estilo. Formación en diseño gráfico y fotografía.",
+   "af": [
+    "trash-polka/af/007",
+    "trash-polka/af/020",
+    "trash-polka/af/021"
+   ]
+  },
+  {
+   "nombre": "Volker «Volko» Merschky",
+   "vida": "n. 1965",
+   "papel": "Tatuador alemán al que, junto con Pfaff, se atribuye el estilo. Formación en diseño de interiores y fotografía.",
+   "af": [
+    "trash-polka/af/007",
+    "trash-polka/af/020",
+    "trash-polka/af/021"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "No se apoya en el contorno negro grueso.",
+    "af": [
+     "trash-polka/af/031"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Negro y rojo son el núcleo de la paleta.",
+    "af": [
+     "trash-polka/af/025"
+    ]
+   },
+   {
+    "texto": "El negro y los grises dominan; el rojo entra como acento.",
+    "af": [
+     "trash-polka/af/026"
+    ]
+   },
+   {
+    "texto": "Admite otros colores: los autores dicen usarlos, aunque una guía lo limita a negro y rojo.",
+    "af": [
+     "trash-polka/af/027"
+    ]
+   },
+   {
+    "texto": "Los autores eligen el rojo por su contraste con el negro y su encaje con los tonos de piel.",
+    "af": [
+     "trash-polka/af/028"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "La base es una imagen realista o fotorrealista.",
+    "af": [
+     "trash-polka/af/029"
+    ]
+   },
+   {
+    "texto": "Dejar piel libre entre imagen y mancha ayuda a leer el contraste.",
+    "af": [
+     "trash-polka/af/046"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Collage de aspecto caótico y equilibrio planificado.",
+    "af": [
+     "trash-polka/af/034"
+    ]
+   },
+   {
+    "texto": "La imagen se combina con pinceladas, manchas y formas geométricas o abstractas.",
+    "af": [
+     "trash-polka/af/030"
+    ]
+   },
+   {
+    "texto": "La letra forma parte del dibujo.",
+    "af": [
+     "trash-polka/af/032"
+    ]
+   },
+   {
+    "texto": "La letra suele ser de máquina de escribir.",
+    "af": [
+     "trash-polka/af/033"
+    ]
+   },
+   {
+    "texto": "Pide gran formato: manga, pierna o parte del torso.",
+    "af": [
+     "trash-polka/af/035"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Motivos de muerte, como las calaveras; también árboles secos y cruces.",
+    "af": [
+     "trash-polka/af/038"
+    ]
+   },
+   {
+    "texto": "El Goethe-Institut lo interpreta como vanitas.",
+    "af": [
+     "trash-polka/af/039"
+    ]
+   },
+   {
+    "texto": "También retratos, rosas y otras flores, lobos, leones y barcos.",
+    "af": [
+     "trash-polka/af/040"
+    ]
+   }
+  ],
+  "metodo": [
+   {
+    "texto": "Los autores parten de un tema, una canción o un estado de ánimo, o trabajan con libertad plena; no ejecutan un diseño cerrado del cliente.",
+    "af": [
+     "trash-polka/af/036"
+    ]
+   },
+   {
+    "texto": "Dicen usar las mismas agujas y tintas que otros tatuadores.",
+    "af": [
+     "trash-polka/af/037"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Negro dominante y rojo de acento.",
+   "af": [
+    "trash-polka/af/025",
+    "trash-polka/af/026"
+   ]
+  },
+  {
+   "texto": "Imagen realista reconocible.",
+   "af": [
+    "trash-polka/af/029"
+   ]
+  },
+  {
+   "texto": "Pinceladas, manchas y formas abstractas.",
+   "af": [
+    "trash-polka/af/030"
+   ]
+  },
+  {
+   "texto": "Letra como parte del dibujo.",
+   "af": [
+    "trash-polka/af/032"
+   ]
+  },
+  {
+   "texto": "Collage con equilibrio.",
+   "af": [
+    "trash-polka/af/034"
+   ]
+  },
+  {
+   "texto": "Formato grande.",
+   "af": [
+    "trash-polka/af/035"
+   ]
+  },
+  {
+   "texto": "La imagen se reconoce a distancia.",
+   "af": [
+    "trash-polka/af/047"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Retrato con un toque rojo, sin abstracción ni letra: puede ser realismo.",
+   "af": [
+    "trash-polka/af/043"
+   ]
+  },
+  {
+   "texto": "Borde suave y degradado de color: puede ser acuarela.",
+   "af": [
+    "trash-polka/af/042"
+   ]
+  },
+  {
+   "texto": "La letra es el centro de la pieza: puede ser lettering.",
+   "af": [
+    "trash-polka/af/044"
+   ]
+  },
+  {
+   "texto": "Hay otros colores: no lo excluye, los autores dicen usarlos.",
+   "af": [
+    "trash-polka/af/027"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "linea_modulacion": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 2,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "detalle": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "deformacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 3,
+   "base": "fuente"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "paleta",
+   "valor": "negro y grises, más rojo",
+   "af": [
+    "trash-polka/af/025",
+    "trash-polka/af/026"
+   ],
+   "nota": "Núcleo, no límite: los autores dicen usar más colores."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "30–60 %",
+   "af": [
+    "trash-polka/af/045"
+   ],
+   "nota": "Estimación del canon, sin medir."
+  },
+  {
+   "parametro": "porcentaje_rojo",
+   "valor": null,
+   "af": [],
+   "nota": "Sin fuente ni medición: las fuentes solo dicen que es un acento."
+  },
+  {
+   "parametro": "grosor_linea",
+   "valor": null,
+   "af": [],
+   "nota": "Sin fuente ni medición."
+  },
+  {
+   "parametro": "configuracion_aguja",
+   "valor": null,
+   "af": [
+    "trash-polka/af/037"
+   ],
+   "nota": "Los autores dicen no usar nada distinto."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "trash polka tattoo",
+   "es": "tatuaje trash polka (sobre el nombre, ver propiedad intelectual)"
+  },
+  {
+   "en": "graphic realism",
+   "es": "realismo gráfico"
+  },
+  {
+   "en": "photorealistic portrait",
+   "es": "retrato fotorrealista"
+  },
+  {
+   "en": "black and red palette",
+   "es": "paleta negra y roja"
+  },
+  {
+   "en": "red accent",
+   "es": "acento rojo"
+  },
+  {
+   "en": "brush strokes",
+   "es": "pinceladas"
+  },
+  {
+   "en": "ink splatter",
+   "es": "salpicadura de tinta"
+  },
+  {
+   "en": "paint smears",
+   "es": "manchas de pintura arrastrada"
+  },
+  {
+   "en": "collage composition",
+   "es": "composición de collage"
+  },
+  {
+   "en": "graphic typography",
+   "es": "tipografía gráfica"
+  },
+  {
+   "en": "typewriter font",
+   "es": "letra de máquina de escribir"
+  },
+  {
+   "en": "geometric shapes",
+   "es": "formas geométricas"
+  },
+  {
+   "en": "negative space",
+   "es": "espacio negativo"
+  },
+  {
+   "en": "vanitas motif",
+   "es": "motivo de vanitas"
+  },
+  {
+   "en": "large-scale piece",
+   "es": "pieza de gran formato"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "realismo",
+   "texto": "Toma la imagen realista y la corta con pincelada, mancha y letra.",
+   "af": [
+    "trash-polka/af/029",
+    "trash-polka/af/030",
+    "trash-polka/af/032"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "realismo",
+   "texto": "Orlando 2025 pide al Trash Polka realismo más abstracción; a sus categorías de realismo, no.",
+   "af": [
+    "trash-polka/af/043"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "acuarela",
+   "texto": "Ambos salpican: la acuarela, con borde suave y degradado; el Trash Polka, con negro, rojo y tipografía.",
+   "af": [
+    "trash-polka/af/042"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Trash Polka. Eine fotografische Werkschau (muestra de fotografías de tatuajes)",
+   "autor": "Simone Pfaff y Volker Merschky",
+   "fecha": "2014-06-17/2014-07-09",
+   "institucion": "Hochschule für angewandte Wissenschaften Würzburg-Schweinfurt (hoy THWS), Wurzburgo",
+   "inventario": "",
+   "url": "https://www.thws.de/service/news-presse/pressearchiv/?tx_ttnews%5Byear%5D=2014&cHash=ee4231e1aa844e9a7020615606130382",
+   "derechos": "Obra protegida de sus autores: no reproducir.",
+   "af": [
+    "trash-polka/af/012"
+   ]
+  },
+  {
+   "titulo": "Simone from Buena Vista Tattoo Club working on a realistic trash polka piece (fotografía)",
+   "autor": "Andy Todd",
+   "fecha": "2010-08-08",
+   "institucion": "Flickr",
+   "inventario": "foto 4871362494",
+   "url": "https://www.flickr.com/photos/ds23pallas/4871362494",
+   "derechos": "Todos los derechos reservados: enlazar, no reproducir.",
+   "af": [
+    "trash-polka/af/001"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "Marcas que cubrían tatuar (clase 44), hoy sin vigor: las alemanas 30 2011 057 522 y 30 2013 026 800 (canceladas) y la de la UE 013336037 (vencida el 7-10-2024, no renovada).",
+  "Solicitud abierta: el 10-10-2025 sus autores pidieron otra marca alemana, TRASH POLKA, para las clases 16, 25 y 44; el 25-12-2026 seguía sin registrar. Siguen registradas dos sin relación con tatuar: la 017671281 de la UE (instrumentos musicales, hasta 2028) y la alemana 30 2019 200 745 (fundas de móvil y relojes, hasta 2029).",
+  "Consulta hecha en los registros de la EUIPO y la DPMA y en TMview el 25-12-2026. TMview no muestra marca estadounidense; el registro de la USPTO no se ha abierto. Conviene repetir la consulta en 2027.",
+  "Orientación para apps y cursos: usar el nombre solo para describir el estilo e indicar que sus autores lo tienen por marca y han pedido registrarlo otra vez; no ponerlo en títulos de cursos, packs, productos ni publicidad.",
+  "Un uso descriptivo y leal queda fuera de lo que el titular de una marca de la UE puede prohibir (Reglamento 2017/1001, art. 14); si este nombre es descriptivo lo decide un tribunal, no el canon.",
+  "Una obra de consulta solo tiene que indicar que un término es marca si está registrado para esos productos o servicios y el titular lo pide (Reglamento 2017/1001, art. 12). Hoy no lo está para tatuar.",
+  "Fotografías ajenas: la obra fotográfica está protegida y la mera fotografía da derechos durante 25 años (TRLPI, arts. 10.1 h) y 128). Meter una foto ajena en un collage es reproducirla y, si es obra, transformarla: en general hace falta permiso (arts. 17, 21 y 128).",
+  "Pastiche: la ley admite mezclar rasgos ajenos hasta parecer obra propia, sin confundir ni perjudicar (RDL 24/2021, art. 70). Lo decide un tribunal.",
+  "Tipografías: los caracteres tipográficos pueden protegerse como diseño (Ley 20/2003, art. 1.2 b)); la licencia del archivo se comprueba aparte.",
+  "La obra de Pfaff y Merschky está protegida: no se copia ni se calca, y sus nombres no van en prompts.",
+  "No es asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "baja",
+  "aviso": "Usa calaveras, cruces y otros motivos de muerte: confirmar la lectura con el cliente."
+ },
+ "salud_informacion_cliente": {
+  "caracter": "Información para el cliente, no un veto al rojo.",
+  "datos": [
+   {
+    "texto": "Una revisión de 2016 señala el rojo como la causa más frecuente de reacciones a tatuajes; la evidencia es de pequeña escala.",
+    "verificacion": "⚠️"
+   }
+  ]
+ },
+ "informacion_legal": {
+  "fecha": "2026-12-25",
+  "aviso": "Información a 25-12-2026; no es asesoramiento legal.",
+  "contenido": "Estado de las marcas comprobado en los registros oficiales de la EUIPO y la DPMA. Hay una solicitud alemana abierta para tatuar (clase 44): volver a mirarla antes de usar el nombre con fines comerciales."
+ },
+ "notas_estilo": [
+  "1998 es el año de apertura del estudio: no publicarlo como fecha probada del nombre.",
+  "Deducción, no recuento: casi todo lo que hoy circula con ese nombre es de tatuadores ajenos al estudio de origen."
+ ],
+ "vacios": [
+  "El nombre no está documentado antes del 11-4-2010 en nada de lo leído. Sin leer: Tätowiermagazin (octubre de 2006), TattooFest 17 (2008), Total Tattoo, Tattoo Burst, Custom Tattooz y Scandinavian Tattoo Magazine 90 (2009).",
+  "Prensa generalista localizada y bloqueada: Die Welt kompakt (2010), The Guardian (2014) y la televisión bávara (2014).",
+  "Dadá, constructivismo y punk como referentes: no localizados en ninguna fuente citable.",
+  "No se ha localizado ningún estudio académico sobre el estilo.",
+  "No hay mediciones de negro, rojo ni grosor de línea.",
+  "Derecho a la propia imagen de las personas retratadas: no investigado.",
+  "Marcas: resolución de la solicitud alemana de 10-10-2025 y registro estadounidense (USPTO), sin abrir."
+ ],
+ "fuentes": [
+  {
+   "id": "src:goethe-institut-sf-tattoo",
+   "apa": "Goethe-Institut. (s. f.). *Tattoo art in Germany*. https://goethe.de/ins/us/en/kul/mag/20885263.html",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "Revista de una institución cultural pública alemana, ajena al sector (autor corporativo). Salvedad: la versión leída no muestra firma ni fecha.",
+   "grupo": "goethe-institut",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://goethe.de/ins/us/en/kul/mag/20885263.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:thws-2014",
+   "apa": "Technische Hochschule Würzburg-Schweinfurt. (2014, 20 de junio). *Tattoo-Ausstellung im Schaugang an der FHWS am Sanderheinrichsleitenweg* [Nota de prensa]. Pressearchiv 2014.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "Nota oficial y fechada de una escuela superior pública, ajena al sector, sobre un acto propio.",
+   "grupo": "fhws",
+   "tipo": "prensa",
+   "idioma": "de",
+   "url": "https://www.thws.de/service/news-presse/pressearchiv/?tx_ttnews%5Byear%5D=2014&cHash=ee4231e1aa844e9a7020615606130382",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mkg-hamburg-2015",
+   "apa": "Museum für Kunst und Gewerbe Hamburg. (2015). *Tattoo* [Nota de prensa], reproducida en M. Bunyan, *Art Blart*, 26 de marzo de 2015.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "Lista de artistas del museo, leída en un blog de arte que cita la nota de prensa; no es el catálogo original.",
+   "grupo": "mkg-hamburg",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://artblart.com/2015/03/26/exhibition-tattoo-at-museum-fur-kunst-und-gewerbe-hamburg/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:haack-2010",
+   "apa": "Haack, M. (2010, 13 de diciembre). Trash und Polka. *Die Welt kompakt*.",
+   "anio": 2010,
+   "clase": "B",
+   "motivo_clase": "Diario alemán de difusión nacional, con firma. Acceso bloqueado: solo consta la referencia.",
+   "grupo": "die-welt",
+   "tipo": "prensa",
+   "idioma": "de",
+   "url": "https://www.welt.de/print/welt_kompakt/print_lifestyle/article11593613/Trash-und-Polka.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:forbat-2016",
+   "apa": "Forbat, E., y Al-Niaimi, F. (2016). Patterns of reactions to red pigment tattoo and treatment methods. *Dermatology and Therapy, 6*(1), 13–23. https://doi.org/10.1007/s13555-016-0104-y",
+   "anio": 2016,
+   "clase": "A",
+   "motivo_clase": "Revisión bibliográfica en revista con revisión por pares, en acceso abierto.",
+   "grupo": "forbat",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4799043",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ue-2017-1001",
+   "apa": "Reglamento (UE) 2017/1001 del Parlamento Europeo y del Consejo, de 14 de junio de 2017, sobre la marca de la Unión Europea.",
+   "anio": 2017,
+   "clase": "A",
+   "motivo_clase": "Texto legal en EUR-Lex.",
+   "grupo": "legislacion-ue",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32017R1001",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual (TRLPI). BOE-A-1996-8930.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "Texto legal, leído en Noticias Jurídicas porque el BOE no respondió.",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://noticias.juridicas.com/base_datos/Admin/rdleg1-1996.l1t2.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ley-20-2003",
+   "apa": "Ley 20/2003, de 7 de julio, de Protección Jurídica del Diseño Industrial.",
+   "anio": 2003,
+   "clase": "A",
+   "motivo_clase": "Texto legal, leído en Noticias Jurídicas.",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://noticias.juridicas.com/base_datos/Admin/l20-2003.t1.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:buena-vista-sf-artists",
+   "apa": "Buena Vista Tattoo Club. (s. f.). *Artists*. https://buenavistatattooclub.de/artists/artists/",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Web de los propios autores: fuente interesada.",
+   "grupo": "buena-vista",
+   "tipo": "web_artista",
+   "idioma": "de",
+   "url": "https://buenavistatattooclub.de/artists/artists/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:buena-vista-sf-exhibitions",
+   "apa": "Buena Vista Tattoo Club. (s. f.). *Exhibitions*. https://buenavistatattooclub.de/exhibitions/",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Web de los propios autores: fuente interesada.",
+   "grupo": "buena-vista",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://buenavistatattooclub.de/exhibitions/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:big-tattoo-planet-sf",
+   "apa": "Big Tattoo Planet. (s. f.). *Buena Vista Tattoo Club: Studio profile* [Entrevista].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Entrevista del sector, sin firma ni fecha. Mismo grupo que la web del estudio: habla la misma voz.",
+   "grupo": "buena-vista",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.bigtattooplanet.com/features/studio-profile/buena-vista-tattoo-club",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:wuerzburg-erleben-2014",
+   "apa": "Würzburg erleben. (2014, 6 de junio). *„Trash Polka“: eine fotografische Werkschau*.",
+   "anio": 2014,
+   "clase": "C",
+   "motivo_clase": "Medio local sin firma y con rótulo «Anzeige». Mismo grupo que la escuela: anuncia su muestra y remite a ella.",
+   "grupo": "fhws",
+   "tipo": "prensa",
+   "idioma": "de",
+   "url": "http://wuerzburgerleben.de/2014/06/06/trash-polka-eine-fotografische-werkschau/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hertwig-2015",
+   "apa": "Hertwig, R. (2015, 17 de agosto). *Analoge Botschaften unter der Haut*. net:works.",
+   "anio": 2015,
+   "clase": "C",
+   "motivo_clase": "Autor identificado, pero blog de un festival sin control editorial conocido; llama «patente» a la marca.",
+   "grupo": "networks-fuerth",
+   "tipo": "prensa",
+   "idioma": "de",
+   "url": "https://networks15.de/blog/analoge-botschaften-unter-der-haut",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:todd-2010",
+   "apa": "Todd, A. [ds23pallas]. (2010, 8 de agosto). *Simone from Buena Vista Tattoo Club working on a realistic trash polka piece* [Fotografía]. Flickr.",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "Foto fechada por la plataforma; prueba que la etiqueta circulaba. El título se puede editar después.",
+   "grupo": "todd",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.flickr.com/photos/ds23pallas/4871362494",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:delalande-2012",
+   "apa": "Delalande, C. (2012, 25 de enero). Buena Vista Tattoo Club. *Culture Tatouage*.",
+   "anio": 2012,
+   "clase": "C",
+   "motivo_clase": "Prensa del sector, con firma y fecha.",
+   "grupo": "culture-tatouage",
+   "tipo": "prensa_sector",
+   "idioma": "fr",
+   "url": "https://www.ttu.fr/tatouage/buena-vista-tattoo-club/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-trash-polka",
+   "apa": "Brownholtz, M. (s. f.). *Trash Polka* [Guía de estilos]. Tattoodo.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Guía de una plataforma comercial de reservas, con firma y sin fecha.",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/trash-polka",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inkppl-sf-estilos",
+   "apa": "iNKPPL Tattoo Magazine. (s. f.). *Tattoo-Stile* [Guía de estilos].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Guía de una revista del sector, sin firma.",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "de",
+   "url": "https://inkppl.com/de/magazine/styles",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inkppl-sf-trash-polka",
+   "apa": "iNKPPL Tattoo Magazine. (s. f.). *Trash Polka tattoo style: The best tattoo artists* [Directorio].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Directorio de tatuadores de una revista del sector.",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/tattoo-artists/trash-polka",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inked-2017-trash-polka",
+   "apa": "Inked Mag Staff. (2017, 16 de febrero). Photo gallery: Trash Polka tattoos. *Inked*.",
+   "anio": 2017,
+   "clase": "C",
+   "motivo_clase": "Revista del sector.",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/art/trash-polka-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:vanishing-tattoo-2026",
+   "apa": "The Vanishing Tattoo. (2026, 17 de mayo). *Trash Polka* [Guía de estilos].",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "Guía del sector sin firma, actualizada en 2026. No sostiene sola ningún dato central.",
+   "grupo": "vanishing-tattoo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://vanishingtattoo.com/styles/trash-polka/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). *Rules of competition* [Reglamento de concurso, 12 a 14 de septiembre de 2025].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "Convención del sector; reglamento que define sus categorías.",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:euipo-013336037",
+   "apa": "Oficina de Propiedad Intelectual de la Unión Europea. (2015). *TRASH POLKA* (marca n.º 013336037) [Registro]. eSearch plus. https://euipo.europa.eu/eSearch/#details/trademarks/013336037",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "Registro oficial de marcas de la Unión Europea.",
+   "grupo": "euipo",
+   "tipo": "registro",
+   "idioma": "en",
+   "url": "https://euipo.europa.eu/eSearch/#details/trademarks/013336037",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:euipo-017671281",
+   "apa": "Oficina de Propiedad Intelectual de la Unión Europea. (2019). *TRASH POLKA* (marca n.º 017671281) [Registro]. eSearch plus. https://euipo.europa.eu/eSearch/#details/trademarks/017671281",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "Registro oficial de marcas de la Unión Europea.",
+   "grupo": "euipo",
+   "tipo": "registro",
+   "idioma": "en",
+   "url": "https://euipo.europa.eu/eSearch/#details/trademarks/017671281",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:dpma-302011057522",
+   "apa": "Deutsches Patent- und Markenamt. (2012). *Realistic Trash Polka* (marca n.º 30 2011 057 522) [Registro]. DPMAregister. https://register.dpma.de/DPMAregister/marke/register/3020110575223/DE",
+   "anio": 2012,
+   "clase": "A",
+   "motivo_clase": "Registro oficial alemán de marcas.",
+   "grupo": "dpma",
+   "tipo": "registro",
+   "idioma": "de",
+   "url": "https://register.dpma.de/DPMAregister/marke/register/3020110575223/DE",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:dpma-302013026800",
+   "apa": "Deutsches Patent- und Markenamt. (2013). *Trash Polka* (marca n.º 30 2013 026 800) [Registro]. DPMAregister. https://register.dpma.de/DPMAregister/marke/register/3020130268008/DE",
+   "anio": 2013,
+   "clase": "A",
+   "motivo_clase": "Registro oficial alemán de marcas.",
+   "grupo": "dpma",
+   "tipo": "registro",
+   "idioma": "de",
+   "url": "https://register.dpma.de/DPMAregister/marke/register/3020130268008/DE",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:dpma-302025247390",
+   "apa": "Deutsches Patent- und Markenamt. (2025). *TRASH POLKA* (solicitud n.º 30 2025 247 390.0) [Registro]. DPMAregister. https://register.dpma.de/DPMAregister/marke/register/3020252473900/DE",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "Registro oficial alemán de marcas.",
+   "grupo": "dpma",
+   "tipo": "registro",
+   "idioma": "de",
+   "url": "https://register.dpma.de/DPMAregister/marke/register/3020252473900/DE",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rdl-24-2021",
+   "apa": "Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la Unión Europea (libro cuarto, art. 70, Pastiche). BOE n.º 263, de 3 de noviembre de 2021.",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "ley; texto leído en una reproducción y en comentario académico",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:dpma-302019200745",
+   "apa": "Deutsches Patent- und Markenamt. (s. f.). Marca 30 2019 200 745, TRASH POLKA [Registro].",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "registro oficial",
+   "grupo": "dpma",
+   "tipo": "registro",
+   "idioma": "de",
+   "url": "https://register.dpma.de/DPMAregister/marke/register/302019200745/DE",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattooscout-2010",
+   "apa": "Tattooscout. (2010, 11 de abril). Realistic Trash Polka Tattoos [Hilo de foro, sección Tattoo-Studios].",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "foro de clientes y tatuadores, ajeno al estudio",
+   "grupo": "tattooscout",
+   "tipo": "prensa_sector",
+   "idioma": "de",
+   "url": "https://www.tattooscout.de/forum/realistic-trash-polka-tattoos-t18147-15.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattooscout-2007",
+   "apa": "Tattooscout. (2007, marzo). Buena Vista Tattooclub [Hilo de foro, sección Tattoo-Studios].",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "foro de clientes y tatuadores, ajeno al estudio",
+   "grupo": "tattooscout",
+   "tipo": "prensa_sector",
+   "idioma": "de",
+   "url": "https://www.tattooscout.de/forum/buena-vista-tattooclub-t5714.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoofest-2008",
+   "apa": "TattooFest Magazine. (2008, septiembre). TF # 17 [Sumario del número, en Issuu].",
+   "anio": 2008,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "tattoofest",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://issuu.com/tattoofestfestiwal/docs/tf17-72dpi",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:total-tattoo-2009",
+   "apa": "Total Tattoo Magazine. (2009, abril) [Número visto solo en un anuncio de venta que nombra al estudio].",
+   "anio": 2009,
+   "clase": "C",
+   "motivo_clase": "revista del sector, vista en un anuncio de venta",
+   "grupo": "total-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.ebay.co.uk/itm/273794919791",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "trash-polka/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El 8 de agosto de 2010 una foto de Flickr, con etiqueta «tattoojam2010», llama «realistic trash polka piece» a un trabajo de Simone Pfaff.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:todd-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título, fecha de toma y de subida, y etiquetas de la foto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En enero de 2012 la publicación francesa Culture Tatouage ya usa la expresión «realistic trash polka» para el trabajo de Volko y Simone.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:delalande-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "artículo del 25-01-2012",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/003",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "El nombre lo pusieron Simone Pfaff y Volker Merschky. En una entrevista dicen que nació como «Realistic Trash Polka» y se acortó; su web dice que al principio llamaban «Trash Polka» a toda su obra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el nombre",
+     "interesada": true
+    },
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen del nombre",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:buena-vista-sf-artists",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "biografía: al principio llamaban «Trash Polka» a toda su obra",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "trash-polka/af/004",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Según sus autores, «realistic» son los elementos realistas, «trash» las partes abstractas o gráficas y «polka», la música que los inspira.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el nombre",
+     "interesada": true
+    },
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el nombre: «trash» sería la letra gráfica",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el nombre: «trash» serían manchas y goteos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La web del estudio fecha en 1998 la apertura del Buena Vista Tattoo Club, en Wurzburgo; del nombre solo dice que lo usaron al principio, sin dar año.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:buena-vista-sf-artists",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía, versión alemana (dos lecturas)",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/006",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Die Welt kompakt publicó el 13 de diciembre de 2010 el artículo «Trash und Polka», de Melanie Haack; no se ha podido leer.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:haack-2010",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "titular en la dirección web; referencia bibliográfica",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "🔎"
+  },
+  {
+   "id": "trash-polka/af/007",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El Goethe-Institut atribuye la creación del estilo a los tatuadores alemanes Simone Pfaff y Volker «Volko» Merschky. Las guías del sector lo repiten y, hasta donde se ve, todas parten del relato de los autores.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2017-trash-polka",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "texto de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hertwig-2015",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre Realistic Trash Polka",
+     "interesada": false
+    },
+    {
+     "fuente": "src:delalande-2012",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "presentación del estudio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/008",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El estilo nace en Alemania, en el Buena Vista Tattoo Club de Wurzburgo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hertwig-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre Realistic Trash Polka",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wuerzburg-erleben-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "presentación de la muestra",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición: origen en Alemania",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "trash-polka/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La guía de Tattoodo le ve un «Eastern European bent» y, en la misma página, lo sitúa en un estudio de Baviera.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción y apartado sobre el origen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/010",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Tattoodo sitúa el comienzo del estilo a finales de los años noventa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "declaración de Merschky: quince años",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "trash-polka/af/011",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Merschky dijo al Goethe-Institut que habían empezado con el Trash Polka quince años antes. El artículo no lleva fecha, pero da por pasada una muestra de 2015: el comienzo cae hacia 2000 o después.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Pfaff y Merschky: «15 years ago»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/012",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Entre junio y julio de 2014 la escuela superior FHWS de Wurzburgo expuso fotografías de los tatuajes de Pfaff y Merschky con el título «Trash Polka».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:thws-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota del 20-06-2014: título, subtítulo y pie de foto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wuerzburg-erleben-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "fechas y lugar de la muestra",
+     "interesada": false
+    },
+    {
+     "fuente": "src:buena-vista-sf-exhibitions",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de exposiciones, 2014",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/013",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "Hoy lo practican tatuadores ajenos al estudio de origen, en varios países.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inkppl-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "perfiles listados",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre otros artistas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wuerzburg-erleben-2014",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "dice que el estilo influye en muchos tatuadores",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "trash-polka/af/014",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Recuento del 25-12-2026 en el directorio de iNKPPL para Trash Polka: al menos 48 perfiles (31 en Rusia, 5 en Estados Unidos y 12 en otros ocho países), ninguno del estudio de origen.",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:inkppl-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "perfiles listados",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "trash-polka/af/015",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El concurso del Orlando Tattoo Show 2025 tiene Trash Polka como categoría propia.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reglas del viernes 12-09-2025, punto 10",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/016",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Los autores tienen el Trash Polka por algo personal y sostienen que copiar su estilo exacto no les serviría a otros.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas sobre el nombre y sobre la copia",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/017",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Los autores apuntan, como posible raíz, a sus propias pinturas y dibujos y a su música; en la entrevista leída no nombran ningún movimiento artístico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuestas sobre influencias",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/018",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El anuncio de su muestra de 2014, en un medio local de Wurzburgo, dice que parte de sus motivos se inspira en la pintura clásica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:wuerzburg-erleben-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre el estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/019",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Según The Vanishing Tattoo, muchos tatuadores llaman a su versión «Polka Style» o «Graphic Realism».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre otros artistas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/020",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Simone Pfaff nació en 1973 y Volker Merschky en 1965.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/021",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Pfaff estudió diseño gráfico y Merschky diseño de interiores; ambos estudiaron también fotografía.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuestas sobre su formación",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/022",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Además de tatuar, Pfaff y Merschky hacen fotografía, pintura y música.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:buena-vista-sf-artists",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "biografía",
+     "interesada": true
+    },
+    {
+     "fuente": "src:wuerzburg-erleben-2014",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre la marca",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/023",
+   "seccion": "maestros",
+   "tipo": "catalogo",
+   "texto": "El Museum für Kunst und Gewerbe de Hamburgo incluyó a Merschky y Pfaff en la proyección de imágenes de su exposición «Tattoo» (2015).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mkg-hamburg-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de la proyección («picture loop»)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:buena-vista-sf-exhibitions",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de exposiciones, 2015",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/024",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "El estudio declara otras muestras: París (2011), Museum Villa Rot (2013), Somerset House de Londres (2014), Fürth (2015) y MACRO de Roma (2016).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:buena-vista-sf-exhibitions",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "lista de exposiciones",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/025",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Negro y rojo forman el núcleo de la paleta del Trash Polka.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "punto 10",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el color",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada Trash Polka",
+     "interesada": false
+    },
+    {
+     "fuente": "src:delalande-2012",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/026",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el Trash Polka dominan el negro y los grises; el rojo entra como acento.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wuerzburg-erleben-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre la paleta",
+     "interesada": false
+    },
+    {
+     "fuente": "src:delalande-2012",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "habla de grandes zonas enfrentadas de negro y rojo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/027",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La paleta del Trash Polka admite otros colores: sus autores dicen usar más que rojo y naranja.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre el color",
+     "interesada": true
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "disputa",
+     "lectura": "extracto",
+     "localizador": "apartado visual: solo tinta negra y roja",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "trash-polka/af/028",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "Los autores eligen el rojo porque contrasta con el negro y encaja con los tonos de piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el color",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/029",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El Trash Polka parte de una imagen realista o fotorrealista.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado visual",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada Trash Polka",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "punto 10",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2017-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el nombre",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "trash-polka/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La imagen se combina con pinceladas, manchas y formas geométricas o abstractas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado visual",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada Trash Polka",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado visual",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "trash-polka/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El Trash Polka no se apoya en el contorno negro grueso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado visual",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/032",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La letra forma parte del dibujo en el Trash Polka.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "punto 10",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada Trash Polka",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2017-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre la letra",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Según Tattoodo, la letra suele ser de máquina de escribir, con efecto de collage o nota de rescate.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre la letra",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La composición es de collage: aspecto caótico y equilibrio planificado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre composición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "punto 10",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el nombre",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "trash-polka/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El Trash Polka pide gran formato, como una manga, una pierna o parte del torso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre colocación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre tamaño",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/036",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "Los autores no ejecutan un diseño cerrado del cliente: trabajan con libertad plena o a partir de un tema, una canción o un estado de ánimo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre el método",
+     "interesada": true
+    },
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "trash-polka/af/037",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "Los autores dicen usar las mismas agujas y tintas que otros tatuadores.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:big-tattoo-planet-sf",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "respuesta sobre el material",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/038",
+   "seccion": "motivos",
+   "tipo": "tecnica",
+   "texto": "En el Trash Polka se repiten los motivos de muerte, como las calaveras; el Goethe-Institut nombra también árboles secos y cruces.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": false
+    },
+    {
+     "fuente": "src:delalande-2012",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción de los temas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "motivos frecuentes: calaveras",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/039",
+   "seccion": "motivos",
+   "tipo": "valoracion",
+   "texto": "El Goethe-Institut lo interpreta como vanitas: una imagen de lo fugaz del cuerpo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:goethe-institut-sf-tattoo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafos sobre Pfaff y Merschky",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/040",
+   "seccion": "motivos",
+   "tipo": "tecnica",
+   "texto": "Tattoodo añade a los motivos del Trash Polka retratos, rosas y otras flores, lobos, leones y barcos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-trash-polka",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre motivos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/041",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Una revisión de 2016 (18 artículos, 139 pacientes) señala el pigmento rojo como la causa más frecuente de reacciones a tatuajes; sus autores advierten de que la evidencia es de pequeña escala.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:forbat-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "discusión y limitaciones",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/042",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "El reglamento de Orlando 2025 pide a la acuarela bordes suaves, salpicaduras y degradados; al Trash Polka, negro, rojo y tipografía gráfica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "viernes, puntos 6 y 10",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/043",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "El reglamento de Orlando 2025 pide al Trash Polka mezclar realismo y abstracción; a sus categorías de realismo no les pide abstracción ni letra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "viernes, punto 10; domingo, puntos 16 a 18",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/044",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "En el reglamento de Orlando 2025, la categoría Lettering tiene la letra como centro; en Trash Polka es un componente más.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "viernes, puntos 9 y 10",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/045",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Estimación del canon, sin medir: el negro cubre entre el 30 y el 60 % de una pieza de Trash Polka.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "trash-polka/af/046",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Conviene dejar piel libre entre la imagen y la mancha para que el contraste se lea.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "trash-polka/af/047",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "La imagen realista debería reconocerse a distancia aunque la mancha y la letra la tapen en parte.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "trash-polka/af/048",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Pfaff y Merschky presentan «Trash Polka» como marca registrada suya.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:buena-vista-sf-artists",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía: «eingetragene Marke»",
+     "interesada": true
+    },
+    {
+     "fuente": "src:wuerzburg-erleben-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre la marca",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vanishing-tattoo-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre la marca",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hertwig-2015",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "la llama patente por error",
+     "interesada": false
+    },
+    {
+     "fuente": "src:euipo-013336037",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "titulares y estado",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/049",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "Marca de la UE 013336037, TRASH POLKA, denominativa, de Merschky y Pfaff: solicitada el 7 de octubre de 2014 y registrada el 3 de febrero de 2015 para las clases 18, 25 y 44; la 44 incluye tatuar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:euipo-013336037",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "datos de la marca y lista de productos y servicios",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/050",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "La marca de la UE 013336037 (TRASH POLKA) venció el 7 de octubre de 2024 y consta como no renovada el 7 de agosto de 2025.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:euipo-013336037",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "estado y apartado «Renewals»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/051",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "Marca de la UE 017671281, TRASH POLKA, de los mismos titulares: clase 15 (instrumentos musicales), solicitada el 9 de enero de 2018, registrada el 31 de octubre de 2019 y vigente hasta el 9 de enero de 2028.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:euipo-017671281",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "datos de la marca y estado",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/052",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En Alemania registraron «Realistic Trash Polka» (solicitada el 21 de octubre de 2011) y «Trash Polka» (11 de abril de 2013), ambas también para la clase 44; las dos figuran canceladas, con protección hasta 2021 y 2023.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:dpma-302011057522",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "datos básicos y estado",
+     "interesada": false
+    },
+    {
+     "fuente": "src:dpma-302013026800",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "datos básicos y estado",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/053",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Una marca de la UE dura diez años desde la solicitud y puede renovarse; si no se renueva, la Oficina la cancela.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ue-2017-1001",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 52 y 53",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/054",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "El titular de una marca de la UE no puede impedir que otros usen, con prácticas leales, indicaciones que describen la especie u otras características de un producto o servicio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ue-2017-1001",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "art. 14.1 b) y 14.2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/055",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Una marca de la UE puede caducar si, por lo que hace o deja de hacer su titular, pasa a ser el nombre usual del producto o servicio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ue-2017-1001",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 58.1 b)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/056",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Si una obra de consulta da a entender que una marca de la UE es un término genérico para los productos o servicios que tiene registrados, su titular puede pedir que se indique que es marca.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ue-2017-1001",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "art. 12",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/057",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España la obra fotográfica está protegida, y quien hace una mera fotografía tiene durante veinticinco años el derecho exclusivo de autorizar su reproducción.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 10.1 h) y 128",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/058",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Adaptar una obra ajena es transformarla: explotar el resultado necesita la autorización de su autor.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "arts. 11, 17 y 21",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/059",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "La ley española de diseño industrial cuenta los caracteres tipográficos entre los productos que pueden protegerse.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ley-20-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 1.2 b)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/060",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "El 10 de octubre de 2025 Merschky y Pfaff-Merschky solicitaron otra marca alemana, TRASH POLKA, para las clases 16, 25 y 44; el 25 de diciembre de 2026 seguía como solicitud, sin registrar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:dpma-302025247390",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "datos básicos y «Aktenzustand»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/061",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "La web del estudio dice hoy que el Trash Polka está reconocido en todo el mundo como estilo independiente y que es marca registrada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:buena-vista-sf-artists",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de presentación de los artistas",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/062",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "La ley española admite sin permiso el pastiche: tomar rasgos de la obra de otro y combinarlos hasta que parezca una creación independiente, sin riesgo de confusión ni daño a la obra o a su autor. Vale también fuera de lo digital.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rdl-24-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 70"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/063",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "La marca alemana 30 2019 200 745, TRASH POLKA, cubre fundas de móvil y relojes y está registrada hasta el 7 de enero de 2029.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:dpma-302019200745",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "datos del registro"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "trash-polka/af/064",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver el orden de negro y rojo para no ensuciar el rojo, el cuerpo mínimo de la letra y si el rojo se verá en esa piel.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "trash-polka/af/065",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso fechado más antiguo leído del nombre es del 11 de abril de 2010: el hilo «Realistic Trash Polka Tattoos», en el foro alemán Tattooscout.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattooscout-2010",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "índice del foro: título, fecha y hora de apertura; mensajes del 14-04-2010"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/066",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En marzo de 2007, clientes del foro Tattooscout hablan ya del Buena Vista Tattoo Club, de Volker y Simone y de su lista de espera. En los mensajes leídos no nombran el estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattooscout-2007",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "mensajes del 23 de marzo de 2007"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "trash-polka/af/067",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Las revistas TattooFest (Polonia, n.º 17, septiembre de 2008) y Total Tattoo (Reino Unido, abril de 2009) incluyen al Buena Vista Tattoo Club.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoofest-2008",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "sumario: «Buena Vista Tattoo Club»"
+    },
+    {
+     "fuente": "src:total-tattoo-2009",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "título del anuncio de venta del número"
+    }
+   ],
+   "marca_ficha": "📰"
+  }
+ ]
+}

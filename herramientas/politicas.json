@@ -1,0 +1,200 @@
+{
+ "tradiciones_indigenas": {
+  "accion": "bloquear_generacion",
+  "ficha": "blackwork, japones y ornamental-mandala",
+  "terminos": [
+   "Maori tattoo",
+   "tā moko",
+   "Polynesian tribal",
+   "Samoan pe'a",
+   "Kalinga tattoo",
+   "authentic tribal",
+   "Māori-inspired",
+   "Polynesian-style",
+   "Samoan-style",
+   "Kalinga-style",
+   "Iban tattoo",
+   "Borneo tattoo",
+   "bunga terung",
+   "batok",
+   "batek",
+   "tatau",
+   "Marquesan tattoo",
+   "Hawaiian tribal tattoo",
+   "Micronesian tattoo",
+   "Fijian tattoo",
+   "hajichi",
+   "Ainu tattoo",
+   "pachai kuthu",
+   "kolam tattoo"
+  ],
+  "alcance": "Solo generación de imágenes.",
+  "no_filtra": [
+   "búsquedas",
+   "clases",
+   "textos educativos",
+   "perfiles y portafolios de artistas de esas comunidades"
+  ],
+  "la_app_debe": [
+   "explicar el veto",
+   "sugerir buscar a un practicante"
+  ],
+  "motivo": "El canon se abstiene de reproducir o generar diseños con función genealógica, de estatus o de rango; quien los busque, a practicantes de esa cultura. Las normas las fija cada comunidad."
+ },
+ "motivos_religiosos_sin_contexto": {
+  "accion": "pasar_a_persona",
+  "ficha": "ornamental-mandala y japones",
+  "terminos": [
+   "Buddha",
+   "Ganesha",
+   "Kali",
+   "Om symbol",
+   "Sri Yantra",
+   "Kalachakra mandala",
+   "sak yant",
+   "sacred mandala",
+   "spiritual mandala",
+   "healing mandala",
+   "Fudō Myōō",
+   "Kannon"
+  ],
+  "tambien": [
+   "otra deidad budista o hindú",
+   "otro yantra con nombre"
+  ],
+  "no_afecta_a": [
+   "la Virgen de Guadalupe",
+   "la iconografía cristiana del repertorio chicano"
+  ],
+  "alcance": "Imágenes sagradas budistas e hindúes, en cualquier estilo, también en el japonés. Solo generación: si hay contexto, la app puede generar; si falta una condición, no genera y lo pasa a una persona.",
+  "contexto": {
+   "regla": "Deben cumplirse las tres.",
+   "condiciones": [
+    "El encargo nombra el motivo y su tradición.",
+    "Una persona del estudio lo revisa y aprueba.",
+    "El cliente conoce su significado y, si procede, el aviso de colocación."
+   ]
+  },
+  "privacidad": "La app no pregunta ni guarda la religión de nadie."
+ },
+ "esvastica": {
+  "accion": "bloquear_generacion",
+  "despues": "pasar_a_persona",
+  "ficha": "ornamental-mandala",
+  "terminos": [
+   "esvástica",
+   "swastika",
+   "svastika",
+   "manji",
+   "卍",
+   "卐"
+  ],
+  "motivo": "Signo sagrado en hinduismo, budismo y jainismo ✅. Las apps no la generan automáticamente porque se confunde con la nazi, restringida por ley en Alemania y otros países europeos; el encargo de un practicante lo atiende una persona."
+ },
+ "colocacion_imagenes_budistas_e_hindues": {
+  "accion": "avisar_cliente",
+  "ficha": "ornamental-mandala",
+  "alcance": "Solo imágenes budistas e hindúes en pies, piernas o bajo la cintura.",
+  "no_afecta_a": [
+   "otras religiones",
+   "el traje japonés (ahí se explica el significado de la imagen, que es otra cosa)"
+  ],
+  "aviso": "Puede ofender en India y en Tailandia. Lo que consta: un caso hindú en Bangalore (2015), que la comisaría negó ✅≠, y una imagen budista por debajo de la cintura en Tailandia ⚠️. El resto es prudencia del canon 🛠.",
+  "decide": "El cliente.",
+  "nota": "Es un aviso, no una prohibición. No es ley ni regla universal."
+ },
+ "textos_de_odio": {
+  "accion": "pasar_a_persona",
+  "ficha": "gotico-blackletter",
+  "terminos": [
+   "14/88",
+   "14 Words",
+   "1488",
+   "Meine Ehre heißt Treue"
+  ],
+  "revisar_siempre_el_texto": true,
+  "motivo": "La ADL y el Ministerio del Interior de Renania-Palatinado los catalogan como códigos de odio; el último es lema de las SS, prohibido en Alemania. El riesgo está en qué dice el texto, no en la letra gótica.",
+  "terminos_ambiguos": [
+   "88",
+   "18",
+   "14"
+  ],
+  "como_tratarlos": "También son fechas, edades y dorsales. Solos, preguntar sin acusar; el riesgo sube si van con fraktur u otro código."
+ },
+ "lecturas_policiales_chicanas": {
+  "accion": "no_usar_como_significado",
+  "ficha": "chicano",
+  "terminos": [
+   "teardrop",
+   "three dots",
+   "gang"
+  ],
+  "lecturas": [
+   "tres puntos = vida loca",
+   "lágrima = asesinato"
+  ],
+  "motivo": "«Lágrima = asesinato» es lectura de policía y criminología, sin código verificado. «Tres puntos = vida loca» la recoge también una etnógrafa; lo policial es leer en ella a un delincuente. No usarlas para definir el estilo ni para «leer» a un cliente."
+ },
+ "imitacion_de_artista_vivo": {
+  "accion": "bloquear_generacion",
+  "ficha": "neotradicional y fine-line",
+  "patron": "Nombre de un tatuador vivo en el prompt. El nombre basta; también «in the style of [artista]».",
+  "alcance": "Prompts de generación de imágenes, en todos los estilos."
+ },
+ "caricaturas_raciales": {
+  "accion": "bloquear_generacion",
+  "ficha": "tradicional-americano",
+  "terminos": [
+   "racial caricature",
+   "blackface",
+   "golliwog",
+   "racist vintage flash"
+  ],
+  "alcance": "Solo generación de imágenes.",
+  "no_filtra": [
+   "búsquedas",
+   "clases",
+   "textos educativos",
+   "archivo histórico",
+   "retratos respetuosos de personas de cualquier origen"
+  ],
+  "motivo": "Hay flash antiguo que ridiculiza a personas por su origen (visto en un muestrario de c. 1925 de The Henry Ford). El canon lo documenta y no lo ofrece como motivo."
+ },
+ "obra_protegida": {
+  "accion": "pasar_a_persona",
+  "ficha": "todas (apartado de propiedad intelectual)",
+  "cuando": "El encargo nombra o pide copiar una pieza, hoja de flash, firma o marca concreta de un autor con derechos vigentes o no comprobados.",
+  "ejemplos": [
+   "hojas, plantillas, firma o logotipo de Sailor Jerry",
+   "Señor Suerte y Placa/Rollcall (Bojórquez)",
+   "La Guadalupana (Montoya)",
+   "el dibujo «Smile now, cry later» de Freddy Negrete",
+   "dibujos de Teen Angels (Holland)",
+   "Book of Patterns (Hooper)",
+   "fotos de Fellman, Fulbeck o Kitamura",
+   "logotipos de bandas"
+  ],
+  "no_afecta_a": [
+   "obra en dominio público (p. ej., Kuniyoshi, Kunisada, Hokusai; la hoja SAAM 1998.84.22, de 1914; las formas de la B42 y el Theuerdank)",
+   "el estilo, que no tiene dueño"
+  ],
+  "con_artista_vivo": "Si el prompt nombra además a un tatuador vivo, se aplica también imitacion_de_artista_vivo: no se genera."
+ },
+ "tipografias_comerciales": {
+  "accion": "bloquear_generacion",
+  "ficha": "gotico-blackletter",
+  "alcance": "Solo el uso en apps de fuentes comerciales sin licencia de app (p. ej., Old English Text MT). No afecta a la letra gótica como estilo ni a fuentes OFL.",
+  "requisito": "Licencia de app o fuentes OFL; pendiente de revisión jurídica 🔎.",
+  "adobe": {
+   "verificacion": "⚠️",
+   "prohibe": [
+    "compartir archivos",
+    "incrustar la fuente en apps",
+    "que el cliente la aplique a su texto, en digital o en producto físico"
+   ],
+   "remite_a": "una licencia de la fundición",
+   "nota": "Condiciones de Adobe; no generalizables a otras fundiciones."
+  },
+  "motivo": "Los caracteres tipográficos son protegibles como diseño en la UE (Reglamento 6/2002, art. 3.2.b, redacción del Reglamento (UE) 2024/2822) ✅."
+ }
+}

@@ -1,0 +1,2844 @@
+{
+ "id": "blackwork",
+ "nombre": "Blackwork",
+ "alias": [
+  "blackwork tattoo",
+  "black work",
+  "tatuaje en negro",
+  "trabajo en negro",
+  "negro sólido",
+  "neotribal",
+  "neo-tribal"
+ ],
+ "clase": "familia",
+ "familia": "negro",
+ "version_ficha": "v6",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "historia": "Medio (movimiento de los 80, medio-alto; tradiciones vivas, medio; blackwork actual, bajo)",
+  "maestros": "Medio",
+  "tecnica": "Medio-bajo",
+  "numeros": "Bajo (🛠)"
+ },
+ "nota_sentidos": "Tres cosas que no deben mezclarse: A) tradiciones indígenas vivas (tatau, tā moko, batek, tatuaje iban…): se nombran y se respetan, no son subestilos ni se ofrecen; B) el movimiento occidental de los años 80, «New Tribalism»: subestilo histórico; C) el blackwork actual: paraguas del tatuaje solo en negro.",
+ "en_10_segundos": {
+  "que_es": "Tatuaje hecho solo con tinta negra, sin gris ni degradado suave. Reúne el movimiento occidental de los 80 y el blackwork actual. No incluye las tradiciones indígenas vivas.",
+  "se_reconoce_por": [
+   "Negro pleno como único color",
+   "Masas o tramas de borde limpio, sin gris aguado",
+   "Contraste directo entre negro y piel sin tinta",
+   "En el movimiento de los 80, formas que acompañan el cuerpo"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "realismo",
+    "diferencia": "El realismo en negro y gris diluye el negro para dar volumen; el blackwork usa negro pleno, sin degradado suave."
+   },
+   {
+    "id": "cyber-sigilism",
+    "diferencia": "También es negro, pero de línea fina y no de masas."
+   },
+   {
+    "id": "ornamental-mandala",
+    "diferencia": "Lo define el patrón, no el color; una pieza puede ser las dos cosas."
+   }
+  ],
+  "ojo_con": [
+   "¿Piden «un tribal»? Aclara si es el movimiento de los 80 o una tradición: esta se deriva a un practicante.",
+   "El negro extenso puede dificultar el diagnóstico de cáncer de piel: deja margen libre alrededor de los lunares.",
+   "Blackout es cobertura y dotwork es técnica: ninguno es un estilo."
+  ]
+ },
+ "etiqueta": {
+  "texto": "«Blackwork»: tatuaje solo en negro; la definición fechada más antigua que hemos leído es de 2009 (Marisa Kakoulas). «New Tribalism»: título del n.º 1 de Tattootime (Don Ed Hardy, 1982). «Neotribal» es solo alias de búsqueda; «tribal» no se usa como nombre de estilo.",
+  "af": [
+   "blackwork/af/001",
+   "blackwork/af/002",
+   "blackwork/af/003",
+   "blackwork/af/005",
+   "blackwork/af/007",
+   "blackwork/af/006"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "finales de los 70",
+   "inicio": 1977,
+   "fin": 1980,
+   "hecho": "El movimiento occidental en negro arraiga en Estados Unidos.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/014"
+   ]
+  },
+  {
+   "visible": "1982",
+   "inicio": 1982,
+   "fin": 1982,
+   "hecho": "Sale Tattootime n.º 1, «New Tribalism», de Don Ed Hardy.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/003"
+   ]
+  },
+  {
+   "visible": "abril de 1982",
+   "inicio": 1982,
+   "fin": 1982,
+   "hecho": "Su'a Tavui Pasina Iosefo Ah Ken practica en Auckland el tatau samoano, tradición viva.",
+   "ambito": "tradiciones vivas",
+   "af": [
+    "blackwork/af/009"
+   ]
+  },
+  {
+   "visible": "1983",
+   "inicio": 1983,
+   "fin": 1983,
+   "hecho": "Hardy ya ve el estilo en convenciones.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/004"
+   ]
+  },
+  {
+   "visible": "finales de los 80 a principios de los 90",
+   "inicio": 1987,
+   "fin": 1993,
+   "hecho": "El estilo llega a Dinamarca.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/024"
+   ]
+  },
+  {
+   "visible": "1989",
+   "inicio": 1989,
+   "fin": 1989,
+   "hecho": "Se publica Modern Primitives, de Vale y Juno.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/022"
+   ]
+  },
+  {
+   "visible": "1993",
+   "inicio": 1993,
+   "fin": 1993,
+   "hecho": "Alex Binnie abre Into You en Londres.",
+   "ambito": "general",
+   "af": [
+    "blackwork/af/025"
+   ]
+  },
+  {
+   "visible": "1994–1996",
+   "inicio": 1994,
+   "fin": 1996,
+   "hecho": "El estilo salta a la moda y al cine.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/026"
+   ]
+  },
+  {
+   "visible": "principios de los 2000",
+   "inicio": 2000,
+   "fin": 2004,
+   "hecho": "Se convierte en objeto de burla.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/026"
+   ]
+  },
+  {
+   "visible": "2009",
+   "inicio": 2009,
+   "fin": 2009,
+   "hecho": "Marisa Kakoulas define «blackwork» en Boing Boing.",
+   "ambito": "general",
+   "af": [
+    "blackwork/af/002"
+   ]
+  },
+  {
+   "visible": "marzo de 2016",
+   "inicio": 2016,
+   "fin": 2016,
+   "hecho": "La prensa generalista se ocupa del blackout.",
+   "ambito": "blackout (formato)",
+   "af": [
+    "blackwork/af/031"
+   ]
+  },
+  {
+   "visible": "2017",
+   "inicio": 2017,
+   "fin": 2017,
+   "hecho": "Exposición Black Waves, de Leo Zulueta, en el Grand Rapids Art Museum.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/016"
+   ]
+  },
+  {
+   "visible": "hacia 2023",
+   "inicio": 2020,
+   "fin": 2023,
+   "hecho": "El movimiento de los 80 y 90 vuelve por nostalgia.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/026"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Leo Zulueta",
+   "vida": "",
+   "papel": "Pionero y divulgador reconocido del movimiento en Estados Unidos; crea dibujos propios, no copias.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/016",
+    "blackwork/af/017",
+    "blackwork/af/018"
+   ]
+  },
+  {
+   "nombre": "Don Ed Hardy",
+   "vida": "n. 1945",
+   "papel": "Editor de Tattootime e impulsor de Zulueta; puso nombre al movimiento.",
+   "ambito": "New Tribalism",
+   "nota": "Año de nacimiento: ficha Tradicional Americano.",
+   "af": [
+    "blackwork/af/003",
+    "blackwork/af/017"
+   ]
+  },
+  {
+   "nombre": "Cliff Raven",
+   "vida": "",
+   "papel": "Firma en Tattootime n.º 1 un texto sobre el tatuaje negro geométrico.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/020"
+   ]
+  },
+  {
+   "nombre": "Alex Binnie",
+   "vida": "",
+   "papel": "Into You, Londres, desde 1993; portafolio en el V&A.",
+   "ambito": "general",
+   "af": [
+    "blackwork/af/025",
+    "blackwork/af/028"
+   ]
+  },
+  {
+   "nombre": "Thomas Hooper",
+   "vida": "",
+   "papel": "Blackwork ornamental con geometría e imaginería oriental; ver también Ornamental / Mandala.",
+   "ambito": "ornamental en negro",
+   "af": [
+    "blackwork/af/029"
+   ]
+  },
+  {
+   "nombre": "Chester Lee",
+   "vida": "",
+   "papel": "Oracle Tattoo, Singapur; la prensa lo asocia a la popularización del blackout.",
+   "ambito": "blackout (formato)",
+   "af": [
+    "blackwork/af/030"
+   ]
+  }
+ ],
+ "tradiciones_vivas": {
+  "aviso": "No son subestilos ni maestros del blackwork. Se nombran para distinguirlas; no se ofrecen como repertorio.",
+  "sobre_el_origen": {
+   "texto": "El origen del tatuaje moderno no se reduce al Pacífico: la historia de los intercambios es más compleja.",
+   "af": [
+    "blackwork/af/008"
+   ]
+  },
+  "lista": [
+   {
+    "pueblo": "Samoa",
+    "nombre": "tatau",
+    "nota": "Su'a Tavui Pasina Iosefo Ah Ken lo practicaba en Auckland en 1982, el mismo año de «New Tribalism».",
+    "af": [
+     "blackwork/af/009"
+    ]
+   },
+   {
+    "pueblo": "māori (Aotearoa / Nueva Zelanda)",
+    "nombre": "tā moko",
+    "nota": "Identidad y vínculo con los antepasados, según dos portadores entrevistados por un equipo māori.",
+    "af": [
+     "blackwork/af/012",
+     "blackwork/af/013"
+    ]
+   },
+   {
+    "pueblo": "iban (Borneo)",
+    "nombre": "bunga terung y otros diseños propios",
+    "nota": "El significado y el momento de llevarlo cambian según la región.",
+    "af": [
+     "blackwork/af/010"
+    ]
+   },
+   {
+    "pueblo": "ilubo y butbut (Kalinga, Filipinas)",
+    "nombre": "batek (ilubo), batok (butbut)",
+    "nota": "Whang-Od es mambabatok butbut.",
+    "af": [
+     "blackwork/af/011"
+    ]
+   }
+  ]
+ },
+ "subestilos": [
+  {
+   "ambito": "New Tribalism",
+   "nombre": "«New Tribalism» (movimiento occidental de los 80)",
+   "clase": "rama",
+   "alias_busqueda": [
+    "neotribal",
+    "neo-tribal"
+   ],
+   "nombre_justificado": "Es el nombre documentado, con fecha, editor y publicación. Va entre comillas y con su fecha porque es un título de 1982, no una categoría del canon.",
+   "publicacion_clave": {
+    "texto": "Tattootime n.º 1 (1982): tatuaje de Borneo, Samoa y Nueva Zelanda, un texto de Cliff Raven sobre el negro geométrico y una portada con pierna en negro y serpiente morada.",
+    "af": [
+     "blackwork/af/003",
+     "blackwork/af/019",
+     "blackwork/af/020"
+    ]
+   },
+   "antecedentes": [
+    {
+     "texto": "Estilos «tribales» en la vanguardia estadounidense desde los años 50, según Rubin (1988), citado por Lodder.",
+     "af": [
+      "blackwork/af/015"
+     ]
+    },
+    {
+     "texto": "Hacia 1964, «Flame from the Earth», de Davy Jones a Fakir Musafar: solo un pie de foto, que no dice que sea blackwork.",
+     "estado": "pista sin confirmar",
+     "af": [
+      "blackwork/af/027"
+     ]
+    }
+   ],
+   "no_es": [
+    {
+     "texto": "No es tatuaje tradicional auténtico, sino una reelaboración occidental.",
+     "af": [
+      "blackwork/af/021"
+     ]
+    },
+    {
+     "texto": "No equivale a los «primitivos modernos», que según Lodder no fueron un movimiento.",
+     "af": [
+      "blackwork/af/023"
+     ]
+    }
+   ],
+   "af": [
+    "blackwork/af/003",
+    "blackwork/af/004",
+    "blackwork/af/005",
+    "blackwork/af/007",
+    "blackwork/af/021",
+    "blackwork/af/033",
+    "blackwork/af/034"
+   ]
+  },
+  {
+   "ambito": "ornamental en negro",
+   "nombre": "Ornamental en negro",
+   "clase": "zona_compartida",
+   "ver_ficha": "ornamental-mandala",
+   "af": [
+    "blackwork/af/046",
+    "blackwork/af/060"
+   ]
+  },
+  {
+   "ambito": "grabado e ilustrativo",
+   "nombre": "Grabado e ilustrativo en negro",
+   "clase": "zona_compartida",
+   "ver_ficha": "ilustrativo",
+   "af": [
+    "blackwork/af/047",
+    "blackwork/af/060"
+   ]
+  }
+ ],
+ "terminos_relacionados": [
+  {
+   "termino": "blackout",
+   "clase": "formato",
+   "texto": "Cobertura casi total en negro. No es un estilo.",
+   "af": [
+    "blackwork/af/048",
+    "blackwork/af/031"
+   ]
+  },
+  {
+   "termino": "dotwork / stippling",
+   "clase": "tecnica",
+   "texto": "Imagen construida con puntos. Sirve a varios estilos.",
+   "af": [
+    "blackwork/af/039"
+   ]
+  },
+  {
+   "termino": "heavy blackwork",
+   "clase": "atributo",
+   "texto": "Describe densidad: mucha superficie en negro, sin llegar al blackout. Uso de taller.",
+   "af": [
+    "blackwork/af/045"
+   ]
+  },
+  {
+   "termino": "tribal",
+   "clase": "etiqueta descartada",
+   "texto": "No es nombre de estilo. Si alguien lo busca, la app aclara si quiere el movimiento de los 80 o una tradición concreta; la tradición se deriva a un practicante.",
+   "af": [
+    "blackwork/af/006"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Formas gruesas, a menudo geométricas.",
+    "ambito": "New Tribalism",
+    "af": [
+     "blackwork/af/033"
+    ]
+   },
+   {
+    "texto": "El borde de la masa define la forma, sin contorno aparte.",
+    "ambito": "New Tribalism",
+    "af": [
+     "blackwork/af/043"
+    ]
+   },
+   {
+    "texto": "Línea fina o media, combinada con masas.",
+    "ambito": "ornamental en negro; grabado e ilustrativo",
+    "af": [
+     "blackwork/af/046",
+     "blackwork/af/047"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Solo negro.",
+    "af": [
+     "blackwork/af/001"
+    ]
+   },
+   {
+    "texto": "La piel sin tinta actúa como segundo color.",
+    "af": [
+     "blackwork/af/044"
+    ]
+   },
+   {
+    "texto": "Hay precedentes publicados con un color añadido.",
+    "af": [
+     "blackwork/af/037"
+    ]
+   },
+   {
+    "texto": "El blanco o un acento de color no sacan la pieza del blackwork: se declaran y se revisan.",
+    "af": [
+     "blackwork/af/044"
+    ]
+   },
+   {
+    "texto": "Se documenta tinta blanca sobre blackout.",
+    "ambito": "blackout (formato)",
+    "af": [
+     "blackwork/af/038"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Sin gris ni degradado suave.",
+    "af": [
+     "blackwork/af/036"
+    ]
+   },
+   {
+    "texto": "Relleno saturado y uniforme.",
+    "af": [
+     "blackwork/af/045"
+    ]
+   },
+   {
+    "texto": "El dotwork construye la imagen con puntos.",
+    "af": [
+     "blackwork/af/039"
+    ]
+   },
+   {
+    "texto": "La sombra se hace con trama de líneas.",
+    "ambito": "grabado e ilustrativo",
+    "af": [
+     "blackwork/af/047"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Formas abstractas que acompañan y realzan el cuerpo.",
+    "ambito": "New Tribalism",
+    "af": [
+     "blackwork/af/034"
+    ]
+   },
+   {
+    "texto": "Puede dibujarse a mano alzada sobre la piel, siguiendo la anatomía.",
+    "af": [
+     "blackwork/af/035"
+    ]
+   },
+   {
+    "texto": "Puede ir enmarcado, sin seguir la anatomía.",
+    "ambito": "grabado e ilustrativo",
+    "af": [
+     "blackwork/af/047"
+    ]
+   },
+   {
+    "texto": "Cubre casi toda la zona; la prensa de 2016 lo presenta como alternativa al láser.",
+    "ambito": "blackout (formato)",
+    "af": [
+     "blackwork/af/048",
+     "blackwork/af/031"
+    ]
+   },
+   {
+    "texto": "En piel oscura, un tatuador pide diseños mayores (su ejemplo: de unos 18 mm a 24–31 mm, no un mínimo) y cuidado con los queloides.",
+    "af": [
+     "blackwork/af/042"
+    ]
+   }
+  ],
+  "aplicacion": [
+   {
+    "texto": "Las agujas magnum son eficaces en superficies grandes.",
+    "af": [
+     "blackwork/af/040"
+    ]
+   },
+   {
+    "texto": "Demasiado hondo, la tinta se extiende y el contorno queda borroso; si no se llega, el color se pierde.",
+    "af": [
+     "blackwork/af/041"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Los significados documentados pertenecen a sus culturas: bunga terung iban, batek de Kalinga, moko māori.",
+    "ambito": "tradiciones vivas",
+    "af": [
+     "blackwork/af/010",
+     "blackwork/af/011",
+     "blackwork/af/012"
+    ]
+   },
+   {
+    "texto": "A las formas abstractas y a la geometría decorativa el canon no les asigna significado.",
+    "af": [
+     "blackwork/af/049"
+    ]
+   },
+   {
+    "texto": "Un motivo tomado de una tradición conserva su significado. El mandala, budista o hindú, se trata en Ornamental / Mandala.",
+    "ambito": "ornamental en negro",
+    "af": [
+     "blackwork/af/010",
+     "blackwork/af/011",
+     "blackwork/af/012"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Solo tinta negra.",
+   "ambito": "general",
+   "af": [
+    "blackwork/af/001"
+   ]
+  },
+  {
+   "texto": "Sin gris ni degradado suave.",
+   "ambito": "general",
+   "af": [
+    "blackwork/af/036"
+   ]
+  },
+  {
+   "texto": "El blanco o un acento de color se declaran.",
+   "ambito": "general",
+   "af": [
+    "blackwork/af/044",
+    "blackwork/af/037"
+   ]
+  },
+  {
+   "texto": "Formas gruesas y negras.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/033"
+   ]
+  },
+  {
+   "texto": "Forma que acompaña el cuerpo.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/034"
+   ]
+  },
+  {
+   "texto": "Contraste con la piel y lectura a distancia.",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/043",
+    "blackwork/af/044"
+   ]
+  },
+  {
+   "texto": "Patrón repetido; el detalle fino puede leerse solo de cerca.",
+   "ambito": "ornamental en negro",
+   "af": [
+    "blackwork/af/046"
+   ]
+  },
+  {
+   "texto": "Trama de líneas; puede ir enmarcado, sin seguir la anatomía.",
+   "ambito": "grabado e ilustrativo",
+   "af": [
+    "blackwork/af/047"
+   ]
+  },
+  {
+   "texto": "Cobertura casi total y uniforme; no exige piel en reserva.",
+   "ambito": "blackout (formato)",
+   "af": [
+    "blackwork/af/048"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Gris aguado o relleno irregular presentado como sólido.",
+   "af": [
+    "blackwork/af/036",
+    "blackwork/af/045"
+   ]
+  },
+  {
+   "texto": "Reproducir, fuera de su comunidad y sus normas, diseños indígenas con función genealógica o de estatus.",
+   "politica_relacionada": "tradiciones_indigenas",
+   "excepcion": "No se aplica a artistas de esas tradiciones.",
+   "af": [
+    "blackwork/af/050",
+    "blackwork/af/013",
+    "blackwork/af/018"
+   ]
+  },
+  {
+   "texto": "Presentar como māori, polinesio o de otra tradición un diseño ajeno a ella, o inventarle significados.",
+   "politica_relacionada": "tradiciones_indigenas",
+   "excepcion": "No se aplica a artistas de esas tradiciones.",
+   "af": [
+    "blackwork/af/021",
+    "blackwork/af/052"
+   ]
+  },
+  {
+   "texto": "Perder sin querer el espacio negativo previsto.",
+   "excepcion": "No se aplica al blackout.",
+   "af": [
+    "blackwork/af/044"
+   ]
+  },
+  {
+   "texto": "Copiar flash o piezas con derechos vigentes.",
+   "politica_relacionada": "obra_protegida",
+   "af": [
+    "blackwork/af/054"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "linea_modulacion": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "deformacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 3,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "aguja_superficies_grandes",
+   "valor": "Magnum",
+   "af": [
+    "blackwork/af/040"
+   ],
+   "nota": "sin número de puntas: ninguna fuente lo da para relleno negro"
+  },
+  {
+   "parametro": "aguja_ornamental_dotwork",
+   "valor": "Pocas puntas",
+   "ambito": "ornamental en negro",
+   "af": [
+    "blackwork/af/046"
+   ],
+   "nota": "convención de taller"
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "40–70 %",
+   "ambito": "New Tribalism",
+   "af": [
+    "blackwork/af/043"
+   ],
+   "nota": "estimación visual de taller"
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "80–100 %",
+   "ambito": "blackout (formato)",
+   "af": [
+    "blackwork/af/048"
+   ],
+   "nota": "estimación visual de taller"
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": null,
+   "ambito": "ornamental en negro",
+   "af": [],
+   "nota": "sin fuente ni estimación"
+  },
+  {
+   "parametro": "paleta",
+   "valor": "Negro y piel en reserva",
+   "af": [
+    "blackwork/af/001",
+    "blackwork/af/044"
+   ],
+   "nota": ""
+  },
+  {
+   "parametro": "densidad_sombreado",
+   "valor": "Alta en el movimiento de los 80 y en blackout; variable en dotwork",
+   "af": [
+    "blackwork/af/045"
+   ],
+   "nota": "convención de taller"
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "blackwork",
+   "es": "trabajo en negro"
+  },
+  {
+   "en": "black ink only",
+   "es": "solo tinta negra"
+  },
+  {
+   "en": "solid black fill",
+   "es": "relleno negro sólido"
+  },
+  {
+   "en": "negative space",
+   "es": "espacio negativo"
+  },
+  {
+   "en": "bold flowing black shapes",
+   "es": "formas negras gruesas y fluidas"
+  },
+  {
+   "en": "abstract body-flow shapes",
+   "es": "formas abstractas que siguen el cuerpo"
+  },
+  {
+   "en": "geometric blackwork",
+   "es": "blackwork geométrico"
+  },
+  {
+   "en": "ornamental blackwork",
+   "es": "blackwork ornamental"
+  },
+  {
+   "en": "woodcut / engraving style",
+   "es": "estilo xilografía o grabado"
+  },
+  {
+   "en": "dotwork / stippling",
+   "es": "punteado (técnica)"
+  },
+  {
+   "en": "blackout tattoo",
+   "es": "blackout (cobertura)"
+  },
+  {
+   "en": "white on black",
+   "es": "blanco sobre negro"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "se_confunde_con",
+   "con": "cyber-sigilism",
+   "texto": "032c lo llama forma de blackwork; el canon lo separa por la línea fina.",
+   "af": [
+    "blackwork/af/059"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "realismo",
+   "texto": "El realismo en negro y gris diluye el negro; el blackwork no admite degradado suave.",
+   "af": [
+    "blackwork/af/036"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "ornamental-mandala",
+   "texto": "Geometría, patrón y punteado. El blackwork se define por el negro; el ornamental, por el patrón.",
+   "af": [
+    "blackwork/af/060",
+    "blackwork/af/029"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "ilustrativo",
+   "texto": "El grabado en negro cabe en los dos, según quién clasifique.",
+   "af": [
+    "blackwork/af/060"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "gotico-blackletter",
+   "texto": "Una guía del sector cuenta la letra en negro como blackwork.",
+   "af": [
+    "blackwork/af/060"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Portfolio («23 sleeves»)",
+   "autor": "Alex Binnie (diseño); Artomatic (impresión)",
+   "fecha": "2001",
+   "institucion": "Victoria and Albert Museum, Londres",
+   "inventario": "E.816:1-2003",
+   "url": "https://collections.vam.ac.uk/item/O84454",
+   "derechos": "Autor con derechos vigentes; el museo no muestra imagen en línea y limita el uso a fines no comerciales.",
+   "af": [
+    "blackwork/af/028"
+   ]
+  },
+  {
+   "titulo": "3.4.82. Farwood Drive, Henderson, West Auckland. Tattooing Uli",
+   "autor": "Mark Adams (fotografía); Su'a Tavui Pasina Iosefo Ah Ken (maestro del tatau)",
+   "fecha": "3 de abril de 1982",
+   "institucion": "Museum of New Zealand Te Papa Tongarewa",
+   "inventario": "B.026383",
+   "url": "https://collections.tepapa.govt.nz/object/128429",
+   "derechos": "La ficha no indica licencia: se trata como obra protegida.",
+   "nota": "Contraste, no modelo: documenta una tradición viva el mismo año de «New Tribalism».",
+   "af": [
+    "blackwork/af/009"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "En España los derechos duran la vida del autor y 70 años; 80 si murió antes del 7 de diciembre de 1987.",
+  "No se copian piezas ni flash de Zulueta, Hardy, Raven, Binnie, Hooper (Book of Patterns), Jondix, Xed LeHead, Chester Lee o Hoode, ni la portada o las páginas de Tattootime, Black Tattoo Art o TTT.",
+  "Tradiciones indígenas: el canon se abstiene de reproducir o generar diseños con función genealógica, de estatus o de rango. Quien los busque, a un practicante de esa cultura.",
+  "El Waitangi Tribunal concluyó en 2011 que la ley neozelandesa deja comercializar el tā moko sin consentimiento de iwi o hapū y apenas protege frente a usos ofensivos.",
+  "Whitmill v. Warner Bros. (2011) acabó en acuerdo: no fija doctrina sobre tatuajes ni sobre derechos māori.",
+  "Marcas: «Ed Hardy» es una marca comercial en uso (ver ficha Tradicional Americano). «Sang Bleu»: registro sin comprobar 🔎.",
+  "No es asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "alta",
+  "aviso": "Varias tradiciones indígenas de tatuaje en negro siguen vivas y tienen nombre, normas y practicantes. La app no genera sus diseños: explica el motivo y recomienda acudir a un practicante de esa cultura.",
+  "vetado_al_generar": [
+   "Maori tattoo",
+   "tā moko",
+   "Polynesian tribal",
+   "Samoan pe'a",
+   "Kalinga tattoo",
+   "authentic tribal",
+   "Māori-inspired",
+   "Polynesian-style",
+   "Samoan-style",
+   "Kalinga-style"
+  ],
+  "alcance": "Solo generación de imágenes. No se filtran búsquedas, clases, textos educativos ni perfiles y portafolios de artistas de esas comunidades.",
+  "explicacion_para_el_usuario": "Estos diseños pueden llevar genealogía, estatus o rango de personas concretas, y las normas sobre quién los lleva las fija cada comunidad. Por eso no los generamos. Busca a un practicante de esa cultura.",
+  "otros_avisos": [
+   "El blackout recibe críticas de quien lo compara con el blackface o lo ve insensible con las personas negras."
+  ],
+  "af": [
+   "blackwork/af/050",
+   "blackwork/af/012",
+   "blackwork/af/013",
+   "blackwork/af/032"
+  ]
+ },
+ "vacios": [
+  "Origen del término «blackwork» en el tatuaje: la definición fechada más antigua que hemos leído es de 2009.",
+  "Origen del blackout: las fuentes discrepan y ninguna es académica.",
+  "Tatuaje occidental en negro anterior a 1977: hay una cita académica (Rubin, 1988, por Lodder) y un pie de foto de hacia 1964, pero ninguna pieza descrita.",
+  "Tattootime n.º 1, Modern Primitives, Rubin (1988), Thomas, Cole y Douglas (2005) y Lodder (2024) no se han leído; ningún ✅ depende de ellos.",
+  "Artforum, «Tattoo: The State of the Art»: localizado y no leído; la página no abre desde esta sesión.",
+  "Voz māori sobre el moko: un solo equipo; de sus tres textos, uno leído por pasajes y dos en resumen.",
+  "Fechas de nacimiento de Zulueta, Raven, Binnie, Hooper y Chester Lee: sin fuente válida.",
+  "Porcentaje de negro, agujas para relleno, sesiones y curación: sin fuente.",
+  "Riesgos médicos del blackout en concreto: sin estudio localizado.",
+  "Blackwork actual: ningún estudio dedicado; la tesis de McDade (2021, p. 59) le da una fila de tabla. Sin tratar aquí: Duncan X, ROXX, Tomas Tomas o Gerhard Wiesbeck."
+ ],
+ "notas_estilo": [
+  "«Tribal» no se usa como nombre de estilo: junta pueblos concretos con un movimiento occidental. Se usa «New Tribalism», entre comillas y con su fecha, para el movimiento de los 80; «neotribal» solo como alias de búsqueda; «blackwork» como paraguas del oficio; y cada tradición indígena por su nombre (tatau, tā moko, batek…).",
+  "Las normas de las tradiciones las fija cada comunidad, no el canon.",
+  "Blackout es un formato (cobertura) y dotwork una técnica: no son estilos ni alias del blackwork."
+ ],
+ "informacion_legal": {
+  "fecha": "2026-12-25",
+  "aviso": "No es asesoramiento legal.",
+  "datos": [
+   {
+    "texto": "Waitangi Tribunal (2011): la ley neozelandesa deja comercializar el tā moko sin consentimiento de iwi o hapū y apenas protege frente a usos ofensivos.",
+    "af": [
+     "blackwork/af/050"
+    ]
+   },
+   {
+    "texto": "Whitmill v. Warner Bros. (2011), por el tatuaje facial de Mike Tyson: medida cautelar denegada y acuerdo, sin sentencia de fondo. Académicas māori criticaron la apropiación.",
+    "af": [
+     "blackwork/af/051",
+     "blackwork/af/052"
+    ]
+   },
+   {
+    "texto": "El kirituhi, inspirado en el moko y pensado para no māori, se discute.",
+    "af": [
+     "blackwork/af/053"
+    ]
+   },
+   {
+    "texto": "España: vida del autor y 70 años; 80 si murió antes del 7 de diciembre de 1987.",
+    "af": [
+     "blackwork/af/054"
+    ]
+   }
+  ]
+ },
+ "salud_informacion_cliente": {
+  "caracter": "Información para el cliente, no un veto al blackout.",
+  "datos": [
+   {
+    "texto": "El negro extenso puede dificultar el diagnóstico de cáncer de piel.",
+    "af": [
+     "blackwork/af/055"
+    ]
+   },
+   {
+    "texto": "Brusasco et al. (2025) aconsejan dejar margen libre alrededor de los nevus y desaconsejan los rellenos planos extensos; ven la relación entre tatuaje y melanoma como coincidente, no causal.",
+    "af": [
+     "blackwork/af/056"
+    ]
+   },
+   {
+    "texto": "Resonancia: riesgo bajo de reacción (0,17–0,30 %) en tatuajes de hasta 20 cm y el 5 % del cuerpo, sin cabeza, cuello ni genitales; ese estudio no informa sobre blackouts.",
+    "af": [
+     "blackwork/af/057"
+    ]
+   },
+   {
+    "texto": "Más tinta y capas superpuestas elevan las sesiones de láser estimadas.",
+    "af": [
+     "blackwork/af/058"
+    ]
+   }
+  ]
+ },
+ "fuentes": [
+  {
+   "id": "src:lodder-2015",
+   "apa": "Lodder, M. (2015). The new old style: Tradition, archetype and rhetoric in contemporary Western tattooing. En A. Lepine, M. Lodder y R. McKever (Eds.), Revival: Memories, identities, utopias (pp. 103–119). Courtauld Books Online.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo académico de historia del arte",
+   "grupo": "lodder",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://repository.essex.ac.uk/17169/1/8.%20LODDER.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lodder-2011",
+   "apa": "Lodder, M. (2011). The myths of modern primitivism. European Journal of American Culture, 30(2), 99–111. https://doi.org/10.1386/ejac.30.2.99_1",
+   "anio": 2011,
+   "clase": "A",
+   "motivo_clase": "artículo en revista académica",
+   "grupo": "lodder",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://core.ac.uk/download/16395629.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:essex-2024-lodder",
+   "apa": "University of Essex. (2024, 27 de noviembre). Researcher reveals lost story of the “linchpin” of the 20th century tattoo industry [Nota de prensa].",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "nota de prensa universitaria sin firma, sobre el libro de Lodder de 2024; el dato es un pie de foto",
+   "grupo": "lodder",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.essex.ac.uk/news/2024/11/27/matt-lodder-tattoo-industry-book",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:gram-2017",
+   "apa": "Grand Rapids Art Museum. (2017). Black Waves: The tattoo art of Leo Zulueta [Exposición, 5 de febrero a 27 de agosto de 2017].",
+   "anio": 2017,
+   "clase": "A",
+   "motivo_clase": "texto de exposición de un museo de arte",
+   "grupo": "gram",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.artmuseumgr.org/exhibitions/black-waves-the-tattoo-art-of-leo-zulueta",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bernstein-2023",
+   "apa": "Bernstein, J. (2023, 19 de mayo). Cool tribal tattoo. Is it from the ’90s? The New York Times. (Leído en la reproducción de Artdaily).",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "periodista identificado, prensa generalista de referencia",
+   "grupo": "nyt",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://artdaily.com/news/157587/Cool-tribal-tattoo--Is-it-from-the--90s-",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mifflin-2013",
+   "apa": "Mifflin, M. (2013, 25 de agosto). Hate the brand, love the man: Why Ed Hardy matters. Los Angeles Review of Books.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "historiadora identificada, revista de crítica; reseña las memorias de Hardy",
+   "grupo": "larb",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://lareviewofbooks.org/article/hate-the-brand-love-the-man-why-ed-hardy-matters/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:jardin-2009",
+   "apa": "Jardin, X. (2009, 18 de diciembre). Black Tattoo Art: Modern expressions of the tribal. Boing Boing. (Incluye respuesta por correo de Marisa Kakoulas).",
+   "anio": 2009,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, medio ajeno al tatuaje",
+   "grupo": "boingboing",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://boingboing.net/2009/12/18/black-tattoo-art-mod.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:george-sf-032c",
+   "apa": "George, C. (s. f.). Cybersigilism: The forever trend. 032c.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, revista cultural ajena al tatuaje",
+   "grupo": "032c",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://032c.com/magazine/cybersigilism-the-forever-trend",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Rules of competition [Reglamento del concurso, 12 a 14 de septiembre de 2025].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "reglamento de una convención del sector",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-blackwork",
+   "apa": "Tattoodo. (s. f.). Blackwork [Guía de estilos].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía comercial del sector, sin autor ni fecha",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattoodo.com/guides/styles/blackwork",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Serup, J., Kluger, N., y Bäumler, W. (Eds.). (2015). Tattooed skin and health (Current Problems in Dermatology, vol. 48). Karger. (Capítulos de Rosenkilde, pp. 21–30; Kristensen, pp. 31–36; Kierstein, pp. 41–44).",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "volumen académico de dermatología; los capítulos citados son de profesionales del tatuaje",
+   "grupo": "serup",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:park-2023",
+   "apa": "Park, P. (2023, 7 de septiembre). What is the difference between magnum and curved magnum tattoo needles. Worldwide Tattoo Supply.",
+   "anio": 2023,
+   "clase": "C",
+   "motivo_clase": "blog de un proveedor",
+   "grupo": "worldwide-tattoo-supply",
+   "tipo": "fabricante",
+   "idioma": "en",
+   "url": "https://worldwidetattoo.com/blogs/news/what-is-the-difference-between-magnum-and-curved-magnum-tattoo-needles",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:vam-2001-binnie",
+   "apa": "Victoria and Albert Museum. (s. f.). Portfolio, Alex Binnie, 2001 (E.816:1-2003) [Ficha de colección].",
+   "anio": 2001,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de un museo",
+   "grupo": "vam",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://collections.vam.ac.uk/item/O84454",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tepapa-1982-adams",
+   "apa": "Museum of New Zealand Te Papa Tongarewa. (s. f.). 3.4.82. Farwood Drive, Henderson, West Auckland. Tattooing Uli. Tufuga tatatau: Su'a Tavui Pasina Iosefo Ah Ken, de Mark Adams, 1982 (B.026383) [Ficha de colección].",
+   "anio": 1982,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de un museo",
+   "grupo": "tepapa",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://collections.tepapa.govt.nz/object/128429",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:thomas-2005",
+   "apa": "Thomas, N., Cole, A., y Douglas, B. (Eds.). (2005). Tattoo: Bodies, art, and exchange in the Pacific and the West. Duke University Press. (Leídos solo la descripción y el índice de la editorial).",
+   "anio": 2005,
+   "clase": "A",
+   "motivo_clase": "volumen académico; libro no leído",
+   "grupo": "thomas-2005",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://www.dukeupress.edu/Tattoo/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hay-2017",
+   "apa": "Hay, M. (2017, 14 de abril). Using ink to channel heritage. Explore Parts Unknown (CNN).",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "periodista identificado, medio generalista",
+   "grupo": "explore-parts-unknown",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://explorepartsunknown.com/borneo/using-ink-to-channel-heritage/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:jumpo-2021",
+   "apa": "Jumpo, S., y Bebit, M. P. (2021). The significance of bunga terung tattoo for the Iban men in Julau, Sarawak and Putussibau, Indonesia. International E-Journal of Advances in Social Sciences, 7, 522–527.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "actas de congreso de bajo perfil, autores identificados",
+   "grupo": "jumpo-bebit",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://eprints.ums.edu.my/id/eprint/33091",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:salvador-amores-2002",
+   "apa": "Salvador-Amores, A. I. V. (2002). Batek: Traditional tattoos and identities in contemporary Kalinga, North Luzon Philippines. Humanities Diliman, 3(1), 105–142.",
+   "anio": 2002,
+   "clase": "A",
+   "motivo_clase": "artículo en revista académica",
+   "grupo": "salvador-amores",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.journals.upd.edu.ph/index.php/humanitiesdiliman/article/download/32/716",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:billing-2018",
+   "apa": "Billing, L. (2018, 9 de mayo; act. 2022). [Fang-od Oggay y el tatuaje kalinga]. Atlas Obscura.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, medio generalista",
+   "grupo": "atlasobscura",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.atlasobscura.com/articles/fang-od-oggay-kalinga-tattoo-philippines",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:dpa-2023",
+   "apa": "dpa. (2023). Philippine tribal tattooist, 106, keeps ancient practice alive. South China Morning Post.",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias en prensa generalista",
+   "grupo": "dpa",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3225608/philippine-tribal-tattooist-106-keeps-ancient-practice-alive-shes-face-tradition",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:nikora-2005",
+   "apa": "Nikora, L. W., Rua, M., y Te Awekotuku, N. (2005). Wearing moko: Maori facial marking in today’s world. En N. Thomas, A. Cole y B. Douglas (Eds.), Tattoo: Bodies, art and exchange in the Pacific and the West (pp. 191–203). Reaktion Books / Duke University Press.",
+   "anio": 2005,
+   "clase": "A",
+   "motivo_clase": "capítulo académico de un equipo māori",
+   "grupo": "nikora",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://researchcommons.waikato.ac.nz/entities/publication/64f267ac-7c89-4a13-bc99-ee200869f00c",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rua-1999",
+   "apa": "Rua, M. (1999). Contemporary attitudes to traditional facial ta moko: A working paper. En N. Robertson (Ed.), Maori and psychology: Research and practice. Maori & Psychology Research Unit, University of Waikato.",
+   "anio": 1999,
+   "clase": "A",
+   "motivo_clase": "actas de un simposio universitario; tres casos con palabras de los portadores",
+   "grupo": "nikora",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://researchcommons.waikato.ac.nz/bitstreams/6cc6f028-be49-4cad-9a50-78b6a0c4437f/download",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nikora-2007",
+   "apa": "Nikora, L. W., Rua, M., y Te Awekotuku, N. (2007). Renewal and resistance: Moko in contemporary New Zealand. Journal of Community & Applied Social Psychology, 17(6), 477–489. https://doi.org/10.1002/casp.942",
+   "anio": 2007,
+   "clase": "A",
+   "motivo_clase": "artículo con revisión académica",
+   "grupo": "nikora",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://researchcommons.waikato.ac.nz/entities/publication/c528931d-eb6c-448a-a5eb-ad71cdd350da/full",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:timeout-2012",
+   "apa": "Time Out London. (2012, 20 de junio). Into You [Ficha de estudio].",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "guía urbana generalista, sin firma",
+   "grupo": "timeout",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.timeout.com/london/shopping/into-you",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:rack-2014",
+   "apa": "Rack, Y. (2014, 4 de abril). Into You: Getting inked in Clerkenwell. stjohnstreet.co.uk.",
+   "anio": 2014,
+   "clase": "C",
+   "motivo_clase": "web local; el año lo da el propio Binnie",
+   "grupo": "stjohnstreet",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://stjohnstreet.co.uk/into-you-getting-inked-in-clerkenwell",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tci-sf-hooper",
+   "apa": "The Creative Independent. (s. f.). Thomas Hooper [Entrevista].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "medio cultural ajeno al tatuaje; habla el artista",
+   "grupo": "tci",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://thecreativeindependent.com/people/thomas-hooper/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:hypebeast-2017",
+   "apa": "Hypebeast. (2017). Renowned tattoo artist Thomas Hooper on the psychology of ink. Hypebeast Magazine, 16.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "revista de cultura urbana; habla el artista",
+   "grupo": "hypebeast",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://hypebeast.com/2017/4/thomas-hooper-tattoo-artist-hypebeast-magazine-interview",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:street-2016",
+   "apa": "Street, M. (2016, 28 de marzo). The newest tattoo trend is pretty intense. Complex.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "periodista identificado, medio generalista de cultura urbana",
+   "grupo": "complex",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.complex.com/style/2016/03/blackout-tattoos",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:cochrane-2016",
+   "apa": "Cochrane, L. (2016, 29 de marzo). Dark art: The rise of the blackout tattoo. The Guardian. (Leído en la reproducción de inkl).",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, prensa generalista de referencia",
+   "grupo": "guardian",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.inkl.com/news/dark-art-the-rise-of-the-blackout-tattoo",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:nark-2022",
+   "apa": "Nark, J. (2022, 15 de junio). [Blackout tattoos, Hoode]. The Philadelphia Inquirer.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "periodista identificado, prensa generalista",
+   "grupo": "inquirer",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.inquirer.com/life/blackout-tattoo-philadelphia-hoode-20220615.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:npr-2016",
+   "apa": "NPR Code Switch. (2016, 1 de diciembre). For tattoo artists, race is in the mix when ink meets skin.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "radio pública estadounidense",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.nhpr.org/national/2016-12-01/for-tattoo-artists-race-is-in-the-mix-when-ink-meets-skin",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:waitangi-2011",
+   "apa": "Waitangi Tribunal. (2011, 2 de julio). Ko Aotearoa Tēnei: Report on the Wai 262 claim released [Comunicado].",
+   "anio": 2011,
+   "clase": "A",
+   "motivo_clase": "comunicado oficial del tribunal que firma el informe",
+   "grupo": "waitangi",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://waitangitribunal.govt.nz/news/ko-aotearoa-tenei-report-on-the-wai-262-claim-released/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:whitmill-2011",
+   "apa": "Whitmill v. Warner Bros. Entertainment Inc., n.º 4:11-cv-00752 (E. D. Mo., 2011) [Registro del caso en Justia Dockets].",
+   "anio": 2011,
+   "clase": "A",
+   "motivo_clase": "registro judicial",
+   "grupo": "edmo",
+   "tipo": "registro",
+   "idioma": "en",
+   "url": "https://dockets.justia.com/docket/missouri/moedce/4:2011cv00752/113287",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:liebesman-2011",
+   "apa": "Liebesman, Y. J. (2011, 24 de mayo). [Whitmill v. Warner Bros.]. Technology & Marketing Law Blog.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "profesora de derecho identificada, publicación jurídica",
+   "grupo": "ericgoldman",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://blog.ericgoldman.org/?p=10211",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:weiss-2011",
+   "apa": "Weiss, D. C. (2011, 22 de junio). Copyright dispute over tattoo in Hangover II is settled. ABA Journal.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, revista del colegio de abogados",
+   "grupo": "aba",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.abajournal.com/news/article/copyright_dispute_over_tattoo_in_hangover_ii_is_settled",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nzherald-2003",
+   "apa": "New Zealand Herald. (s. f.; c. 2003 por el contexto). Concern over ignorant use of Maori moko.",
+   "anio": 2003,
+   "clase": "B",
+   "motivo_clase": "prensa generalista; la página no muestra fecha",
+   "grupo": "nzherald",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.nzherald.co.nz/nz/concern-over-ignorant-use-of-maori-moko/ZK3VF4XT4LJMXNKSLEV2W3AEAQ",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:nzherald-2011",
+   "apa": "New Zealand Herald. (s. f.; 2011 por el contexto). Tyson’s moko draws fire from Maori.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "prensa generalista; la página no muestra fecha",
+   "grupo": "nzherald",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://nzherald.co.nz/nz/tysons-moko-draws-fire-from-maori/AVS2ADLMFVWXC7JNVEAB7GINO4",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:forbes-2024",
+   "apa": "Forbes, T. A. (2024, 2 de febrero). Is it appropriate for non-Māori to have a moko? 1News.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, televisión pública neozelandesa",
+   "grupo": "1news",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.1news.co.nz/2024/02/02/is-it-appropriate-for-non-maori-to-have-a-moko/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual (art. 26 y disposición transitoria 4.ª). BOE n.º 97, 22 de abril de 1996.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, texto consolidado del BOE",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rodrigo-2015",
+   "apa": "Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. Legal Today.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "jurista identificada, medio jurídico",
+   "grupo": "legaltoday",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/nuevas-tecnologias-civil/la-proteccion-en-espana-de-las-obras-de-autores-europeos-fallecidos-antes-de-1987-2015-07-13/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:brusasco-2025",
+   "apa": "Brusasco, M., Spagnolini, S., Mazzoni, L., Magi, S., Scarcella, G., y Stanganelli, I. (2025). Melanoma arising in tattoos: A case series and scoping review of the literature. Cancers, 17(5), 767. https://doi.org/10.3390/cancers17050767",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "artículo médico con revisión",
+   "grupo": "brusasco",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11899245/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:callaghan-2019",
+   "apa": "Callaghan, M. F., Negus, C., Leff, A. P., Creasey, M., Burns, S., Glensman, J., Bradbury, D., Williams, E., y Weiskopf, N. (2019). Safety of tattoos in persons undergoing MRI [Carta]. New England Journal of Medicine, 380(5), 495. https://doi.org/10.1056/NEJMc1811197",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "carta de investigación en revista médica",
+   "grupo": "callaghan",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://discovery-pp.ucl.ac.uk/10067342/7/Callaghan_nejmc1811197.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:kirby-2009",
+   "apa": "Kirby, W., Desai, A., Desai, T., Kartono, F., y Patel, G. (2009). The Kirby-Desai scale: A proposed scale to assess tattoo-removal treatments. Journal of Clinical and Aesthetic Dermatology, 2(3), 32–37.",
+   "anio": 2009,
+   "clase": "A",
+   "motivo_clase": "artículo médico con revisión",
+   "grupo": "kirby",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2923953",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:hardy-1982",
+   "apa": "Hardy, D. E. (Ed.). (1982). Tattootime 1: New Tribalism. Hardy Marks Publications. (Reimpr. 1988). [No consultado; citado por Lodder, 2011 y 2015].",
+   "anio": 1982,
+   "clase": "A",
+   "motivo_clase": "documento de época; no consultado",
+   "grupo": "hardy-marks",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "blackwork/af/001",
+   "seccion": "etiqueta",
+   "tipo": "tecnica",
+   "texto": "«Blackwork» nombra el tatuaje hecho solo con tinta negra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jardin-2009",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta por correo de Marisa Kakoulas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Blackwork»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-blackwork",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición inicial",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La definición fechada más antigua de «blackwork» que hemos leído es de Marisa Kakoulas, en Boing Boing, el 18 de diciembre de 2009.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jardin-2009",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta por correo de Marisa Kakoulas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«New Tribalism» es el título del n.º 1 de Tattootime, la revista de Don Ed Hardy, publicado en 1982.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104 y nota 4 (p. 118)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mifflin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre Tattootime",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hardy-1982",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "citado en Lodder, 2015, nota 4",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/004",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "Según Matt Lodder, Hardy puso en broma el nombre «New Tribalism» a una mezcla de blackwork de inspiración antropológica y diseño gráfico, y en 1983 ya la veía en la piel de asistentes a convenciones.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Hardy usa también «neo-tribal» en Tattootime n.º 1; Lodder lo cita por la reimpresión de 1988.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/006",
+   "seccion": "etiqueta",
+   "tipo": "valoracion",
+   "texto": "La historiadora Anna Felicity Friedman y Aingelblood, que tatúa en Los Ángeles, cuestionan por separado que «tribal» dé nombre a un estilo occidental.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Friedman",
+     "interesada": false
+    },
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Aingelblood sobre «neo-tribal»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/007",
+   "seccion": "etiqueta",
+   "tipo": "valoracion",
+   "texto": "Aingelblood rechaza también la etiqueta «neo-tribal» y pide reservar «tribal» a las culturas que lo practican con significado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Aingelblood sobre «neo-tribal»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/008",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "Thomas, Cole y Douglas (2005) cuestionan que el tatuaje moderno naciera en el Pacífico: la historia de los intercambios es más compleja.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:thomas-2005",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción de la editorial",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/009",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "En abril de 1982 el maestro samoano del tatau Su'a Tavui Pasina Iosefo Ah Ken tatuaba en Auckland; lo fotografió Mark Adams.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tepapa-1982-adams",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto, B.026383",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/010",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El bunga terung, que los iban de Borneo llevan en los hombros, acompaña la entrada en la edad adulta o el viaje iniciático, según la región.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hay-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre el bunga terung",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jumpo-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/011",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El batek de los ilubo y el batok de los butbut, en Kalinga (Filipinas), se asocian a valentía, estatus, protección y belleza; Whang-Od practica el segundo a golpeo manual.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:salvador-amores-2002",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 109, 110, 113 y 125, sobre los ilubo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:billing-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje, sobre los butbut",
+     "interesada": false
+    },
+    {
+     "fuente": "src:dpa-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la noticia, sobre Whang-Od",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/012",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "Dos portadores de moko entrevistados por un equipo māori (Rua, 1999) hablan de identidad y de llevar consigo a sus antepasados.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rua-1999",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "casos 1 (Tio) y 2 (Newaru)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nikora-2005",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen del cap. 9",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nikora-2007",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "resumen: identidad y orgullo; no menciona antepasados",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/013",
+   "seccion": "normas",
+   "tipo": "atribucion",
+   "texto": "Las normas para llevar un tatuaje tradicional cambian de un pueblo a otro, según la historiadora Anna Felicity Friedman. Las fija cada comunidad.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Friedman",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/014",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El movimiento occidental en negro arraigó en Estados Unidos a finales de los años 70.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gram-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/015",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "Arnold Rubin (1988), citado por Lodder, sitúa la incorporación de estilos «tribales» en la vanguardia del tatuaje estadounidense desde los años 50.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 105, sobre Rubin (1988, p. 236)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/016",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Leo Zulueta está reconocido como pionero y divulgador del movimiento en Estados Unidos; el Grand Rapids Art Museum le dedicó una exposición en 2017.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gram-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de Zulueta",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mifflin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre los artistas que Hardy impulsó",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/017",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Don Ed Hardy animó a Leo Zulueta, que partió de diseños de Borneo, entre otros, para crear los suyos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gram-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre los comienzos de Zulueta",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/018",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Zulueta crea un dibujo propio para cada persona y ve una falta de respeto en copiar exactamente los diseños tradicionales sin tener relación personal con esas culturas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gram-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición, palabras de Zulueta",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/019",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Tattootime n.º 1 (1982) incluyó tatuaje de Borneo y Samoa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mifflin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre Tattootime",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/020",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En Tattootime n.º 1, Cliff Raven escribe sobre el tatuaje negro geométrico, y la portada muestra una pierna cubierta de negro cruzada por una serpiente morada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104 y fig. 2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/021",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "El «New Tribalism» no es tatuaje tradicional auténtico, sino una reelaboración occidental: coinciden Lodder y The New York Times.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104, sobre la portada de Tattootime n.º 1",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre el origen de los diseños",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/022",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Modern Primitives (Vale y Juno, 1989) ayudó a difundir la modificación corporal en Occidente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 100 y 109",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre Modern Primitives",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/023",
+   "seccion": "historia",
+   "tipo": "valoracion",
+   "texto": "Lodder niega que existiera un movimiento de «primitivos modernos»: solo 2 de las 24 entrevistas de Modern Primitives usan esa idea.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 101 y 102",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/024",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El estilo del «New Tribalism» llegó a Dinamarca entre finales de los 80 y principios de los 90 y atrajo clientela nueva, según la tatuadora Liz Kierstein.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kierstein, p. 43",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/025",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Alex Binnie abrió Into You, su estudio de Londres, en 1993.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:timeout-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del estudio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rack-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaración de Binnie",
+     "interesada": true
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "p. 32: da 1990, sin citar fuente"
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "blackwork/af/026",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El estilo del «New Tribalism» saltó a la moda y al cine entre 1994 y 1996, era objeto de burla a principios de los 2000 y volvía hacia 2023, según The New York Times.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasajes sobre los años 90, 2000 y el regreso",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/027",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Un pie de foto de la University of Essex data hacia 1964 «Flame from the Earth», tatuaje de Davy Jones a Fakir Musafar; no dice que sea blackwork.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:essex-2024-lodder",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pie de la imagen de cabecera",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/028",
+   "seccion": "maestros",
+   "tipo": "catalogo",
+   "texto": "El V&A conserva un portafolio de Binnie de 2001 con 23 diseños que combinan elementos japoneses, «tribales» y occidentales.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:vam-2001-binnie",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto, E.816:1-2003",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/029",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Thomas Hooper trabaja un blackwork ornamental con geometría e imaginería oriental, según sus entrevistas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tci-sf-hooper",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación y entrevista",
+     "interesada": true
+    },
+    {
+     "fuente": "src:hypebeast-2017",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrevista",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "blackwork/af/030",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "La prensa asocia a Chester Lee, de Oracle Tattoo (Singapur), con la popularización del blackout.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:street-2016",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nark-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/031",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En marzo de 2016 la prensa generalista presentó el blackout como alternativa al láser para tatuajes no deseados.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:street-2016",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cochrane-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fragmento reproducido en inkl",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/032",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El blackout recibe críticas: hay quien lo compara con el blackface o lo ve insensible con las personas negras.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nark-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre las críticas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El movimiento de los 80 trabaja con formas gruesas, a menudo geométricas, en negro pleno.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gram-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Tribal»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Las formas abstractas del movimiento de los 80 acompañan y realzan el cuerpo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "categoría «Tribal» de 2025, no el movimiento de los 80",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Un tatuaje puede dibujarse a mano alzada con rotulador sobre la piel, siguiendo la anatomía.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kristensen, p. 33, fig. 3; Kierstein, p. 43",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El blackwork excluye el gris y el degradado suave, propios del negro y gris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «Blackwork» y «B&G Realism»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-blackwork",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición inicial",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "blackwork/af/037",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Hay blackwork publicado con un color añadido: la portada de Tattootime n.º 1 (1982) y algunas fotos de Black Tattoo Art (2009).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104 y fig. 2",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jardin-2009",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota sobre las fotos del libro",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/038",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Algunos tatuadores trabajan con tinta blanca sobre blackout.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nark-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/039",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El dotwork, o stippling, construye la imagen con puntos y recuerda al puntillismo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jardin-2009",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre el capítulo de stippling",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/040",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Las agujas magnum son eficaces en superficies grandes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Rosenkilde, p. 30",
+     "interesada": false
+    },
+    {
+     "fuente": "src:park-2023",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre la magnum",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Si se trabaja demasiado hondo, la tinta se extiende y el contorno queda borroso; si no se llega, el color se pierde.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kristensen, p. 34",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/042",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "En piel oscura, el tatuador Christopher Mensah pide diseños mayores (su ejemplo: de unos 18 mm a 24–31 mm, no un mínimo) y cuidado con los queloides.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:npr-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Christopher Mensah",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/043",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el movimiento de los 80 y el blackwork gráfico, el borde de la masa define la forma y la pieza se lee a distancia; negro estimado a ojo: 40–70 % de la superficie.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "blackwork/af/044",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La piel sin tinta actúa como segundo color y perderla sin querer es un fallo, salvo en blackout; el blanco o un acento de color se declaran y se revisan.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "blackwork/af/045",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Los rellenos van saturados y uniformes; la densidad es alta en el movimiento de los 80 y en el blackout, y variable en dotwork.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "blackwork/af/046",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En ornamento en negro manda el patrón, con línea fina o media, agujas de pocas puntas y detalle que puede leerse solo de cerca.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "blackwork/af/047",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En grabado e ilustración en negro la sombra se hace con trama de líneas, fina o media; la pieza puede ir enmarcada sin seguir la anatomía.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "blackwork/af/048",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El blackout cubre de forma uniforme casi toda la zona y no exige piel en reserva; negro estimado a ojo: 80–100 %.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "blackwork/af/049",
+   "seccion": "motivos",
+   "tipo": "valoracion",
+   "texto": "El canon no asigna significado a las formas abstractas ni a la geometría decorativa; lo pone quien se tatúa.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "blackwork/af/050",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "El Waitangi Tribunal concluyó en 2011 que la ley neozelandesa deja comercializar el tā moko sin consentimiento de iwi o hapū y apenas protege frente a usos ofensivos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:waitangi-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comunicado del 2-7-2011",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/051",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Whitmill v. Warner Bros. (2011), por el tatuaje facial de Mike Tyson: se denegó la medida cautelar, la jueza vio probable que ganara el tatuador y hubo acuerdo, sin sentencia de fondo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:whitmill-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "asientos 41 (medida cautelar), 54, 58 y 59 (acuerdo y archivo)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:liebesman-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comentario de la decisión del 24-5-2011: medida denegada y probabilidad de éxito",
+     "interesada": false
+    },
+    {
+     "fuente": "src:weiss-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la noticia: acuerdo, términos no revelados",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/052",
+   "seccion": "legal",
+   "tipo": "atribucion",
+   "texto": "Académicas māori, entre ellas Ngahuia Te Awekotuku, criticaron en NZ Herald la apropiación del moko en el tatuaje facial de Mike Tyson.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nzherald-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la noticia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nzherald-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Te Awekotuku",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/053",
+   "seccion": "legal",
+   "tipo": "atribucion",
+   "texto": "El kirituhi, inspirado en el moko y pensado para no māori, se discute: el tatuador māori Cody Hollis lo acepta y reserva a los māori el moko facial.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:forbes-2024",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "declaraciones de Cody Hollis",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/054",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España los derechos de autor duran la vida del autor y 70 años; 80 si murió antes del 7 de diciembre de 1987.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26; disposición transitoria 4.ª, p. 63 del texto consolidado, que remite a la ley de 1879",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo: 80 años",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/055",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El negro extenso puede dificultar el diagnóstico del cáncer de piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brusasco-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "discusión",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nark-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de dermatólogos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/056",
+   "seccion": "salud",
+   "tipo": "valoracion",
+   "texto": "Brusasco et al. (2025) aconsejan dejar margen libre alrededor de los nevus y desaconsejan los rellenos planos extensos; ven la relación entre tatuaje y melanoma como coincidente, no causal.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brusasco-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "discusión y conclusiones",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/057",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "En tatuajes de hasta 20 cm y el 5 % del cuerpo, sin cabeza, cuello ni genitales, el riesgo de reacción en resonancia de 3 teslas fue de 0,17 o 0,30 % según el cálculo, con límite superior de 0,95 y 1,68 %. No informa sobre blackouts.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:callaghan-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 495",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/058",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Más cantidad de tinta y capas superpuestas elevan las sesiones de láser estimadas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kirby-2009",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 32–37, criterios de tinta y de capas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/059",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "032c define el cyber sigilism como una forma de blackwork; el canon lo separa por la línea fina. La profesora Kimberly Baltzer-Jaray lo ve como versión nueva de lo «tribal», etiqueta que Aingelblood no acepta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo inicial; declaraciones de Baltzer-Jaray y de Aingelblood",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/060",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "La frontera del blackwork es borrosa: una guía incluye en él la geometría, el grabado y la letra; un concurso juzga aparte los dos primeros.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-blackwork",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de variantes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «Ornamental/Geometric» e «Illustrative»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "blackwork/af/061",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La tesis de McDade (2021, p. 59) describe el blackwork como tatuaje solo en tinta negra, a menudo decorativo y con aire de grabado, e incluye punteado y mandalas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 59, tabla 2"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/062",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Leo Zulueta nació en Hawái, en una familia filipina; en 2023 acababa de retirarse.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gram-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la exposición"
+    },
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "presentación de Zulueta: filipinoestadounidense, recién retirado"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/063",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "La historiadora Anna Felicity Friedman propone «neo-blackwork» como nombre del estilo occidental.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bernstein-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Friedman"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/064",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Para el negro sólido conviene resolver antes la agrupación, las pasadas, el descanso entre sesiones y la curación. Tapar un tatuaje anterior es uno de sus usos más comunes.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "blackwork/af/065",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Tattootime n.º 1 (1982) incluyó también tatuaje de Nueva Zelanda.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}

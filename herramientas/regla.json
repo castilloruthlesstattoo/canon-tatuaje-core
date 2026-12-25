@@ -1,0 +1,61 @@
+{
+ "texto": "No hemos localizado ninguna clasificación académica consensuada de estilos de tatuaje. Esta regla es propia 🛠: se aplica en orden y gana el primer «sí».",
+ "pasos": [
+  {
+   "clase": "Tradición cultural",
+   "criterio": "su uso legítimo depende de un linaje, un rito o un código. No se ofrece como estilo; se nombra para distinguirla.",
+   "ejemplos": [
+    "tā moko",
+    "peʻa",
+    "batok",
+    "sak yant"
+   ]
+  },
+  {
+   "clase": "Técnica",
+   "criterio": "se define por cómo entra la tinta o por qué tinta es.",
+   "ejemplos": [
+    "dotwork",
+    "handpoke",
+    "tinta blanca"
+   ]
+  },
+  {
+   "clase": "Tema",
+   "criterio": "se define por lo que representa y admite tres o más estilos.",
+   "ejemplos": [
+    "retrato",
+    "anime",
+    "floral"
+   ]
+  },
+  {
+   "clase": "Formato",
+   "criterio": "se define por tamaño, zona, cobertura o agrupación.",
+   "ejemplos": [
+    "manga",
+    "blackout",
+    "patchwork"
+   ]
+  },
+  {
+   "clase": "Estilo",
+   "criterio": "fija al menos tres de cinco variables visuales (línea, paleta, sombreado, forma, composición) y aguanta un cambio de tema. Si comparte tres o más con otro estilo, es subestilo suyo.",
+   "ejemplos": [
+    "tradicional americano",
+    "new school"
+   ]
+  },
+  {
+   "clase": "Familia o atributo",
+   "criterio": "todo lo demás: agrupa o matiza, pero no define. Lo que cuelga de una familia se llama rama; «subestilo» se reserva para lo que cuelga de un estilo.",
+   "ejemplos": [
+    "blackwork",
+    "ornamental",
+    "ilustrativo",
+    "lettering",
+    "minimalista"
+   ]
+  }
+ ]
+}

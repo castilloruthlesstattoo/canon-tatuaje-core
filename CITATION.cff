@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Si usas este canon, cítalo con su versión."
+title: "CANON-TATUAJE-CORE: canon de estilos de tatuaje"
+type: dataset
+authors:
+  - name: "Ruthless Art Gallery"
+    city: "Elche"
+    country: "ES"
+version: "2.0.0"
+date-released: "2026-12-25"
+url: "https://github.com/castilloruthlesstattoo/canon-tatuaje-core"
+abstract: "Obra de consulta en español sobre estilos de tatuaje, con la prueba de cada afirmación. Elaborada con inteligencia artificial y sin revisión externa por personas todavía."

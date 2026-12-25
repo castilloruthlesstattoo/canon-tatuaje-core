@@ -1,0 +1,1948 @@
+{
+ "id": "piel-y-oficio",
+ "nombre": "Piel y oficio",
+ "clase": "base",
+ "version_ficha": "v1",
+ "fecha": "2026-12-25",
+ "ambito": "Común a los dieciséis estilos",
+ "nivel_verificacion": {
+  "reacciones y curación": "alto",
+  "tintas y ley en España": "alto",
+  "la tinta en la piel": "medio-alto",
+  "zonas y envejecimiento": "medio-bajo"
+ },
+ "en_10_segundos": {
+  "que_es": "Lo que no cambia de un estilo a otro: qué hace la piel con la tinta, cómo envejece, dónde aguanta peor, cómo se cura y qué tintas son legales en España.",
+  "reglas": [
+   "Ni hondo ni corto: hondo emborrona, corto se pierde.",
+   "Lo pequeño se pierde antes.",
+   "Nunca sobre un lunar ni sobre la cicatriz de un tumor de piel.",
+   "En España, tinta con número de registro XXX-PE.",
+   "Sol: nada hasta que cure; después, protector."
+  ]
+ },
+ "apartados": {
+  "la_tinta_en_la_piel": [
+   {
+    "texto": "La retienen células de la dermis; en ratón se la van pasando y el tatuaje no se borra.",
+    "af": [
+     "piel-y-oficio/af/001",
+     "piel-y-oficio/af/002"
+    ]
+   },
+   {
+    "texto": "Hondo, el contorno se emborrona; corto, el color se pierde.",
+    "af": [
+     "piel-y-oficio/af/003"
+    ]
+   },
+   {
+    "texto": "El halo borroso (blow-out) se asocia a tinta en la grasa y a piel fina.",
+    "af": [
+     "piel-y-oficio/af/004",
+     "piel-y-oficio/af/005",
+     "piel-y-oficio/af/006"
+    ]
+   }
+  ],
+  "como_envejece": [
+   {
+    "texto": "El detalle pequeño se pierde antes que lo grande.",
+    "af": [
+     "piel-y-oficio/af/007"
+    ]
+   },
+   {
+    "texto": "No hay ningún estudio localizado que mida en personas cuánto dura o engorda una línea.",
+    "af": [
+     "piel-y-oficio/af/008"
+    ]
+   },
+   {
+    "texto": "El sol puede apagar la tinta; ya curado, protector SPF 30 o más.",
+    "af": [
+     "piel-y-oficio/af/009",
+     "piel-y-oficio/af/010",
+     "piel-y-oficio/af/011"
+    ]
+   }
+  ],
+  "zona_y_tamano": [
+   {
+    "texto": "Palma, canto de la mano, cara interna y pliegues de los dedos retienen peor.",
+    "af": [
+     "piel-y-oficio/af/012"
+    ]
+   },
+   {
+    "texto": "Orejas, hombros, parte alta de la espalda y pecho: más queloides.",
+    "af": [
+     "piel-y-oficio/af/013",
+     "piel-y-oficio/af/014"
+    ]
+   },
+   {
+    "texto": "No sobre un lunar, ni muy cerca, ni sobre la cicatriz de un lunar quitado o una lesión sin identificar.",
+    "af": [
+     "piel-y-oficio/af/015",
+     "piel-y-oficio/af/016"
+    ]
+   },
+   {
+    "texto": "Negro extenso: puede dificultar el diagnóstico del cáncer de piel.",
+    "af": [
+     "piel-y-oficio/af/017"
+    ]
+   }
+  ],
+  "piel_oscura": [
+   {
+    "texto": "Admite color; el tono se ve distinto.",
+    "af": [
+     "piel-y-oficio/af/018",
+     "piel-y-oficio/af/056"
+    ]
+   },
+   {
+    "texto": "No es más gruesa ni más seca, ni cura de otro modo.",
+    "af": [
+     "piel-y-oficio/af/019"
+    ]
+   },
+   {
+    "texto": "El queloide en tatuaje es muy raro; pregunta por antecedentes.",
+    "af": [
+     "piel-y-oficio/af/020"
+    ]
+   },
+   {
+    "texto": "Un tatuador especializado aconseja diseños mayores.",
+    "af": [
+     "piel-y-oficio/af/021"
+    ]
+   }
+  ],
+  "salud": [
+   {
+    "texto": "Nunca sobre la cicatriz de un melanoma u otro tumor de piel, ni cerca, ni en su drenaje linfático.",
+    "af": [
+     "piel-y-oficio/af/049",
+     "piel-y-oficio/af/050"
+    ]
+   },
+   {
+    "texto": "No en embarazo, lactancia o inmunosupresión grave.",
+    "af": [
+     "piel-y-oficio/af/051"
+    ]
+   },
+   {
+    "texto": "Con enfermedad de piel, diabetes, coagulación, corazón o defensas bajas: médico antes.",
+    "af": [
+     "piel-y-oficio/af/052"
+    ]
+   },
+   {
+    "texto": "El rojo es el que más alergias da.",
+    "af": [
+     "piel-y-oficio/af/022"
+    ]
+   },
+   {
+    "texto": "En negro, lo típico son bultos; si no se van, médico.",
+    "af": [
+     "piel-y-oficio/af/023",
+     "piel-y-oficio/af/024"
+    ]
+   },
+   {
+    "texto": "Las molestias son frecuentes y suelen pasar; algunas duran.",
+    "af": [
+     "piel-y-oficio/af/025",
+     "piel-y-oficio/af/026"
+    ]
+   }
+  ],
+  "higiene_y_curacion": [
+   {
+    "texto": "Guantes, aguja y vasito nuevos; nada se rellena ni se comparte.",
+    "af": [
+     "piel-y-oficio/af/053",
+     "piel-y-oficio/af/054"
+    ]
+   },
+   {
+    "texto": "«Estéril» en la etiqueta de la tinta no lo garantiza.",
+    "af": [
+     "piel-y-oficio/af/027",
+     "piel-y-oficio/af/028"
+    ]
+   },
+   {
+    "texto": "Dos o tres semanas la mayoría; uno grande, meses.",
+    "af": [
+     "piel-y-oficio/af/029",
+     "piel-y-oficio/af/030"
+    ]
+   },
+   {
+    "texto": "Lavar con suavidad, hidratar, sin piscina, mar ni sol; costras sin arrancar.",
+    "af": [
+     "piel-y-oficio/af/031",
+     "piel-y-oficio/af/032"
+    ]
+   },
+   {
+    "texto": "Higiene y curas: norma UNE-EN 17169.",
+    "af": [
+     "piel-y-oficio/af/033",
+     "piel-y-oficio/af/034"
+    ]
+   },
+   {
+    "texto": "Ya curado y seco: crema con base de agua.",
+    "af": [
+     "piel-y-oficio/af/035"
+    ]
+   },
+   {
+    "texto": "Al médico si parece infectado o no cura.",
+    "af": [
+     "piel-y-oficio/af/036",
+     "piel-y-oficio/af/037"
+    ]
+   }
+  ],
+  "tintas_y_ley": [
+   {
+    "texto": "UE: Reglamento 2020/2081.",
+    "af": [
+     "piel-y-oficio/af/038"
+    ]
+   },
+   {
+    "texto": "España: autorización previa de la AEMPS y número XXX-PE. Cumplir la norma europea no basta.",
+    "af": [
+     "piel-y-oficio/af/039",
+     "piel-y-oficio/af/040",
+     "piel-y-oficio/af/041",
+     "piel-y-oficio/af/043",
+     "piel-y-oficio/af/044"
+    ]
+   },
+   {
+    "texto": "Antes de ofrecer azul o verde, mira el listado oficial.",
+    "af": [
+     "piel-y-oficio/af/042",
+     "piel-y-oficio/af/041"
+    ]
+   },
+   {
+    "texto": "Local, formación, consentimiento y menores: decreto de cada comunidad autónoma.",
+    "af": [
+     "piel-y-oficio/af/045",
+     "piel-y-oficio/af/048",
+     "piel-y-oficio/af/055"
+    ]
+   }
+  ],
+  "antes_de_tatuar": [
+   {
+    "texto": "Salud, tamaño, detalle, lectura, calco, orden de tonos, sesiones y retoque.",
+    "af": [
+     "piel-y-oficio/af/046"
+    ]
+   },
+   {
+    "texto": "Prueba en piel sintética y enseña trabajos curados.",
+    "af": [
+     "piel-y-oficio/af/047"
+    ]
+   }
+  ]
+ },
+ "avisos_para_apps": [
+  {
+   "cuando": "cicatriz o antecedente de melanoma u otro tumor de piel",
+   "aviso": "No se tatúa sobre la cicatriz, ni cerca, ni en su drenaje linfático. Antes, el dermatólogo.",
+   "accion": "pasar_a_persona",
+   "af": [
+    "piel-y-oficio/af/049",
+    "piel-y-oficio/af/050"
+   ]
+  },
+  {
+   "cuando": "embarazo, lactancia o inmunosupresión grave",
+   "aviso": "Ahora no se tatúa.",
+   "accion": "pasar_a_persona",
+   "af": [
+    "piel-y-oficio/af/051"
+   ]
+  },
+  {
+   "cuando": "lunar, cicatriz de lunar o lesión en la zona",
+   "aviso": "No se tatúa encima ni muy cerca. Una lesión sin identificar la ve antes un médico.",
+   "accion": "pasar_a_persona",
+   "af": [
+    "piel-y-oficio/af/015",
+    "piel-y-oficio/af/016"
+   ]
+  },
+  {
+   "cuando": "detalle pequeño o línea muy fina",
+   "aviso": "Lo pequeño se pierde antes que lo grande. No hay estudios que digan en cuántos años.",
+   "accion": "avisar_cliente",
+   "af": [
+    "piel-y-oficio/af/007",
+    "piel-y-oficio/af/008"
+   ]
+  },
+  {
+   "cuando": "palma, canto de la mano, cara interna o pliegues de los dedos",
+   "aviso": "Esa zona retiene peor la tinta.",
+   "accion": "avisar_cliente",
+   "af": [
+    "piel-y-oficio/af/012"
+   ]
+  },
+  {
+   "cuando": "mucho negro macizo",
+   "aviso": "Puede dificultar el diagnóstico del cáncer de piel y se inflama más.",
+   "accion": "avisar_cliente",
+   "af": [
+    "piel-y-oficio/af/017",
+    "piel-y-oficio/af/024"
+   ]
+  },
+  {
+   "cuando": "rojo en la paleta",
+   "aviso": "Es el color que más alergias da: pregunta por reacciones anteriores.",
+   "accion": "avisar_cliente",
+   "af": [
+    "piel-y-oficio/af/022"
+   ]
+  },
+  {
+   "cuando": "azul o verde en España",
+   "aviso": "Comprueba en el listado de la AEMPS que esa tinta está autorizada.",
+   "accion": "orientar_tatuador",
+   "af": [
+    "piel-y-oficio/af/039",
+    "piel-y-oficio/af/042"
+   ]
+  },
+  {
+   "cuando": "piel oscura",
+   "aviso": "Admite color. Un tatuador especializado aconseja diseños mayores. Prueba el tono y pregunta por queloides. Nunca es motivo para negarse.",
+   "accion": "orientar_tatuador",
+   "af": [
+    "piel-y-oficio/af/018",
+    "piel-y-oficio/af/019",
+    "piel-y-oficio/af/020",
+    "piel-y-oficio/af/021"
+   ]
+  }
+ ],
+ "vacios": [
+  "Cuánto se ensancha y cuánto dura una línea en personas: ningún estudio localizado.",
+  "Cuánta tinta se pierde en palmas, dedos y plantas: ningún estudio localizado; solo la experiencia de tatuadores.",
+  "Tamaño mínimo de letra o de cara: sin dato publicado.",
+  "El texto completo de la norma UNE-EN 17169 es de pago y no se ha leído.",
+  "Colores del listado de la AEMPS posterior al 19-11-2026: sin comprobar uno a uno.",
+  "Cuánto esperar para tatuarse tras un parto, una operación o un tratamiento: es consulta médica; el canon no lo trata.",
+  "Normas de fuera de la Unión Europea: sin tratar."
+ ],
+ "fuentes": [
+  {
+   "id": "src:serup-2015",
+   "apa": "Serup, J., Kluger, N., y Bäumler, W. (Eds.). (2015). Tattooed skin and health (Current Problems in Dermatology, 48). Karger. Capítulos de F. Rosenkilde (pp. 21–30) y L. Kristensen (pp. 31–36).",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "monografía académica de dermatología; los dos capítulos son de profesionales del oficio: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:steinkopf-2022",
+   "apa": "Steinkopf-Frank, H. (2022, 25 de mayo; act. 20-2-2024). A fine line: Why low-commitment tattoos are everywhere. Mic.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "medio generalista, reportaje firmado",
+   "grupo": "mic",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.mic.com/identity/micro-tattoos-fine-line-artists-fading",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria sobre un modelo matemático; no es un estudio con personas",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:usa-today-2021",
+   "apa": "USA Today. (2021, 11 de junio). Ending myths of white skin being ideal for ink. [Vía PressReader; firma no visible; fecha según la URL].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "prensa generalista",
+   "grupo": "usa-today",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.pressreader.com/usa/usa-today-us-edition/20210611/281513639095841",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:engel-2008",
+   "apa": "Engel, E. (2008). Tattoo pigments in skin: Determination and quantitative extraction of red tattoo pigments [Tesis doctoral, Universität Regensburg]. https://doi.org/10.5283/epub.10673",
+   "anio": 2008,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "regensburg",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://epub.uni-regensburg.de/10673/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eadv-2022",
+   "apa": "EADV Tattoo and Body Art Task Force. (2022). Tattoos on skin of color [Folleto para pacientes]. European Academy of Dermatology and Venereology.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "folleto divulgativo de una sociedad científica, sin firma personal",
+   "grupo": "eadv",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://eadv.org/wp-content/uploads/2023/04/EADV-Tattoo-and-Body-Art-TF_Tattoos-on-skin-of-color.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:engel-2010",
+   "apa": "Engel, E., Vasold, R., Santarelli, F., Maisch, T., Gopee, N. V., Howard, P. C., Landthaler, M., y Bäumler, W. (2010). Tattooing of skin results in transportation and light-induced decomposition of tattoo pigments: A first quantification in vivo using a mouse model. Experimental Dermatology, 19(1), 54–60.",
+   "anio": 2010,
+   "clase": "A",
+   "motivo_clase": "artículo con revisión por pares; leído el resumen",
+   "grupo": "regensburg",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pred.uni-regensburg.de/id/eprint/25451/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nark-2022",
+   "apa": "Nark, J. (2022, 15 de junio). [Blackout tattoos, Hoode]. The Philadelphia Inquirer.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "periodista identificado, prensa generalista",
+   "grupo": "inquirer",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.inquirer.com/life/blackout-tattoo-philadelphia-hoode-20220615.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:npr-2016",
+   "apa": "NPR Code Switch. (2016, 1 de diciembre). For tattoo artists, race is in the mix when ink meets skin.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "radio pública estadounidense",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.nhpr.org/national/2016-12-01/for-tattoo-artists-race-is-in-the-mix-when-ink-meets-skin",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:brusasco-2025",
+   "apa": "Brusasco, M., Spagnolini, S., Mazzoni, L., Magi, S., Scarcella, G., y Stanganelli, I. (2025). Melanoma arising in tattoos: A case series and scoping review of the literature. Cancers, 17(5), 767. https://doi.org/10.3390/cancers17050767",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "artículo médico con revisión",
+   "grupo": "brusasco",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11899245/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:forbat-2016",
+   "apa": "Forbat, E., y Al-Niaimi, F. (2016). Patterns of reactions to red pigment tattoo and treatment methods. *Dermatology and Therapy, 6*(1), 13–23. https://doi.org/10.1007/s13555-016-0104-y",
+   "anio": 2016,
+   "clase": "A",
+   "motivo_clase": "Revisión bibliográfica en revista con revisión por pares, en acceso abierto.",
+   "grupo": "forbat",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4799043",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2021",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2021, 3 de diciembre). Entrada en aplicación del Reglamento 2020/2081 que restringe el uso de determinadas sustancias en tintas para tatuaje o maquillaje permanente (COS 9/2021).",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "nota de la autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/notasinformativas/cosmeticos-cuidado-personal/entrada-en-aplicacion-del-reglamento-2020-2081-que-restringe-el-uso-de-determinadas-sustancias-en-tintas-para-tatuaje-o-maquillaje-permanente/",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:baranska-2018",
+   "apa": "Baranska, A., Shawket, A., Jouve, M., Baratin, M., Malosse, C., Voluzan, O., Vu Manh, T.-P., Fiore, F., Bajénoff, M., Benaroch, P., Dalod, M., Malissen, M., Henri, S., y Malissen, B. (2018). Unveiling skin macrophage dynamics explains both tattoo persistence and strenuous removal. Journal of Experimental Medicine, 215(4), 1115–1133. https://doi.org/10.1084/jem.20171608",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "artículo con revisión por pares; experimento en ratón",
+   "grupo": "ciml",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881467/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:collin-2018",
+   "apa": "Collin, M. (2018). Death, eaters, and dark marks. Journal of Experimental Medicine, 215(4), 1005–1006. https://doi.org/10.1084/jem.20180311",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "comentario de un investigador ajeno al estudio, en la misma revista",
+   "grupo": "collin",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5881476/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kluger-2014",
+   "apa": "Kluger, N. (2014). Blurry halos around tattoos: A new case of “tattoo blow-out”. International Journal of Dermatology, 53(1). https://doi.org/10.1111/j.1365-4632.2012.05724.x",
+   "anio": 2014,
+   "clase": "A",
+   "motivo_clase": "caso clínico en revista con revisión",
+   "grupo": "kluger",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-4632.2012.05724.x",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cao-2023",
+   "apa": "Cao, E. M., DiLeo, M., Nelson, E. E., Rousseau, M. A., y Rashid, R. M. (2023). An atypical migration pattern of tattoo pigment. Cureus. https://doi.org/10.7759/cureus.40640",
+   "anio": 2023,
+   "clase": "A",
+   "motivo_clase": "caso clínico con repaso de la bibliografía",
+   "grupo": "cao",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10355335/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:van-der-bent-2021",
+   "apa": "Van der Bent, S. A. S., et al. (2021). Complications of tattoos and permanent makeup: Overview and analysis of 308 cases. Journal of Cosmetic Dermatology. https://doi.org/10.1111/jocd.14498",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "serie clínica en revista con revisión",
+   "grupo": "van-der-bent",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jocd.14498",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015-complicaciones",
+   "apa": "Serup, J., Hutton Carlsen, K., y Sepehri, M. (2015). Tattoo complaints and complications: Diagnosis and clinical spectrum. En J. Serup, N. Kluger y W. Bäumler (Eds.), Tattooed skin and health (Current Problems in Dermatology, 48). Karger. https://doi.org/10.1159/000369645",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo de dermatólogos en monografía académica",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://karger.com/books/book/174/chapter/5110237/Tattoo-Complaints-and-Complications-Diagnosis-and",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:klugl-2010",
+   "apa": "Klügl, I., Hiller, K.-A., Landthaler, M., y Bäumler, W. (2010). Incidence of health problems associated with tattooed skin: A nation-wide survey in German-speaking countries. Dermatology, 221(1), 43–50. https://doi.org/10.1159/000292627",
+   "anio": 2010,
+   "clase": "A",
+   "motivo_clase": "encuesta por internet con voluntarios; leído el resumen",
+   "grupo": "regensburg",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://karger.com/drm/article-abstract/221/1/43/113221/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aad-sf-tatuajes",
+   "apa": "American Academy of Dermatology. (s. f.). Caring for tattooed skin.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página divulgativa de una sociedad médica",
+   "grupo": "aad",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.aad.org/public/everyday-care/skin-care-basics/tattoos/caring-for-tattooed-skin",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aad-sf-queloides",
+   "apa": "American Academy of Dermatology. (s. f.). Keloid scars: Signs and symptoms.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página divulgativa de una sociedad médica",
+   "grupo": "aad",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.aad.org/public/diseases/a-z/keloids-symptoms",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mayo-sf-tatuajes",
+   "apa": "Mayo Clinic Staff. (2024, 2 de marzo). Tattoos: Understand risks and precautions. Mayo Clinic.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "divulgación de un hospital",
+   "grupo": "mayo",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/tattoos-and-piercings/art-20045067",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mayo-sf-queloides",
+   "apa": "Mayo Clinic Staff. (s. f.). Keloid scar: Symptoms and causes. Mayo Clinic.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "divulgación de un hospital",
+   "grupo": "mayo",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.mayoclinic.org/diseases-conditions/keloid-scar/symptoms-causes/syc-20520901",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cleveland-2026",
+   "apa": "Cleveland Clinic. (2026, 20 de marzo). Tattoo aftercare tips from a dermatologist [Con la dermatóloga S. Khetarpal].",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "divulgación de un hospital",
+   "grupo": "cleveland-clinic",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://health.clevelandclinic.org/tattoo-aftercare",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eadv-2024-lunares",
+   "apa": "EADV Tattoo and Body Art Task Force. (2024). Tattoos and moles [Folleto]. European Academy of Dermatology and Venereology.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "folleto de una sociedad científica, también para tatuadores",
+   "grupo": "eadv",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://eadv.org/wp-content/uploads/2024/05/EADV-TATTOO-Tatoos-and-moles.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eadv-2026-sol",
+   "apa": "EADV Tattoo and Body Art Task Force. (2026). Tattoos in sun-exposed skin [Folleto]. European Academy of Dermatology and Venereology.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "folleto de una sociedad científica",
+   "grupo": "eadv",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://eadv.org/wp-content/uploads/2026/07/EADV-Leaflet-TF-Tattoo-Tattoos-in-Sun-Exposed-Skin.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eadv-2026-reacciones",
+   "apa": "EADV Tattoo and Body Art Task Force. (2026). Tattoos and chronic inflammatory reactions [Folleto]. European Academy of Dermatology and Venereology.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "folleto de una sociedad científica",
+   "grupo": "eadv",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://eadv.org/wp-content/uploads/2026/07/EADV-Leaflet-TF-Tattoo-Tattoos-and-Chronic-Inflammatory-Reactions.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:fauger-2021",
+   "apa": "Fauger, A., Sonck, S., Kluger, N., Chavagnac-Bonneville, M., y Sayag, M. (2021). Tattoo aftercare management with a dermo-cosmetic product. Journal of Cosmetic Dermatology, 21(3), 1051–1056. https://doi.org/10.1111/jocd.14157",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "artículo de personal del fabricante del producto: se cita como parte interesada",
+   "grupo": "naos",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9290601/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yoon-2024",
+   "apa": "Yoon, S., Kondakala, S., Foley, S. L., Moon, M. S., Huang, M.-C. J., Periz, G., Zang, J., Katz, L. M., Kim, S.-J., y Kweon, O. (2024). Detection of anaerobic and aerobic bacteria from commercial tattoo and permanent makeup inks. Applied and Environmental Microbiology, 90(7), e00276-24. https://doi.org/10.1128/aem.00276-24",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "artículo con revisión por pares, con personal de la FDA",
+   "grupo": "fda",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267919",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:allure-2023",
+   "apa": "Dall'Asen, N., y Glynn, T. (2023, 6 de septiembre). How to heal your hand and finger tattoos correctly. Allure [en Yahoo Life].",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "revista generalista; hablan tatuadores y dermatólogas",
+   "grupo": "allure",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.yahoo.com/lifestyle/articles/why-hand-tattoos-hard-heal-130000347.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:allure-2025",
+   "apa": "Allure. (2025). 6 finger tattoo ideas that are perfect for this tricky placement [en Yahoo].",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "revista generalista; hablan una dermatóloga y una tatuadora",
+   "grupo": "allure",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.aol.com/lifestyle/6-finger-tattoo-ideas-perfect-191500204.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2023",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2023, 1 de septiembre). Recomendaciones de la AEMPS sobre tintas de tatuaje y de maquillaje permanente.",
+   "anio": 2023,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/recomendaciones-de-la-aemps-sobre-tintas-de-tatuaje-y-de-maquillaje-permanente/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2026-bcp09",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2026, 19 de noviembre). La AEMPS actualiza las instrucciones para la solicitud de autorización de productos de cuidado personal (BCP 09/2026).",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-actualiza-las-instrucciones-relativas-a-la-documentacion-necesaria-para-la-solicitud-de-autorizacion-de-productos-de-cuidado-personal/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2025-memoria",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2025). Memoria de actividades 2024.",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://memoria.aemps.gob.es/docs/memoria-2024.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:efe-2026",
+   "apa": "EFE. (2026, 8 de julio). Sanidad retira una tinta de tatuaje y maquillaje permanente que se vendía sin autorización. Infobae.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "agencia de noticias",
+   "grupo": "efe",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.infobae.com/espana/agencias/2026/07/08/sanidad-retira-una-tinta-de-tatuaje-y-maquillaje-permanente-que-se-vendia-sin-autorizacion/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aulas-salud-2026",
+   "apa": "Aulas de Salud. (2026, 15 de noviembre). Tintas de tatuaje y micropigmentación legales en 2026: AEMPS, REACH y si se puede tatuar a color.",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "centro que vende formación higiénico-sanitaria; leyó el listado oficial",
+   "grupo": "aulas-de-salud",
+   "tipo": "guia_sector",
+   "idioma": "es",
+   "url": "https://aulasdesalud.com/tintas-tatuaje-legales-aemps-reach/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:une-en-17169",
+   "apa": "Asociación Española de Normalización. (2020). UNE-EN 17169:2020. Tatuaje. Práctica segura e higiénica [Ficha de la norma].",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "norma técnica europea; leído solo el objeto",
+   "grupo": "cen",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://shop.standards.ie/en-ie/standards/une-en-17169-2020-1193149_saig_une_une_2865579",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:sanidad-sf-decretos",
+   "apa": "Ministerio de Sanidad. (s. f.). Decretos autonómicos que regulan los establecimientos de tatuaje, micropigmentación, piercing y técnicas similares [Listado].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "listado oficial de normas",
+   "grupo": "ministerio-sanidad",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.sanidad.gob.es/ciudadanos/enfLesiones/enfTransmisibles/hepatitisC/estadisticas/docs/Listado_DecretosAutonomicos_tatuajes_piercing_yotrastecnicas.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aragon-2005",
+   "apa": "Gobierno de Aragón. (2005). Orden de 12 de enero de 2005, que desarrolla el Decreto 160/2002 sobre establecimientos de tatuaje o piercing. BOA n.º 19, 11 de febrero de 2005.",
+   "anio": 2005,
+   "clase": "A",
+   "motivo_clase": "norma autonómica",
+   "grupo": "boa",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.aragon.es/documents/20127/674325/Orden%2012-01-05.pdf/d4746ca4-8c98-16d2-e93a-afe56c2be9d7",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cantabria-2006",
+   "apa": "Gobierno de Cantabria. (2006). Decreto 72/2006, de 15 de junio, sobre condiciones higiénico-sanitarias de los establecimientos de tatuaje, micropigmentación y perforación cutánea.",
+   "anio": 2006,
+   "clase": "A",
+   "motivo_clase": "norma autonómica",
+   "grupo": "boc-cantabria",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://cidoc.consumo.gob.es/sites/default/files/Legis_DOC/8C8A9F8C28D0EC4_72-06.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adis-2018",
+   "apa": "Adis Medical Writers. (2018). Tattooing is possible in many patients with medical or skin conditions as long as disease-specific recommendations are followed. Drugs & Therapy Perspectives, 34, 425–428. https://doi.org/10.1007/s40267-018-0533-z",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "resumen, en revista médica, de la guía de Kluger y De Cuyper",
+   "grupo": "kluger",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://link.springer.com/article/10.1007/s40267-018-0533-z",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kluger-2018",
+   "apa": "Kluger, N., y De Cuyper, C. (2018). A practical guide about tattooing in patients with chronic skin disorders and other medical conditions. American Journal of Clinical Dermatology, 19(2), 167–180. https://doi.org/10.1007/s40257-017-0326-5",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "revisión en revista médica; leído el resumen",
+   "grupo": "kluger",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://link.springer.com/article/10.1007/s40257-017-0326-5",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inkppl-sf-contraindicaciones",
+   "apa": "iNKPPL. (s. f.). Contraindications to tattoo.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/ink-people/contraindications-to-tattoo",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bergstrom-2015",
+   "apa": "Bergström, J., y Bodlund, M. (2015). Hygiene standards in the tattoo parlour and practices for prevention of infection. En J. Serup, N. Kluger y W. Bäumler (Eds.), Tattooed skin and health (Current Problems in Dermatology, 48). Karger. https://doi.org/10.1159/000369178",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo de monografía académica escrito por tatuadores",
+   "grupo": "bergstrom",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://karger.com/books/book/174/chapter-abstract/5112274/Hygiene-Standards-in-the-Tattoo-Parlour-and",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:valencia-sf-requisitos",
+   "apa": "Ayuntamiento de Valencia. (s. f.). Apertura de establecimientos de tatuajes, micropigmentaciones, microblading y piercings: requisitos higiénico-sanitarios.",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "documento municipal que aplica el Decreto 83/2002",
+   "grupo": "ayuntamiento-valencia",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.valencia.es/documents/d/guest/requisitos-apertura-establecimientos-tatuajes-micropigmentacion-microbla-ellano-1-pdf",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "piel-y-oficio/af/001",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "El pigmento lo retienen células de la dermis, los macrófagos. En ratón, al morir lo sueltan y otros lo vuelven a captar, sin que el tatuaje se borre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:baranska-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen y resultados: ciclo de captación, liberación y nueva captación"
+    },
+    {
+     "fuente": "src:collin-2018",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "comentario del estudio"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/002",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Los autores de ese estudio advierten de que falta comprobar el ciclo en personas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:baranska-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "discusión: «remains to be determined»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/003",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Si la aguja entra de más, el contorno queda borroso; si se queda corta, el color se pierde.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "Kristensen, p. 34",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steinkopf-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Younggi Jo sobre la aguja única",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/004",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "El halo borroso que a veces rodea la línea (blow-out) se asocia a tinta que llega a la grasa y se ve sobre todo donde la piel es fina, como el dorso del pie.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kluger-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "definición y causa"
+    },
+    {
+     "fuente": "src:cao-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción y discusión"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/005",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "En una serie clínica de 308 complicaciones de tatuaje y maquillaje permanente, el blow-out fue el 1 % (3 casos).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:van-der-bent-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "tabla de diagnósticos"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/006",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "El blow-out suele verse en horas o días. Se trata con láser o tatuando encima.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cao-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción y discusión"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/007",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "El detalle pequeño se pierde antes que lo grande: lo calcula un modelo matemático y lo asume en su práctica un tatuador-investigador.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de prensa",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 72, 104 y 163-164",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/008",
+   "seccion": "numeros",
+   "tipo": "catalogo",
+   "texto": "Consulta propia: no se ha localizado ningún estudio que mida en personas cuánto se ensancha o cuánto dura una línea.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "piel-y-oficio/af/009",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "En ratón, a los 42 días se había perdido en torno al 32 % de un pigmento rojo; con 32 días de simulador solar, cerca del 60 %.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:engel-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen"
+    },
+    {
+     "fuente": "src:engel-2008",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "cifra anterior del mismo grupo: quedaba el 72 %"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/010",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El sol puede apagar algunas tintas de tatuaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aad-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "consejo sobre el sol: «can fade some tattoo inks»"
+    },
+    {
+     "fuente": "src:cleveland-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el sol"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/011",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "En un tatuaje curado se aconseja fotoprotector de amplio espectro, SPF 30 o más, repetido cada dos horas al aire libre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aad-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "consejo sobre el sol"
+    },
+    {
+     "fuente": "src:eadv-2026-sol",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre cómo reducir el riesgo"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/012",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Palma, canto de la mano, cara interna y pliegues de los dedos retienen peor la tinta; el dorso aguanta mejor. Lo dicen tatuadores y una dermatóloga.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:allure-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Ron Mor y Johnny Dagger"
+    },
+    {
+     "fuente": "src:allure-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "declaraciones de Teresa Song y Mira Mariah"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/013",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Los queloides salen sobre todo en orejas, hombros, parte alta de la espalda y pecho.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mayo-sf-queloides",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción"
+    },
+    {
+     "fuente": "src:aad-sf-queloides",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado sobre las zonas"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/014",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Al tatuar, pecho, hombros y parte alta del brazo tienen más tendencia a cicatrizar mal; el riesgo sube si la aguja llega a la dermis profunda o está dañada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015-complicaciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre cicatrices"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/015",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "No conviene tatuar sobre un lunar: dificulta ver los cambios que avisan de un cáncer de piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2024-lunares",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "riesgos y reglas para tatuadores: «Do not tattoo on a mole»"
+    },
+    {
+     "fuente": "src:aad-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "consejo para elegir la zona"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/016",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La EADV pide no tatuar tampoco demasiado cerca del lunar, ni sobre la cicatriz de un lunar quitado, ni sobre una lesión de piel sin identificar. No da una distancia.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2024-lunares",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reglas para tatuadores y apartado sobre muchos lunares"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/017",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El negro extenso puede dificultar el diagnóstico del cáncer de piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brusasco-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "discusión",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nark-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de dermatólogos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/018",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Se puede tatuar en color sobre piel oscura, y un mismo tono puede verse distinto según el color de la piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «Can I get a colored tattoo on my dark skin?»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:usa-today-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «may also show up differently on darker skin»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/019",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La EADV desmiente que la piel oscura sea más gruesa, más seca o cure de otro modo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «A reminder of the myths of dark skins»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/020",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Según la EADV, el queloide en un tatuaje es muy raro. Tienen más riesgo los jóvenes, quien tiene antecedentes familiares y las personas de origen subsahariano.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre queloides"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/021",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "El tatuador Christopher Mensah pide diseños mayores en piel oscura. Su ejemplo: un corazón con una inicial, de unos 18 mm en piel clara, pasa a 24–31 mm.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:npr-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Mensah: de una moneda de diez centavos a una de veinticinco o de medio dólar"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/022",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El rojo es el color que más reacciones alérgicas da.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015-complicaciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reacciones en placa"
+    },
+    {
+     "fuente": "src:forbat-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción"
+    },
+    {
+     "fuente": "src:mayo-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "riesgos: reacciones alérgicas"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/023",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La reacción típica del negro son bultos en la piel, no una alergia.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015-complicaciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reacciones papulonodulares"
+    },
+    {
+     "fuente": "src:eadv-2026-reacciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de las reacciones"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/024",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Según la EADV, los tatuajes con mucho negro se inflaman más. Los bultos que no se van los ve un médico: pueden asociarse a sarcoidosis. Antes de otro tatuaje, consejo médico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2026-reacciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "causas, relación con la sarcoidosis y consejos"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/025",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "En una encuesta por internet a 3.411 tatuados de países de habla alemana, el 67,5 % notó problemas en la piel tras tatuarse, el 9 % seguía a las cuatro semanas y el 6 % los tenía persistentes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:klugl-2010",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/026",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Cerca de una de cada cinco personas tatuadas nota molestias con el sol.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015-complicaciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre molestias"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/027",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La palabra «estéril» en la etiqueta no garantiza que la tinta lo sea.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yoon-2024",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "introducción y resultados"
+    },
+    {
+     "fuente": "src:serup-2015-complicaciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre infecciones"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/028",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "Un estudio de 2024 encontró bacterias en 26 de 75 tintas compradas en Estados Unidos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yoon-2024",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/029",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La mayoría de los tatuajes cura en dos o tres semanas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mayo-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuidados: «about two weeks»"
+    },
+    {
+     "fuente": "src:fauger-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción: dos o tres semanas",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/030",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Un tatuaje grande puede tardar meses en curar del todo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cleveland-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el tiempo de curación"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/031",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Mientras cura: lavar con suavidad dos veces al día, hidratar, nada de piscina ni mar, y fuera del sol.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mayo-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuidados"
+    },
+    {
+     "fuente": "src:cleveland-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "instrucciones de cuidado"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/032",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El fotoprotector se empieza a usar cuando el tatuaje está curado del todo. Las costras no se arrancan: se dejan caer.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cleveland-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "instrucciones de cuidado"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/033",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "La norma europea EN 17169:2020, UNE-EN 17169 en España, fija la higiene antes, durante y después de tatuar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:une-en-17169",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "objeto de la norma"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/034",
+   "seccion": "salud",
+   "tipo": "atribucion",
+   "texto": "Según un artículo que la resume, la norma propone un apósito con poca pomada dos o tres veces al día los primeros días y, después, crema sin perfume durante dos o tres semanas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fauger-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/035",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Para piel tatuada ya curada y seca, la Academia Americana de Dermatología aconseja crema con base de agua: dice que la vaselina puede apagar la tinta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aad-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "consejo sobre hidratación"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/036",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Si el tatuaje parece infectado o no cura, se acude a un médico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mayo-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuidados"
+    },
+    {
+     "fuente": "src:cleveland-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "señales de infección"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/037",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Señales de alarma: fiebre, piel caliente, mal olor o supuración abundante, dolor que va a más, líneas rojas que se extienden.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cleveland-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "señales de infección"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/038",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En la UE, el Reglamento 2020/2081 limita las sustancias de las tintas desde el 4 de enero de 2022; para los pigmentos azul 15:3 y verde 7, desde el 4 de enero de 2023.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de fechas de aplicación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/039",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España, cada tinta necesita además autorización previa de la AEMPS y lleva en la etiqueta un número de registro del tipo XXX-PE.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "recomendaciones a profesionales y ciudadanía"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/040",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Las tintas de uso artístico, como las de piel sintética, no sirven para tatuar a personas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "recomendaciones a profesionales"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/041",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Desde el 19 de noviembre de 2026 la AEMPS publica un solo listado de tintas autorizadas para tatuaje y maquillaje permanente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2026-bcp09",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen de la nota: se unifican los listados"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/042",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "El 14 de noviembre de 2026 el listado de tatuaje tenía 33 tintas de tres empresas: por el nombre, negras, blancas, rojas y amarillas, y ninguna azul ni verde.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aulas-salud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "recuento del listado oficial"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/043",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "En julio de 2026 la AEMPS ordenó retirar unas tintas que se vendían sin autorización.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:efe-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "noticia"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/044",
+   "seccion": "legal",
+   "tipo": "atribucion",
+   "texto": "La AEMPS dice que España es el único país europeo que evalúa y autoriza las tintas antes de su venta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2025-memoria",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado de productos de cuidado personal"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/045",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Los establecimientos de tatuaje los regula cada comunidad autónoma, y las 17 tienen decreto. En la Comunitat Valenciana, el Decreto 83/2002.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:sanidad-sf-decretos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "listado completo"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/048",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Los decretos autonómicos suelen regular también la formación, el consentimiento informado y los menores. Leídos: Comunitat Valenciana, Aragón y Cantabria.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:valencia-sf-requisitos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "requisitos del personal, consentimiento y protección especial"
+    },
+    {
+     "fuente": "src:aragon-2005",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "formación del personal y consentimiento informado"
+    },
+    {
+     "fuente": "src:cantabria-2006",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "objeto del decreto: medidas y menores"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/049",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Nunca se tatúa sobre la cicatriz de un melanoma u otro tumor de piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2024-lunares",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el melanoma: «should never be tattooed»"
+    },
+    {
+     "fuente": "src:adis-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "contraindicaciones estrictas"
+    },
+    {
+     "fuente": "src:kluger-2018",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "resumen"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/050",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La EADV añade que tampoco cerca de esa cicatriz ni en la zona de su drenaje linfático, que hay que poder vigilar. Con un melanoma anterior o muchos lunares atípicos, primero el dermatólogo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2024-lunares",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reglas para tatuadores y apartado sobre el melanoma"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/051",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "No se tatúa durante el embarazo ni la lactancia, ni con las defensas muy bajas (inmunosupresión grave).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adis-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "contraindicaciones estrictas"
+    },
+    {
+     "fuente": "src:inkppl-sf-contraindicaciones",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "contraindicaciones"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/052",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Con diabetes, problemas de coagulación o de corazón, medicación que baja las defensas, psoriasis o dermatitis atópica, conviene consultar antes al médico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:kluger-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen: enfermedades que trata la guía"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/053",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Guantes nuevos en cada tatuaje, aguja de un solo uso, tinta en vasito desechable y material limpio o esterilizado para cada cliente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bergstrom-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reglas de higiene"
+    },
+    {
+     "fuente": "src:mayo-sf-tatuajes",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "precauciones del estudio"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/054",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Con los guantes de la sesión no se toca nada ajeno a ella; un vasito de tinta no se rellena, se pone otro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bergstrom-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reglas de higiene"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/055",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En la Comunitat Valenciana, quien tatúa necesita formación higiénico-sanitaria aprobada y vacuna de hepatitis B y tétanos. El cliente firma un consentimiento con los cuidados; un menor o una persona con discapacidad necesita el permiso escrito de su representante legal.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:valencia-sf-requisitos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "requisitos del personal, documentación y protección especial"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "piel-y-oficio/af/056",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Cuanto más clara es la piel, más variedad de colores admite, según la EADV.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre color"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "piel-y-oficio/af/046",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver el tamaño y el detalle para esa zona, la lectura a un metro, el calco con el cliente de pie, el orden de tonos, las sesiones y el retoque por escrito.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "piel-y-oficio/af/047",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El canon no da tamaño mínimo: se prueba en piel sintética con la aguja y la mano propias. A quien pide la pieza se le enseñan trabajos curados.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  }
+ ]
+}

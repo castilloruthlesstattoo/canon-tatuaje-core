@@ -1,0 +1,211 @@
+{
+ "titulo": "Clave de identificación de estilos",
+ "caracter": "Orientativa. Es una herramienta de taller 🛠: propone candidatos, no dicta sentencia ni rechaza diseños. Una pieza puede dar dos estilos y ser las dos cosas.",
+ "como_se_usa": "Empieza en el paso 1, mira solo lo que se ve en la pieza y ve al paso que indique cada respuesta.",
+ "pasos": [
+  {
+   "n": 1,
+   "pregunta": "¿La pieza es, sobre todo, texto?",
+   "respuestas": [
+    {
+     "si": "Sí, con letra quebrada (trazos rotos y rombos)",
+     "estilos": [
+      "gotico-blackletter"
+     ]
+    },
+    {
+     "si": "Sí, con letra de barrio, script o placa del repertorio chicano",
+     "estilos": [
+      "chicano",
+      "gotico-blackletter"
+     ]
+    },
+    {
+     "si": "No",
+     "paso": 2
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "pregunta": "¿Qué sostiene la imagen?",
+   "respuestas": [
+    {
+     "si": "Una línea de contorno que cierra las formas",
+     "paso": 3
+    },
+    {
+     "si": "Sombra, mancha o color, sin contorno o casi sin él",
+     "paso": 6
+    },
+    {
+     "si": "Un patrón o una masa de negro, sin figura",
+     "paso": 7
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "pregunta": "¿Cómo es esa línea?",
+   "respuestas": [
+    {
+     "si": "Muy fina y pareja",
+     "paso": 4
+    },
+    {
+     "si": "Media o gruesa y pareja",
+     "paso": 5
+    },
+    {
+     "si": "De grosor variable a propósito",
+     "paso": 8
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "pregunta": "Línea muy fina: ¿qué dibuja?",
+   "respuestas": [
+    {
+     "si": "Un motivo pequeño y limpio, con poca o ninguna sombra",
+     "estilos": [
+      "fine-line"
+     ]
+    },
+    {
+     "si": "Formas abstractas y afiladas, a menudo simétricas, que fluyen por el cuerpo",
+     "estilos": [
+      "cyber-sigilism"
+     ]
+    },
+    {
+     "si": "Un dibujo torpe o infantil a propósito, con humor",
+     "estilos": [
+      "ignorant"
+     ]
+    },
+    {
+     "si": "Trama de grabado, boceto o ilustración",
+     "estilos": [
+      "ilustrativo"
+     ]
+    },
+    {
+     "si": "Figuras o retratos con gris suave y repertorio chicano",
+     "estilos": [
+      "chicano"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "pregunta": "Línea media o gruesa y pareja: ¿qué la acompaña?",
+   "respuestas": [
+    {
+     "si": "Pocos colores planos, motivo suelto y legible de lejos",
+     "estilos": [
+      "tradicional-americano"
+     ]
+    },
+    {
+     "si": "Gran formato con fondo continuo de viento, agua o nubes y repertorio japonés",
+     "estilos": [
+      "japones"
+     ]
+    },
+    {
+     "si": "Dibujo deformado a propósito, casi sin color",
+     "estilos": [
+      "ignorant"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "pregunta": "Sin contorno: ¿de qué está hecha?",
+   "respuestas": [
+    {
+     "si": "Degradado con aspecto de fotografía",
+     "estilos": [
+      "realismo",
+      "chicano"
+     ]
+    },
+    {
+     "si": "Manchas de color, bordes suaves y salpicaduras",
+     "estilos": [
+      "acuarela"
+     ]
+    },
+    {
+     "si": "Imagen realista en negro con rojo, manchas y tipografía",
+     "estilos": [
+      "trash-polka"
+     ]
+    },
+    {
+     "si": "Piezas mecánicas u orgánicas inventadas que siguen el músculo",
+     "estilos": [
+      "biomecanico"
+     ]
+    },
+    {
+     "si": "Puntos o trama que forman una figura",
+     "estilos": [
+      "ilustrativo"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "pregunta": "Patrón o masa de negro: ¿cómo se organiza?",
+   "respuestas": [
+    {
+     "si": "Geometría, simetría o encaje",
+     "estilos": [
+      "ornamental-mandala"
+     ]
+    },
+    {
+     "si": "Negro sólido que fluye con el cuerpo",
+     "estilos": [
+      "blackwork"
+     ]
+    },
+    {
+     "si": "Trazos finos, afilados y con aire digital",
+     "estilos": [
+      "cyber-sigilism"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "pregunta": "Línea variable: ¿cómo es el dibujo?",
+   "respuestas": [
+    {
+     "si": "Exagerado, de dibujo animado, con color muy saturado",
+     "estilos": [
+      "new-school"
+     ]
+    },
+    {
+     "si": "Decorativo, con volumen moderado y paleta ampliada",
+     "estilos": [
+      "neotradicional"
+     ]
+    },
+    {
+     "si": "De ilustración o grabado, casi siempre en negro",
+     "estilos": [
+      "ilustrativo"
+     ]
+    }
+   ]
+  }
+ ]
+}

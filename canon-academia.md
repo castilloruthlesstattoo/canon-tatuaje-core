@@ -1,816 +1,1981 @@
 # Ruthless Academy · Fichas didácticas de estilos de tatuaje
 
-**Fuente:** CANON-TATUAJE-CORE · **Versión:** 2026-12-23
+**Fuente:** CANON-TATUAJE-CORE 2.0.0 · 2026-12-25
 
-Estas fichas reúnen, para el estudio, el canon aprobado de Ruthless. No añaden datos: todo sale de las fichas del canon. Cada marca indica cuánto está documentado lo que lees; distinguir un hecho de una atribución o de una leyenda es parte de lo que se aprende aquí.
+Todo sale del canon; aquí no se añade ningún dato. Cada marca dice cuánto está probado lo que lees: distinguir un hecho de una atribución o de una costumbre de taller forma parte de lo que se aprende.
 
-**Cómo leer cada ficha:** 1) Historia y maestros. 2) Principios técnicos. 3) Rasgos habituales y señales para revisar. 4) Vocabulario en inglés y español. 5) Fuentes principales para ampliar.
-
-> **Cómo usar las normas:** los rasgos habituales y las señales para revisar **orientan**; nunca sirven para rechazar un diseño. Los números 🛠 tampoco son límites.
+> **Las normas de estilo orientan y nunca sirven para rechazar un diseño.** Los valores 🛠 y 📏 tampoco son límites.
 >
-> **Información legal** (Corea del Sur, Japón, propiedad intelectual y otras): a 23-12-2026. **No es asesoramiento legal.**
+> **Información legal** a 25-12-2026. No es asesoramiento legal.
 
-> Los vetos de términos se aplican solo al **generar imágenes**: no limitan estas clases ni sus textos.
+> Los vetos de términos se aplican solo al **generar imágenes**: no limitan estas clases.
 
 ## Índice
 
-1. [Tradicional Americano](#1-tradicional-americano)
-2. [Japonés tradicional](#2-japonés-tradicional)
-3. [Blackwork](#3-blackwork)
-4. [Chicano](#4-chicano)
-5. [Gótico / Blackletter](#5-gótico--blackletter)
-6. [Neotradicional](#6-neotradicional)
-7. [Fine Line](#7-fine-line)
-8. [Ornamental / Mandala](#8-ornamental--mandala)
+- **Tradicional:** [Tradicional Americano](#tradicional-americano) · [Neotradicional](#neotradicional) · [New School](#new-school)
+- **Japonés:** [Japonés tradicional](#japonés-tradicional)
+- **Chicano:** [Chicano](#chicano)
+- **Realismo:** [Realismo](#realismo) · [Biomecánico y bio-orgánico](#biomecánico-y-bio-orgánico)
+- **Negro:** [Blackwork](#blackwork) · [Cyber sigilism](#cyber-sigilism)
+- **Ornamento:** [Ornamental](#ornamental)
+- **Letra:** [Gótico / Blackletter](#gótico--blackletter)
+- **Línea fina:** [Fine Line](#fine-line)
+- **Pictórica:** [Acuarela](#acuarela) · [Trash Polka](#trash-polka)
+- **Dibujo:** [Ilustrativo](#ilustrativo) · [Ignorant](#ignorant)
 
-## Leyenda de marcas
+## Leyenda
 
 | Marca | Significado |
 |---|---|
-| ✅ | 2 o más fuentes independientes, o documento oficial (cada ficha precisa su criterio) |
-| ⚠️ | Fuente única, no independiente o con discrepancia |
-| 📰 | Solo prensa especializada del sector |
-| 🔎 | Pendiente de verificación |
-| 🛠 | Convención de oficio Ruthless, sin validar (no es dato con fuente) |
+| ✅ | Dos o más fuentes independientes, una al menos de clase A o B; o documento oficial sobre lo que él mismo acredita |
 | 📏 | Medición u observación propia de Ruthless, sin revisión externa |
-| [H] | Hecho documentado |
-| [AT] / [Atribución] | Atribución, testimonio o juicio de un tercero; no demostrado |
-| [L] | Leyenda, etiqueta popular o lectura externa sin verificar |
+| 📰 | Solo fuentes del sector del tatuaje (dos o más independientes) |
+| ⚠️ | Una sola fuente independiente |
+| 🔎 | Pendiente: sin cita válida |
+| 🛠 | Convención de taller, sin fuente |
+| ≠ | Hay una fuente válida que lo contradice |
 
-**Niveles de lectura de las fuentes:** [Í] o [I] íntegra · [P] en parte · [R] solo resumen · [Cat] solo catálogo. Excepciones: en el texto de Blackwork, [P] = fuente primaria oficial; en Chicano y Gótico, [C] = contenido leído; en Neotradicional, [Li] = leída, [Lp] = leída en parte y [C] = solo catálogo.
+## Qué es un estilo y qué no
+
+1. **Tradición cultural**: su uso legítimo depende de un linaje, un rito o un código. No se ofrece como estilo; se nombra para distinguirla.
+2. **Técnica**: se define por cómo entra la tinta o por qué tinta es.
+3. **Tema**: se define por lo que representa y admite tres o más estilos.
+4. **Formato**: se define por tamaño, zona, cobertura o agrupación.
+5. **Estilo**: fija al menos tres de cinco variables visuales (línea, paleta, sombreado, forma, composición) y aguanta un cambio de tema. Si comparte tres o más con otro estilo, es subestilo suyo.
+6. **Familia o atributo**: todo lo demás: agrupa o matiza, pero no define. Lo que cuelga de una familia se llama rama; «subestilo» se reserva para lo que cuelga de un estilo.
+
+## Ejercicio: clave de identificación
+
+*Orientativa. Es una herramienta de taller 🛠: propone candidatos, no dicta sentencia ni rechaza diseños. Una pieza puede dar dos estilos y ser las dos cosas.*
+
+**1. ¿La pieza es, sobre todo, texto?**
+
+- Sí, con letra quebrada (trazos rotos y rombos) → **Gótico / Blackletter**
+- Sí, con letra de barrio, script o placa del repertorio chicano → **Chicano** o **Gótico / Blackletter**
+- No → paso 2
+
+**2. ¿Qué sostiene la imagen?**
+
+- Una línea de contorno que cierra las formas → paso 3
+- Sombra, mancha o color, sin contorno o casi sin él → paso 6
+- Un patrón o una masa de negro, sin figura → paso 7
+
+**3. ¿Cómo es esa línea?**
+
+- Muy fina y pareja → paso 4
+- Media o gruesa y pareja → paso 5
+- De grosor variable a propósito → paso 8
+
+**4. Línea muy fina: ¿qué dibuja?**
+
+- Un motivo pequeño y limpio, con poca o ninguna sombra → **Fine Line**
+- Formas abstractas y afiladas, a menudo simétricas, que fluyen por el cuerpo → **Cyber sigilism**
+- Un dibujo torpe o infantil a propósito, con humor → **Ignorant**
+- Trama de grabado, boceto o ilustración → **Ilustrativo**
+- Figuras o retratos con gris suave y repertorio chicano → **Chicano**
+
+**5. Línea media o gruesa y pareja: ¿qué la acompaña?**
+
+- Pocos colores planos, motivo suelto y legible de lejos → **Tradicional Americano**
+- Gran formato con fondo continuo de viento, agua o nubes y repertorio japonés → **Japonés tradicional**
+- Dibujo deformado a propósito, casi sin color → **Ignorant**
+
+**6. Sin contorno: ¿de qué está hecha?**
+
+- Degradado con aspecto de fotografía → **Realismo** o **Chicano**
+- Manchas de color, bordes suaves y salpicaduras → **Acuarela**
+- Imagen realista en negro con rojo, manchas y tipografía → **Trash Polka**
+- Piezas mecánicas u orgánicas inventadas que siguen el músculo → **Biomecánico y bio-orgánico**
+- Puntos o trama que forman una figura → **Ilustrativo**
+
+**7. Patrón o masa de negro: ¿cómo se organiza?**
+
+- Geometría, simetría o encaje → **Ornamental**
+- Negro sólido que fluye con el cuerpo → **Blackwork**
+- Trazos finos, afilados y con aire digital → **Cyber sigilism**
+
+**8. Línea variable: ¿cómo es el dibujo?**
+
+- Exagerado, de dibujo animado, con color muy saturado → **New School**
+- Decorativo, con volumen moderado y paleta ampliada → **Neotradicional**
+- De ilustración o grabado, casi siempre en negro → **Ilustrativo**
+
 
 ---
 
-## 1. Tradicional Americano
+## Piel y oficio: base común a todos los estilos
 
-*TRADICIONAL AMERICANO (American Traditional / Old School)*
+**Estado:** aprobada por delegación. **Versión:** v1 · 2026-12-25
+**Nivel de verificación:** salud, higiene, curación y ley en España, alto; la tinta en la piel, medio-alto; zonas y envejecimiento, medio-bajo
 
-**Nivel de verificación:** Medio. Sólido: patentes, registros y museos. Débil: Sailor Jerry y Hardy (fuentes vinculadas a la marca) y los valores numéricos.
+> ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
+> No es consejo médico ni legal. Fuera de España, mira la norma de tu país.
 
-### 1.1. Historia y maestros
+### 0. EN 10 SEGUNDOS
+- **Qué es:** lo que no cambia de un estilo a otro: qué hace la piel con la tinta, cómo envejece, cuándo no se tatúa, cómo se cura y qué tintas son legales.
+- **Cinco reglas:**
+  1. Ni hondo ni corto: hondo emborrona, corto se pierde ✅.
+  2. Lo pequeño se pierde antes ✅.
+  3. Nunca sobre un lunar ni sobre la cicatriz de un tumor de piel ✅.
+  4. En España, tinta con número de registro XXX-PE ✅.
+  5. Sol: nada hasta que cure; después, protector ✅.
 
-- **Origen:** EE. UU., 1890–1950 aprox., a partir del tatuaje de marineros (Dye 1989 ⚠️). Se consolida con la **máquina eléctrica** (patentes de 1891, 1904 y 1929), el **flash** copiado entre talleres y el **circuito de puertos, bases y ferias** de las dos guerras mundiales ✅. Chatham Square (Bowery, Nueva York) es uno de los primeros centros documentados ✅. La etiqueta «traditional / old school» es **retrospectiva** (Lodder, 2015 ⚠️).
-- **Maestros clave:**
-  - **Samuel F. O'Reilly** (m. 1909; 1908 según placa ⚠️) — Primera patente estadounidense de máquina de tatuar (US 464,801, 1891) ✅. Según el SAAM, adaptó la pluma de Edison.
-  - **Charlie Wagner** (m. 1953) — Patente US 768,413 (1904), solo a su nombre ✅. Heredó el local de O'Reilly ✅; unos 50 años en el Bowery ⚠️.
-  - **Lew «the Jew» Alberts** (1880–1954 ⚠️) — Diseñador de papel pintado; con Wagner. «Rediseñó el flash»: leyenda. ✅ (biografía)
-  - **Amund Dietzel** (1891–1974 ⚠️; o 1890–1973) — Marinero noruego y tatuador de feria. En Milwaukee desde 1912–1913, estable hacia 1919. ✅ Flash náutico y patriótico en formato «badge» ⚠️.
-  - **August «Cap» Coleman** (c. 1884–1973 ⚠️) — Norfolk (Virginia), desde c. 1918 ✅. The Mariners' Museum adquirió su material en 1936 (según el museo ⚠️).
-  - **Bert Grimm** (1900–1985 ⚠️, solo fuentes interesadas) — St. Louis y The Pike (Long Beach) ✅.
-  - **Franklin Paul Rogers** (1905–1990) — Dibujante de flash ✅. Trabajó con Coleman y Spaulding y construyó máquinas (solo Tattoo Archive ⚠️).
-  - **Norman K. Collins, «Sailor Jerry»** (1911–1973) — Honolulu. Formó a Hardy y a Malone. ⚠️ Su relato procede sobre todo del círculo de la marca (Hardy, Malone y Grasse). [Atribución]: la «fusión» japonesa, sus pigmentos y la esterilización. Su fama de «tatuador arquetípico» la consolidó un artículo de Hardy (*TattooTime*, 1982), según Lodder ⚠️. *Tattoo Honolulu* (2012–13) le reconoce haber consolidado la iconografía y ampliado el color ⚠️. En contra: Taylor (2021).
-  - **Don Ed Hardy** (n. 1945) — **Editor** del archivo (Hardy Marks, *TattooTime*) ✅. [Atribución]: «primer estudio solo con cita» y acuñar «new old style». Cofundador de Sailor Jerry Ltd.: parte interesada.
-- **Otras figuras:** Stoney St. Clair (1912–1980 ⚠️), tatuador de circo. Percy Waters (1888–1952 ✅), fabricante (patente de 1929 ✅).
-- **Linaje:** marineros (siglo XIX) → máquina y flash en Nueva York (1891–1930) → puertos y ferias (1910–1960) → prohibiciones (Norfolk 1950, Nueva York 1961–1997, Milwaukee 1967) → diseño a medida y renaissance de clase media (DeMello, 2000) → recuperación como «traditional» (años 90) y museos (2013–2018).
+### 1. LA TINTA EN LA PIEL
+- La retienen células de la dermis, los macrófagos. En ratón, cuando mueren la sueltan y otros la vuelven a captar, sin que el tatuaje se borre ✅. En personas falta comprobarlo ⚠️.
+- **Profundidad.** Si la aguja entra de más, el contorno queda borroso; si se queda corta, el color se pierde ✅.
+- **Halo borroso (*blow-out*).** Se asocia a tinta que llega a la grasa y se ve sobre todo donde la piel es fina, como el dorso del pie ✅. Sale en horas o días; se trata con láser o tatuando encima ⚠️. En una serie clínica fue el 1 % de 308 complicaciones ⚠️.
 
-### 1.2. Principios técnicos
+### 2. CÓMO ENVEJECE
+- El detalle pequeño se pierde antes que lo grande ✅: lo calcula un modelo matemático y lo asume en su práctica un tatuador-investigador.
+- No hemos localizado ningún estudio que mida en personas cuánto se ensancha o cuánto dura una línea 📏. Desconfía de quien dé una cifra en años.
+- **Sol.** Puede apagar algunas tintas ✅. En ratón, a los 42 días faltaba cerca del 32 % de un pigmento rojo; con 32 días de simulador solar, cerca del 60 % ⚠️.
+- **Ya curado:** protector de amplio espectro, SPF 30 o más, cada dos horas al aire libre ✅.
 
-- **Línea:** contorno marcado ✅ (Lodder, 2015; Osterud, 2026); negro y grueso («thick, black lines», Lodder, sobre su reproducción actual ⚠️). Grosor en general uniforme («generally uniform», Osterud ⚠️). En el flash de papel medido es fina, unos 0,5 mm 📏.
-- **Color:**
-  - En bloque y plano: «heavy blocks of colour» (Lodder); «very flat colors» (Osterud) ✅. Saturado, a capa completa 🛠 *(convención de oficio, sin validar)*.
-  - **Paleta del estilo:** limitada; verde, amarillo, rojo y azul (Osterud ⚠️).
-  - **Pigmentos disponibles:** negro, rojo, verde, amarillo y marrón (Roenigk, 1971; Tattoo Archive) ✅; azul claro, violeta, blanco y carne, en 1971 (solo Roenigk ⚠️).
-  - Transiciones entre colores: admitidas 🛠 *(convención de oficio, sin validar)*.
-  - Se reproduce el **aspecto**, no la química: el Reglamento (UE) 2020/2081 restringe sustancias en tintas (AEMPS, 2021) ✅.
-- **Sombreado:** escaso («not a lot of shading», Osterud ⚠️), sobre todo en negro 🛠 *(convención de oficio, sin validar)*. El *whip shading* es un recurso, no una norma; Lodder (pp. 115–116) lo documenta en tatuadores actuales ⚠️.
-- **Composición:** motivo único y frontal, legible a distancia 🛠 *(convención de oficio, sin validar)*. Abunda la pieza pequeña («badge», Strini, 2013 ⚠️), pero también hay espaldas completas clásicas (Grimm, *Rock of Ages*; Fosdick) ✅.
-- **Motivos y simbología:** golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón con banderola, pantera, serpiente, «HOLD FAST»; daga 🛠 *(convención de oficio, sin validar)*. Los significados navales (golondrina = 5.000 millas; cerdo y gallo; anclas cruzadas) son **tradición oral** («largely non-academic», NHHC) ⚠️. Patriotismo y romance como ejes: Parry (1933), vía reseña ⚠️. Un motivo no prueba un significado. Hay caricaturas raciales de época (80.63.2) 📏: se estudian, no se reproducen.
-- **Diferencia con el Neotradicional** 🛠 *(convención de oficio, sin validar)*: línea variable, paleta ampliada y detalle ilustrativo, frente a línea uniforme y paleta corta y plana.
+### 3. ZONA, LUNARES Y TAMAÑO
+- **Manos.** Palma, canto, cara interna y pliegues de los dedos retienen peor la tinta; el dorso aguanta mejor. Lo dicen tatuadores y una dermatóloga ⚠️; ningún estudio localizado lo mide.
+- **Cicatriz.** Los queloides salen sobre todo en orejas, hombros, parte alta de la espalda y pecho ✅. Al tatuar cicatrizan peor pecho, hombros y parte alta del brazo, y más si la aguja llega a la dermis profunda o está dañada ⚠️.
+- **Lunares.** Nunca encima: se tapan los cambios que avisan de un cáncer de piel ✅. Tampoco muy cerca, ni sobre la cicatriz de un lunar quitado, ni sobre una lesión sin identificar. La Academia Europea de Dermatología (EADV) no da una distancia ⚠️.
+- **Negro extenso.** Puede dificultar el diagnóstico del cáncer de piel ✅.
+- **Tamaño mínimo.** El canon no da ninguno: prueba en piel sintética con tu aguja y tu mano 🛠.
 
-### 1.3. Rasgos habituales y señales para revisar
+### 4. PIEL OSCURA
+- Se tatúa en color; el mismo tono se ve distinto según la piel ✅. En piel clara caben más colores ⚠️. Prueba el tono antes 🛠.
+- No es más gruesa ni más seca, ni cura de otro modo, según la EADV ⚠️. No hay motivo para apretar más 🛠.
+- El queloide en un tatuaje es muy raro. Tienen más riesgo los jóvenes, quien tiene antecedentes en la familia y las personas de origen subsahariano ⚠️: pregunta.
+- **Tamaño.** Christopher Mensah, tatuador, pone un ejemplo: un corazón con una inicial, de unos 18 mm en piel clara, lo hace de 24 a 31 mm ⚠️.
+- El color de la piel nunca es motivo para negarse.
 
-- **Qué lo define (rasgos habituales)**
-  1. Contorno marcado ✅ y continuo, que cierra las formas 🛠 *(convención de oficio, sin validar)*.
-  2. Paleta corta ⚠️, colores planos ✅.
-  3. Sombreado escaso ⚠️, sobre todo en negro 🛠 *(convención de oficio, sin validar)*.
-  4. Repertorio náutico, patriótico, romántico o de suerte; otro tema resuelto así no queda excluido 🛠 *(convención de oficio, sin validar)*.
-  5. Silueta simple y legible a distancia, en cualquier formato 🛠 *(convención de oficio, sin validar)*.
-- **Qué lo rompe (señales para revisar, no para rechazar)**
-  1. Línea fina o modulada como recurso principal 🛠 *(convención de oficio, sin validar)*.
-  2. Pasteles o realismo volumétrico dominantes 🛠 *(convención de oficio, sin validar)*.
-  3. Detalle interno que resta legibilidad 🛠 *(convención de oficio, sin validar)*.
-  4. Fondo continuo que integra toda la pieza; el gran formato por sí solo no cuenta 🛠 *(convención de oficio, sin validar)*.
+### 5. SALUD: CUÁNDO NO Y CUÁNDO PREGUNTAR
+- **Nunca** sobre la cicatriz de un melanoma u otro tumor de piel ✅. Tampoco cerca ni en la zona de su drenaje linfático: hay que poder vigilarla ⚠️.
+- **Ahora no:** embarazo, lactancia o defensas muy bajas ✅.
+- **Antes, médico:** melanoma anterior o muchos lunares atípicos ⚠️; diabetes, coagulación, corazón, medicación que baja las defensas, psoriasis o dermatitis atópica ⚠️.
+- **Rojo:** es el color que más alergias da ✅. Pregunta por reacciones anteriores.
+- **Negro:** la reacción típica son bultos, no alergia ✅. Si no se van, médico: pueden asociarse a sarcoidosis ⚠️.
+- **Molestias:** en una encuesta por internet a 3.411 tatuados de países de habla alemana, el 67,5 % notó problemas en la piel al principio y el 6 % los tenía persistentes ⚠️. Una de cada cinco personas nota molestias con el sol ⚠️.
 
-### 1.4. Vocabulario técnico (inglés — español)
+### 6. HIGIENE Y CURACIÓN
+- **En la mesa:** guantes nuevos, aguja de un solo uso, tinta en vasito desechable y material limpio para cada cliente ✅. Con esos guantes no se toca nada más; el vasito no se rellena ⚠️.
+- **Tinta:** «estéril» en la etiqueta no lo garantiza ✅. Un estudio de 2024 halló bacterias en 26 de 75 tintas compradas en Estados Unidos ⚠️.
+- **Tiempo:** dos o tres semanas la mayoría ✅; uno grande puede tardar meses ⚠️.
+- **Mientras cura:** lavar con suavidad dos veces al día, hidratar, nada de piscina ni mar, y fuera del sol ✅. El protector, cuando esté curado. Las costras no se arrancan ⚠️.
+- **Norma europea:** la UNE-EN 17169:2020 fija la higiene antes, durante y después ✅.
+- **Ya curado y seco:** crema con base de agua; la Academia Americana de Dermatología dice que la vaselina puede apagar la tinta ⚠️.
+- **Al médico** si parece infectado o no cura ✅: fiebre, piel caliente, mal olor, dolor que va a más, líneas rojas ⚠️.
+
+### 7. TINTAS Y LEY EN ESPAÑA
+*Consultado el 25-12-2026.*
+- **Unión Europea:** el Reglamento 2020/2081 limita sustancias desde el 4-1-2022; azul 15:3 y verde 7, desde el 4-1-2023 ✅.
+- **España pide más:** autorización previa de la Agencia Española de Medicamentos (AEMPS) para cada tinta, con un número XXX-PE en la etiqueta ✅. «Cumple REACH» no basta.
+- **Color:** el 14-11-2026 el listado de tatuaje tenía 33 tintas; por el nombre, negras, blancas, rojas y amarillas, y ninguna azul ni verde ⚠️. Desde el 19-11-2026 hay un solo listado para tatuaje y maquillaje permanente ✅: míralo antes de ofrecer una paleta.
+- **Piel sintética:** sus tintas no valen para personas ✅.
+- **Decreto autonómico:** cada comunidad tiene el suyo ✅. En la valenciana, el 83/2002: formación higiénico-sanitaria, vacuna de hepatitis B y tétanos, consentimiento con los cuidados, y permiso escrito del representante legal para menores y personas con discapacidad ✅.
+
+### 8. ANTES DE TATUAR
+Lista de taller 🛠. Cada ficha de estilo añade lo suyo.
+1. ¿Alergias, queloides, malas curas, embarazo, medicación? (§5)
+2. ¿Lunares, cicatrices o una lesión sin identificar en la zona?
+3. ¿El tamaño y el detalle aguantan ahí? ¿Se lee a un metro?
+4. ¿El calco está puesto con el cliente de pie?
+5. ¿Qué tono va primero, para no ensuciar los claros?
+6. ¿Cuántas sesiones, y con qué descanso?
+7. ¿El retoque está hablado, con plazo y precio, por escrito?
+8. ¿Ha visto trabajos tuyos curados?
+
+### 9. VACÍOS DE INVESTIGACIÓN
+- Sin estudio localizado: ensanche y duración de la línea en personas; pérdida de tinta en palmas, dedos y plantas; tamaño mínimo de letra o de cara.
+- La norma UNE-EN 17169 es de pago y no se ha leído entera.
+- Listado de la AEMPS posterior al 19-11-2026: colores sin comprobar uno a uno.
+- Cuánto esperar tras un parto, una operación o un tratamiento: consulta médica.
+
+---
+
+## Tradicional Americano
+
+### En 10 segundos
+
+- **Qué es:** tatuaje de contorno negro marcado, pocos colores planos y motivos directos, fijado en las hojas de diseños (*flash*) que los talleres de Estados Unidos copiaban entre sí.
+- **Se reconoce por:** contorno negro marcado; cuatro o cinco colores en bloque; sombra negra, a veces a látigo; motivo claro y suelto.
+- **No confundir con:** *neotradicional* (abre la paleta y da volumen), *japonés* (compone figura y fondo para el cuerpo), *new school* (deforma como un dibujo animado).
+- **Ojo con:** las hojas de Sailor Jerry y Ed Hardy no se copian; el significado de un motivo no es un código: pregunta; el flash antiguo trae caricaturas raciales.
+
+### Historia y maestros
+
+**El nombre.** «Traditional» y «old school» se pusieron después ✅. Lo más antiguo localizado es de 1989: Ed Hardy se llama «old-school tattooer»; en 1990 anuncia el «new old style» ⚠️ (Lodder, 2015). «Flash» viene de la jerga de feria ✅.
+
+- **Antes de la máquina.** Registros de marineros (1796–1818) traen ya motivos del mar, del amor y patrióticos ⚠️. Un cuaderno anónimo de mediados del XIX (Winterthur) repite el repertorio y añade el religioso ✅.
+- **El marinero, en su sitio.** Fue la base del negocio, no su único cliente: hacia 1876 ya se tatuaban hombres y mujeres de clase alta ✅. Los archivos lo agrandan, dice Lodder, porque registran sobre todo cuerpos vigilados ⚠️.
+- **Martin Hildebrandt,** inmigrante alemán ✅, tenía negocio en Nueva York en 1859 ✅. Se le suele llamar primer tatuador profesional: de la ciudad, según la New-York Historical Society; de Occidente, según una reseña ✅. Aprendió en la Armada ⚠️.
+- **Industria.** O'Reilly patentó la máquina eléctrica en 1891, a partir de la pluma de Edison; siguieron Wagner (1904) y Waters (1929) ✅. El flash corría por puertos y ferias, se vendía por correo ✅ y se copiaba por rutina ✅.
+- **Tamaño.** Tras la Primera Guerra Mundial, con clientes más modestos, los diseños británicos encogen y se abaratan ⚠️.
+- **Prohibición y vuelta.** Nueva York, 1961–1997, por hepatitis B, según la ciudad ✅; Massachusetts, 1962–2000, y Milwaukee, 1967–1998 ✅. El estilo vuelve en los 90 y 2000 ⚠️; al menos desde 2013 lo exponen museos ✅.
+
+**Maestros**
+- **Samuel O'Reilly** (m. 1908 o 1909) y **Charlie Wagner** (m. 1953): sucesivos en el 11 de Chatham Square, Nueva York ✅.
+- **Lew «the Jew» Alberts** (n. 1880): del papel pintado al taller de Wagner ✅. Que rediseñara el flash se discute ⚠️≠.
+- **Percy Waters** (1888–1952): flash y máquinas por catálogo, desde Detroit ✅.
+- **Mildred Hull:** estudio en el Bowery, años 30 y 40 ✅.
+- **Amund Dietzel** (1891–1974 ⚠️): marinero noruego, en Milwaukee desde 1912–1913 ✅. Piezas pequeñas, náuticas y patrióticas ⚠️.
+- **«Cap» Coleman** (c. 1884–1973 ⚠️): Norfolk; un museo compró su material en 1936 ✅.
+- **Bert Grimm** (1900–1985 📰): St. Louis y Long Beach ✅.
+- **Paul Rogers** (1905–1990 ⚠️): dibujante de flash ⚠️ y constructor de máquinas ⚠️.
+- **Norman Collins, «Sailor Jerry»** (1911–1973): Honolulu; maestro de Hardy ✅. Un artículo de Hardy (1982) ayudó a fijar su fama ⚠️. La fusión japonesa, los colores nuevos y la esterilización son atribuciones del entorno de la marca ⚠️≠.
+- **Don Ed Hardy** (n. 1945): editor del archivo clásico ✅ y parte interesada: licenció el arte de Collins con Mike Malone ✅.
+
+**Escuelas emparentadas.** Copenhague: el cuaderno de W. Christiansen (siglo XIX) mezcla emblemas daneses y estadounidenses ✅; en los años 30, las láminas de Holger Jürgens repiten el repertorio ✅📏. Hamburgo: Christian Warlich (1891–1964), tabernero y tatuador ⚠️. Gales: Jessie Knight, con estudio desde 1927 ✅.
+
+### Principios técnicos
+
+- **Línea:** contorno negro, marcado y grueso en la versión actual ✅; grosor bastante uniforme ⚠️; cierra las formas 🛠. El flash antiguo puede ser más fino: Lodder lo ve al comparar a Dietzel (c. 1916) con Hardy (1990) ⚠️.
+- **Color:** plano y en bloque ✅; a capa completa, con transiciones admitidas 🛠. Cuatro o cinco colores ✅; Osterud nombra verde, amarillo, rojo y azul ⚠️. Antes de la máquina dominaban azul y rojo ⚠️. Pigmentos documentados: negro, rojo, verde, amarillo y marrón ✅. Se imita el aspecto, no la química.
+- **Sombreado:** en negro ✅. Osterud lo ve escaso; McDade, denso ⚠️≠. El látigo (*whip shading*) es recurso, no norma ✅.
+- **Composición:** motivo único y frontal 🛠. También hay espaldas completas ✅. Orden de trabajo: contorno, negro y sombra, color ✅.
+- **Motivos:** golondrina, ancla, estrella náutica, barco, águila, bandera, *pin-up*, rosa, corazón, calavera, pantera, serpiente, daga y «HOLD FAST» ✅. Mar, patria y amor, ejes desde el XIX ✅. Dragones y geishas, de origen japonés ✅. La golondrina de las 5.000 millas o el cerdo y el gallo contra el ahogamiento son tradición oral: no prueban intención ✅. Hay caricaturas raciales 📏: se estudian, no se reproducen.
+
+### Rasgos habituales y señales para revisar
+
+> Orientan; nunca sirven para rechazar un diseño.
+
+**Rasgos habituales**
+1. Contorno negro marcado ✅, cerrado 🛠.
+2. Cuatro o cinco colores planos ✅.
+3. Sombra en negro ✅.
+4. Repertorio marinero, patriótico, amoroso o de suerte ✅; otro tema resuelto así no queda excluido 🛠.
+5. Silueta simple, legible a distancia 🛠.
+
+**Señales para revisar** 🛠
+1. Línea fina o modulada como recurso principal.
+2. Pasteles o volumen realista dominantes.
+3. Detalle que resta lectura.
+4. Fondo continuo que integra toda la pieza.
+
+### Vocabulario técnico (inglés — español)
 
 - American traditional tattoo — tatuaje tradicional americano
-- Old school tattoo flash — flash old school / hoja de diseños clásicos
-- Bold black outline — contorno negro grueso
-- Limited color palette — paleta de color limitada
-- Solid / packed color — color sólido / relleno saturado
-- Black shading — sombreado en negro
-- Whip shading / pepper shading — sombreado en látigo / punteado
-- Flat color — color plano
-- Sailor tattoo / nautical motifs — tatuaje de marinero / motivos náuticos
-- Swallow, anchor, nautical star — golondrina, ancla, estrella náutica
-- Pin-up girl / sailor girl — chica pin-up / chica marinera
-- Rose and banner — rosa con banderola
-- Dagger through heart — daga atravesando corazón
-- Readable at a distance, iconic silhouette — legible a distancia, silueta icónica
-- Vintage flash sheet, aged paper — hoja de flash vintage, papel envejecido
+- old school tattoo flash — flash old school
+- bold black outline — contorno negro grueso
+- limited color palette — paleta limitada
+- solid / packed color — color sólido, saturado
+- flat color — color plano
+- black shading — sombreado en negro
+- whip shading — sombreado a látigo
+- nautical motifs — motivos náuticos
+- swallow, anchor, nautical star — golondrina, ancla, estrella náutica
+- pin-up girl / sailor girl — chica pin-up / marinera
+- rose and banner — rosa con banderola
+- dagger through heart — daga que atraviesa un corazón
+- iconic silhouette, readable at a distance — silueta legible de lejos
+- vintage flash sheet, aged paper — flash antiguo, papel envejecido
 
-### 1.5. Fuentes principales (10)
+### Para ampliar
 
-1. Lodder, M. (2015). The new old style. En A. Lepine, M. Lodder y R. McKever (Eds.), *Revival: Memories, identities, utopias* (pp. 103–119). The Courtauld Institute of Art.
-2. Osterud, A. K. (2026, 31 de julio). En *The Look Back*. PBS Wisconsin. https://mmingest.pbswi.wisc.edu/Education/6TLB0401.web.txt
-3. O'Reilly, S. F. (1891). Patente estadounidense US 464,801.
-4. Wagner, C. (1904). Patente estadounidense US 768,413.
-5. Roenigk, H. H. (1971). *Cleveland Clinic Quarterly, 38*(4), 179–186.
-6. Milwaukee Art Museum. (2013). [Amund Dietzel].
-7. Willoz-Egnor. (2020). [August «Cap» Coleman]. The Mariners' Museum.
-8. Taylor, C. (2021). Ed Hardy went to Japan and brought back a myth. *Defector*.
-9. NHHC. (s. f.). *Sailor's Tattoos*.
-10. AEMPS. (2021, 3 de diciembre). *Entrada en aplicación del Reglamento 2020/2081…* (COS 9/2021).
+1. Schonberger, N. (2005). Inking identity: Tattoo design and the emergence of an American industry, 1875 to 1930 [Tesis de máster, University of Delaware].
+2. Lodder, M. (2015). The new old style: Tradition, archetype and rhetoric in contemporary Western tattooing. En A. Lepine, M. Lodder y R. McKever (Eds.), Revival: Memories, identities, utopias (pp. 103–119). Courtauld Books Online.
+3. McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].
+4. Hogan, E. (2025, 6 de noviembre). An anchor and a cross [Reseña de Tattoos: The untold history of a modern art, de M. Lodder]. London Review of Books, 47(20).
+5. Osterud, A. K. (entrevistada). (2026, 31 de julio). How Milwaukee changed tattoo history [episodio y transcripción]. En The Look Back. PBS Wisconsin.
+6. Gallerneaux, K. (2014, 10 de octubre). An artist with the needles. The Henry Ford.
+7. New-York Historical Society. (2017). Tattooed New York [nota de prensa y textos de la exposición, 3 feb.–30 abr. 2017; reproducidos en Art Blart].
+8. Ridinger, R. (2020, 17 de febrero). Off the shelf #26: Making their mark: The literature of tattooing. American Library Association, GLBTRT.
 
 ---
 
-## 2. Japonés tradicional
+## Japonés tradicional
 
-*Japonés tradicional (irezumi / horimono · "Japanese traditional")*
+### En 10 segundos
 
-**Nivel de verificación:**
-- **Marco legal:** alto (1872, 1880, 1908, 1948, 2020); medio para 1870 y la extensión desde 1873.
-- **Historia y maestros:** medio (monografías clásicas sin leer).
-- **Técnica, simbología y números:** bajo.
+- **Qué es:** tatuaje pictórico de gran formato nacido en el Japón urbano del XIX: un solo diseño para el cuerpo, unido por un fondo de agua, nubes o viento.
+- **Se reconoce por:** fondo que une los motivos; contorno negro; sombra amplia; paleta corta; dragones, carpas, leones, héroes.
+- **No confundir con:** tradicional americano (motivos sueltos) ni neotradicional (línea variable, más color).
+- **Ojo:** Fudō Myōō y Kannon son imágenes sagradas. Hajichi y tatuaje ainu son otras tradiciones: no se ofrecen. La yakuza no define el estilo.
 
-### 2.1. Historia y maestros
+### Historia y maestros
 
-- **Origen:**
-  - [H] ✅ Tatuaje penal codificado en 1720 (imidas, 2010; Yamamoto, 2017).
-  - [H] ⚠️ Abolido en 1870 (Yamamoto, 1997).
-  - [H] ✅ El tatuaje pictórico de gran formato surge a comienzos del s. XIX, en paralelo al ukiyo-e (Thompson en Oatman-Stanford, 2017; Leavitt, 2011). Lo llevaban porteadores, mozos, carpinteros y bomberos (Chamberlain, 1905; Fellman, 1986; Thompson).
-  - [H] ✅ **Términos.** *Irezumi*: uso general; en sentido estricto, la marca penal. *Horimono*: la obra pictórica (Gordenker, 2020; Hirai, 2019). ⚠️ *Wabori*: acuñado en el s. XIX frente al tatuaje occidental (Gordenker).
-- **Fuente iconográfica (no tatuador):** **Utagawa Kuniyoshi** (1797–1861), serie del *Suikoden* (c. 1827–30). [H] *Fuentes: Art Institute of Chicago (CC0); Fellman, 1986; Yamamoto, 2017.* ✅
-- **Maestros clave:**
-  - **Hori Chiyo I** (Yokohama, †1900) — [H] el más célebre de su tiempo, con clientela extranjera. [L] Su autoría del dragón del futuro Jorge V (1881) está contestada: la afirman Yamamoto (1997) y Fellman, la cuestiona Koyama (2006) y el Royal Collection Trust (RCT) apunta "probablemente" a **Karakusa Gonta**. *Fuentes: Chamberlain, 1905; Yamamoto, 1997; Fellman, 1986.* ✅ (figura)
-  - **Horiuno** — [H] tatuó un **Fudō Myōō** al príncipe Arturo de Connaught (1906). *Fuentes: RCT; Yamamoto, 1997.* ✅ (que fuera "I" es ⚠️)
-  - **Horitoyo Yoshisuke** — [H] trabajó en Londres (1897) y Nueva York (1898–99). *Fuente: Yamamoto, informe KAKEN, 2018.* ⚠️
-  - **Horiyoshi I** (Muramatsu Yoshitsugu) — [AT] maestro de Horiyoshi III. *Fuentes: Sekiguchi, Time, 2005; Zoom Japan, 2016 (mismo testigo).* ⚠️
-  - **Horiyoshi II** — [H] activo como tatuador; Fellman reproduce una espalda suya. *Fuentes: Fellman, 1986; Univ. of Kansas, 2019.* ✅ Hijo de Horiyoshi I ⚠️ (Time; Zoom Japan).
-  - **Horiyoshi III (Nakano Yoshihito, n. 1946)** — [H] horishi de Yokohama ✅. [H] Empezó a mano e incorporó la máquina: él mismo dice que cambió de idea en Roma en 1985 ✅ *(Tokyo Journal, 2014; Zoom Japan, 2016; Pitt Rivers, 2011)*. Time (2005) afirma lo contrario. [AT] Fundó un museo del tatuaje (Japan Times, 2014b) ⚠️.
-  - **Horihide (Kazuo Oguri, Gifu)** — [H] maestro de Ed Hardy en Japón ✅ *(Meier, 2019: 1973; Japan Times, 2000)*. Cartas con Sailor Jerry desde 1971 ⚠️ (Taylor, 2021).
-  - **Horitaka (Takahiro Kitamura)** — [H] comisario de *Perseverance* (JANM, 2014) ⚠️; [AT] alumno de Horiyoshi III (JT, 2002) ⚠️.
-- **Linaje de maestros:**
-  - Meiji: Hori Chiyo, Horiuno. Siglo XX: Horiyoshi I, maestro de su hijo (II) y de Horiyoshi III ⚠️; Horihide.
-  - Occidente: Sailor Jerry–Horihide, luego Hardy ([L] "primer occidental admitido": contestado). [AT] ⚠️ Horiyoshi II y III influyeron en él según Sherry Fowler, historiadora y amiga suya (Univ. of Kansas, 2019).
-- **Cronología legal japonesa** (información a 23-12-2026; no es asesoramiento legal):
-  - [H] ✅ **1869:** se propone prohibirlo por "la mirada de los occidentales" (Yamamoto, 1997; Chamberlain).
-  - [H] ✅ **8-12-1872:** una ordenanza de Tokio castiga hacerse tatuar (Wetherall; Hirai, 2019). ⚠️ Desde 1873, versiones por prefectura.
-  - [H] ✅ **Código Penal de 1880** (en vigor desde 1882), art. 428.9, y **orden policial de 1908**, art. 2.24: castigan a cliente y tatuador (Yamamoto, 1997; Ikuta, 2022).
-  - [H] ✅ La restricción a clientes no alcanzaba a los extranjeros (KAKEN; Thompson); pero en 1922 las restricciones se lo impidieron al príncipe Eduardo ⚠️ (RCT).
-  - [H] ✅ **Okinawa, 1899** (Yamamoto, 1997; Ryūkyū Shimpō, 2020).
-  - [H] ✅ **Ley 39/1948** (en vigor el 2-5-1948): deroga la orden de 1908 y no recoge el tatuaje (texto legal; Ikuta).
-  - [H] ✅ **16-9-2020:** el Tribunal Supremo resuelve que el tatuaje no es acto médico (caso Masuda; multa en 2017, anulada en 2018).
-  - [H] ✅ **Hoy:** el Ministerio de Salud sí considera acto médico el maquillaje permanente (cejas, ojos, labios, areola), aunque se llame "tatuaje" (avisos de 2023 y 2025). Hay prefecturas que prohíben tatuar a menores (p. ej., Ibaraki, art. 36).
-- **Yakuza:** [AT] ⚠️ la asociación coincidió con el cine de los 60 (JT, 2014a); los horishi dicen que su clientela es mayoritariamente ajena (McLaren). **No define el estilo.**
+**El nombre**
+- *Irezumi* es la palabra corriente; en sentido estricto, la marca penal. *Horimono*, «cosa tallada», es la obra pictórica ✅ (McLaren, 2015; Hirai, 2019). Un glosario de 1878 ya las separa ⚠️ (Hirai).
+- Hoy conviven *wabori* (estilo japonés), *yōbori* (occidental), *tatū* (préstamo inglés) y *one-point* (imagen suelta) ✅ (Skutlin, 2019; McLaren).
 
-### 2.2. Principios técnicos
+**Origen**
+- 1720: tatuaje penal codificado ✅ (Yamamoto H., 2010; Yamamoto Y., 2017); abolido en 1870 ⚠️ (Yamamoto, 1997).
+- Comienzos del XIX: se extiende el gran formato pictórico ✅≠ (Thompson, 2017; Walley, 2019; Fellman, 1986, dice XVIII). Lo llevaban porteadores, mozos de cuadra, carpinteros y bomberos ✅ (Chamberlain, 1905; Thompson).
+- **Utagawa Kuniyoshi** (1797–1861), dibujante de estampas, ni tallador ni tatuador: héroes del *Suikoden*, c. 1827–1830 ✅ (British Museum [BM]; Art Institute of Chicago [AIC]). Fueron modelo del tatuaje ✅ (Leavitt, 2011; Yamamoto, 2017), pero la moda ya existía y solo 15 de sus 75 héroes van tatuados ⚠️ (Thompson).
 
-- **Línea:** contorno negro firme. [AT] En tebori, agujas finas y *sumi* (Fellman); en ángulo, negro más suave (Gordenker) ⚠️. A mano o a máquina 🛠 *(convención de oficio, sin validar)*.
-- **Color:** negro *sumi* con grises; el color suele reservarse a los motivos 🛠 *(convención de oficio, sin validar)*.
-- **Sombreado:** [AT] ⚠️ técnica "aleteante" para fundir detalles (Fellman; *hanebori* en el oficio 🛠 *(convención de oficio, sin validar)*). ⚠️ *Bokashi*: relleno sombreado alrededor del motivo, tenido por rasgo japonés (Hirai, 2019).
+**Llegada a Occidente**
+- Se tatúan el príncipe Alfredo (Tokio, 1869) y los príncipes Jorge, luego Jorge V, y Alberto Víctor (Japón, 1881) ✅ (Royal Collection Trust [RCT]; reseñas de Lodder, 2024: The Critic; London Review of Books [LRB]). El autor del dragón de Jorge se discute ✅: Hori Chiyo (Yamamoto, 1997), en duda para Koyama (2006), o Karakusa Gonta (RCT).
+- Ya en 1894, Sutherland Macdonald ofrece motivos japoneses en Jermyn Street, Londres ✅ (LRB; Dukes, 2024).
+
+**Maestros**
+- **Hori Chiyo** (Yokohama, †1900): el más célebre de su tiempo, con clientela extranjera ✅ (Chamberlain; Fellman).
+- **Horiuno:** tatuó un Fudō Myōō al príncipe Arturo de Connaught en 1906 ✅ (RCT; Yamamoto, 1997).
+- **Horiyoshi I** (Muramatsu Yoshitsugu): su hijo fue **Horiyoshi II** y su discípulo, **Horiyoshi III** (Nakano Yoshihito, n. 1946) ⚠️ (Time, 2005; Zoom Japan, 2016: mismo testigo). Este empezó a mano y añadió la máquina ✅≠ (Zoom; Taylor, 2021; Time lo niega).
+- **Horihide** (Kazuo Oguri, Gifu): enseñó a Ed Hardy en 1973 ✅ (Meier, 2019; Japan Times, 2000); cartas con Sailor Jerry, 1971 ⚠️ (Taylor).
+- **Horitaka** (Takahiro Kitamura): comisario de *Perseverance*, 2014 ✅ (JANM).
+
+**Leyes de Japón** (a 25-12-2026; no es asesoramiento legal)
+- 8-12-1872: Tokio promulga la ordenanza que castiga el tatuaje; la versión del Ministerio de Justicia rige desde el 13 ✅ (Hirai; Wetherall, 2007). Desde 1873, las prefecturas ⚠️ (Yamamoto, 1997).
+- Código Penal de 1880, art. 428.9, y orden policial de 1908, art. 2.24: castigan a cliente y tatuador ✅ (Yamamoto, 1997; Ikuta, 2022). Okinawa, 1899 ✅ (Ryūkyū Shimpō, 2020). Con extranjeros se hacían excepciones ✅≠: habituales, según Yamamoto (2018) y Thompson; solo a veces, según el RCT.
+- **2-5-1948: fin de la prohibición** ✅≠. La Ley 244/1947 mantuvo la orden hasta esa fecha; la Ley 39/1948 la derogó. Skutlin da 1947; Thompson, principios de los 50.
+- 16-9-2020: el Tribunal Supremo confirma, en el caso Masuda, que tatuar no es acto médico ✅. El maquillaje permanente sí lo es para el Ministerio de Salud, y hay prefecturas que prohíben tatuar a menores ✅.
+
+**Yakuza:** la asociación persiste, pero pocos clientes se dicen hoy parte de ella ✅ (McLaren, 2015, p. 5; Time).
+
+### Principios técnicos
+
+- **Línea:** contorno negro con agujas finas; las anchas, para sombrear ✅ (McLaren; Fellman). Primero el contorno (*sujibori*), luego sombra y color ⚠️ (McLaren). Grosor medio-alto y parejo 🛠.
+- **Mano y máquina:** en *tebori*, agujas en mango de madera o bambú; muchos combinan ambas ✅ (McLaren; Skutlin).
+- **Color:** negro o azul muy oscuro, rojo, verde y amarillo ✅ (McLaren; Liaugminaitė, 2022). Suele reservarse a los motivos 🛠.
+- **Sombreado:** *bokashi*, que cubre de tinta el fondo de la piel ✅ (Hirai; McLaren). *Hanebori*, «aleteo» que funde detalles ⚠️ (Fellman).
 - **Composición:**
-  - [H] ✅ Pieza unitaria grande, de meses o años (Gordenker; Time, 2005).
-  - [H] ⚠️ Olas, nubes, viento y hojas unen los motivos (Fellman).
-- **Motivo sin fondo (*nukibori*):** ⚠️ término ya usado en 1936 (Hirai, 2019).
-- **Recuadro: terminología de oficio (pendiente de fuente, no histórica)** 🛠 *(convención de oficio, sin validar)*: *munewari* (⚠️ Bellinetti, 2019), *gaku/gakubori*, *mikiri*, *hikae*, *nagasode*, *sujibori* 🔎.
-- **Motivos y simbología** (convenciones de lectura; base principal: Fellman, 1986, libro de fotografía occidental):
-  - [AT] Dragón: protección contra el fuego ✅ (Fellman; Thompson; VMFA); riqueza ⚠️ (Fellman).
-  - [AT] ✅ Koi: perseverancia, la carpa que remonta la cascada y se vuelve dragón (Fellman; VMFA).
-  - [AT] ✅ Tigre con bambú (Kim, Met, 2016; VMFA). ⚠️ Pareja tigre-viento / dragón-nubes: convención de la pintura (Kim). [H] ⚠️ El príncipe Jorge llevó uno de Kioto, 1881 (RCT).
-  - [H] ✅ León con peonías (Thompson; Fellman). [AT] ⚠️ Arce = paso del tiempo; Kintarō; Fūjin (Fellman).
-  - [AT] ⚠️ Hannya: en el teatro Nō, mujer-demonio de celos y odio (JAANUS). [H] ⚠️ Aparece como tatuaje en *senjafuda* de 1916 (Univ. of Oregon); no se ha localizado su significado en el tatuaje.
-  - [H] ✅ Héroes del *Suikoden*.
-  - **Fudō Myōō y Kannon** son imágenes devocionales vivas. Caben en el traje japonés, explicando su significado; las apps los pasan a una persona.
+  - Un solo diseño, pensado para quedar bajo la ropa ✅ (Liaugminaitė; McLaren), de meses o años ✅ (Gordenker; Time).
+  - Agua, olas o nubes unen los motivos ✅ (Fellman; Liaugminaitė), ya en 1827–1830 (BM 2008,3037.10063).
+  - *Nukibori*: motivo sin fondo ✅ (Hirai; McLaren). *Gaku*: marco de fondo ⚠️ (McLaren). *Munewari*: centro del pecho sin tatuar ⚠️ (Bellinetti, 2019). *Mikiri* (borde), *hikae* (peto); mangas: *gobu* (media), *shichibu* (tres cuartos), *nagasode* (larga) 🛠.
+- **Motivos** (lecturas habituales, no código):
+  - Dragón: agua, protege del fuego ✅ (Thompson; Fellman). Carpa que remonta la cascada: perseverancia ✅ (Fellman; VMFA, 2015). Tigre con bambú ✅ (Kim, 2016; VMFA). León con peonía ✅ (Fellman; VMFA). Kintarō ✅ (Fellman; McLaren). Serpiente y fénix: buena suerte ⚠️ (VMFA). Cerezo en primavera ✅ (Zoom; VMFA); arce en otoño ✅ (McLaren; Zoom).
+  - Hannya: en el teatro Nō, mujer endemoniada por los celos ⚠️ (JAANUS).
+  - **Fudō Myōō y Kannon:** figuras del budismo ✅ (Fellman; RCT). Caben en el traje explicando su significado; las apps los pasan a una persona.
 
-### 2.3. Rasgos habituales y señales para revisar
+### Rasgos habituales y señales para revisar
 
-- **Qué lo define (rasgos habituales):**
-  1. Repertorio japonés: ukiyo-e, *Suikoden*, budismo, teatro Nō, naturaleza.
-  2. Concepción unitaria, con fondo en piezas grandes; sin fondo también vale.
-  3. Adaptación anatómica; gran escala clásica, pero caben piezas pequeñas.
-  4. Predominio del negro y contorno claro 🛠 *(convención de oficio, sin validar)*.
-  5. Coherencia simbólica y estacional: recomendable, nunca exigible 🛠 *(convención de oficio, sin validar)*.
-- **Qué lo rompe (señales para revisar, no para rechazar):**
-  1. Kanji sin contexto o falsa caligrafía.
-  2. Estética de "tatuaje de mafia".
-  3. Confusión con hajichi o tatuaje ainu (tradiciones distintas).
-  4. Imagen budista sin explicar su significado.
-  5. Parecido con obra protegida: se aplica §6.
+> Orientan; nunca sirven para rechazar un diseño.
 
-### 2.4. Vocabulario técnico (inglés — español)
+**Rasgos habituales**
+1. Repertorio japonés: *Suikoden*, budismo, teatro Nō, naturaleza ✅.
+2. Diseño unitario, de gran escala y con fondo ✅; también vale el motivo sin fondo ✅. Horiyoshi III no condena las piezas sueltas, pero avisa de que el irezumi tradicional tiene reglas que el cliente acepta ⚠️ (Zoom).
+3. Contorno negro y sombra amplia ✅.
+4. Coherencia de estación ✅: recomendable, nunca exigible.
 
-- Japanese traditional tattoo — tatuaje japonés tradicional
-- wabori — wabori (tatuaje japonés frente al occidental)
-- horimono — horimono (obra pictórica tatuada)
-- full body suit — traje corporal completo
-- back piece — pieza de espalda
-- tebori hand-poked — tebori (tallado a mano)
-- sumi black and grey wash — negro sumi y aguada gris
-- wind bars background — fondo de viento
-- crashing waves background — fondo de olas
-- cloud background — fondo de nubes
-- ukiyo-e woodblock style — estilo de estampa ukiyo-e
-- Suikoden warrior — guerrero del Suikoden
-- koi climbing waterfall — koi remontando la cascada
-- tiger in bamboo — tigre entre bambú
+**Señales para revisar**
+1. Kanji sin contexto o falsa caligrafía 🛠.
+2. Confusión con hajichi o tatuaje ainu ✅ (Yamamoto, 2017; Ryūkyū Shimpō).
+3. Imagen budista o hindú sin explicar. En pies, piernas o bajo la cintura se avisa 🛠: en India consta un caso que la comisaría negó y un mando dijo investigar ✅≠, y en Tailandia puede ofender una budista ⚠️. Decide el cliente.
+4. Parecido con obra protegida.
 
-### 2.5. Fuentes principales (10)
+### Vocabulario técnico (inglés — español)
 
-1. Yamamoto, Y. (1997). 「文身禁止令」の成立と終焉. *Seijigaku Kenkyū Ronshū*, 5, 87–99.
-2. Yamamoto, Y. (2017). "Irezumi": The Japanese tattoo unveiled. *Nippon.com*.
-3. Chamberlain, B. H. (1905). *Things Japanese* (5.ª ed.), "Tattooing". John Murray.
-4. Fellman, S. (1986). *The Japanese tattoo* [libro de fotografía, 112 pp.]. Abbeville.
-5. Hirai, N. (2019). 刺青の装飾学 [Tesis doctoral, Universidad Kokugakuin].
-6. Ikuta, K. (2022). 犯罪と行為・社会・法益・法的関係（2）. *Ritsumeikan Hōgaku*, 403, 152–187.
-7. Gordenker, A. (2020). We meet an artist carrying on Japan's hand-poked tattoo traditions. *VICE*.
-8. Royal Collection Trust. (s.f.). *Royal tattoos*.
-9. Oatman-Stanford, H. (2017). Epic ink [entrevista a S. E. Thompson]. *Collectors Weekly*.
-10. Tribunal Supremo de Japón. (2020, 16 de septiembre). 平成30(あ)1790.
+- **Nombre:** Japanese traditional tattoo (tatuaje japonés tradicional), wabori (estilo japonés), horimono (obra pictórica).
+- **Formato:** full body suit (traje completo), back piece (espalda).
+- **Técnica:** tebori hand-poked (hecho a mano), sumi black and grey wash (negro sumi aguado), bokashi background shading (fondo sombreado).
+- **Fondo:** wind bars background (viento), crashing waves background (olas), cloud background (nubes).
+- **Repertorio:** ukiyo-e woodblock style (estampa ukiyo-e), Suikoden warrior (guerrero del Suikoden), koi climbing waterfall (carpa remontando la cascada), tiger in bamboo (tigre entre bambú).
+
+### Para ampliar
+
+1. McLaren, H. (2015). Needling between social skin and lived experience: An ethnographic study of tattooing in downtown Tokyo [Tesis doctoral, Universidad Hitotsubashi]. https://doi.org/10.15057/27146
+2. Fellman, S. (1986). The Japanese tattoo. Abbeville Press.
+3. Yamamoto, Y. [山本芳美]. (1997). «Bunshin kinshi-rei» no seiritsu to shūen [「文身禁止令」の成立と終焉]. Seijigaku Kenkyū Ronshū, 5, 87–99.
+4. Skutlin, J. M. (2019). Fashioning tattooed bodies: An exploration of Japan's tattoo stigma. Asia Pacific Perspectives, 16(1), 4–33.
+5. Liaugminaitė, G. (2022). Problematization of authorship: The interrelatedness of American and Japanese tattoo traditions [Tesis de máster, Universidad de Leiden].
+6. Virginia Museum of Fine Arts. (2015). Perseverance: paneles de motivos [PDF].
+7. Oatman-Stanford, H. (2017, 24 de octubre). Epic ink: How Japanese warrior prints popularized the full-body tattoo [Entrevista a Sarah E. Thompson]. Collectors Weekly.
+8. Hirai, N. [平井倫行]. (2019). Shisei no sōshokugaku [刺青の装飾学] [Tesis doctoral, Universidad Kokugakuin].
 
 ---
 
-## 3. Blackwork
+## Blackwork
 
-*Blackwork (negro sólido · neotribal · dotwork · heavy blackwork / blackout)*
+### En 10 segundos
 
-**Nivel de verificación (por bloques):** historia y tradiciones: **Medio**. Técnica y números: **Bajo (🛠 *(convención de oficio, sin validar)*)**.
+- **Qué es:** familia de tatuajes hechos solo con tinta negra, sin gris ni degradado suave. No es un estilo único: la une el negro, no una forma de dibujar. Reúne el movimiento occidental de los 80 y el blackwork actual. No incluye las tradiciones indígenas vivas.
+- **Se reconoce por:** negro pleno como único color; masas o tramas de borde limpio; contraste directo con la piel; en el movimiento de los 80, formas que acompañan el cuerpo.
+- **No confundir con:**
+  - *Realismo en negro y gris*: diluye el negro para dar volumen.
+  - *Cyber sigilism*: *032c* lo llama forma de blackwork ⚠️; el canon lo separa por la línea fina 🛠.
+  - *Ornamental/Mandala*: lo define el patrón, no el color. Una pieza puede ser las dos cosas.
+- **Ojo con:**
+  - ¿Piden «un tribal»? Aclara si es el movimiento de los 80 o una tradición: esta se deriva a un practicante.
+  - El negro extenso puede dificultar el diagnóstico de cáncer de piel ✅: deja libre el margen de los lunares ⚠️ (ver anexo).
+  - Blackout es cobertura y dotwork es técnica: ninguno es un estilo.
 
-> **Sobre "tribal":** no se usa como nombre de estilo: junta culturas concretas con un estilo occidental que las tomó de forma libre ("el problema está **más** en el nombre", Friedman en Bernstein, 2023). Se usa **neotribal** (estilo occidental 1980–2000), **blackwork** (paraguas del oficio) y cada tradición indígena por su nombre propio (*tatau*, *tā moko*, *batek*…).
+### Historia y maestros
 
-### 3.1. Historia y maestros
+### El nombre
+- **«Blackwork»**: tatuaje solo en tinta negra ✅. Definición más antigua leída: Marisa Kakoulas (*Boing Boing*, 2009) ⚠️.
+- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman, que propone «neo-blackwork» ⚠️, y Aingelblood, que tatúa en Los Ángeles ✅.
 
-- **Origen:**
-  - **Tradiciones de las que el neotribal tomó formas:** tatuaje en negro hecho a mano de Borneo (iban) y del Pacífico (Samoa, Marquesas, Micronesia, Fiyi) [H] ✅ (GRAM, 2017; Mifflin, 2013). Son **culturas vivas**.
-  - **Estilo occidental:** EE. UU., desde finales de los 70 ⚠️ (GRAM, 2017), en el círculo de Don Ed Hardy [H] ✅ (GRAM; Lodder, 2015).
-- **Maestros clave:**
-  - **Leo Zulueta** — [H] Pionero del neotribal en EE. UU.; animado por Hardy, estudió diseños de Borneo y el Pacífico. *Fuentes: GRAM, 2017; Bernstein, NYT, 2023; Lodder, 2015.* ✅. [AT] La gran difusión de su flash de 1991 es testimonio suyo.
-  - **Don Ed Hardy** (editor e impulsor) — [H] Fundó *TattooTime* (1982; con F. Passalacqua, según Mifflin) y tituló el n.º 1 "New Tribalism", según Lodder "en broma". **Lodder** lo describe como blackwork de inspiración antropológica más diseño gráfico contemporáneo. Mentor de Zulueta. *Fuentes: Lodder, 2015; Mifflin, LARB, 2013.* ✅ (Mifflin reseña sus memorias).
-  - **Alex Binnie** — [H] Into You (Londres), su estudio desde 1993 ✅ (Time Out, 2012; Rack, 2014, con palabras de Binnie). [P] Portafolio del V&A con elementos japoneses, "tribales" y occidentales. [AT] "Primer estudio *custom* real de Londres" es autodescripción (NMMC, 2017).
-  - **Thomas Hooper** — [AT] Blackwork ornamental (geometría, grabado, arte tibetano); tatúa desde 2000. *Fuentes: The Creative Independent; Hypebeast, 2017 (entrevistas).* ⚠️ Motivos: ver Ornamental.
-  - Jondix y Xed LeHead ⚠️: ver Anexo.
-  - **Chester Lee** — [H] Oracle Tattoo (Singapur), asociado a la popularización del blackout. *Fuentes: Street, Complex, 2016; Nark, Inquirer, 2022.* ✅ (prensa)
-  - **Custodios de tradiciones vivas** (no "maestros del blackwork"): Whang-Od, *mambabatok* butbut ✅ (Billing, 2018/2022; dpa/SCMP, 2023), que según Billing "puede no ser la última": sus sobrinas nietas Grace Palicas y Elyang Wigan también tatúan, aunque ella niega haber tomado aprendices [AT]; Ernesto Kalum (iban) ⚠️ (Hay, 2017).
-- **Linaje:**
-  - 1982: *TattooTime* "New Tribalism"; en 1983 ya se veía en convenciones (Lodder, 2015) [H].
-  - 1989: *Modern Primitives* (Vale y Juno), con Zulueta (Bernstein) y Hardy (Lodder).
-  - Años 90: cultura de masas ⚠️ (Bernstein, 2023).
-  - 2016: pico mediático del blackout ✅ (prensa).
+### A. Tradiciones vivas: no son subestilos
+Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no se ofrecen.
+- **Tatau samoano:** el maestro Su'a Tavui Pasina Iosefo Ah Ken lo practicaba en Auckland en 1982, el año de *Tattootime* (foto en Te Papa) ✅.
+- **Tā moko māori:** dos portadores entrevistados por un equipo māori (Rua, 1999) hablan de identidad y de llevar consigo a sus antepasados ⚠️.
+- **Tatuaje iban (Borneo):** el *bunga terung* acompaña la edad adulta o el viaje iniciático, según la región ✅.
+- **Batek ilubo y batok butbut (Kalinga, Filipinas):** valentía, estatus, protección, belleza, según Salvador-Amores (2002) y *Atlas Obscura* (2018) ✅. Whang-Od practica el segundo ✅.
+- Las normas cambian de un pueblo a otro y las fija cada comunidad: pregunta a un practicante.
 
-### 3.2. Principios técnicos
+### B. El movimiento de los 80: «New Tribalism»
+- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Don Ed Hardy ✅. Va entre comillas y con fecha.
+- **Qué fue:** una reelaboración occidental, no tatuaje tradicional auténtico ✅. Según Matt Lodder, Hardy nombró en broma una mezcla de blackwork de inspiración antropológica y diseño gráfico ⚠️.
+- **Raíces:** EE. UU., finales de los 70 ⚠️. Rubin (1988), citado por Lodder, ve estilos «tribales» en la vanguardia estadounidense desde los 50 ⚠️.
+- **Leo Zulueta:** pionero y divulgador reconocido ✅, nacido en Hawái en una familia filipina ⚠️. Animado por Hardy, partió de diseños de Borneo, entre otros ✅. Creaba dibujos propios; ve una falta de respeto en copiar exactamente los tradicionales sin relación personal con esas culturas ⚠️.
+- ***Tattootime* n.º 1:** tatuaje de Borneo y Samoa ✅, y de Nueva Zelanda ⚠️; un texto de Cliff Raven sobre el negro geométrico ⚠️.
+- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, entre finales de los 80 y principios de los 90 ⚠️; moda y cine, 1994–1996; burla a principios de los 2000; regreso hacia 2023 ⚠️.
 
-- **Línea:** en neotribal y blackwork gráfico la forma la define el **borde de masa**, no un contorno. En ornamental y grabado, línea fina o media con masas. 🛠 *(convención de oficio, sin validar)*
-- **Color:** **negro**; la piel sin tintar es el segundo "color" 🛠 *(convención de oficio, sin validar)*. Se documenta blanco sobre negro (Nark, 2022) ⚠️. Un acento rojo no saca la pieza del blackwork: señal para revisar 🛠 *(convención de oficio, sin validar)*.
-- **Sombreado:**
-  - Negro **saturado y uniforme**. Un blackout uniforme "lleva horas" (Lee, en Street, 2016) ⚠️.
-  - **Dotwork/stippling:** tono hecho con puntos (Jardin, 2009, sobre Kakoulas) ⚠️.
-- **Composición:** formas que siguen la anatomía (curvas y puntas en neotribal; patrones y geometría en ornamental) ⚠️. En piel oscura, Mensah pide diseños mayores (ejemplo, no mínimo: de ≈18 a ≈24–31 mm) y cuidado con los queloides (NPR, 2016) ⚠️ [AT]. Blackout: grandes superficies; la prensa de 2016 lo presenta como alternativa al láser [AT]. Origen sin aclarar 🔎.
-- **Motivos y simbología:** los significados documentados pertenecen a sus culturas: bunga terung iban (edad adulta o viaje iniciático) ✅ (Hay, 2017; Jumpo y Bebit, 2021, este solo en resumen); *batek* de los ilubo y butbut de Kalinga (valentía, estatus, protección, belleza) ✅; moko (identidad y vínculo con los antepasados, en voz de sus portadores) ⚠️ [AT]. Para las formas neotribales abstractas y la geometría decorativa **no se ha localizado** un significado tradicional fijo. Los motivos tomados de una tradición sí lo conservan: **el mandala budista y el hindú tienen significado religioso** (ver ficha Ornamental/Mandala).
+### C. Blackwork actual
+- **Paraguas** de frontera borrosa: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía incluye la geometría, el grabado y la letra; un concurso juzga aparte los dos primeros 📰.
+- **Alex Binnie:** Into You, Londres, desde 1993 ✅≠ (McDade dice 1990). El V&A conserva su portafolio de 2001, con elementos japoneses, «tribales» y occidentales ✅.
+- **Thomas Hooper:** ornamento, geometría e imaginería oriental, según sus entrevistas 📰.
+- **Blackout (formato):** la prensa de 2016 lo presentó como alternativa al láser ✅ y asocia su popularización a Chester Lee, de Singapur ✅. Hay quien lo ve insensible con las personas negras ⚠️.
 
-### 3.3. Rasgos habituales y señales para revisar
+### Principios técnicos
 
-> Son **señales para revisar, no para rechazar**.
-- **Rasgo general:** negro como pigmento principal; blanco o acento de color se declaran 🛠 *(convención de oficio, sin validar)*.
-- **Rasgos habituales por subestilo** 🛠 *(convención de oficio, sin validar)*:
-  - **Neotribal:** masas negras uniformes, contraste con la piel, forma que sigue la anatomía, lectura a distancia.
-  - **Ornamental / dotwork:** patrón y tono por puntos; el detalle fino puede leerse solo de cerca.
-  - **Grabado / ilustrativo:** trama de líneas; puede ir enmarcado, sin seguir la anatomía.
-  - **Blackout:** cobertura casi total y uniforme; no exige piel en reserva.
-- **Qué lo rompe (señales):**
-  1. Gris aguado o relleno irregular presentado como "sólido" 🛠 *(convención de oficio, sin validar)*.
-  2. Reproducir, fuera de su comunidad y sus normas, diseños indígenas con función genealógica o de estatus.
-  3. Presentar como "maorí", "polinesio" u otra tradición un diseño ajeno a ella, o inventarle significados.
-  4. Perder sin querer el espacio negativo previsto (no se aplica al blackout) 🛠 *(convención de oficio, sin validar)*.
-  5. Copiar flash o piezas de artistas vivos o con derechos vigentes.
-  - **Las señales 2 y 3 no se aplican a artistas de esas tradiciones**, tampoco a su obra nueva.
-- **Normas de las tradiciones:** las fija **cada comunidad**, no el canon.
+- **Línea:** en «New Tribalism», formas gruesas, a menudo geométricas ✅; el borde de la masa define la forma 🛠. En ornamento y grabado, fina o media 🛠.
+- **Color:** solo negro ✅; la piel actúa de segundo color 🛠.
+- **Sombreado:** sin gris ni degradado suave 📰; relleno saturado y uniforme 🛠. El **dotwork (técnica)** construye la imagen con puntos ⚠️; el grabado, con trama de líneas 🛠.
+- **Composición:** en «New Tribalism», formas abstractas que acompañan y realzan el cuerpo ⚠️. En piel oscura, Christopher Mensah pide diseños mayores y cuidado con los queloides ⚠️.
+- **Negro sólido, antes de tatuar** 🛠: qué agrupación y cuántas pasadas; cuánto descanso entre sesiones; cómo curará. Tapar un tatuaje anterior es uno de sus usos más comunes 🛠.
+- **Motivos:** los significados documentados pertenecen a sus culturas (apartado A). A las formas abstractas el canon no les asigna ninguno 🛠. Mandalas: ver Ornamental/Mandala.
 
-### 3.4. Vocabulario técnico (inglés — español)
+### Rasgos habituales y señales para revisar
+
+> Orientan; nunca sirven para rechazar un diseño.
+
+**Rasgos habituales**
+- General: solo negro ✅ y sin gris 📰; el blanco o un acento de color se declaran 🛠.
+- «New Tribalism»: formas gruesas ✅ que acompañan el cuerpo ⚠️; lectura a distancia 🛠.
+- Ornamental: patrón repetido, con detalle para ver de cerca 🛠.
+- Grabado: trama de líneas; admite marco 🛠.
+- Blackout: cobertura casi total; no exige piel en reserva 🛠.
+
+**Señales para revisar**
+1. Gris aguado 📰 o relleno irregular 🛠 presentado como sólido.
+2. Reproducir, fuera de su comunidad y sus normas, diseños indígenas con función genealógica o de estatus.
+3. Presentar como māori, polinesio o de otra tradición un diseño ajeno a ella, o inventarle significados.
+4. Perder sin querer el espacio negativo previsto, salvo en blackout 🛠.
+5. Copiar flash o piezas con derechos vigentes.
+
+Las señales 2 y 3 no se aplican a artistas de esas tradiciones: sus normas las fija cada comunidad.
+
+### Vocabulario técnico (inglés — español)
 
 - blackwork — trabajo en negro
-- solid black fill / saturation — relleno negro sólido / saturación
+- black ink only — solo tinta negra
+- solid black fill — relleno negro sólido
 - negative space — espacio negativo
-- neo-tribal — neotribal
-- dotwork / stippling — punteado
+- bold flowing black shapes — formas negras gruesas y fluidas
+- abstract body-flow shapes — formas abstractas que siguen el cuerpo
 - geometric blackwork — blackwork geométrico
 - ornamental blackwork — blackwork ornamental
-- mandala pattern — patrón mandala (de invención)
-- heavy blackwork — blackwork pesado
-- blackout tattoo — blackout (negro total)
+- woodcut / engraving style — estilo xilografía o grabado
+- dotwork / stippling — punteado (técnica)
+- blackout tattoo — blackout (cobertura)
 - white on black — blanco sobre negro
-- bold flowing black shapes — formas negras fluidas
-- black ink only — solo tinta negra
-- woodcut / engraving style — estilo xilografía / grabado
-- **Vetados solo al GENERAR imágenes:** "Maori tattoo", "tā moko", "Polynesian tribal", "Samoan pe'a", "Kalinga tattoo", "authentic tribal", "Māori-inspired", "Polynesian-style", "Samoan-style", "Kalinga-style". **No se filtran** búsquedas, clases, textos educativos ni perfiles y portafolios de artistas de esas comunidades. La app explica el veto y sugiere buscar a un practicante.
 
-### 3.5. Fuentes principales (10)
+**Vetado al generar imágenes:** "Maori tattoo", "tā moko", "Polynesian tribal", "Samoan pe'a", "Kalinga tattoo", "authentic tribal", "Māori-inspired", "Polynesian-style", "Samoan-style", "Kalinga-style". **Por qué:** pueden llevar genealogía, estatus o rango, y quién los lleva lo decide cada comunidad. La app lo explica y recomienda acudir a un practicante. No se filtran búsquedas, clases ni portafolios de esos artistas.
 
-1. Lodder, M. (2015). The new old style. En A. Lepine et al. (Eds.), *Revival* (pp. 103–119). Courtauld.
-2. Grand Rapids Art Museum. (2017). *Black Waves: The tattoo art of Leo Zulueta*.
-3. Bernstein, J. (2023). Cool tribal tattoo. Is it from the '90s? *The New York Times*.
-4. Mifflin, M. (2013). Hate the brand, love the man. *LARB*.
-5. Billing, L. (2018/2022). [Fang-od Oggay]. *Atlas Obscura*. · dpa / SCMP. (2023). [Whang-Od].
-6. Brusasco et al. (2025) aconsejan dejar margen libre alrededor de los nevus y desaconsejan los rellenos planos extensos ("large à-plat coloring should be discouraged") ⚠️. Es recomendación de los autores, que ven la relación entre tatuaje y melanoma como **coincidente, no causal**.
-7. Waitangi Tribunal. (2011). *Ko Aotearoa Tēnei* (Wai 262) [comunicado].
-8. Salvador-Amores, A. I. V. (2002). Batek. *Humanities Diliman*, 3(1), 105–142.
-9. Liebesman, Y. J. (2011, 24 de mayo). [Whitmill v. Warner Bros.]. *Technology & Marketing Law Blog*.
-10. Nark, J. (2022). [Blackout]. *Philadelphia Inquirer*. · Street, M. (2016). [Blackout]. *Complex*.
+### Para ampliar
+
+1. Lodder, M. (2011). The myths of modern primitivism. European Journal of American Culture, 30(2), 99–111. https://doi.org/10.1386/ejac.30.2.99_1
+2. Bernstein, J. (2023, 19 de mayo). Cool tribal tattoo. Is it from the ’90s? The New York Times. (Leído en la reproducción de Artdaily).
+3. Grand Rapids Art Museum. (2017). Black Waves: The tattoo art of Leo Zulueta [Exposición, 5 de febrero a 27 de agosto de 2017].
+4. Serup, J., Kluger, N., y Bäumler, W. (Eds.). (2015). Tattooed skin and health (Current Problems in Dermatology, vol. 48). Karger. (Capítulos de Rosenkilde, pp. 21–30; Kristensen, pp. 31–36; Kierstein, pp. 41–44).
+5. Jardin, X. (2009, 18 de diciembre). Black Tattoo Art: Modern expressions of the tribal. Boing Boing. (Incluye respuesta por correo de Marisa Kakoulas).
+6. Nark, J. (2022, 15 de junio). [Blackout tattoos, Hoode]. The Philadelphia Inquirer.
+7. Mifflin, M. (2013, 25 de agosto). Hate the brand, love the man: Why Ed Hardy matters. Los Angeles Review of Books.
+8. George, C. (s. f.). Cybersigilism: The forever trend. 032c.
 
 ---
 
-## 4. Chicano
+## Chicano
 
-*Chicano (black & grey chicano · fine line chicano · "Chicano style")*
+### En 10 segundos
 
-**Nivel de verificación:** **Medio-bajo**. Historia y cultura: Medio. Técnica: Bajo.
+**Qué es.** Tatuaje de raíz mexicoamericana, formado entre el barrio, la cárcel y los estudios de East Los Angeles: negro y gris, línea fina, letra propia y repertorio de fe, familia y barrio.
 
-### 4.1. Historia y maestros
+**Se reconoce por:** negro y grises, sin color de base; línea fina y sombra suave; letra Old English o de barrio; Guadalupe, rosarios, máscaras, payasas, rosas, lowriders; retratos y apellidos de familia.
 
-- **Origen:** California, sobre todo **East Los Angeles**, entre los años 40 y 70. Es cultura mexicoamericana (pachuca, chola y *pinta*).
-  - El comisario Carlos Ortega (MOLAA) da tres temas recurrentes: "family values with somebody's last name"; "religion with the Virgen or the praying hands"; "gang culture and street with guns or gang tattoos" (Guanuna, 2018) ⚠️. La calle es **un tema entre tres**, no la definición del estilo.
-  - **Cruz pachuca (años 40):** entre el pulgar y el índice (Licón, 2017; Simpson, 2025) ✅. Hecha "typically" con aguja de coser y tinta china (Simpson) ⚠️. Origen yoeme: hipótesis (Licón) ⚠️.
-  - **Cárceles y correccionales (años 50–70):** máquinas caseras de aguja única (Meraji/NPR, 2018; Nichols, 2012; Simpson, 2025) ✅. Solo negro rebajado con agua (Meraji/NPR, 2018; Norris, 2002) ✅. Fecha de origen 🔎.
-- **Maestros clave:**
-  - **Charlie Cartwright ("Good Time Charlie")**:
-    - Abrió **Good Time Charlie's Tattooland** (East L.A., c. 1975), estudio clave del black & grey (Nichols, 2012; Taylor, 2024) ✅. "Tattooland" a secas es el mismo estudio (Nichols, 2012; Brown, 2005) ✅.
-    - El estudio adaptó sus máquinas a aguja única (OC Weekly, 2005; Meraji/NPR, 2018) ⚠️.
-    - "Padre del black & grey" [AT]: él no se atribuye el mérito, "I was giving them the haircut they asked for" (Taylor, 2024).
-  - **Jack Rudy** (1954 – 26-1-2025, según fuentes del sector ⚠️):
-    - Artista clave de Tattooland (NHMLA, 2017; Nichols, 2012) ✅.
-    - Conoció a Cartwright en 1973 (Diaz, 2022b) ⚠️. Abrió en Anaheim en 1985 (OC Weekly, 2005) ⚠️.
-    - Sin resolver: ¿aprendiz o cofundador? ¿"Lo perfeccionamos" (2005) o "nació en nuestro estudio" (2015)?
-  - **Freddy Negrete**:
-    - Llevó el estilo "from prison to the public" [AT] (Mifflin, 2013; en la misma línea, Guanuna, 2018).
-    - Su entrada en 1977 y lo de "first Chicano… professional tattoo artist" solo constan por su testimonio ⚠️.
-    - Cartwright no lo contrató al principio. El motivo se discute: Chesler (2016b) lo achaca a que rechazaba a chicanos; Hickman (2025), a su paso por prisión y su pasado de pandilla [AT]. No se ha localizado la versión de Cartwright.
-  - **Don Ed Hardy** (difusor, no chicano):
-    - Apoyó a Negrete, según ambos (Mifflin, 2013; Chesler, 2016a) ⚠️.
-    - Compró Good Time Charlie's a Cartwright en 1977: testimonios coincidentes de las partes (web de Cartwright; Negrete en Chesler, 2016b; Brown, 2005) ⚠️. Sexton (2017) y Sadik-Ogli (2019) lo dan como dueño, sin decir de dónde sale el dato.
-    - Contrató allí a Negrete, según la web de este ⚠️.
-    - Abrió Tattoo City (San Francisco, 1977), inspirado en East L.A. (Dodge, 2024) ⚠️.
-  - **Mister Cartoon (Mark Machado)**: black & grey de raíz carcelaria y clientela hip-hop (Norris, 2002; LA Times, 2023) ✅. Usa Old English (Norris) ⚠️.
-  - **Chuco Moreno**: defiende el ***neighborhood style***, tatuaje de barrio "bold and very outspoken" (OC Weekly, 2016) ⚠️.
-- **Linaje:** cruz pachuca → tatuaje *pinto* → Good Time Charlie's → convenciones y cine → hip-hop → museos (*Tattoo*, NHMLA, 2017–18 ✅; *Ink: Stories on Skin*, MOLAA, 2018–19 ✅). Revista **Teen Angels**: creada en 1979, primer número en 1981 ⚠️.
+**No confundir con**
+- **Realismo:** imita una foto. El chicano tiene repertorio, letra e historia propios.
+- **Fine line actual:** solo comparten la aguja única.
+- **Gótico:** solo es letra; aquí la letra es parte del repertorio.
 
-### 4.2. Principios técnicos
+**Ojo con**
+- Lágrimas y puntos: nada de códigos policiales ni de «leer» a nadie.
+- La Guadalupe es devoción viva, no adorno. Háblalo con el cliente.
 
-- **Línea, dos ramas:**
-  - **Aguja única** (Meraji/NPR, 2018; Nichols, 2012) ✅, de trazo más fino ("finer lines", Meraji) ⚠️. Norris (2002) llama "fine-line" a otra cosa: sombrear con negro rebajado.
-  - ***Neighborhood style*:** más gruesa y marcada 🛠 *(convención de oficio, sin validar)*. Moreno dice "bold", pero no habla de grosor ni de agujas.
-- **Color:** negro y diluciones; en prisión no había tinta de color (Meraji/NPR, 2018; Norris, 2002) ✅. Blanco de realce (Inked, 2022) ⚠️. Un acento de color no excluye la pieza 🛠 *(convención de oficio, sin validar)*.
-- **Sombreado:** negro diluido con agua (Norris, 2002; Meraji/NPR, 2018) ✅. *Whip* o *pendulum shading* 🛠 *(convención de oficio, sin validar)*.
-- **Composición:** figura central, banda de rotulación, fondo de humo, nubes o rayos 🛠 *(convención de oficio, sin validar)*.
-- **Rotulación ("cholo lettering"):** Old English como letra de prestigio (Davalos, 2013; Norris, 2002) ✅. "Chicano gang script" en la piel (Phillips, 1999) ⚠️. Letras de bloque, de bucle y "homeboy" (Avila et al., 2015) ⚠️.
-- **Motivos y simbología** (sin código fijo):
-  - **Virgen de Guadalupe:** devoción y protección (Nabhan-Warren, 2011; Montoya, 1998) ✅.
-  - **Rosario y manos orando** (Phillips, 1999; Guanuna, 2018) ✅.
-  - **Payaso / "Smile now, cry later":** "classic cholo tattoo and mantra" (Arellano, 2015) ⚠️. Hickman (2025) atribuye a Negrete las máscaras [AT].
-  - **Calavera:** *Señor Suerte*, de Bojórquez (Davalos, 2013; Lopez Rivas, 2020) ✅. Fecha de 1969, según el artista ⚠️. Como talismán (Lopez Rivas) ⚠️.
-  - **Lágrima:** motivo (Davalos, 2013; Nabhan-Warren, 2011) ✅. Significado [L].
-  - **Lowriders y barrio** (Clendenen, 2017; Avilés-Rodríguez, 2024) ✅. **Mujeres y rosas** (Inked, 2022) ⚠️.
-  - **"Tres puntos = vida loca"** y **"lágrima = asesinato"**: lecturas de fuente policial o criminológica, sin código verificado (AP, 2014) [L]. No usarlas para definir el estilo ni para "leer" a un cliente.
+### Historia y maestros
 
-### 4.3. Rasgos habituales y señales para revisar
+**El nombre**
+- Uso fechado más antiguo localizado: el título de un capítulo de Alan Govenar (1988) ⚠️. No es el origen.
+- Antes se decía *penitentiary* (en tono despectivo), *joint* o *prison style* ✅ (Taylor, 2024; NPR, 2018).
+- Hoy lo usan museos y prensa ✅ (NHMLA, 2017; KQED, 2022).
+- No equivale a negro y gris, que ya se hace en todo el mundo ✅ (Chesler, 2016).
 
-- **Rasgos habituales** (no son requisitos ni se exigen todos):
-  1. Negro y sus diluciones.
-  2. Línea fina en la rama de aguja única; gruesa y marcada en el *neighborhood style* 🛠 *(convención de oficio, sin validar)*.
-  3. Gradación suave ("smooth shading", Inked, 2022) ⚠️. Una cruz pachuca o unas letras pueden no llevarla.
-  4. Iconografía religiosa, de familia y apellido, o de barrio y calle.
-  5. Rotulación Old English o cholo script, sola o con imagen.
-- **Señales para revisar, no para rechazar:**
-  1. Relleno plano de color como base de la pieza 🛠 *(convención de oficio, sin validar)*.
-  2. Rotulación con fuentes genéricas de ordenador 🛠 *(convención de oficio, sin validar)*.
-  3. Lágrimas o puntos explicados con códigos policiales.
-- **Aviso al tatuador (no es un filtro):** el estilo tiene raíz mexicoamericana. Conviene conocerla y hablarla con el cliente.
+**Del barrio al estudio**
+- **Años 40–50.** Se tatúan pachucos ✅ (Simpson, 2025) y pachucas ⚠️ (Cummings, 2009, en Hickman, 2025). Su signo es una cruz pequeña entre el pulgar y el índice ✅ (Licón, 2017; Hickman), con tinta china ✅.
+- **Cárceles y correccionales de California.** Máquina casera ✅ y solo negro: no había color ✅ (NPR; Bustle, 2019). Inicio sin documentar: años 40 o 50, según la fuente ✅; en los 70 ya era popular ⚠️ (Diaz, 2022).
+- **C. 1975.** Good Time Charlie's Tattooland, en East Los Angeles, lleva ese trabajo al estudio ✅ (Nichols, 2012; Taylor), para hombres y mujeres ⚠️ (NPR).
+- **1979–1981.** Nace la revista *Teen Angels*: dibujo, retrato y letra de barrio ✅ (USC; UCLA).
 
-### 4.4. Vocabulario técnico (inglés — español)
+**Sin inventor.** Según la fuente, el mérito es de Cartwright, de Negrete o, para Rudy, del estudio ✅ (Diaz, 2022; Sexton, 2017; Chesler, 2015). El historiador Matt Lodder habla de una mitología ⚠️ (Yeoh, 2026).
 
-- Black and grey — negro y gris
-- Single needle — aguja única
-- Fine line — línea fina (sentido chicano, no microtatuaje)
-- Neighborhood style, bold line — estilo de barrio, línea marcada
-- Grey wash — aguada gris
-- Soft black-and-grey realism — realismo suave en negro y gris
-- Old English lettering / blackletter — rotulación gótica
-- Cholo script lettering — rotulación cholo
-- Virgen de Guadalupe — Virgen de Guadalupe
-- Smile now, cry later masks — máscaras "ríe ahora, llora después"
-- Chola portrait — retrato de chola
-- Praying hands with rosary — manos orando con rosario
-- Pachuco cross — cruz pachuca
+|Quién|Consta|
+|---|---|
+|**Charlie Cartwright**|Al frente de Good Time Charlie's ✅. No se atribuye el auge: «I was giving them the haircut they asked for» ⚠️ (Taylor).|
+|**Jack Rudy** (1954–2025 📰)|Con Negrete, perfeccionó el estilo en el estudio ✅ (Nichols). Aprendiz o cofundador, según la fuente ✅.|
+|**Freddy Negrete**|Se le atribuye llevar el estilo de la prisión al público ✅ (Mifflin, 2013). Cartwright no lo contrató; entró en 1977, con el estudio ya de Hardy y por mediación de Rudy ✅ (Chesler, 2016; Hickman). Dice ser el primer chicano contratado como tatuador profesional ⚠️ (NPR).|
+|**Don Ed Hardy**|Dueño del estudio a finales de los 70 ✅ (Sexton). Propuso decir *black-and-gray realism* en vez de *prison style* ⚠️ (NPR).|
+|**Mister Cartoon**|Negro y gris de tradición carcelaria para el hip-hop ✅ (Norris, 2002).|
+|**Chuco Moreno**|Defiende el *neighborhood style*, uno de varios estilos chicanos ⚠️.|
+|**Tamara Santibañez**|Trabaja el estilo en la Costa Este ✅ (Bustle).|
 
-*Nota para apps:* no usar "teardrop", "three dots" ni "gang" como significado.
+**Las mujeres**
+- **Clientas.** En East Los Angeles, los tatuadores las medían por ideas dominantes de feminidad, clase, raza y sexualidad ⚠️ (Santos, 2009); varios se negaban a tatuarlas en zonas visibles ⚠️ (en Hickman). Con el tatuaje, ellas les disputan la decisión sobre su cuerpo ✅ (Santos; Avilés-Rodríguez, 2024).
+- **Tatuadoras.** Cinco chicanas y latinas de 22 a 29 años, que trabajan en Chicago y California, describen un oficio de hombres. Una: «They don't just let anybody in» ⚠️ (Hickman, p. 66).
 
-### 4.5. Fuentes principales (10)
+**Lectura académica.** Olguín lee el tatuaje *pinto*, de preso, como reclamación política ✅ (en Avilés-Rodríguez).
 
-1. Davalos, K. M. (2013). *Charles "Chaz" Bojórquez* (CSRC Oral Histories Series, n.º 5). UCLA CSRC Press. **[C]**
-2. Phillips, S. A. (1999). *Wallbangin': Graffiti and gangs in L.A.* University of Chicago Press. **[C, extracto pp. 95–99, 117–119]**
-3. Nabhan-Warren, K. (2011). "La Virgen, she watches over us"… En S. B. Ridgely (Ed.), *The study of children in religions* (pp. 121–135). NYU Press. **[C, extracto]**
-4. Hickman, R. (2025). *Marks of heritage…* [Tesis de máster, Illinois State University]. https://ir.library.illinoisstate.edu/etd/2060 **[C, parcial]**
-5. Meraji, S. M. / NPR Code Switch (12-4, 15-4 y 16-5-2018). Tres piezas, **una sola fuente**.
-6. Norris, M. (31-12-2002). Mister Cartoon's growing tattoo empire. *NPR*.
-7. Licón, G. (8-2-2017). Pachucos: Not just Mexican-American males or juvenile delinquents. *PBS SoCal / Artbound*.
-8. Nichols, C. (26-12-2012). DispL.A. case #25: Black and grey tattoos. *Los Angeles Magazine*. https://www.lamag.com/askchris/displa-case-25-black-and-grey-tattoos/
-9. Taylor, C. (6-12-2024). How do you preserve tattoo history when skin and memory fail? *Defector*.
-10. NHMLA (2017). Nota de prensa de la exposición *Tattoo* (19-11-2017 a 15-4-2018).
+**Piezas de referencia.** Tienen derechos: se enlazan, no se reproducen.
 
----
+|Obra|Museo|
+|---|---|
+|[*La Tierra Nueva en Aztlán*](https://si.edu/object/la-tierra-nueva-en-aztlan:nmah_1121879), Manuel Moya, 1986. Paño ✅|National Museum of American History, 1991.0431.01|
+|[*Chito*](https://collection.internationalfolkart.org/objects/85094/chito), 1991. Paño ✅|Museum of International Folk Art, A.2022.41.8|
+|[*La Guadalupana*](https://sam.nmartmuseum.org/objects/11941/la-guadalupana), Delilah Montoya, 1998. Instalación con gran mural fotográfico ✅|New Mexico Museum of Art, 1999.7.1|
+|[*Placa/Rollcall*](https://americanart.si.edu/artwork/placarollcall-32848), Chaz Bojórquez, 1980. Pintura con letra de barrio ✅|Smithsonian American Art Museum, 1992.64.1|
 
-## 5. Gótico / Blackletter
+El paño, dibujo sobre pañuelo hecho sobre todo en prisión, no es un tatuaje ✅.
 
-*Gótico / Blackletter (textura · rotunda · bastarda · schwabacher · fraktur · "Old English")*
+### Principios técnicos
 
-**Nivel de verificación (por bloques):**
-- Paleografía e imprenta: **Medio-alto** (Alto en B42, textura, rotunda y *Theuerdank*; Derolez y Kapr sin leer).
-- Decreto de 1941: **Alto**.
-- Apropiación extremista: **Medio-alto**; en tatuajes, **Bajo** (una fuente expresa).
-- Historia dentro del tatuaje y la música: **Medio-bajo** (prensa y testimonios).
-- Técnica y números: **Bajo** (🛠 *(convención de oficio, sin validar)*).
-- Propiedad intelectual: **Medio**.
-- **Global: Medio.**
+- **Línea.** Una sola aguja, en la cárcel y en el estudio ✅ (Nichols), de trazo más fino ✅ (Simpson). Otra rama, el *neighborhood style*, la lleva gruesa y marcada 🛠.
+- **Color.** Negro y sus grises ✅ (Taylor). Blanco de realce ⚠️.
+- **Sombreado.** Negro rebajado con agua ✅ (NPR), en gradación suave ✅. La luz es piel sin tatuar; el *whip* deja grano: para lo suave, péndulo o círculos 🛠. Magnum, para la sombra fina y las piezas grandes ✅.
+- **Antes de tatuar, resuelve** 🛠: tamaño mínimo de letra y de cara; cuántas diluciones; qué oscuros van primero; y cómo se verá el gris en piel oscura.
+- **Composición.** Figura central, banda de rotulación, fondo de humo, nubes o rayos 🛠.
+- **Rotulación.** Old English, la letra de prestigio en la calle ✅ (Davalos, 2013; Norris), y letra de grafiti ✅ (Hickman).
+- **Motivos,** sin código fijo:
+  - Tres temas, según el comisario Carlos Ortega ⚠️ (Guanuna, 2018): familia y apellido; religión; pandilla y calle. La calle es uno de tres: no define el estilo.
+  - Virgen de Guadalupe: devoción y protección ✅ (Nabhan-Warren, 2011). Rosario y manos orando ✅ (Phillips).
+  - Payasos y «Smile now, cry later» ✅ (Arellano, 2015).
+  - Calavera *Señor Suerte*, de Bojórquez ✅, también como protección ⚠️ (Lopez Rivas, 2020).
+  - Mujeres y rosas ✅, lowriders y barrio ✅, símbolos prehispánicos ✅.
+  - **Lágrima y puntos:** constan como motivos ✅. Se les atribuyen significados de delito o de banda que circulan sin código verificado ✅; el canon no los reproduce, y no sirven para leer a nadie. Una mujer cuenta en un estudio de 2024 que sus tatuajes aún levantan sospecha de pandilla; Hickman trata ese estigma ✅.
 
-### 5.1. Historia y maestros
+**Vecinos.** El realismo en negro y gris tiene aquí su raíz ✅ (Brugnoni, 2016; NPR). El único contacto con el fine line actual es la aguja, vía Mark Mahoney y Dr. Woo ✅.
 
-- **Origen:**
-  - [H] Escrituras europeas de libro (ss. XII–XVI), derivadas de la carolingia: mínimos verticales, curvas quebradas o fundidas, abreviaturas (Guelph, s.f.; Johnston, 1906) ✅.
-  - [H] **Textura**: vertical, angulosa, pies apuntados (Columbia, s.f.; Piazzoni, s.f.) ✅. **Rotunda**: italiana, redonda, astas cortas, pies planos (Piazzoni; Stanford, s.f.) ✅. **Bastarda**: variante de lujo de la cursiva gótica, sobre todo en Francia y Flandes, ss. XIV–XV; *s* larga muy gruesa y apuntada (HMML, s.f.) ⚠️. **Schwabacher**: bastarda de los impresores alemanes (Reynolds, s.f.); Augsburgo, década de 1470 (Mackay, 2015) ⚠️.
-  - [H] **B42**, Mainz c. 1455, en textura, con ~270 (Morgan) o ~300 (Columbia) caracteres que imitan el manuscrito ✅. Impresor: Gutenberg [H]; "¿y Schöffer?" [AT].
-  - [H] **Fraktur temprana ("protofraktur")**: Libro de oraciones de Maximiliano (1513; Gardham, 2005; Künast, 2007) ✅ y *Theuerdank* (1517), impreso por Schönsperger el Viejo ✅.
-    - Lugar de 1517: **Núremberg** (colofón, en Vogt, 1891; Gardham) ✅. Ulm (2019) lo cataloga en Augsburgo, lugar de la 2.ª ed. (1519).
-    - Tipos [AT] ⚠️: diseño de Vinzenz Rockner (Ulm; Reynolds, 2023); corte de Schönsperger (Mori, 1924, vía Reynolds); fundición, "vermutlich", del Joven (Künast).
-  - [H] **"Old English"** = *black letter* en inglés (Merriam-Webster; *A Dictionary of Typography*) ✅.
-    - No es la fuente *Old English Text MT* (© Monotype 1990–92), de modelo discutido: Caslon Black, c. 1760 (MyFonts), o parecido a Cloister Black, 1904 (Microsoft) ⚠️.
-  - [H] **Normalschrifterlass**: circular de Bormann del **3-1-1941**. Llama a la gótica "Schwabacher Judenlettern" e impone la Antiqua como "Normal-Schrift" (Beck, 2006; Reibold, 2010) ✅. Mackay da el 9 de enero. El origen judío de la letra es propaganda [L].
-- **Maestros clave** (ningún "maestro del tatuaje gótico" documentado de forma independiente):
-  - **Edward Johnston** (1872–1944) — fundó la caligrafía moderna (1906). *Fuentes: Ditchling Museum, 2026; Johnston, 1906.* ⚠️
-  - **Gerrit Noordzij** — trazo de *traslación* (pluma ancha) frente a *expansión*. *Fuentes: Middendorp, Eye, 2006; Noordzij, 2005 [Cat].* ⚠️
-  - **Albert Kapr** y **Paul Shaw** — historiadores de referencia. *Fuentes: Beck, 2006 (Kapr); Hypebeast, c. 2016 (Shaw); Reynolds, typeoff.de.* ⚠️ Citados como referencia; obras no leídas.
-  - **Chaz Bojórquez** (n. 1949) — graffiti cholo llevado al museo; Old English = "lo más prestigioso". *Fuentes: SAAM; Lopez Rivas, 2020; Davalos, 2013 (testimonio).* ✅
-  - **Mister Cartoon** (vivo) — Old English; clientela hip-hop. *Fuentes: Norris, NPR, 2002; LA Times, 2023.* ✅ trayectoria; ⚠️ el Old English.
-    - En Norris, "fine-line" es la **tinta diluida** carcelaria, **no** el Fine Line actual.
-  - **Freddy Negrete** — nombra la rotulación Old English entre los motivos del estilo de raíz carcelaria de Good Time Charlie's, donde entró en 1977. *Fuente: NPR, 2018 (testimonio).* ⚠️
-- **Linaje:**
-  - Manuscrito → B42 (c. 1455) → Fraktur (1513–1517) → en países germánicos, disputa Antiqua–Fraktur, prohibición (1941) y uso decorativo de posguerra (Mackay; Reynolds) ✅. Fuera, el uso decorativo (cabeceras, diplomas) no depende de 1941.
-  - **Usos paralelos, sin filiación demostrada entre ellos:**
-    - placas chicanas y tatuaje black & grey (Bojórquez; Norris) ✅;
-    - bandas de Nueva York y hip-hop (Hypebeast) ⚠️; Mister Cartoon es un enlace posterior (Norris);
-    - metal, al menos desde 1973 (Sehayek, 2016; Sowersby, 2017) ✅.
+### Rasgos habituales y señales para revisar
 
-### 5.2. Principios técnicos
+**Rasgos habituales.** Orientan; ninguno es requisito.
+1. Negro y sus diluciones ✅.
+2. Línea fina ✅ o, en el *neighborhood style*, marcada 🛠.
+3. Gradación suave ✅, salvo en cruces pachucas o letras.
+4. Fe, familia y apellido, barrio y calle ⚠️.
+5. Old English o letra chola, sola o con imagen ✅.
 
-- **Línea:**
-  - [H] El contraste brusco grueso/fino es "result of pen work" (Johnston, 1906) ⚠️. El eje es diagonal, propio de la pluma ancha (Middendorp) ⚠️.
-  - 🛠 *(convención de oficio, sin validar)* En aguja se construye: grueso contorneado y relleno, fino con pocas agujas, un solo eje.
-- **Color:** negro sólido 🛠 *(convención de oficio, sin validar)*.
-- **Sombreado:** ajeno a la letra; opcional, degradado o sombra proyectada 🛠 *(convención de oficio, sin validar)*.
-- **Composición:**
-  - Ritmo de "empalizada" 🛠 *(convención de oficio, sin validar)*.
-  - Ligaduras históricas ✅: solo si el cliente las lee 🛠 *(convención de oficio, sin validar)*.
-  - Las palabras con muchos mínimos (*m, n, u, i*) se leen mal (HMML) ⚠️.
-  - Mayúsculas góticas solo como iniciales, salvo intención (lettering chicano) 🛠 *(convención de oficio, sin validar)*.
-- **Motivos y simbología:**
-  - Autoridad y barrio chicano (Bojórquez; Norris), tradición e institución, origen litúrgico, transgresión en el metal ✅.
-  - **Advertencia extremista:**
-    - La ADL cataloga como odio **88**, **14 Words**, **1488** y **"Meine Ehre heißt Treue"** (fuente primaria). Las fichas de 88 y 1488 mencionan el tatuaje; las otras dos, no. Ninguna habla de tipografía. En Alemania, el último es lema prohibido de las SS (MdI, 2023).
-    - Uso ultra de la Fraktur en ropa: Ministerio del Interior de Renania-Palatinado (MdI, 2023) y Reibold (2010) ✅. En tatuajes: solo Mackay lo dice expresamente; Reibold habla de "partes del cuerpo" ⚠️.
-    - Atribuir la Fraktur a los nazis no se sostiene (MdI; Mackay) ✅.
-    - El riesgo está en **qué dice el texto**: revisarlo siempre.
+**Señales para revisar, no para rechazar:** relleno plano de color como base 🛠; letra de ordenador sin retocar 🛠; lágrimas o puntos explicados con códigos policiales ✅.
 
-### 5.3. Rasgos habituales y señales para revisar
+**Aviso** (no es un filtro): conoce la raíz mexicoamericana y háblala con el cliente.
 
-- **Qué lo define (rasgos habituales) 🛠 *(convención de oficio, sin validar)*:**
-  1. Contraste grueso/fino coherente con una pluma ancha imaginaria.
-  2. Estructura propia de la variante:
-     - Textura: quebrada, angulosa, pies apuntados.
-     - Rotunda: **curvas amplias**, astas cortas, pies planos.
-     - Fraktur: quebrada, ascendentes bifurcadas; admite adornos curvos en mayúsculas.
-  3. Ritmo vertical regular y espaciado compacto y parejo.
-  4. Una variante identificable, sin mezclas al azar.
-  5. Legible para el cliente a la distancia prevista 🛠 *(convención de oficio, sin validar)*.
-- **Qué lo rompe (señales para revisar; odio y licencias se aplican siempre):**
-  1. Monolínea o ejes de contraste contradictorios.
-  2. Glifos de variantes distintas en una palabra sin intención.
-  3. Hairlines y contrapunzones demasiado pequeños: las líneas pierden definición con los años (Eames/UCL, 2011; Draelos, 2026) ✅. Que el contrapunzón se cierre es deducción de oficio 🛠 *(convención de oficio, sin validar)*.
-  4. Mayúsculas góticas seguidas sin intención estilística 🛠 *(convención de oficio, sin validar)*.
-  5. Textos de odio, o fuentes comerciales sin licencia en apps.
+### Vocabulario técnico (inglés — español)
 
-### 5.4. Vocabulario técnico (inglés — español)
+|Inglés|Español|
+|---|---|
+|Black and grey|negro y gris|
+|Single needle|aguja única|
+|Fine line|línea fina (sentido chicano, no microtatuaje)|
+|Neighborhood style, bold line|estilo de barrio, línea marcada|
+|Grey wash|aguada gris|
+|Soft black-and-grey realism|realismo suave en negro y gris|
+|Old English lettering / blackletter|rotulación gótica|
+|Cholo script lettering|rotulación chola|
+|Virgen de Guadalupe|igual|
+|Smile now, cry later masks|máscaras «ríe ahora, llora después»|
+|Chola portrait|retrato de chola|
+|Praying hands with rosary|manos orando con rosario|
+|Pachuco cross|cruz pachuca|
 
-- Blackletter — letra gótica / quebrada
-- Textura (textualis quadrata) — textura
-- Rotunda — rotunda
-- Fraktur — fraktur
-- Bastarda / Schwabacher — bastarda / schwabacher
-- Old English lettering — rotulación "Old English"
-- Cholo lettering — letra chola
-- Broad-nib pen — pluma de punta ancha
-- Pen angle — ángulo de pluma
-- Thick-thin contrast — contraste grueso-fino
-- Hairline — trazo fino
-- Minims — mínimos
-- Diamond feet — pies romboidales
-- Ligature — ligadura
-- Versal / Lombardic capital — capitular gótica
-- *Evitar:* "gothic font" a secas (en EE. UU. también significa sin serifa).
+*Apps:* no usar «teardrop», «three dots» ni «gang» como significado. Sin nombres de artistas vivos.
 
-### 5.5. Fuentes principales (10)
+### Para ampliar
 
-1. Johnston, E. (1906). *Writing & illuminating, & lettering.* John Hogg. [C parcial]
-2. Beck, F. (2006). "Schwabacher Judenlettern". En *Die Kunst des Vernetzens* (pp. 251–270). [C]
-3. Reibold, J. (2010). *unimut, 206.* [C]
-4. MdI = Ministerium des Innern und für Sport Rheinland-Pfalz. (2023). *Symbole und Kennzeichen im Rechtsextremismus* (5.ª ed.), pp. 22–24. [C]
-5. Gardham, J. (2005). *Teuerdank.* Univ. of Glasgow Library. [C]
-6. Künast, H.-J. (2007). Schönsperger, Johann. *NDB, 23*, 422–423. [C]
-7. HMML (Hill Museum & Manuscript Library) School. (s.f.). *Bastarda script*; *Gothic Cursiva*; *Folio 4*. [C]
-8. Morgan Library & Museum. (s.f.). *The invention of printing.* [C]
-9. Davalos, K. M. (2013). *Charles "Chaz" Bojórquez* (entrevista de 2007). UCLA CSRC Press. [C]
-10. Norris, M. (2002). *NPR.* [C]
+1. Hickman, R. (2025). Marks of heritage: Chicana tattoo artists navigating gender, culture, and artistic expression in “men’s work” [Tesis de máster, Illinois State University].
+2. NPR Code Switch. (2018, 15 de abril). Black and gray… and brown: A tattoo style’s Chicano roots. NPR.
+3. Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University].
+4. Meraji, S. M. (2018, 12 de abril). The roots of black and gray realism tattoos. NPR (leído en WUNC).
+5. Simpson, E. (2025, 9 de enero). A lowrider forever: How Chicano tattooing made its mark in the Mile High City. Westword, p. 12. [Titular web: A lowrider that lasts forever: How Chicano tattooing influenced Denver].
+6. Natural History Museum of Los Angeles County. (2017, 17 de noviembre). Tattoo exhibition spotlights Southern Californian artists at the Natural History Museum of Los Angeles County [Nota de prensa].
+7. Norris, M. (2002, 31 de diciembre). Mister Cartoon’s growing tattoo empire. NPR. (Leído en la copia de TPR).
+8. Nichols, C. (2012, 26 de diciembre). DispL.A. case #25: Black and grey tattoos. Los Angeles Magazine.
 
 ---
 
-## 6. Neotradicional
+## Gótico / Blackletter
 
-*NEOTRADICIONAL (Neo-traditional / Neo-trad)*
+### En 10 segundos
 
-**Nivel de verificación (por bloques):**
-- Definición frente al tradicional: **medio-bajo**. Force (2022), con página de la versión en línea; Martin (2018, tesis doctoral), que usa el término en un sentido más amplio; y prensa del sector.
-- Origen y datación: **bajo**.
-- Técnica, motivos y referentes: **bajo** (📰 y 🛠 *(convención de oficio, sin validar)*).
-- Hardy (formación y trabajo a medida) y marco legal: **alto**.
+**Qué es:** letra de pluma ancha, vertical y quebrada, nacida en los manuscritos medievales y heredada por la primera imprenta. En el tatuaje se la llama *Old English*.
 
-### 6.1. Historia y maestros
+**Se reconoce por:**
+- contraste fuerte entre trazo grueso y fino;
+- astas verticales apretadas, a ritmo regular;
+- curvas quebradas y pies en rombo (la rotunda: redonda, de pies planos);
+- negro macizo, sin sombra interior.
 
-- **Origen:**
-  - [AT] Extensión del **Tradicional Americano** ✅: «another extension of the old ways» (Force, 2022, p. 6). Martin (2018, pp. 100–102) llama así al *old school* renovado: más trabajo a medida, línea más precisa y color más vivo. La prensa habla de un estilo propio, con volumen y temas cercanos al realismo (Inked, 2020; Tattoo Life, 2022; iNKPPL, 2018).
-  - [AT] Influencia del **Art Nouveau** 📰 (Inked, 2017, 2020; iNKPPL, 2024). La de **Mucha** en concreto: ⚠️ (Inked).
-  - [AT] Influencia japonesa **indirecta**, vía Art Nouveau ⚠️.
-  - [L] **Datación:** «early 2000s» (iNKPPL, 2024) o finales de los 80 y principios de los 90 (Tattoo History Atlas, 2026).
-  - [H] **Etiqueta atestiguada**, como mínimo, en un blog de 2011 (fecha según la URL), en edición desde 2015 (título de Schultz), en prensa desde 2016 y en la academia desde 2018 (Martin, que remite a DeMello, 2014, no consultado). Son los usos más antiguos localizados, no el origen.
-  - **Quién la nombró:** 🔎 no localizado. [L] El tatuador Adriaan Machete atribuye el estilo a Lars Uwe (iNKPPL, 2023), o a Lars Uwe y Jurgen Eckel (Scene360, 2022). Es el testimonio de una persona, sin corroborar: **no se dan por fundadores**.
-- **Precursores y referentes contemporáneos**
-  - **Antecedente propuesto por el canon (inferencia):** **Don Ed Hardy** (n. 1945).
-    - [H] Formado en bellas artes y dedicado al diseño a medida ✅ (Meier, 2019; FAMSF, 2019). Estudió con Horihide ✅ (ver ficha Japonés).
-    - [H] Con una fuente cada uno ⚠️: flash que «melded Western imagery with the Japanese subject matter» (FAMSF); «new old style», anticipada en una carta de 1990 y promovida en los 90 (Lodder, 2015).
-    - [AT] La «new old style» es la recuperación del *tradicional*. No se ha localizado ninguna fuente que llame a Hardy precursor del neotradicional 🔎.
-  - **Fuente visual:** **Alphonse Mucha** (1860–1939), cartelista Art Nouveau. ✅ datos · ⚠️ influencia.
-  - **Referentes contemporáneos** 📰 (no se ha localizado fuente no sectorial que les dé la etiqueta):
-    - **Emily Rose Murray** (Melbourne): retrato femenino; la mejor documentada. *Inked, 2017; iNKPPL, 2016; Tattoo Life, 2021.*
-    - **Hannah Flowers** (Australia / Reino Unido): retrato femenino. *iNKPPL, 2018; Inked, 2020.*
-    - **Jen Tonic** (Berlín), **Krish Trece** (Nueva York) y **Daniels Bauti** (Mallorca): con entrevista propia. *Inked, 2021; Tattoo Life, 2021.*
-    - **Oash** (Madrid) y **Chris Primm** (San Diego): etiqueta localizada en listados y galerías. *Inked, 2020; Tattoo Life, 2021, 2022.*
-    - ⚠️ **Valerie Vargas**, **Antony Flemming**, **Debora Cherrys**, **Sam Clark**, **Mitchell Allenden**.
-- **Linaje:** Art Nouveau → Tradicional Americano → trabajo a medida (Hardy) → «tattoo renaissance» (DeMello, 2000 ⚠️, solo catálogo) → «new old style» (años 90) → neotradicional (fecha 🔎) → museo (NMMC, 2017–2018; la mención al estilo es de la revista de la comisaria ⚠️) → Instagram (Force, p. 11).
+**No confundir con:** Chicano (usa esta letra en un repertorio propio), Cyber sigilism (puntas sin palabras) ni Fine line (trazo parejo).
 
-### 6.2. Principios técnicos
+**Ojo con:** textos y números que son códigos de odio; blancos interiores pequeños; fuentes comerciales en apps.
 
-- **Línea:** [AT] contorno negro marcado, «even bolder» que en el tradicional 📰 (Tattoo Life, 2022; Inked, 2020). La **variación de grosor** se ha localizado en guías web (Tattoodo; Tattoo Filter; Tattoo History Atlas) ⚠️; la jerarquía de 3 grosores es 🛠 *(convención de oficio, sin validar)*. Contorno de color: 🔎.
-- **Color:** [AT] paleta ampliada 📰 (Inked, 2020); verdes ácidos, marrones y tonos sombríos ⚠️ (Tattoo Life, 2022). Paletas «joya» y desaturadas 🛠 *(convención de oficio, sin validar)*. iNKPPL (2017) etiqueta como neotradicional una pieza en negro y gris ⚠️.
-  - **UE:** pigmentos azul 15:3 y verde 7 restringidos desde el 4-01-2023 (Reglamento 2020/2081; AEMPS, 2021) ✅. El canon describe el **aspecto**, no los pigmentos.
-- **Sombreado:** [AT] volumen por sombreado y degradado 📰 (Tattoo Life, 2022; iNKPPL, 2024). Luces en blanco 🛠 *(convención de oficio, sin validar)*.
-- **Composición:** [AT] motivo central ornamentado con flores, perlas, plumas y alas ⚠️ (Tattoo Life, 2021). Marcos ornamentales ⚠️ (Tattoo History Atlas); medallón 🛠 *(convención de oficio, sin validar)*.
-- **Motivos:**
-  - [AT] Temas de inspiración realista ✅ (Force, p. 6; Tattoo Life, 2022). Retratos en «technicolor» de perros y famosos ⚠️ (Force).
-  - Rostros femeninos («lady heads»), animales, flores, calaveras y joyería 📰.
-- **Simbología:** no se ha localizado un código propio 🔎.
-- **Diferencia con el Tradicional Americano:**
+### Historia y maestros
 
-| Eje | Tradicional | Neotradicional |
-|---|---|---|
-| Volumen | Plano, «badge» | Volumen y degradado, con excepciones 📰 |
-| Paleta | Corta y plana | Ampliada, con excepciones 📰 |
-| Repertorio | Arquetipos copiados con «reverent fidelity» (Lodder) | Temas realistas ✅ / ornamento 📰 |
-| Fuentes | Flash | + Art Nouveau, realismo 📰 |
-| Escuela vecina | — | **New American Traditional**: «heavy lines and bold colors», con más tonos y temas que el tradicional (Force, p. 6) ⚠️. La paleta amplia, por sí sola, no lo distingue del neotradicional |
+**El nombre.** *Textura*, *fraktur* y *bastarda* ya tienen reglas propias en el manual del calígrafo neerlandés Jan van de Velde (1605) ✅. *Black letter* consta en inglés desde 1639 ⚠️ y *Old English* es su sinónimo (Southward, 1875; Merriam-Webster) ✅. En el tatuaje, *Old English* nombra un estilo de letra gótica (NPR, 2002, uso más antiguo leído, no el origen; KQED, 2022) ✅.
 
-### 6.3. Rasgos habituales y señales para revisar
+**La familia.** El gótico es una rama del *lettering* (rotulación), que tiene categoría de concurso 📰.
 
-- **Rasgos habituales (orientativos: ninguno excluye por sí solo)**
-  1. Contorno negro marcado 📰.
-  2. Volumen mediante sombreado y degradado 📰; hay composiciones bidimensionales.
-  3. Paleta más amplia que la del tradicional 📰; existe en negro y gris.
-  4. Motivo protagonista, a menudo ornamentado 📰: retrato, animal, flor, calavera u otros. Con poco ornamento también vale.
-  5. Motivo central legible a distancia media 🛠 *(convención de oficio, sin validar)*.
-- **Señales para revisar, no para rechazar** 🛠 *(convención de oficio, sin validar)*
-  1. Sin contorno, o con transiciones fotográficas sin línea: puede ser realismo.
-  2. Color plano sin volumen: puede ser tradicional o New American Traditional.
-  3. Línea fina uniforme como recurso principal: puede ser fine line.
+**La letra** deriva de la carolingia y se copia en Europa desde finales del s. XII (Guelph; Johnston, 1906) ✅.
+- **Textura:** vertical, angulosa, litúrgica (Columbia; Morgan) ✅. **Rotunda:** italiana, redonda (Piazzoni; Stanford) ✅. **Bastarda:** cursiva de lujo, Francia y Flandes, ss. XIV–XV (HMML) ⚠️. **Schwabacher:** una de las bastardas de imprenta; Augsburgo, década de 1470 (Mackay, 2015; Reynolds, 2023) ✅≠; Olocco ve en Colonia la primera *bastarda* impresa.
+- **Imprenta:** Biblia de 42 líneas, atribuida a Gutenberg (Maguncia, c. 1455), en textura ✅; muestrario de Erhard Ratdolt (1486) ✅.
+- **Fraktur temprana:** Libro de oraciones de Maximiliano I (1513) y *Theuerdank* (1517) ✅, impreso en Núremberg según el colofón; Ulm (2019) da Augsburgo, lugar de la 2.ª edición (1519) ✅≠.
 
-### 6.4. Vocabulario técnico (inglés — español)
+**El decreto de 1941** (*Normalschrifterlass*). Una circular de Martin Bormann llamó a la gótica «Schwabacher Judenlettern» («letras judías») e impuso la Antiqua (Beck, 2006; Reibold, 2010) ✅. Fecha: 3 de enero; Mackay da el 9 ✅≠. Ese origen judío es propaganda sin base (Mackay; Beck) ✅. Tras la guerra, los países germánicos la dejaron sobre todo para usos decorativos; fuera ya vivía así, en cabeceras y diplomas (Reynolds; Mackay; Guelph) ✅.
+
+**En el tatuaje.** No se ha localizado estudio académico ni ficha de museo sobre letra gótica tatuada 📏. Lo más antiguo visto aquí: los nombres «Erna» y «Eva», en gótica roja, en una tela de flash de Copenhague de c. 1938 (Norsk Maritimt Museum, NSM.K03283) 📏. Lo más cercano: Lodder (2015, p. 105) cita un texto de *Tattootime* 5 (1991) sobre la dificultad de rotular ⚠️. Usos paralelos, sin filiación demostrada: escritura callejera chicana, donde es letra de autoridad y prestigio (Davalos, 2013; Norris, 2002) ✅; metal, desde los setenta (Sehayek, 2016; Sowersby, 2017) ✅.
+
+**Referentes** (ninguno documentado como maestro del tatuaje gótico)
+- **Edward Johnston** (1872–1944): manual de 1906, referencia de la caligrafía moderna (Ditchling; DNB) ✅.
+- **Chaz Bojórquez** (n. 1949): llevó el grafiti cholo al museo (SAAM; Lopez Rivas, 2020) ✅.
+- **Mister Cartoon**, tatuador: rotula en *Old English* (Norris) ⚠️.
+- **Freddy Negrete**, al describir el estilo chicano, dice que ellos empezaron la rotulación, «like Old English on the stomach»; sin fecha ni lugar (NPR, pódcast, 2018) ⚠️.
+
+### Principios técnicos
+
+Las fuentes hablan de letra escrita o impresa; llevarla a la piel es convención de taller 🛠.
+- **Línea**
+  - El contraste nace del plano y el filo de la pluma ancha (Johnston; Van de Velde) ✅, con eje diagonal (Noordzij, en Middendorp, 2006) ⚠️.
+  - Reglas de Van de Velde ⚠️: textura, cabezas y pies en rombo, mejor sin unir; fraktur, cuerpo graso y finales afilados; bastarda, casi fraktur, más redonda.
+  - En aguja: contorno y relleno del grueso, fino con pocas agujas, un solo eje 🛠.
+- **Color:** negro sólido 🛠. **Sombreado:** ajeno a la letra; opcional 🛠.
+- **Composición**
+  - Ritmo regular de verticales (Morgan) ✅.
+  - Ligaduras históricas (Columbia; Morgan) ✅; en la piel, solo si el cliente las lee 🛠.
+  - Muchos mínimos seguidos (*m, n, u, i*) se leen mal (HMML) ⚠️.
+  - Mayúsculas góticas solo como iniciales, salvo intención (lettering chicano) 🛠.
+- **Motivos:** origen litúrgico ✅, tradición e institución ✅, prestigio en el barrio chicano ✅, logotipos de metal ✅.
+
+**Textos de odio (política, se aplica siempre)**
+- El riesgo está en qué dice el texto, no en la letra: se revisa siempre, también los números 🛠.
+- **88** («Heil Hitler») y **14** (lema del neonazi David Lane) son códigos de odio (MdI, 2023; ADL) ✅. **18** («Adolf Hitler») está en la misma lista del MdI ⚠️; **1488** une los dos primeros y circula en tatuajes (ADL) ⚠️. Un 88 o un 18 puede ser una fecha: pregunta, no acuses 🛠. **«Meine Ehre heißt Treue»** es lema de las SS, prohibido en Alemania (MdI; ADL) ✅.
+- En círculos de extrema derecha se usa a veces la fraktur, sobre todo en ropa y artículos con lemas (MdI; Reibold) ✅; en tatuajes solo lo dice Mackay ⚠️.
+- La fraktur no es «la letra de los nazis»: llevaba siglos en uso. El régimen la mantuvo como letra pública ⚠️ (Mackay) y la retiró en 1941 ✅≠ (Mackay; Beck; el MdI escribe 1940).
+
+### Rasgos habituales y señales para revisar
+
+Orientan; nunca sirven para rechazar un diseño.
+
+**Rasgos habituales**
+1. Contraste coherente con una pluma ancha ✅.
+2. Estructura de su variante: textura angulosa ✅; rotunda redonda y de pies planos ✅; fraktur de ascendentes bifurcadas (Reynolds) ⚠️.
+3. Ritmo vertical regular ✅.
+4. Una sola variante, sin mezclas al azar 🛠.
+5. Legible para el cliente a la distancia prevista 🛠.
+
+**Señales para revisar**
+1. Letra de un solo grosor, que Van de Velde ya criticaba ⚠️, o ejes contradictorios 🛠.
+2. Variantes mezcladas o mayúsculas góticas seguidas, sin intención 🛠.
+3. Trazos finos y blancos interiores muy pequeños: las líneas tienden a perder definición con los años (Eames, 2011; Draelos, 2026) ✅.
+4. Texto de odio o fuente comercial sin licencia en apps: política, siempre.
+
+### Vocabulario técnico (inglés — español)
+
+|Inglés|Español|
+|---|---|
+|Blackletter|letra gótica, quebrada|
+|Textura (textualis quadrata)|textura|
+|Rotunda|rotunda|
+|Fraktur|fraktur|
+|Bastarda / Schwabacher|bastarda / schwabacher|
+|Old English lettering|rotulación «Old English»|
+|Cholo lettering|letra chola|
+|Broad-nib pen|pluma de punta ancha|
+|Pen angle|ángulo de pluma|
+|Thick-thin contrast|contraste grueso-fino|
+|Hairline|trazo fino|
+|Minims|mínimos|
+|Diamond feet|pies en rombo|
+|Ligature|ligadura|
+|Lombardic capital|capitular gótica|
+
+*Evitar* «gothic font» a secas: en EE. UU. también es letra sin serifa.
+
+### Para ampliar
+
+1. Van de Velde, J. (1605). Spieghel der schrijfkonste, parte «Fondement-Boeck». Róterdam. (Muestras grabadas por S. Frisius; ejemplar del Rijksmuseum, BI-1885-1327-78(V), 79(R) y 79(V)).
+2. Mackay, L. (2015, mayo). Negative typecasting. London Review of Books Blog.
+3. Ministerium des Innern und für Sport Rheinland-Pfalz. (2023, abril). Rechtsextremismus: Symbole und Kennzeichen (5.ª ed.). Maguncia.
+4. Reynolds, D. (2023, 6 de septiembre). Augsburg typefoundries [Traducción anotada de F. Bauer, Chronik der Schriftgießereien, 1928]. typeoff.de.
+5. Reibold, J. (2010, 7 de julio). Verbot der Frakturschriften durch die Nationalsozialisten. un!mut, 206. Universität Heidelberg.
+6. Hill Museum & Manuscript Library. (s. f.). Bastarda [Léxico]; Latin: Gothic Cursiva; Folio 4 [Textualis meridional]. HMML School. (Páginas /lexicon/14398/, /latin-gothic-cursiva/ y /folio/4/).
+7. Reynolds, D. (s. f.). Blackletter today. Communication Arts.
+8. Stadtbibliothek Ulm. (2019, febrero). Theuerdank [Buch des Monats].
+
+---
+
+## Neotradicional
+
+### En 10 segundos
+
+**Qué es.** Tatuaje que parte del tradicional americano: conserva el contorno negro y grueso y le suma volumen, más tonos, adorno y temas cercanos al realismo.
+
+**Se reconoce por**
+- Contorno negro y grueso, heredado del tradicional.
+- Varios grosores de línea en la misma pieza.
+- Sombra y transiciones de color que dan volumen.
+- Paleta amplia, con tonos ácidos, profundos o sombríos.
+- Figura central adornada con flores o joyas.
+
+**No confundir con**
+- **Tradicional americano:** un solo grosor, pocos colores planos y motivo sencillo.
+- **New school:** deforma la figura con lenguaje de dibujo animado. El neotradicional adorna.
+- **Realismo:** se apoya en el tono. Aquí manda el contorno.
+- **Ilustrativo:** imita el dibujo: boceto, trama, punteado.
+
+**Ojo con**
+- Hay quien llama así a todo el *old school* renovado: pide referencias antes de dibujar.
+- Cabezas con tocado: evita el tópico de un pueblo real.
+- La obra de tatuadores vivos no se copia. Mucha se reinterpreta, no se calca.
+- Azules y verdes: en la UE, tinta conforme al Reglamento 2020/2081.
+
+### Historia y maestros
+
+**El nombre**
+- Fuera de las revistas del sector lo usan un artículo revisado por pares (Force, 2022) y dos tesis (Martin, 2018; McDade, 2021) ✅, y cada uno define otra cosa. También tatuadores que se presentan así 📰 y concursos: Cracovia 2017 y Orlando 2025 📰; Villain Arts no lo tiene ⚠️.
+- Uso fechado más antiguo leído: abril de 2011, entrevista de un blog a Jim Sylvia ⚠️. No es el origen. Una lista de tatuadores de 2007 ya dice «new school» y no «neo-traditional» ⚠️. En 2015 está en el título de un libro ⚠️.
+- Tiene un sentido amplio: Martin llama así al *old school* de hoy, con menos *flash*, más trabajo a medida, línea más precisa y color más vivo ⚠️. Lo cree más académico que de taller ⚠️≠. Force vio a los tatuadores reacios a las viejas etiquetas ⚠️.
+- Lodder (2015), que estudia la vuelta del tradicional, no usa el nombre ⚠️.
+
+**De dónde sale**
+- Parte del tradicional americano y lo amplía ✅. Force distingue dos continuaciones: el *New American Traditional*, de línea gruesa, cientos de tonos y cualquier tema, y el neotradicional, de retratos vivos y realistas ⚠️. Este canon reúne bajo un nombre lo que él separa en dos.
+- **Cuándo:** sin documentos. Origen, finales de los 80 y principios de los 90, según Tattoo History Atlas ⚠️; popularidad, principios de los 2000, según iNKPPL ⚠️.
+- **Quién empezó:** nadie probado. El tatuador Adriaan Machete lo atribuye a Lars Uwe (2023) o a Lars Uwe y Jurgen Eckel (2022): un solo testigo, dos versiones ⚠️≠.
+
+**De dónde bebe**
+- Del realismo, en temas y retratos ✅, y de las bellas artes ✅.
+- Del *art nouveau*, según la prensa del sector 📰; *Inked* destaca a Alphonse Mucha ⚠️. Force y McDade no lo nombran.
+- Del manga (cómic japonés) y de *arts and crafts*, según McDade ⚠️. Del grafiti, según Force ⚠️. De Japón, de forma indirecta, por el *art nouveau* 📰.
+
+**Referentes.** La etiqueta dice cómo los clasifican, no que fundaran nada.
+- **Hannah Flowers** (Australia y Reino Unido) ✅ y **Jen Tonic** (Berlín) ✅: en una tesis y dos revistas.
+- **Emily Rose Murray** (Melbourne): en tres revistas, desde 2016 📰.
+- **Daniels Bauti** (Mallorca), **Oash** (Madrid), **Krish Trece** (Nueva York) y **Chris Primm** (San Diego): en dos 📰.
+- **Debora Cherrys** (Madrid), **Mitchell Allenden** y **Sam Clark**: en una ⚠️.
+- **Valerie Vargas** (Londres): conocida por sus «lady heads»; VICE no le da la etiqueta ⚠️.
+
+**Contexto.** Don Ed Hardy (n. 1945) se formó en bellas artes e impulsó el diseño a medida ✅; en lo leído, nadie lo llama precursor del neotradicional 📏.
+
+### Principios técnicos
+
+- **Línea.** Contorno negro y grueso ✅; aún más que en el tradicional, según Tattoo Life ⚠️. Varios grosores en la misma pieza 📰; en taller, tres, con el exterior al doble que el interior 🛠.
+- **Color.** Paleta más amplia que la del tradicional ✅: verdes ácidos, marrones y tonos sombríos ⚠️; colores «joya», de terciopelo y gema ⚠️. También en negro y gris 📰. La UE limita las tintas desde 2022, y el azul 15:3 y el verde 7 desde 2023 ✅: el canon describe el aspecto, no los pigmentos.
+- **Sombreado.** Sombra y transiciones de color que dan volumen ✅; McDade la ve pensada según la fuente de luz ⚠️. No es obligatorio: Tattoo Life muestra composiciones bidimensionales ⚠️. Luces en blanco para perlas, ojos y metal 🛠.
+- **Composición.** Motivo principal adornado, sobre todo con flores y perlas 📰. Marcos ornamentales ⚠️; medallón 🛠.
+- **Motivos.** Rostros de mujer, animales y flores 📰; mitología y fantasía 📰; calaveras ⚠️; perros y famosos en retrato realista ⚠️. Sin código simbólico propio localizado 📏: no se le inventan significados.
+
+**Con sus vecinos**
+- **Por reglamento** (Orlando, 2025) ⚠️: al tradicional se le pide un solo grosor, paleta corta y aspecto plano; al neotradicional, contorno negro marcado y varios grosores.
+- **New school:** se parecen. McDade los iguala en el contorno grueso y Orlando pide varios grosores a los dos. Una tesis y un concurso los separan ✅: el new school deforma la figura ✅; el neotradicional es más comedido, según iNKPPL ⚠️.
+- **Ilustrativo:** la ilustración clásica está entre sus influencias, según iNKPPL ⚠️.
+
+### Rasgos habituales y señales para revisar
+
+**Rasgos habituales.** Orientan; ninguno excluye por sí solo.
+1. Contorno negro y grueso ✅, con varios grosores 📰.
+2. Volumen ✅; también hay piezas planas ⚠️.
+3. Paleta más amplia que la del tradicional ✅; también en negro y gris 📰.
+4. Motivo protagonista, a menudo adornado 📰; con poco adorno también vale 🛠.
+5. Motivo central legible a media distancia 🛠.
+
+**Señales para revisar, no para rechazar**
+1. Grosor único, pocos colores y aspecto plano: puede ser tradicional americano ⚠️.
+2. Figura deformada o de dibujo animado: puede ser new school ✅.
+3. Sin contorno y con transiciones de foto: puede ser realismo ⚠️.
+4. Línea fina y pareja como recurso principal: puede ser fine line 🛠.
+
+### Vocabulario técnico (inglés — español)
 
 1. neo-traditional tattoo — tatuaje neotradicional
 2. bold black outline — contorno negro marcado
-3. varied line weight — grosor de línea variable (⚠️)
-4. color gradient blending — degradado de color
-5. jewel-tone palette — paleta de tonos joya (🛠 *(convención de oficio, sin validar)*)
-6. muted earthy palette — paleta terrosa desaturada (🛠 *(convención de oficio, sin validar)*)
-7. lady head — cabeza de mujer ornamentada
-8. animal portrait — retrato de animal
-9. ornamental frame / medallion — marco ornamental (⚠️) / medallón (🛠 *(convención de oficio, sin validar)*)
-10. pearl jewelry — joyería de perlas
+3. varied line weight — grosor de línea variable
+4. dimensional shading — sombreado con volumen
+5. color gradient blending — degradado de color
+6. jewel-tone palette — paleta de tonos joya
+7. muted earthy palette — paleta terrosa apagada
+8. white highlights — luces en blanco
+9. lady head — cabeza de mujer ornamentada
+10. animal portrait — retrato de animal
 11. floral ornament — ornamento floral
-12. art nouveau influence — influencia Art Nouveau
-13. white highlights — luces en blanco (🛠 *(convención de oficio, sin validar)*)
-14. dimensional shading — sombreado con volumen
-15. illustrative tattoo — tatuaje ilustrativo (🛠 *(convención de oficio, sin validar)*)
+12. pearl jewelry — joyería de perlas
+13. ornamental frame / medallion — marco ornamental / medallón
+14. art nouveau influence — influencia *art nouveau*
+15. illustrative tattoo — tatuaje ilustrativo
 
-**Prohibido en prompts:** nombres de tatuadores vivos y «in the style of [artista]».
+**Fuera de los prompts:** nombres de tatuadores vivos, «in the style of…» y nombres de famosos.
 
-### 6.5. Fuentes principales (10)
+### Para ampliar
 
-1. Force: falta cotejar la paginación del número (415–431).
-2. Martin, C. W. (2018). *Tattooed lives: The indelible experience of meaning and identity in body art* [Tesis doctoral, Memorial University]. https://research.library.mun.ca/13443/ [Lp: pp. 100–102 y 149]
-3. Lodder, M. (2015). The new old style. En A. Lepine, M. Lodder y R. McKever (Eds.), *Revival: Memories, identities, utopias* (pp. 103–119, con notas). The Courtauld Institute of Art. [Li]
-4. Fine Arts Museums of San Francisco. (2019). *Ed Hardy: Deeper than skin* [Exposición]. [Li]
-5. Meier, A. C. (2019, 2 de agosto). Ed Hardy changed tattooing forever. *JSTOR Daily*. [Li]
-6. Inked: 2014 («Skin: Jeff Gogue»), 2017 (Emily Rose Murray), 2020 (listado neotradicional), 2021 («Tattoo Tonic», entrevista a Jen Tonic), 2021 («Alphonse Mucha tattoos»). [Li]
-7. iNKPPL: Ledovskikh (2016); Novikov (2017, «Precise neo trad by Jason James Smith»); Green (2018); Novikov (2023, entrevista a Adriaan Machete); Novikov (2024). [Li]
-8. Tattoo Life Crew: 2021 (entrevistas a Krish Trece, Oash, Debora Cherrys y Daniels Bauti), 2021 (galería), 2022 («The riveting imagery…»). [Li]
-9. AEMPS. (2021, 3 de diciembre). *Entrada en aplicación del Reglamento 2020/2081…* (COS 9/2021). [Li]
-10. Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. *LegalToday*. [Li]
+1. McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland]. SURE.
+2. Force, W. R. (2022). Tattooing in the age of Instagram. Deviant Behavior, 43(4), 415–431. https://doi.org/10.1080/01639625.2020.1801176
+3. Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].
+4. El Progreso. (2023, 3 de agosto). Tatuajes: un arte que viaja en la piel y que hace viajar a las personas.
+5. Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. Legal Today.
+6. Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE n.º 97, 22 de abril de 1996.
+7. Art Institute of Chicago. (s. f.). Zodiaque (La Plume), Alphonse Mucha, 1896–97 [Ficha del objeto 1925.844; dominio público].
+8. Fjellstad, L. H. (s. f.). Alfons Mucha. En Store norske leksikon.
 
 ---
 
-## 7. Fine Line
+## Fine Line
 
-*Fine Line (línea fina · single needle · micro-realismo)*
+### En 10 segundos
 
-**Nivel de verificación (por bloques):** historia y referentes (Mahoney, Woo, JonBoy, Doy): **Medio-alto** · Mr. K: **Medio** · Corea: **Alto** · envejecimiento: **Medio como mecanismo, nulo como predicción** · técnica numérica: **🛠 *(convención de oficio, sin validar)*** · propiedad intelectual: **Medio**. Fuentes leídas en extractos, ninguna íntegra.
+**Qué es.** Tatuaje de trazo muy fino y limpio, hecho con una sola aguja o una agrupación mínima. Suele ser pequeño, negro y casi sin sombra. Hereda la aguja única del tatuaje chicano y carcelario de California.
 
-### 7.1. Historia y maestros
+**Se reconoce por**
+- Línea muy fina, pareja y limpia.
+- Tamaño pequeño y motivo suelto.
+- Negro; a veces, color.
+- Sombra mínima o ninguna.
+- Flores, letra fina y signos mínimos.
 
-- **Dos sentidos del término.** No deben confundirse:
-  - **A. Fine line chicano / black & grey (años 70–90)** [H] ✅: aguja única, realismo en grises. "A single needle meant finer lines" (Meraji/NPR, 2018). Negrete llevó el "elegant black and gray fine line tattooing from prison to the public" (Mifflin, 2013) [AT]. Ver la ficha Chicano.
-  - **B. Fine line contemporáneo (década de 2010 a hoy; tema de esta ficha)** [H] ✅: pieza pequeña, minimalista, a veces en color. NYT (2016), sobre JonBoy: aguja única, fine line, "tiny tattoos"; Scott (2017): "minimalistic, fine line tattoos". Reuters (2022) atribuye "fine-line designs" a los K-tattoos.
-- **Origen del sentido B:** Los Ángeles, Nueva York y Seúl, década de 2010. Síntesis del canon [AT].
-- **Maestros clave:**
-  - **Mark Mahoney.** Pionero del *single needle* black & grey y dueño del Shamrock Social Club. *Fuentes: Ogilvie, LA Weekly, 2015; MoMA, 2013 (biografía de colaborador, no juicio curatorial); Tattoo Life, 2018 (📰).* ✅ [AT] "pioneer" y "founding father".
-  - **Dr. Woo (Brian Woo).** Aprendiz de Mahoney, "a black-and-gray tattooist with a specialty in single-needle fine lines" (Bauck, 2018). Estudio de celebridades en L.A. *Fuentes: Ogilvie, LA Weekly, 2015; Bauck, Fashionista, 2018.* ✅
-  - **JonBoy (Jonathan Valena).** Nueva York, piezas diminutas de aguja única. Fama por Instagram y por un punto blanco en el dedo de Kendall Jenner. *Fuentes: NYT, 2016; Scott, Global News, 2017; Tietjen, WWD, 2019.* ✅
-  - **Doy (Kim Do-yoon).** Fine line coreano. Tatuó a Brad Pitt. En 2022 lideraba un sindicato de 650 tatuadores (Reuters, 2022) y litigó contra la prohibición. *Fuentes: Reuters, 2022; Japan Times, 2022; Kuhn, NPR, 2025.* ✅
-  - **Mr. K (Sanghyuk Ko).** Micro-retratos de aguja única, Bang Bang (Nueva York). *Fuentes: Kimball, Design Milk, 2016; Pantin, Coveteur, 2017.* ⚠️
-  - *Excluido:* **Sean from Texas** (Inked, 2016, 📰: blackwork ilustrativo).
-- **Linaje:**
-  - **Cadena 1:** aguja única carcelaria → Good Time Charlie's, East L.A. (mediados de los 70) [H] ✅.
-  - **Cadena 2:** Mahoney → Dr. Woo, su aprendiz ✅. JonBoy cita a Woo como **inspiración** (Tietjen, 2019; Bauck, 2018) [AT]; no consta aprendizaje.
-  - **Contacto entre ambas** [AT] ⚠️: Mahoney trabajó en "Tattooland in East L.A." (Schonberger, s.f.) y, según él, en East L.A. con Mike Brown y Jack Rudy (Bedwell, s.f.). "Tattooland" y Good Time Charlie's son el mismo estudio (Nichols, *Los Angeles Magazine*, 2012; ver ficha Chicano). No constan fechas ni que aprendiera allí.
-  - **Instagram** reorganizó el oficio (Force, 2022) ⚠️. Según Doy, con intérprete, los coreanos crearon allí "a big new wave in the global tattoo industry" (Kuhn/NPR, 2025) [AT].
-  - **Corea del Sur** [H]. **Desde el 21-5-2026, el tatuaje habitual, artístico o cosmético, hecho por no médicos no es ejercicio ilegal de la medicina. Desde el 29-10-2027 hará falta licencia de tatuador.** *Información a 23-12-2026; no es asesoramiento legal.*
-    - **22-5-1992:** el Tribunal Supremo trata como acto médico el tatuaje de cejas y pestañas (91도3219); en 2004, también el artístico (2004도673) (law.go.kr; Hong, 2025) ✅.
-    - **31-3-2022:** el Constitucional mantiene la prohibición por **5 a 4** (Reuters, 2022; Foley, 2022) ✅; la reafirma el 21-7-2022 (Lee, 2022) ⚠️.
-    - **28-10-2025:** se promulga la **Ley del Tatuador (n.º 21070)**, aprobada el 25-9-2025 y en vigor el **29-10-2027**. Prevé hasta dos años de registro provisional y aplazamiento de la licencia (law.go.kr) ✅; quién podrá acogerse está en borrador. Pena por tatuar sin licencia: hasta 1 año de prisión o 10 millones de wones (Money Today, 23-5-2026) ⚠️.
-    - **21-5-2026:** el Supremo en pleno cambia su doctrina por unanimidad (13–0) en dos sentencias: 2021도15611 (cosmético) y 2022도13370 (artístico, un *lettering*). **Anula las condenas y devuelve los casos; no absuelve** ✅. Siguen siendo punibles las lesiones por negligencia y las faltas de higiene (Newsis, 2026; Choi, 2026) ✅.
+**No confundir con**
+- **Chicano:** comparten la aguja única. El chicano tiene repertorio, letra, gris suave e historia propios.
+- **Realismo:** construye con sombra. El microrrealismo es subestilo suyo, aunque comparta tamaño.
+- **Cyber sigilism:** línea también fina, pero afilada, agresiva y abstracta.
+- **Ignorant:** puede compartir trazo fino y sin sombra; su dibujo es torpe a propósito.
+- **Ilustrativo:** imita una técnica de dibujo: trama, punto o boceto.
 
-### 7.2. Principios técnicos
+**Ojo con**
+- La línea engorda con facilidad si la aguja entra de más.
+- Manos, dedos, pies y cara interna del muslo conservan peor el trazo.
+- Enseña piezas curadas: en Instagram casi todas están recién hechas.
 
-- **Línea:** aguja única o agrupación mínima [H] ✅ (Meraji/NPR, 2018; NYT, 2016). "such fine black lines that they appear gray" (Ogilvie, 2015, sobre Mahoney).
-- **Color:** sobre todo negro (Bauck, 2018; Ogilvie, 2015). El color es admisible en la rama coreana ("bold colours", Reuters, 2022) ⚠️ (fuente única).
-- **Sombreado:** en el sentido A, grises suaves. En el B, a menudo solo trazo 🛠 *(convención de oficio, sin validar)*.
-- **Composición:** formato pequeño y discreto 🛠 *(convención de oficio, sin validar)*. La clientela de Doy prefiere piezas pequeñas y delicadas (Kuhn/NPR, 2025) ⚠️. No es norma.
-- **Motivos y simbología:** no hay código simbólico fijo. Repertorio documentado:
-  - Botánica: "a delicate wildflower sweeping over a forearm" (*Japan Times*, 2022, sobre Doy) ⚠️.
-  - Puntos y signos mínimos (NYT, 2016) ⚠️.
-  - Micro-retrato de mascotas (Kimball, 2016) ⚠️.
-  - Lettering fino: 🔎.
-- **Envejecimiento** (solo literatura revisada):
-  - Los macrófagos dérmicos capturan, liberan y recapturan el pigmento "without any tattoo vanishing" (Baranska et al., 2018; ratón) ⚠️.
-  - El pigmento puede llegar a los ganglios linfáticos en humanos (Schreiver et al., 2017; Jack et al., 2005) ✅.
-  - Blowout: halo borroso, normalmente temprano, atribuido a pigmento demasiado hondo, en la grasa subcutánea (Cao et al., 2023; Chalarca-Cañas et al., 2024) ✅.
-  - La luz puede degradar los pigmentos (Schreiver y Luch, 2016, editorial) ⚠️.
-  - **No se ha localizado ningún estudio revisado sobre la longevidad de la línea fina.** El modelo de Eames (UCL, 2011) no es literatura clínica ⚠️. No se publican cifras de años.
+### Historia y maestros
 
-### 7.3. Rasgos habituales y señales para revisar
+**El nombre tiene dos usos** ✅. Separarlos es criterio del canon 🛠: Dr. Woo llama igual a los dos ⚠️.
+- **(a) De origen.** La línea de aguja única hecha en cárceles de California, que Good Time Charlie's Tattooland llevó al estudio en East Los Angeles hacia 1975 ✅. Ver Chicano.
+- **(b) Actual, el de esta ficha.** La pieza pequeña y limpia que se populariza en la década de 2010 ✅. Así la llama la prensa general ✅. «Fineline» es categoría en Orlando 2025; en Villain Arts, no 📰.
 
-- **Qué lo define (rasgos habituales):**
-  1. Aguja única o agrupación mínima, con trazo limpio y continuo ✅.
-  2. Escala pequeña o detalle a escala reducida ✅.
-  3. Predominio del negro ✅; color opcional ⚠️.
-  4. Mucha piel libre: la pieza respira 🛠 *(convención de oficio, sin validar)*.
-  5. Legible al curar, no solo en la foto fresca 🛠 *(convención de oficio, sin validar)* (Mic, 2022: Instagram muestra sobre todo piezas frescas ⚠️).
-- **Qué lo rompe (señales para revisar, no para rechazar):**
-  1. Contorno grueso de tradicional 🛠 *(convención de oficio, sin validar)*.
-  2. Blowout: halo borroso alrededor del trazo (§2) ✅.
-  3. Exceso de detalle en un tamaño que no lo admite 🛠 *(convención de oficio, sin validar)*. Las piezas pequeñas "can rub away" (NYT, 2016) [AT].
-  4. Confundirlo con el chicano (sentido A) o venderlo como tal ✅.
-  5. Copiar composiciones de artistas vivos (§6).
+**Fechas leídas.** Ninguna es el origen.
+- Hacia 1986: Brian Everett abre Route 66 Fine Line Tattoo en Albuquerque ⚠️.
+- 1997: Fineline Tattoo abre a la calle en Nueva York ⚠️; su fundador tatuaba a escondidas desde 1976 ✅.
+- 2002: NPR llama «fine-line» a la técnica carcelaria del negro rebajado ⚠️.
+- Febrero de 2014 (según la dirección web): primer uso leído para (b), en *Into The Gloss*, que hace a Dr. Woo responsable de su popularidad entre clientela de moda ⚠️.
 
-### 7.4. Vocabulario técnico (inglés — español)
+**En la academia.** No hemos encontrado el nombre en lo leído de McDade (2021), Force (2022) y Jerrentrup (2025) 📏. Force asocia las líneas negras finas a la cárcel y al estudio chicano ⚠️.
 
-- fine line tattoo — tatuaje de línea fina
-- single needle — aguja única
-- black and grey — negro y gris
-- micro tattoo / tiny tattoo — microtatuaje / tatuaje diminuto
-- minimalist linework — trazo minimalista
-- delicate botanical — botánica delicada
-- micro portrait — micro-retrato
-- dotwork accent — acento de puntos
-- negative space — espacio negativo
-- thin script lettering — rotulación fina caligráfica
-- healed tattoo — tatuaje curado
-- K-tattoo, Korean fine line — fine line coreano
-- clean continuous line — línea limpia continua
-- **Prohibido en prompts:** nombres de tatuadores vivos.
+**De (a) a (b)**
+- La patente de O'Reilly (1891) ya admite una sola aguja ✅.
+- **Mark Mahoney** (Hollywood). Se le considera pionero de la aguja única en negro y gris ✅. Cuenta que en 1980 llegó a Long Beach, que en el Pike Colonel Todd le montó una máquina de una aguja, y que después trabajó en East L.A. con Jack Rudy ⚠️. Todd prefería sacar la línea fina con tres agujas apretadas, según él ⚠️.
+- **Dr. Woo** (Brian Woo, Los Ángeles). Su aprendiz ✅. Cuenta que pasó de ocho agujas a una ⚠️. Es el enlace documentado entre los dos sentidos ✅.
+- El tatuaje diminuto es anterior a Instagram: un tatuador recuerda los de Anil Gupta en Nueva York en los 90 ⚠️.
 
-### 7.5. Fuentes principales (10)
+**Otros referentes.** Nadie consta como inventor 📏.
+- **JonBoy** (Jonathan Valena, Nueva York): piezas diminutas ✅. Se declara inspirado por Woo; no consta aprendizaje ⚠️.
+- **Eva Krbdk** (Havva Karabudak, Nueva York): línea fina a color y piezas diminutas ✅.
+- **Doy** (Kim Do-yoon, Corea del Sur): conocido por su línea fina; tatuó a Brad Pitt ✅. En 2022 dirigía un sindicato de 650 tatuadores ⚠️.
+- **Mr. K** (Sanghyuk Ko, Nueva York): mascotas diminutas con aguja única ✅.
 
-1. Meraji, S. M. (12-4-2018). The roots of black and gray realism tattoos. *NPR*.
-2. Ogilvie, J. P. (6-5-2015). Hi, this is tattoo artist Dr. Woo's office… *LA Weekly*.
-3. Bauck, W. (13-8-2018). How Dr. Woo set the bar for a generation of tattoo artists. *Fashionista*.
-4. *The New York Times* (4-12-2016). Perfil de JonBoy (vía *Malay Mail*).
-5. Reuters (2022) y VOA (2022) son 1 fuente.
-6. Hong, Y. (25-9-2025). S. Korea legalizes tattooing by nonmedical professionals after 33 years. *Korea Herald*.
-7. Choi, J. (22-5-2026). Landmark Supreme Court ruling says tattooing by nondoctors is legal. *The Korea Herald*. https://www.koreaherald.com/article/10743812 **[P]**
-8. Baranska et al. (2018) y Collin (2018) son 1 hallazgo.
-9. Cao, E. M., et al. (2023). An atypical migration pattern of tattoo pigment. *Cureus, 15*(6), e40640. **[P]**
-10. Ministerio de Legislación de Corea (law.go.kr). 문신사법 [Ley del Tatuador], Ley n.º 21070: promulgada el 28-10-2025, en vigor el 29-10-2027. https://www.law.go.kr/LSW/lsRvsRsnListP.do?lsId=014953 **[P]**
+**Instagram** cambió el trabajo y la clientela de todo el oficio ✅; a este estilo le sirvió de escaparate ✅. Los «K-tattoos» coreanos se conocen fuera por la línea fina y el detalle delicado ✅.
+
+**Corea del Sur.** *Información a 25-12-2026; no es asesoramiento legal.*
+- **1992 y 2004.** El Supremo trata como acto médico el tatuaje de cejas y pestañas, y después el artístico ✅. El 31-3-2022 el Constitucional lo mantiene, por 5 a 4 ✅.
+- **28-10-2025.** Se promulga la Ley del Tatuador (n.º 21070). Desde el **29-10-2027** harán falta licencia y local registrado, con un régimen provisional de hasta dos años ✅. Tatuar sin licencia o fuera de un local autorizado: hasta 1 año de prisión o 10 millones de wones ⚠️.
+- **21-5-2026.** El Supremo, por unanimidad, deja de tratar como medicina ilegal el tatuaje habitual hecho por no médicos. Anula dos condenas y devuelve los casos; no absuelve ✅. Las lesiones por negligencia y las faltas de higiene siguen siendo punibles ✅.
+
+### Principios técnicos
+
+- **Línea.** Una sola aguja o una agrupación fina de contorno ✅. La aguja única da un trazo más fino ✅. Limpia, precisa y delicada ✅.
+- **Color.** Base negra ✅. El color cabe ✅.
+- **Sombreado.** En el reglamento de Orlando, mínimo, sin línea gruesa ni zonas pesadas ⚠️. En el sentido (a), grises suaves ✅.
+- **Composición.** Formato pequeño ✅. Mucha piel libre 🛠.
+- **Motivos.** Flores y plantas ✅. Puntos, cruces, corazones ✅. Letra fina ✅. Microilustración, según Orlando ⚠️. Sin código simbólico propio localizado 📏.
+
+**Ejecución y paso del tiempo**
+- Demasiado hondo, el contorno se emborrona; demasiado superficial, la tinta se pierde ✅ (Kristensen, 2015, p. 34).
+- La línea fina es más propensa al *blowout* y queda más gruesa de lo previsto ⚠️ (McDade, p. 190). Es un halo borroso que suele salir pronto y se atribuye a pigmento en la grasa ✅.
+- El detalle pequeño se pierde antes que la línea gruesa ✅. Lo dicen un modelo matemático (Eames, 2011) y la práctica de un tatuador (McDade). Nadie lo ha medido en personas 📏: aquí no se dan años.
+- Manos, dedos y pies conservan peor el dibujo ✅; también la cara interna del muslo ⚠️.
+- Pieza pequeña, poco detalle ⚠️ (McDade, p. 164). Nombres y fechas necesitan tamaño ⚠️ (p. 117).
+- **Antes de tatuar, resuelve** 🛠: aguja y calibre; qué letra o detalle no cabe; y si el retoque entra en el precio.
+
+### Rasgos habituales y señales para revisar
+
+**Rasgos habituales.** Orientan; ninguno excluye.
+1. Aguja única o agrupación mínima, con trazo limpio ✅.
+2. Tamaño pequeño ✅.
+3. Negro como base; color opcional ✅.
+4. Sombra mínima ⚠️ y mucha piel libre 🛠.
+
+**Señales para revisar, no para rechazar**
+1. Línea gruesa o zonas muy sombreadas ⚠️.
+2. Halo borroso alrededor del trazo ✅.
+3. Demasiado detalle para el tamaño: simplificar o agrandar ⚠️.
+4. Presentarla como chicana, o al revés ✅.
+5. Retrato en miniatura hecho con sombra: puede ser microrrealismo ⚠️.
+
+### Vocabulario técnico (inglés — español)
+
+|Inglés|Español|
+|---|---|
+|fine line tattoo|tatuaje de línea fina|
+|single needle|aguja única|
+|clean continuous line|línea limpia continua|
+|minimalist linework|trazo minimalista|
+|black and grey|negro y gris|
+|tiny tattoo|tatuaje diminuto|
+|delicate botanical|botánica delicada|
+|thin script lettering|letra script fina|
+|micro-illustration|microilustración|
+|dotwork accent|acento de puntos|
+|minimal shading|sombra mínima|
+|negative space|espacio negativo|
+|healed tattoo|tatuaje curado|
+|Korean fine line|línea fina coreana|
+
+**Fuera de los prompts:** nombres de tatuadores vivos y de famosos.
+
+### Para ampliar
+
+1. Kreighbaum, A. (2014, febrero). Dr. Woo’s tattoo basics [Entrevista]. Into The Gloss.
+2. McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].
+3. The New York Times. (2016, 4 de diciembre). [Perfil de JonBoy; reproducido en Malay Mail como «Tattoo artist JonBoy on how a white dot on Kendall Jenner’s finger changed his…»].
+4. Steinkopf-Frank, H. (2022, 25 de mayo; act. 20-2-2024). A fine line: Why low-commitment tattoos are everywhere. Mic.
+5. Ogilvie, J. P. (2015, 6 de mayo). Hi, this is tattoo artist Dr. Woo’s office. Our next appointment is in four months. LA Weekly.
+6. Reuters. (2022, 31 de marzo). S. Korean court upholds tattooing ban. (Leído en Cyprus Mail).
+7. Force, W. R. (2022). Tattooing in the age of Instagram. Deviant Behavior, 43(4), 415–431. https://doi.org/10.1080/01639625.2020.1801176
+8. Scott, K. (2017, 28 de julio). Meet JonBoy: The tattoo artist who’s tattooed Justin Bieber and many other celebrities. Global News.
 
 ---
 
-## 8. Ornamental / Mandala
+## Ornamental
 
-*Ornamental / Mandala (mandala, patrón geométrico y decorativo, dotwork ornamental)*
+### En 10 segundos
 
-**Nivel de verificación (por bloques):**
-- Alto ✅: significado religioso (mandala, yantra, Om), mehndi, casos de conflicto religioso.
-- Medio-alto: propiedad intelectual (no es asesoramiento legal; jurisprudencia en resúmenes).
-- Bajo ⚠️/[L]: historia del estilo (solo testimonios).
-- Sin validar 🛠 *(convención de oficio, sin validar)*: técnica y números.
+- **Qué es:** familia de tatuaje en la que manda el ornamento: patrón geométrico, mandala, encaje, filigrana. Lo ordenan la simetría y la repetición.
+- **Se reconoce por:** patrón en lugar de figura; simetría, radial o de espejo; un módulo que se repite; mucho detalle, en línea o en puntos; dibujo que sigue las curvas del cuerpo.
+- **No confundir con:**
+  - *Blackwork*: lo define el negro; a esto, el patrón. Una pieza puede ser las dos cosas.
+  - *Fine line*: comparte la línea fina, pero dibuja motivos sueltos.
+  - *Cyber sigilism*: trazo afilado que fluye, sin módulo repetido.
+- **Ojo con:**
+  - Mandala de culto, yantra, Om y deidades son religión viva: con contexto, nunca de adorno.
+  - La henna (mehndi) no es un tatuaje.
+  - Deja aire en el centro: el detalle pequeño se pierde antes que la línea gruesa.
 
-> **Aviso:** no se ha localizado (a 23-12-2026) ningún estudio académico ni de museo sobre este estilo; se separa lo documentado (tradiciones de origen) de los testimonios.
+### Historia y maestros
 
-### 8.1. Historia y maestros
+### El nombre
+- **«Ornamental»** es etiqueta del sector: *Inked*, *Skin Deep*, Tattoodo, concurso de Orlando 📰. Tres trabajos académicos sobre estilos no la recogen ✅.
+- **Uso fechado más antiguo leído** de «ornamental» como estilo: *Inked*, 30-4-2019 ⚠️. «Geometric» es anterior: la prensa general lo usa en 2015 y 2017 ✅, y Cliff Raven trataba el tatuaje negro geométrico en 1982 ⚠️.
+- **«Mandala»** en un tatuaje: 25-1-2011, artículo de *The Guardian* leído en el *Taipei Times* ⚠️.
+- Orlando juzga «Ornamental/Geometric»; Villain Arts, «Geometric/Tribal» 📰.
 
-- **Origen:**
-  - **Mandala budista** [H] ✅: en el budismo Vajrayāna y el bön es la **morada cósmica de una deidad**, un círculo con un cuadrado inscrito y la deidad en su palacio; se usa en **iniciaciones** presididas por un lama, en visualización y en ofrendas (Rubin, 2022; Henss, 2023). Un lama citado por Brauen: "The mandala is fundamentally something secret" (Pal, 1998).
-  - **Yantra hindú** [H] ✅: "a sacred dwelling or receptacle that contains the essence of a divine being"; recibe ofrendas, y su punto central es "point of origin and return" (AGNSW, s. f.). Yantra y mandala se usan a menudo como sinónimos (Zeiler, 2018).
-  - **Ornamento en las artes decorativas** [H]: Owen Jones, *The Grammar of Ornament* (1856) ✅ (V&A, 2024; Met, 2018); Gombrich (1979): enmarcar, rellenar, enlazar ⚠️ (Zerner, 1979).
-  - **Mehndi** [H] ✅: tinte vegetal; **no es tatuaje** (FDA, 2024; AEMPS, 2015). Arte corporal femenino vivo en el norte de la India ⚠️ (Jain, 2020). Según la AEMPS, la mancha natural es rojo castaño y dura 3–4 días; la PPD, habitual en la "henna negra", está **prohibida sobre la piel** (AEMPS, 2015, 2021). En EE. UU. la henna solo está aprobada como tinte capilar (FDA, 2024).
-- **Maestros clave:**
-  - **Thomas Hooper** — [H] mandalas, hojas de acanto y calaveras como motivos; obra "heavily laden with Eastern religious imagery and geometric patterns". [AT] Influencias: arte budista tibetano, William Morris, Christopher Dresser. *Fuentes: Harris, "Needles and skins", The Guardian/Taipei Times, 2011; Hypebeast, n.º 16, 2017.* ✅ (solo los motivos)
-  - **Xed LeHead** — [L] "pioneer of geometric dotwork tattooing", en palabras de una colega; Into You (c. 2002) y Divine Canvas (2009). Fallecido, según prensa local (Kingham, 2025) ⚠️. *Fuentes: Kaviani, Dazed, 2017; Schonberger, Complex, 2013.* ⚠️ (testimonios del mismo círculo)
-  - **Jondix** — [H] grabados de "Eastern-influenced patterning" con deidades y objetos rituales. *Fuente: Schonberger, Complex, 2013.* ⚠️
-  - **Custodios de tradiciones vivas, no maestros del estilo:** monjes tibetanos, artistas de mehndi de Jaipur, maestros de *sak yant*.
-- **Linaje:**
-  - Jung leyó el mandala como símbolo del "sí-mismo" [H] ✅ (Yogo, 2001; Parent, ARAS, s. f.). Que no atendiera a su contexto ritual es juicio de Yogo [AT] ⚠️. Que lo popularizara en Occidente, y que la ola reciente venga de la diáspora tibetana, lo dice solo Pal (1998) [AT] ⚠️.
-  - c. 2000: blackwork ornamental londinense (Into You), fuente interesada ⚠️.
-  - Desde c. 2002 (según testimonio publicado en 2017): dotwork geométrico asociado a Xed LeHead [AT] ⚠️.
+### Familia, no estilo
+Lo leído fija dos de cinco variables: forma (patrón) y composición (simetría o repetición). Línea, paleta y sombra quedan abiertas 🛠. Dentro caben:
+- **Rama geométrica:** retículas con círculos, hexágonos y pentágonos ⚠️.
+- **Rama de encaje, joyería y filigrana** 📰, también en color ⚠️.
 
-### 8.2. Principios técnicos
+El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotradicional ✅. El **dotwork**, técnica.
 
-- **Línea:** fina o media, en negro; líneas concéntricas y radiales 🛠 *(convención de oficio, sin validar)*. Más separación cerca del centro porque la tinta se extiende con el tiempo (Molenaar, 2022, comercial) ⚠️ 🛠 *(convención de oficio, sin validar)*.
-- **Color:** solo negro según una tatuadora del género (Rimmer, *Skin Deep*, s. f.) 📰 [AT]; el color es variante 🛠 *(convención de oficio, sin validar)*.
-- **Sombreado:** **dotwork**: tono por densidad de puntos, como el grabado *stipple* (Fitzwilliam, s. f.) [H]; la aplicación al tatuaje es 🛠 *(convención de oficio, sin validar)*.
-- **Composición:** **simetría radial** desde un centro; repetición de un módulo. Diseño en app de simetría y *stencil* térmico (Molenaar, 2022) ⚠️.
-- **Motivos y simbología:**
-  - Mandala de deidad, yantra, Om: **significado religioso documentado** ✅.
-  - "Energía", "equilibrio", "sanación": lectura jungiana o *new age* [L].
-  - Patrón geométrico, encaje, filigrana, ornamento de henna: **sin significado fijo** [L].
+### Lo que consta
+- Sin fundador ni fecha de origen probados.
+- **1993:** Alex Binnie abre Into You en Londres ✅≠; McDade dice 1990.
+- **1999–2000:** autorretrato de Lee Wagstaff, tatuado a partir de símbolos y patrones religiosos (V&A) ✅.
+- **c. 2002:** Xed LeHead tatúa en Into You, según una colega ⚠️.
 
-### 8.3. Rasgos habituales y señales para revisar
+**Referentes**
+- **Thomas Hooper:** mandalas, geometría, acanto e imaginería oriental ✅. Cita el arte budista tibetano y a William Morris 📰.
+- **Xed LeHead:** dos tatuadores de su entorno lo llaman pionero 📰. Fallecido, según prensa local (2025) ⚠️.
+- **Jondix:** patrones de influencia oriental, deidades y objetos rituales ⚠️.
 
-- **Qué lo define (rasgos habituales) 🛠 *(convención de oficio, sin validar)*:**
-  1. Simetría radial o repetición modular.
-  2. Línea fina y/o punteado.
-  3. En el mandala, centro claro; encaje, cenefa y filigrana pueden no tenerlo.
-  4. Predomina el patrón, aunque conviva con figuras (Hooper: mandalas y calaveras).
-- **Qué lo rompe (señales para revisar, no para rechazar) 🛠 *(convención de oficio, sin validar)*:**
-  1. Asimetría involuntaria o *stencil* deformado por la curvatura.
-  2. Centro tan denso que se empasta.
-  3. Llamar "henna" o "mehndi" a un tatuaje permanente.
-- **Norma ética del canon (política de uso, no definición del estilo):**
-  1. Mandala **de invención**, no copia de uno de culto.
-  2. No usar deidades, Om ni yantras con nombre como "adorno".
-  3. No inventar significados religiosos.
-  4. **Colocación: aviso, no prohibición. Solo imágenes budistas e hindúes.** En pies, piernas o bajo la cintura, avisar al cliente de que puede ofender en India ✅ (TIME, 2015; The News Minute, 2015) y Tailandia ⚠️ (NPR, 2011); decide él. No es ley ni regla universal: los shan de Birmania se tatuaban de cintura a rodilla, con elementos budistas según se ha propuesto (Pitt Rivers Museum, 2011). No afecta a otras religiones ni al traje japonés.
+### De dónde sale el repertorio
+- **Patrón y encaje:** libros de patrones de 1524 y 1597 ✅; *The Grammar of Ornament*, de Owen Jones (1856) ✅.
+- **Mandala budista:** diagrama sagrado del universo para la iniciación, la visualización y la meditación ✅; muestra la morada de una deidad ⚠️. **Yantra hindú:** diagrama ritual que recibe ofrendas ✅.
+- **Jung** vio en el mandala un símbolo del «sí-mismo» ✅: psicología, no budismo.
+- **India.** Hay un precedente geométrico: a principios del siglo XX los tatuadores korava del sur llevaban muestrarios de línea continua, muchos iguales a los *kolam* del umbral de casa ✅ (Layard, 1937; Krutak, 2022). El censo de 1901 los une a Ganesha y al mal de ojo ⚠️: no son adorno neutro. No son mandalas ni yantras: como tatuaje, no salen en los cuatro trabajos leídos sobre la India 📏.
+- El **sak yant** del Sudeste Asiático sí es tatuaje ritual con yantras: tradición viva, con maestros propios ⚠️.
+- **Mehndi:** tinte vegetal, no tatuaje ✅.
 
-### 8.4. Vocabulario técnico (inglés — español)
+### Principios técnicos
+
+- **Línea:** fina o media y pareja; en el mandala, concéntrica y radial 🛠. Más espacio cerca del centro ⚠️: el detalle pequeño se pierde antes que la línea gruesa ✅.
+- **Color:** sobre todo negro 📰.
+- **Sombreado:** el punteado (dotwork) hace la imagen o la sombra con puntos ✅, con agujas redondas a voltaje bajo ⚠️.
+- **Composición:** simetría y repetición de un módulo 📰; el dibujo sigue el cuerpo 📰. La simetría se dibuja también con ayuda digital ✅.
+- **Antes de tatuar, resuelve** 🛠: dónde va el centro; la simetría, con el cliente de pie; y si el calco va en una pieza o por zonas.
+- **Motivos:** encaje, filigrana, joya 📰. Mandala de deidad, yantra y Om tienen significado religioso ✅. A un patrón o mandala de invención el canon no le asigna ninguno; «energía» o «sanación» son lecturas populares 🛠.
+
+### Rasgos habituales y señales para revisar
+
+> Orientan; nunca sirven para rechazar un diseño.
+
+**Rasgos habituales**
+1. Simetría o repetición de un módulo 📰.
+2. Predomina el patrón, aunque conviva con figuras 🛠. El concurso de Orlando las excluye ⚠️.
+3. Línea fina o media 🛠, o punteado ✅.
+4. El dibujo sigue el cuerpo 📰.
+5. En el mandala, centro claro; encaje, cenefa y filigrana pueden no tenerlo 🛠.
+
+**Señales para revisar**
+1. Asimetría involuntaria, o calco deformado por la curva del cuerpo 🛠.
+2. Centro tan denso que puede empastarse ⚠️.
+3. Llamar «henna» o «mehndi» a un tatuaje permanente ✅.
+4. Vender el mandala como tradición india antigua: nada de lo leído lo sostiene 🛠.
+
+**Norma ética (política de uso, no definición)**
+1. Mandala **de invención**, no copia de uno de culto.
+2. No usar deidades, Om ni yantras con nombre como «adorno».
+3. No inventar significados religiosos.
+4. **Colocación: aviso, no prohibición.** Lo que consta: en Bangalore (2015), un turista con una diosa hindú en la espinilla acabó escribiendo una disculpa; la comisaría negó los hechos ✅≠. En Tailandia puede ofender una imagen budista por debajo de la cintura ⚠️ (NPR, 2011). Por prudencia, el canon avisa en los dos países para imágenes budistas e hindúes en pies, piernas o bajo la cintura 🛠. Decide el cliente.
+
+### Vocabulario técnico (inglés — español)
 
 - ornamental tattoo — tatuaje ornamental
+- geometric pattern — patrón geométrico
 - mandala pattern — patrón mandala
 - radial symmetry — simetría radial
-- dotwork / stippling — punteado
-- fine linework — línea fina
+- mirror symmetry — simetría de espejo
 - concentric rings — anillos concéntricos
-- geometric pattern — patrón geométrico
+- dotwork / stippling — punteado (técnica)
+- fine linework — línea fina
 - lace pattern — patrón de encaje
 - filigree ornament — ornamento de filigrana
 - jewelry-inspired ornament — ornamento inspirado en joyería
 - henna-inspired pattern (permanent tattoo) — patrón inspirado en henna (tatuaje permanente)
 - black ink only — solo tinta negra
 - negative space — espacio negativo
-- **No generar sin contexto** (imágenes sagradas budistas e hindúes; la iconografía cristiana del repertorio chicano no entra)**:** "Buddha", "Ganesha", "Kali" u otra deidad; "Om symbol"; "Sri Yantra" u otro yantra con nombre; "Kalachakra mandala"; "sak yant"; "sacred / spiritual / healing mandala".
-- **Hay contexto si se cumplen las tres:** (1) el encargo nombra el motivo y su tradición; (2) una persona del estudio lo revisa y aprueba; (3) el cliente conoce su significado y, si procede, el aviso de colocación. Si falta una, la app no genera: lo pasa a una persona. **La app no pregunta ni guarda la religión de nadie.**
-- **Esvástica** (*swastika*, *svastika*, *manji*, 卍, 卐): signo sagrado en hinduismo, budismo y jainismo ✅ (USHMM, 2025; Balbir, JAINpedia, s. f.). Las apps no la generan automáticamente porque se confunde con la nazi, restringida por ley en Alemania y otros países europeos; el encargo de un practicante lo atiende una persona.
 
-### 8.5. Fuentes principales (10)
+**No generar sin contexto:** imágenes sagradas budistas e hindúes (la iconografía cristiana del repertorio chicano no entra). "Buddha", "Ganesha", "Kali" u otra deidad; "Om symbol"; "Sri Yantra" u otro yantra con nombre; "Kalachakra mandala"; "sak yant"; "sacred / spiritual / healing mandala".
 
-1. Art Gallery of New South Wales. (s. f.). *Yantras*.
-2. Rubin Museum of Art, Project Himalayan Art. (2022). *Mandala* [glosario].
-3. Metropolitan Museum of Art. (2024). *Mandalas: Mapping the Buddhist art of Tibet* [exposición].
-4. Victoria and Albert Museum. (2024). *Owen Jones and The Grammar of Ornament*.
-5. AEMPS. (2015). [Tatuajes de henna], COS 2/2015. · AEMPS. (2021). *Henna negra*, COS 1/2021.
-6. USHMM. (2025). *History of the swastika*.
-7. Pal, P. (1998). Vivid symbols with secret lives [Reseña de Leidy y Thurman]. *Times Higher Education*. **[Í]**
-8. Yogo, R. (2001). *Jung and Buddhism* [Tesis doctoral, University of Kent]. **[P]**
-9. Zeiler, X. (2018). Yantra. En *Encyclopedia of Indian Religions*. Springer. **[P]**
-10. TJUE. (2019). *Cofemel*, C-683/17 [sentencia, ap. 29–32 y 53–55 **[P]**; comunicado n.º 109/19].
+**Hay contexto si se cumplen las tres:** (1) el encargo nombra el motivo y su tradición; (2) una persona del estudio lo revisa y aprueba; (3) el cliente conoce su significado y, si procede, el aviso de colocación. Si falta una, la app no genera: lo pasa a una persona. **La app no pregunta ni guarda la religión de nadie.**
+
+**Esvástica** (*swastika*, *svastika*, *manji*, 卍, 卐): signo sagrado en hinduismo, budismo y jainismo ✅. Las apps no la generan automáticamente porque se confunde con la nazi, restringida por ley en Alemania y otros países europeos ⚠️; el encargo de un practicante lo atiende una persona.
+
+### Para ampliar
+
+1. McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].
+2. Layard, J. (1937). Labyrinth ritual in South India: Threshold and tattoo designs. Folklore, 48(2), 115–182. https://www.jstor.org/stable/1257243
+3. Agencia Española de Medicamentos y Productos Sanitarios. (2015, 10 de junio). [Tatuajes de henna], COS 2/2015 [Nota informativa].
+4. Hypebeast. (2017). Renowned tattoo artist Thomas Hooper on the psychology of ink. Hypebeast Magazine, 16.
+5. Kaviani, F. (2017, 2 de marzo). [Entrevista a la tatuadora Touka Voodoo]. Dazed.
+6. Krutak, L. (2022). India: Land of eternal ink (ed. revisada; original de 2009). larskrutak.com. https://larskrutak.com/india-land-of-eternal-ink/
+7. U.S. Food and Drug Administration. (2024, 15 de octubre). Temporary tattoos, henna/mehndi, and «black henna»: Fact sheet.
+8. Mallick, A. (2020). The custom of marking the body among the Santals of India. En S. T. Kloß (Ed.), Tattoo histories: Transcultural perspectives on the narratives, practices, and representations of tattooing (pp. 176–189). Routledge.
+
+---
+
+## Realismo
+
+### En 10 segundos
+
+- **Qué es:** tatuaje que busca el aspecto de una fotografía. El volumen lo dan la sombra y el color, no el contorno. En negro y gris o a color.
+- **Se reconoce por:** degradado continuo; línea fina o ausente; luces limpias junto a negros profundos; textura de piel, pelo o tela; parecido con una imagen de referencia.
+- **No confundir con:**
+  - **Chicano:** comparte origen y gris suave, pero tiene repertorio, letra e historia propios.
+  - **Neotradicional:** conserva el contorno marcado y estiliza la figura.
+  - **Blackwork:** solo tinta negra, sin degradado suave.
+  - **Fine line:** dibuja con línea y casi sin sombra.
+- **Ojo con:** la foto de referencia tiene autor: pide permiso (§6). El detalle pequeño es lo que peor aguanta.
+
+### Historia y maestros
+
+**El nombre**
+- «Realismo» y «realista» circulan en la academia como estilo o especialidad (Lodder, 2015; Jerrentrup, 2025) ✅.
+- La prensa general escribe «black-and-gray realism» al menos desde 2003 (*Metro Times*, Detroit) ✅.
+- Quién acuñó el nombre: 🔎.
+
+**Antes del nombre**
+- **C. 1900.** Tatuadores británicos como Tom Riley copian en la piel cuadros conocidos ✅; un diario de Ohio (1899) habla de retratos de la reina ⚠️.
+- **1901.** Un tatuador copia en la piel la fotografía de un amigo del cliente por 3,50 dólares (*Washington Post*) ⚠️. Es la prueba más antigua localizada de una foto usada como modelo.
+- **1938.** Betty Broadbent, artista de circo, posa con retratos de famosos tatuados, entre ellos Lindbergh ✅.
+
+**Del gris chicano al fotorrealismo**
+- **El negro y gris** viene de la aguja única de las cárceles de California, sin fecha probada. Hacia 1975, Good Time Charlie's Tattooland, de Charlie Cartwright, la lleva al estudio en East Los Angeles ✅ (ver Chicano). Las fuentes comparan su detalle con una fotografía ✅, y una tesis hace salir de ahí el retrato y el fotorrealismo ⚠️ (Martin, 2018).
+- **Sin inventor:** Sexton (2017) señala a Freddy Negrete ⚠️; Jack Rudy, al taller donde entró ⚠️.
+- **El color tiene otra raíz.** Kari Barba (California) hizo su primer retrato realista en color en 1984 ⚠️. En Nikko Hurtado, *LA Weekly* (2017) ve el color de europeos como Filip Leu y Tin-Tin, y el detalle de Tyrrell y Negrete ⚠️.
+- En 2001, unos premios ya separaban mejor retrato y mejor pieza realista ⚠️.
+
+**Maestros**
+- **Jack Rudy** (East Los Angeles): pionero del retrato de línea fina ✅.
+- **Freddy Negrete:** detalle fotográfico con aguja única ✅.
+- **Brian Everett** (Albuquerque): referente del retrato ✅. Aprendió observando a Rudy mientras este lo tatuaba ⚠️.
+- **Tom Renshaw** (Michigan): Everett le tatuó un retrato; hizo del fotorrealismo su especialidad ⚠️.
+- **Bob Tyrrell:** referente del negro y gris ✅. Se formó con Renshaw ⚠️.
+- **Nikko Hurtado**, conocido por sus retratos a color ✅, y **Steve Butcher** ✅.
+
+**En España**
+- **Laura Juan** (Madrid): retrato hiperrealista ⚠️. Obra en *Tattoo. Arte bajo la piel*, CaixaForum Madrid, 2021-2022 ⚠️.
+- **Miguel Ángel Bohigues** (Aldaia, Valencia): tatuajes de esculturas y diseños realistas (Univision, 2011) ⚠️.
+- **Charles Huurman** (Valencia): «hiperrealismo abstracto», según prensa de 2015 ⚠️.
+
+### Principios técnicos
+
+- **Línea.** No manda: el reglamento de Orlando pide que no pese ⚠️. Tampoco tiene que faltar: muchos conservan algo de línea ✅. El calco es un mapa de tonos que guía la sombra ✅.
+- **Color.** Saturación alta y completa 📰, con tonos carne ya mezclados ⚠️.
+- **Sombreado.**
+  - Los grises salen de diluir el negro ✅; la sombra lisa, de sumar capas de distinta concentración ⚠️.
+  - El contraste evita que el gris quede turbio ⚠️.
+  - La magnum es herramienta de sombra, sobre todo en piezas grandes ✅.
+- **Antes de tatuar, resuelve** 🛠: si la foto se lee en grises; el tamaño mínimo de la cara; qué oscuros van primero; cómo se verán las luces en esa piel; y cuántas sesiones.
+- **Composición.** La marca la fotografía de partida ✅, que debe estar en alta resolución ⚠️.
+- **Motivos.** Retratos de personas, animales y escenas ✅. Recordar a un ser querido es un encargo característico ✅.
+
+**Variantes**
+- **Negro y gris** y **color:** dos paletas del mismo estilo. **Retrato:** es un tema, no un estilo. Los concursos los juzgan por separado 📰.
+- **Surrealismo** (subestilo): escenas verosímiles con elementos imposibles 📰.
+- **Microrrealismo** (subestilo provisional): el sector no lo ve como simple reducción y le reconoce rasgos de ilustración, contraste y textura 📰.
+
+### Rasgos habituales y señales para revisar
+
+**Rasgos habituales** (orientan; ninguno excluye por sí solo)
+1. Aspecto de fotografía, con una referencia detrás ✅.
+2. Volumen por tono, no por contorno ✅.
+3. Línea fina o de guía ✅.
+4. Negro diluido ✅ o color saturado 📰.
+
+**Señales para revisar, no para rechazar**
+1. Contorno marcado como recurso principal: puede ser neotradicional ✅.
+2. Grises sin contraste ⚠️.
+3. Mucho detalle en poco tamaño: envejece peor, según un modelo matemático y la práctica de un tatuador ✅. Sin medición en personas.
+4. Copia de una foto o de un diseño sin permiso (§6).
+
+### Vocabulario técnico (inglés — español)
+
+1. realistic tattoo — tatuaje realista
+2. photorealistic portrait — retrato fotorrealista
+3. black and grey realism — realismo en negro y gris
+4. color realism — realismo a color
+5. smooth shading — sombra lisa
+6. grey wash — aguada de gris
+7. no bold outlines — sin contornos marcados
+8. strong light and shadow — luz y sombra marcadas
+9. skin texture — textura de piel
+10. skin-tone palette — paleta de tonos carne
+11. animal portrait — retrato de animal
+12. micro-realism — microrrealismo
+13. surreal composition — composición surrealista
+
+**No se usan:** nombres de tatuadores o fotógrafos vivos, fotos ajenas como imagen de partida ni caras de personas reales sin permiso.
+
+### Para ampliar
+
+1. McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].
+2. Klein, S. (2003, 5 de febrero). Portrait of a tattoo artist. Metro Times (Detroit).
+3. United States Court of Appeals for the Ninth Circuit. (2026, 2 de enero). Sedlik v. Von Drachenberg, n.º 24-3367 [Opinión de la sala; anulada el 9-6-2026].
+4. Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University].
+5. Lopez, M. (2014). Fine lines and flesh: A brief history of tattooing in the Duke City. Weekly Alibi (Albuquerque). [Año deducido del calendario del evento que anuncia]
+6. Chesler, J. (2017, 28 de noviembre). Meet the local tattoo artist making headlines for Dwayne Johnson's new ink. LA Weekly.
+7. Meraji, S. M. (2018, 12 de abril). The roots of black and gray realism tattoos. NPR (leído en WUNC).
+8. Royalty and tattoo. (1899, 17 de junio). Lima Daily News (Ohio). Transcrito en BME News.
+
+---
+
+## New School
+
+### En 10 segundos
+
+**Qué es.** Tatuaje de contorno grueso y color saturado que deforma y exagera la figura con el lenguaje del dibujo animado, el cómic y el grafiti. Se populariza en los años 90.
+
+**Se reconoce por**
+- Proporciones exageradas: cabezas, ojos o manos enormes.
+- Contorno grueso con varios grosores de línea.
+- Color muy saturado, a menudo irreal.
+- Aspecto de dibujo animado o de cómic.
+- Personajes y mundos de fantasía, con humor.
+
+**No confundir con**
+- **Neotradicional:** también varía el grosor y amplía la paleta, pero adorna. El new school deforma.
+- **Tradicional americano:** comparte el contorno grueso, con pocos colores planos y motivos clásicos sin deformar.
+- **Ilustrativo:** se apoya en trama, boceto o grabado; el new school, en caricatura y color.
+
+**Ojo con**
+- Personajes de series, juegos o marcas: tienen dueño. Dibuja uno propio.
+- Deformar a personas o grupos reales puede acabar en caricatura hiriente. Inventa el personaje.
+- Hay quien llama new school a todo lo que no es old school. Pregunta qué quiere.
+- Azules y verdes: en la UE, tinta conforme al Reglamento 2020/2081.
+
+### Historia y maestros
+
+**El nombre**
+- Fuera de las revistas del sector lo usan un museo (Royal Ontario Museum, 2016), una revista local (*Orlando Magazine*, 2015) y dos tesis (Martin, 2018; McDade, 2021) ✅.
+- Uso fechado más antiguo leído: agosto de 2006, en la reseña de un cliente de California ⚠️. No es el origen. *The Body Art Book* (Miller, 1997) lo trataría antes; no se ha podido leer 🔎. Un glosario de aficionados (1997; versión de 2002) define siete estilos y no lo incluye ⚠️.
+- Tiene un sentido amplio: trabajo libre y a medida que se aparta del old school, con o sin aspecto de dibujo animado ✅ (Fox News, 2017; Flame Tree).
+- Hoy es también una especialidad con la que el tatuador se presenta ✅ y una categoría de concurso, «New School/Cartoon», en Orlando 2025 ⚠️.
+
+**Cuándo y dónde**
+- Se populariza en los años 90 ✅.
+- El arranque se discute, y nadie aporta documentos: California, entre finales de los 70 y primeros 80, según *Inked* ⚠️≠; Estados Unidos, a finales de los 80, según iNKPPL ⚠️≠. Tattoodo recoge dos posturas: años 70 y años 90 ⚠️.
+- No se ha localizado estudio académico propio 🔎; lo tratan de pasada dos tesis y un artículo ✅.
+
+**De dónde bebe**
+- Cómic, grafiti, dibujo animado y anime ✅. Hip-hop, según Fox News e iNKPPL ✅.
+
+**Referentes.** Ninguno es fundador probado. La tesis es la de McDade (2021), que también tatúa.
+
+| Quién | Qué consta |
+|---|---|
+| **Marcus Pacheco** (bahía de San Francisco) | New school en una tesis y en prensa del sector ✅. Esa prensa y un pódcast con él, «Inventing Newschool», le atribuyen un papel pionero 📰. Con Aaron Cain, del biomecánico, montó en San Francisco Primal Urge, abierto ya en 1992 ⚠️. |
+| **Jesse Smith** (Richmond, Virginia) | New school en la prensa de su ciudad ✅. Venía del grafiti, que practicó de joven en Alemania ✅. |
+| **Jime Litwalk** (Orlando, 2015) | New school en *Orlando Magazine* e *Inked* ✅. Venía de la aerografía ⚠️. |
+| **Joe Capobianco** (New Haven, 2017) | New school en una tesis y en *Inked* ✅. Conocido por sus pin-ups ✅. |
+| **Kelly Doty** (Salem, 2017) | New school en una tesis y en dos revistas ✅. Finalista de *Ink Master* ✅. |
+| **Víctor Chil** (Barcelona) | New school en *Time Out Barcelona* e iNKPPL ✅. |
+
+**Televisión y museo.** *Ink Master* dedicó en 2016 un duelo al new school ✅. The Valentine, museo de Richmond, documenta tatuajes de Smith, dos de 2011, sin usar la etiqueta ✅.
+
+### Principios técnicos
+
+- **Línea.** Contorno grueso y marcado ✅. Varios grosores en la misma pieza ✅; cada línea, pareja en todo su recorrido, según iNKPPL ⚠️. El dibujo se lee con facilidad ✅.
+- **Color.** Vivo y saturado ✅. No imita el natural: verdes ácidos, rosas neón, azules intensos ✅; «neón» es aspecto, no tinta fluorescente 🛠. Azul y verde: comprueba qué tinta está autorizada (ver *Piel y oficio*).
+- **Sombreado.** Volumen con transiciones suaves ⚠️. Sombra proyectada, tomada del grafiti ⚠️.
+- **Composición.** Proporciones exageradas y figura deformada ✅. Elementos que parecen salirse, o planos superpuestos ⚠️.
+- **Motivos.** Imagen con aspecto de dibujo animado o de cómic ✅. Mundos y criaturas de fantasía ✅. Iconos de la cultura popular 📰. Humor y parodia ⚠️. Sin código simbólico propio localizado 🔎.
+- **Ejecución** (técnica general, no exclusiva del estilo). Orden: línea, negro y sombra, color ✅. Para saturar, pasadas lentas en óvalo; para fundir tonos, la mano más rápida ⚠️ (McDade, pp. 56–57).
+
+**Con sus vecinos**
+- **Tradicional americano:** conserva su contorno y su lectura fácil; cambia lo que se dibuja ✅.
+- **Neotradicional:** una tesis y un concurso los separan ✅; la deformación es lo que los distingue ✅. Tattoodo le ve una relación evidente ⚠️; McDade dice que se parecen.
+- **Ilustrativo:** la prensa generalista describe el new school como tatuaje basado en la ilustración ✅.
+- **Biomecánico:** comparten generación. Guy Aitchison cita a Pacheco entre sus coetáneos ⚠️.
+
+### Rasgos habituales y señales para revisar
+
+**Rasgos habituales.** Orientan; ninguno excluye por sí solo.
+1. Figura deformada o caricaturizada ✅.
+2. Contorno grueso ✅, con varios grosores ✅.
+3. Color saturado y amplio ✅.
+4. Lenguaje de dibujo animado, cómic o grafiti ✅.
+
+**Señales para revisar, no para rechazar** 🛠
+1. Manda el ornamento y no la deformación: puede ser neotradicional.
+2. Color plano y motivo clásico sin deformar: puede ser tradicional americano.
+3. Sin contorno y con degradado de foto: puede ser realismo a color.
+4. Personaje, logotipo o mascota reconocible: revisar los derechos antes de dibujar.
+
+### Vocabulario técnico (inglés — español)
+
+1. new school tattoo — tatuaje new school
+2. bold black outline — contorno negro marcado
+3. varied line weight — grosor de línea variable
+4. exaggerated proportions — proporciones exageradas
+5. cartoon style — estilo de dibujo animado
+6. comic book style — estilo de cómic
+7. saturated colors — colores saturados
+8. neon accents — acentos neón
+9. graffiti influence — influencia del grafiti
+10. bubble lettering — letra de burbuja
+11. drop shadow — sombra proyectada
+12. smooth color blend — transición suave de color
+13. forced perspective — perspectiva forzada
+14. original character — personaje original
+
+**Fuera de los prompts:** nombres de tatuadores vivos y de personajes, series o marcas.
+
+### Para ampliar
+
+1. McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland]. SURE.
+2. Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].
+3. Destefano, K. (2015, 24 de septiembre). Tattoo artist. Orlando Magazine.
+4. España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).
+5. Royal Ontario Museum. (2016). Tattoos: 7 common styles [Página vinculada a la exposición Tattoos: Ritual. Identity. Obsession. Art.].
+6. Fradkin, R. (2016, 18 de abril). «Ink Master» competitor ups his game. Richmond Magazine.
+7. Perzanowski, A. (2013). Tattoos & IP norms. Minnesota Law Review, 98, 511–590.
+8. Jerrentrup, M. (2025). Creativity between nihilism and the search for meaning: Zeitgeist and creative innovation in body art. Creativity Studies, 18(1), 301–318. https://doi.org/10.3846/cs.2025.17458
+
+---
+
+## Acuarela
+
+### En 10 segundos
+
+- **Qué es:** tatuaje que imita la pintura al agua: aguadas, salpicaduras y bordes suaves, con el contorno negro suprimido o disimulado.
+- **Se reconoce por:** figura sin línea negra cerrada; manchas, salpicaduras y derrames; bordes suaves; color que rebasa el dibujo; piel libre que hace de papel.
+- **No confundir con:** **trash polka** (negro y rojo, realismo y letra); **realismo** (también evita el contorno, pero busca fidelidad); **ilustrativo** (parte del dibujo, no de la pintura); **blackwork** (pincelada solo en negro).
+- **Ojo con:** «sin línea negra no aguanta» no está medido. La luz puede restar color. Un cuadro protegido no se copia sin permiso.
+
+### Historia y maestros
+
+**El nombre**
+- Vino de fuera. El MCA Denver cuenta que el estilo de Amanda Wachob acabó llamándose así; para Ondrash es la palabra de los profanos ✅.
+- Uso más antiguo localizado de la palabra: 21-6-2010, un blog personal, sobre las «watercolor strokes» de Wachob ⚠️. Un mes antes, *TwistedSifter* describía una pieza como «waterpainting» ⚠️. En un centro de arte: Burchfield Penney, 3-5-2013, que ya duda de que encaje ⚠️.
+- En lo leído, la técnica precede a la etiqueta: en julio de 2009 la prensa de diseño hablaba de «abstract brush marks», sin «watercolor» ⚠️.
+
+**El origen**
+- **c. 2008.** Arranca el giro pictórico de Wachob, según ella misma ⚠️. El MCA Denver, que la expuso, le atribuye la iniciativa del estilo ⚠️.
+- **c. 2009.** Ondrash sitúa entonces el nacimiento del suyo ⚠️ (testimonio propio).
+- Dos arranques casi simultáneos y sin contacto probado: el canon no nombra fundador.
+- **Auge:** 2010–2015, según Business Insider ⚠️. En 2025 es categoría de concurso en Orlando ⚠️.
+- **Museos:** docena de sesiones con el New Museum (2014) ✅; exposición «Tattoo This» en el MCA Denver (2019) ✅.
+
+**¿Hubo precedentes?**
+- Evitar el contorno no es exclusivo: el realismo también lo hace ✅.
+- El recelo venía de antes: hacia 1984 a Kari Barba, de retrato realista en color, ya le decían que no aguantaría ⚠️.
+- Paralelo asiático: Joey Pang (Hong Kong), entre la caligrafía y la pintura a tinta ✅.
+- Tatuaje pictórico sin contorno anterior a 2008: 🔎.
+
+**Nombres de referencia**
+- **Amanda Wachob** (Brooklyn): viene de las bellas artes ✅; su referente es Hans Hofmann, expresionista abstracto ✅. El MCA Denver cita proyectos con el Whitney y el Metropolitan ⚠️.
+- **Ondřej Konupčík, «Ondrash»** (Znojmo, Chequia) ✅.
+- **Gene Coffey** (Brooklyn) ✅: mezcla realismo, abstracción y acuarela ⚠️.
+- **Sasha Unisex** (San Petersburgo) ✅: siluetas nítidas con degradado ⚠️.
+- **Lee Stewart**: pincelada ✅.
+
+### Principios técnicos
+
+- **Línea.** El rasgo más repetido es suprimir el contorno negro ✅. Pero a veces está y no se ve: Wachob lo disimula con negro diluido, el «greylining» ⚠️. También hay acuarela con línea fina o con mucho trazo oscuro ✅.
+- **Color.** Aguadas, salpicaduras y derrames ✅. La acuarela clásica prescinde del negro, pero muchos tatuadores lo añaden por contraste ⚠️. Parte del oficio pone una base negra bajo el color ✅.
+- **Sombreado.** Bordes suaves y degradado 📰.
+- **Composición.** El color rebasa el dibujo ⚠️. La piel libre hace de papel 🛠. Sin línea, el contraste entre tonos sostiene la lectura a distancia 🛠.
+- **Antes de tatuar, resuelve** 🛠: con qué diluyes; qué aguja y qué mano pide la aguada; si va base negra; y cuándo revisas el color.
+- **Motivos.** Flores, animales, retratos, paisajes y abstracción ✅.
+
+**¿Aguanta sin línea negra?**
+- **La crítica:** sin línea oscura, el color se dispersa y se apaga antes ✅ (como opinión).
+- **La defensa:** Deanna Wardin concede que, casi sin negro y con tonos suaves, se apagará bastante antes; por eso pide «high contrast and a black base». Joel Wright dice que puede apagarse antes, no que lo hará ⚠️.
+- **Lo que hay:**
+  - La luz puede restar color: visto en laboratorio ✅ y en ratón ⚠️; en piel humana no consta una descomposición intensa ⚠️.
+  - En laboratorio, los azoicos se degradaron; ftalocianinas y quinacridonas resistieron mejor la luz ✅. El láser sí puede romper la ftalocianina azul ⚠️.
+  - En piel humana se estimó una gran pérdida de pigmento rojo con los años ⚠️ (§4); no se midió el color visible.
+  - El detalle pequeño se pierde antes que la línea gruesa, según un modelo matemático y la práctica de un tatuador ✅.
+  - Aguja superficial, color perdido; aguja honda, borde borroso ⚠️.
+- **Lo que falta:** ningún estudio localizado compara piezas con y sin contorno 🔎. El canon no da la frase por cierta ni por falsa.
+
+**Color y tono de piel**
+- Se puede tatuar en color sobre piel oscura; un mismo tono puede verse distinto según la piel ✅.
+- La Academia Europea de Dermatología (EADV) añade que la variedad utilizable crece cuanto más clara es la piel ⚠️.
+- Mitos sobre la piel oscura, queloides, sol y curas: ver *Piel y oficio*.
+- Conviene preguntar por trabajos en pieles parecidas ⚠️. Tonos pastel: 🔎.
+
+**Subestilo provisional: pincelada (*brushstroke*)**
+- El gesto del pincel es el motivo. Tiene dos raíces: el expresionismo abstracto, en Wachob ✅, y la pintura a tinta de Asia oriental, en Lee Stewart ⚠️.
+- Hecha solo en negro, el sector la encuadra en el blackwork ⚠️. Por eso es provisional.
+
+### Rasgos habituales y señales para revisar
+
+**Rasgos habituales (orientan; ninguno excluye)**
+1. Contorno negro ausente ✅ o disimulado ⚠️.
+2. Aguadas, salpicaduras o derrames ✅.
+3. Bordes suaves y degradado 📰.
+4. Color que rebasa el dibujo ⚠️.
+5. Piel libre como papel 🛠.
+
+**Señales para revisar, no para rechazar**
+1. Negro y rojo con tipografía: puede ser trash polka 📰.
+2. Transición fotográfica, sin mancha: puede ser realismo 🛠.
+3. Trama, punteado o aguafuerte dominantes: puede ser ilustrativo ⚠️.
+4. Pincel solo en negro: pincelada o blackwork ⚠️.
+5. Claro sobre claro: comprobar la lectura a distancia 🛠.
+
+### Vocabulario técnico (inglés — español)
+
+1. watercolor tattoo — tatuaje acuarela
+2. no black outline — sin contorno negro
+3. diluted gray linework — línea gris diluida
+4. soft edges — bordes suaves
+5. color gradient — degradado de color
+6. watercolor wash — aguada
+7. paint splatter — salpicadura de pintura
+8. wet-on-wet effect — efecto húmedo sobre húmedo
+9. color bleeding past the lines — color que rebasa la línea
+10. black underpainting — base negra bajo el color
+11. bare skin as negative space — piel libre como espacio negativo (🛠)
+12. brushstroke tattoo — tatuaje de pincelada
+13. abstract painterly tattoo — tatuaje abstracto de aspecto pictórico
+
+**Prohibido en prompts:** nombres de tatuadores o pintores y «in the style of».
+
+### Para ampliar
+
+1. Business Insider India. (2015, 7 de septiembre). Why some tattoo artists are warning their clients against this new ink trend. [Sin firma visible].
+2. Museum of Contemporary Art Denver. (2019). Amanda Wachob: Tattoo This [Exposición, 15 de febrero–26 de mayo de 2019; comisario: Adam Lerner].
+3. Franklin, B. (2013, 3 de mayo). Amanda Wachob on making the temporary permanent. Burchfield Penney Art Center.
+4. Schreiver, I., & Luch, A. (2016). At the dark end of the rainbow: Data gaps in tattoo toxicology. Archives of Toxicology, 90, 1763–1765. https://doi.org/10.1007/s00204-016-1740-9
+5. EADV Tattoo and Body Art Task Force. (2022). Tattoos on skin of color [Folleto para pacientes]. European Academy of Dermatology and Venereology.
+6. Ostrow, J. (2019, 1 de marzo). Tattoo artist Amanda Wachob marks people and canvases for the long haul. The Colorado Sun.
+7. Silverman, J. (2014, 28 de julio). 10 tattoo artists who are breaking the rules. Complex.
+8. hac. (2015, 25 de julio). Čekací doba na tetování? U znojemského tatéra Ondrashe tři roky. ČT24, Česká televize.
+
+---
+
+## Trash Polka
+
+### En 10 segundos
+
+- **Qué es:** collage sobre la piel. Una imagen realista cortada por pinceladas, manchas y letra, casi siempre en negro con acentos rojos.
+- **Se reconoce por:** negro dominante con acentos rojos; imagen realista reconocible; pinceladas, manchas y formas abstractas; letra integrada; formato grande.
+- **No confundir con:**
+  - **Realismo:** busca fidelidad en toda la pieza; aquí la imagen se interrumpe.
+  - **Acuarela:** borde suave y degradado; aquí mandan negro, rojo y tipografía.
+- **Ojo con:** el nombre, que sus autores tienen por marca y han pedido registrar otra vez (§6); el rojo, por las reacciones (§2); fotos y tipografías ajenas (§6).
+
+### Historia y maestros
+
+**El nombre**
+- Lo pusieron Simone Pfaff y Volker «Volko» Merschky. Dan dos versiones: en una entrevista, nació como «Realistic Trash Polka» y se acortó; en su web, al principio llamaban «Trash Polka» a toda su obra ⚠️≠.
+- Según ellos, «realistic» es lo realista; «trash», lo abstracto o gráfico; «polka», la música que los inspira ⚠️.
+- **1998 no está probado como fecha del nombre.** Ese año abre el Buena Vista Tattoo Club, en Wurzburgo, según su web; del nombre solo dice que lo usaron al principio, sin año ⚠️.
+- **Uso fechado más antiguo leído:** 11-4-2010, un hilo del foro alemán Tattooscout titulado «Realistic Trash Polka Tattoos» ⚠️; en agosto, una foto de Flickr ⚠️. En 2012 ya lo usa *Culture Tatouage*, en Francia ⚠️.
+
+**Origen**
+- El Goethe-Institut atribuye la creación del estilo a Pfaff y Merschky ⚠️; las guías del sector lo repiten. Sin versión rival localizada.
+- **Antes de 2010 consta el estudio, no el nombre:** clientes en foros desde marzo de 2007, con lista de espera ⚠️; *TattooFest* (Polonia, septiembre de 2008) y *Total Tattoo* (Reino Unido, abril de 2009) lo incluyen 📰.
+- Nace en Alemania, en Wurzburgo 📰.
+- **Comienzo, sin documento.** Hacia 2000 o después, según los autores: hablan de quince años en un texto de 2015 o posterior ⚠️. Finales de los noventa, según Tattoodo ⚠️≠.
+
+**Autores**
+- **Simone Pfaff** (n. 1973 ⚠️): formación en diseño gráfico y fotografía ⚠️.
+- **Volker Merschky** (n. 1965 ⚠️): formación en diseño de interiores y fotografía ⚠️.
+- Ambos hacen también fotografía, pintura y música ⚠️.
+- **Fuera del sector:** la escuela superior FHWS de Wurzburgo expuso fotografías de sus tatuajes con el título «Trash Polka» (2014) ✅. El Museum für Kunst und Gewerbe de Hamburgo los incluyó en la proyección de «Tattoo» (2015) ✅.
+
+**Referentes artísticos**
+- Los autores apuntan, como posibilidad, a sus pinturas, sus dibujos y su música; en la entrevista leída no nombran ningún movimiento ⚠️. El anuncio de su muestra de 2014 añade la pintura clásica ⚠️.
+- Dadá, constructivismo y punk: sin fuente citable 🔎.
+
+**Quién lo hace hoy**
+- Para sus autores es algo personal: «the two of us, our name, our brand and our style». Su web, en cambio, dice hoy que es un estilo independiente reconocido en todo el mundo, y marca registrada ⚠️.
+- Lo practican tatuadores de varios países 📰 y es categoría de concurso en el Orlando Tattoo Show 2025 ⚠️.
+- Algunos lo llaman «Graphic Realism» ⚠️.
+
+### Principios técnicos
+
+- **Línea:** no se apoya en el contorno negro grueso ⚠️.
+- **Color:**
+  - Núcleo negro y rojo ✅. El negro y los grises dominan; el rojo es acento ✅.
+  - No es una ley: los autores dicen usar más colores ⚠️≠.
+  - **Salud:** el rojo es el color que más reacciones da ⚠️: avisa al cliente.
+- **Sombreado:** la base es una imagen realista o fotorrealista 📰.
+- **Composición:**
+  - Collage de aspecto caótico y equilibrio planificado 📰.
+  - Pinceladas, manchas y formas geométricas o abstractas 📰.
+  - Letra dentro del dibujo ✅, a menudo de máquina de escribir ⚠️.
+  - Gran formato: manga, pierna o parte del torso ✅.
+- **Motivos:** muerte, como las calaveras ✅; el Goethe-Institut nombra árboles secos y cruces, y lo interpreta como *vanitas* ⚠️.
+- **Antes de tatuar, resuelve** 🛠: el orden de negro y rojo, para no ensuciar el rojo; el cuerpo mínimo de la letra; y si el rojo se verá en esa piel.
+- **Método de los autores:** parten de un tema, una canción o un estado de ánimo, y no ejecutan un diseño cerrado del cliente 📰.
+
+### Rasgos habituales y señales para revisar
+
+**Rasgos habituales** (orientan; ninguno excluye)
+1. Negro dominante y rojo de acento ✅.
+2. Imagen realista reconocible 📰, también a distancia 🛠.
+3. Pinceladas, manchas y formas abstractas 📰.
+4. Letra como parte del dibujo ✅.
+5. Collage con equilibrio 📰.
+6. Formato grande ✅.
+
+**Señales para revisar, no para rechazar**
+- Retrato con un toque rojo, sin abstracción ni letra: puede ser realismo ⚠️.
+- Borde suave y degradado de color: puede ser acuarela ⚠️.
+- La letra es el centro de la pieza: puede ser lettering ⚠️.
+- Hay otros colores: no lo excluye ⚠️≠.
+
+### Vocabulario técnico (inglés — español)
+
+1. trash polka tattoo — tatuaje trash polka (ver §6)
+2. graphic realism — realismo gráfico
+3. photorealistic portrait — retrato fotorrealista
+4. black and red palette — paleta negra y roja
+5. red accent — acento rojo
+6. brush strokes — pinceladas
+7. ink splatter — salpicadura de tinta
+8. paint smears — manchas de pintura arrastrada
+9. collage composition — composición de collage
+10. graphic typography — tipografía gráfica
+11. typewriter font — letra de máquina de escribir
+12. geometric shapes — formas geométricas
+13. negative space — espacio negativo
+14. vanitas motif — motivo de vanitas
+15. large-scale piece — pieza de gran formato
+
+**No usar en prompts:** nombres de tatuadores ni de su estudio.
+
+### Para ampliar
+
+1. Goethe-Institut. (s. f.). *Tattoo art in Germany*. https://goethe.de/ins/us/en/kul/mag/20885263.html
+2. Reglamento (UE) 2017/1001 del Parlamento Europeo y del Consejo, de 14 de junio de 2017, sobre la marca de la Unión Europea.
+3. Oficina de Propiedad Intelectual de la Unión Europea. (2015). *TRASH POLKA* (marca n.º 013336037) [Registro]. eSearch plus. https://euipo.europa.eu/eSearch/#details/trademarks/013336037
+4. Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual (TRLPI). BOE-A-1996-8930.
+5. Forbat, E., y Al-Niaimi, F. (2016). Patterns of reactions to red pigment tattoo and treatment methods. *Dermatology and Therapy, 6*(1), 13–23. https://doi.org/10.1007/s13555-016-0104-y
+6. Ley 20/2003, de 7 de julio, de Protección Jurídica del Diseño Industrial.
+7. Oficina de Propiedad Intelectual de la Unión Europea. (2019). *TRASH POLKA* (marca n.º 017671281) [Registro]. eSearch plus. https://euipo.europa.eu/eSearch/#details/trademarks/017671281
+8. Deutsches Patent- und Markenamt. (2012). *Realistic Trash Polka* (marca n.º 30 2011 057 522) [Registro]. DPMAregister. https://register.dpma.de/DPMAregister/marke/register/3020110575223/DE
+
+---
+
+## Biomecánico y bio-orgánico
+
+### En 10 segundos
+
+**Qué es.** Tatuaje que finge un interior imaginario del cuerpo: carne con máquina (biomecánico) o solo formas orgánicas (bio-orgánico). Sigue la anatomía y se construye con capas, luz y sombra.
+
+**Se reconoce por:**
+- Carne o hueso cruzados con máquina, o formas orgánicas inventadas.
+- Composición pegada al músculo, sin encuadre.
+- Volumen y profundidad por capas, luz y sombra.
+- A veces, piel rasgada que descubre el interior.
+
+**No confundir con:**
+- **Cyber sigilism:** dibuja con línea y espacio negativo. Lo biomecánico modela volumen y finge materia.
+- **Realismo:** reproduce un referente real. Lo biomecánico lo inventa y lo encaja en el músculo.
+- **Ornamental:** sigue el cuerpo, pero repite patrón. Lo biomecánico finge profundidad.
+
+**Ojo con:**
+- La obra de Giger está protegida en España hasta el 31-12-2084: no se copia.
+- Pregunta al cliente si quiere máquina o no: los dos nombres se mezclan.
+- En pequeño pierde la relación con el músculo 🛠.
+
+### Historia y maestros
+
+**El nombre**
+- Giger llamó «biomechanics» a su propio lenguaje y dató la idea a principios de los años 60 ⚠️.
+- «Biomechanical tattoos» aparece impreso en febrero de 1995, en *International Tattoo Art*. Giger lo aplica también a tatuajes que no salen de un cuadro suyo ⚠️. Es el uso más antiguo localizado aquí, no el origen.
+- Como nombre de estilo lo usan un foro de internet (versión de 2002), el archivo BME (2006), la agencia AP (2014) y un concurso (2025) ✅.
+- «Bio-orgánico» es vocabulario del sector 📰. Para Tattoodo, la frontera es la máquina: con ella, biomecánico; sin ella, bio-orgánico ⚠️.
+
+**La fuente visual**
+- H. R. Giger (Coira, 1940 – 2014) ✅, artista descrito como surrealista ✅.
+- Tres hitos: la carpeta *Biomechanoids* (1969) ✅, el libro *H. R. Giger's Necronomicon* (1977) ✅ y la criatura de *Alien* (1979), con Óscar en 1980 ✅.
+- Su obra es la fuente del tatuaje biomecánico; AP le atribuyó «an enduring fashion for “biomechanical” tattoos» ✅.
+
+**Del cuadro a la piel**
+- El relato habitual sitúa la moda tras *Alien* ⚠️. Giger añade un matiz: «The earliest tattoo we have so far was done in 1975» ⚠️: casos sueltos primero, moda después.
+- Gana presencia a finales de los 80 y primeros 90 📰. Guy Aitchison, aprendiz desde octubre de 1988, recuerda que al empezar «it was very far from being a well-known style» ⚠️.
+- En 1993 la convención Ink-Credible premia a Giger 📰 como «Father of Biomechanica» ⚠️: la escena usaba ya la etiqueta.
+- **Primeras piezas con fecha:** fotos de un coleccionista de tatuajes de Aitchison de hacia 1991–1994, «Giger influenced biomech» ⚠️.
+
+**Tatuadores.** No hay fundador probado.
+- **Guy Aitchison:** el ejemplo que ponen fuentes de dentro y de fuera del sector ✅.
+- **Su generación,** según él: Greg Kulz, Aaron Cain, Bernie Luther, Marcus Pacheco, Eddy Deutsche y Timothy Hoyer ⚠️; no dice que todos hicieran biomecánico. Cain y Pacheco montaron en San Francisco Primal Urge, que en 1992 se mudó ⚠️. A Cain, el tatuador Markus Lenhard lo pone junto a Giger entre los modelos que se copian al empezar ⚠️.
+- **Acreditados en el reportaje de 1995,** entre más de treinta: Andrea Elston, Filip Leu, Tin-Tin, Luke Atkinson, Anil Gupta y Bernie Luther ⚠️.
+- **En la tesis de McDade** (2021): Bob Jones, Jeff Croci y Lenhard, además de Aitchison ⚠️.
+
+**Relaciones**
+- **Cyber sigilism:** toma recursos del lenguaje biomecánico de Giger ✅.
+- **Realismo:** comparten detalle e ilusión realista 📰. McDade admite el acabado fotorrealista ⚠️.
+- **New school:** comparten generación, no lenguaje: Pacheco es referente allí ✅.
+
+### Principios técnicos
+
+La técnica sale del sector, salvo la tesis de McDade, que también tatúa.
+
+- **Línea:** el estilo no fija un grosor 🛠. McDade ve grosores distintos para separar piezas ⚠️; Lenhard parte de líneas negras firmes y bastante sombra negra ⚠️.
+- **Color:** es frecuente una base gris o apagada con acentos vivos ⚠️. Paleta libre 🛠.
+- **Sombreado:** el volumen depende de planificar luces, sombras y contrastes ⚠️. Una sola dirección de luz domina la pieza 🛠.
+- **Composición**
+  - Se adapta al contorno del cuerpo y fluye con la anatomía ✅.
+  - A menudo grande: espalda, torso, hombro, pierna o cuerpo entero 📰; iNKPPL admite piezas pequeñas ⚠️. Giger prefería cubrir el brazo o la pierna con texturas antes que tatuar imágenes sueltas ⚠️.
+  - La profundidad se finge solapando capas (Aitchison) ⚠️.
+  - Hay quien dibuja a mano alzada sobre la piel y quien diseña en digital ⚠️. No hay base para exigir el *freehand*.
+- **Motivos**
+  - Biomecánico: anatomía cruzada con máquina ✅. Bio-orgánico: admite piezas sin máquina 📰.
+  - Piel rasgada que descubre un mecanismo: recurso clásico, no obligatorio 📰.
+  - Repertorio de BME, resumido en una tesina de 2006: motores, tubos, calaveras y formas óseas dentadas ⚠️.
+  - El detalle y la ilusión realista cuentan, aunque lo representado sea imaginario 📰.
+
+**Antes de tatuar, resuelve** 🛠: tamaño mínimo en esa zona; sesiones; orden, con negros y fondo primero; cómo se mueve el músculo; y contraste si la piel es oscura.
+
+**¿Estilo o tema?** Caso límite; el canon lo trata como estilo 🛠. Fija forma, composición y sombreado; no fija línea ni paleta. Aguanta el cambio de tema: sin máquina ni figura reconocible sigue siendo el mismo lenguaje.
+
+### Rasgos habituales y señales para revisar
+
+**Rasgos habituales.** Orientan, no excluyen.
+1. Forma orgánica, sola 📰 o con máquina ✅.
+2. Composición que sigue el cuerpo ✅.
+3. Volumen por luces y sombras ⚠️, con capas ⚠️.
+4. Formato a menudo grande 📰.
+5. Piel rasgada, no obligatoria 📰.
+
+**Señales para revisar, no para rechazar** 🛠
+1. Línea y espacio negativo, sin volumen: puede ser cyber sigilism.
+2. Máquina o anatomía copiada de la realidad, sin adaptarla al cuerpo: puede ser realismo.
+3. Motivo pequeño y suelto: revisar la escala.
+
+**Contenido:** calaveras, fetos y carne abierta; conviene avisar.
+
+### Vocabulario técnico (inglés — español)
+
+1. biomechanical tattoo — tatuaje biomecánico
+2. bio-organic tattoo — tatuaje bio-orgánico
+3. torn skin reveal — piel rasgada que descubre el interior
+4. exposed tubing and pistons — tubos y pistones a la vista
+5. jagged bone ridges — crestas óseas dentadas
+6. sinew and tendon texture — textura de tendón y fibra
+7. anatomical flow — composición que sigue la anatomía
+8. overlapping layers — capas solapadas
+9. single light source — una sola fuente de luz
+10. deep black recesses — huecos en negro profundo
+11. muted gray base — base gris apagada
+12. bright color accents — acentos de color vivo
+
+**Fuera de los prompts:** «Giger», «xenomorph», «Alien», «Terminator» y nombres de tatuadores.
+
+### Para ampliar
+
+1. HR Giger Museum. (s. f.). Biography of HR Giger [Cronología]. Gruyères.
+2. Stark, E. (2006). Skin on the internet: Tattooing, consumption and the Body Modification Ezine [Tesina de Honours, dir. T. Dalziell]. Academia.edu.
+3. McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].
+4. Associated Press. (2014, 13 de mayo). H.R. Giger, "Alien" artist, dies at 74. CBS News.
+5. QCC Art Gallery, City University of New York. (s. f.). H.R. Giger (1940–2014) [Semblanza].
+6. España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).
+7. HR Giger Museum. (s. f.). HR Giger bibliography [Libros, premios y exposiciones]. Gruyères.
+8. Cerio, S. (1994). H.R. Giger alienated [Entrevista a H. R. Giger]. Seconds, (25). Reproducida por el autor el 25-05-2010.
+
+---
+
+## Cyber sigilism
+
+### En 10 segundos
+
+**Qué es.** Tatuaje abstracto de línea fina y afilada, en negro o gris, que recorre el cuerpo como una vena o una espina. Junta signos de aire antiguo y estética digital.
+
+**Se reconoce por**
+- Líneas finas que acaban en punta.
+- Curvas que siguen el cuerpo.
+- Piel libre entre líneas, como parte del dibujo.
+- Formas abstractas, entre lo orgánico y lo mecánico.
+- Simetría frecuente, no obligatoria.
+
+**No confundir con**
+- **Blackwork:** el movimiento occidental de los 80 y 90 trabaja con masas gruesas. Aquí mandan la línea y la punta.
+- **Biomecánico:** modela volumen y finge carne o máquina. Aquí se dibuja con línea y piel libre.
+- **Fine line:** trazo limpio y delicado, con flores, letra o figura pequeña. Aquí la línea es agresiva y abstracta.
+- **Letra gótica:** se lee. Aquí las puntas no forman palabras.
+
+**Ojo con**
+- Si piden «un tribal moderno», aclara qué quieren. No mezcles motivos de pueblos vivos.
+- Con los años, los huecos muy estrechos se distinguen peor: deja aire.
+- Logotipos de grupos, símbolos de videojuegos y obra de Giger tienen dueño.
+
+### Historia y maestros
+
+**El nombre**
+- Lo usan la prensa ajena al tatuaje y un concurso del sector ✅.
+- **Uso fechado más antiguo localizado:** 10-11-2021, la etiqueta #cybersigilism en un TikTok de Aingelblood que reproduce *Underblast* (2025) ⚠️. En prensa, 13-1-2023, *The Daily Beast*; Yahoo remite a uno de diciembre de 2022, sin leer ⚠️.
+- **Reivindicación.** Aingelblood (Los Ángeles) dice que el término salió de un proyecto suyo, sin fecha ⚠️. CO:CREATE, que gestiona sus reservas, se lo atribuye ⚠️.
+- **Rechazo.** Según *032c*, la mayoría de los artistas asociados nunca se identificó con él o ha dejado de hacerlo ⚠️.
+- **Otros nombres.** «Post-human» y «nu-tribal» (*Dazed*, 2022 y 2025; Design Museum Den Bosch, 2023) ✅. La prensa lo presenta como el «tribal» de la generación Z ✅.
+- **«Sigil»** remite a la magia, según dos artistas ✅; en programación es también un prefijo ⚠️.
+
+**Cuándo y dónde**
+- Toma forma entre finales de los 2010 y hacia 2020 ✅.
+- **El lugar se discute** y ninguna versión enseña una pieza fechada. Berlín lo da *032c* ⚠️≠; *The New York Times* solo retrata allí la vuelta del «tribal» ⚠️. Nueva York depende de una frase sin firma de *Miami New Times* ⚠️≠. Los Ángeles lo defiende *Underblast*, que ve viral a Aingelblood en 2020 ⚠️≠. Rusia es conjetura del historiador Matt Lodder ⚠️.
+- **Nadie consta como iniciador** ✅≠. Lodder: «I've looked, I can't find who started that».
+- Pieza fechada más antigua citada: abril de 2021, la espalda de la cantante Grimes, de Tweakt con Nusi Quero, en tinta blanca ⚠️.
+
+**Difusión.** El Design Museum Den Bosch expone «Post-Tribal» en 2023 ✅. En septiembre de 2025 es categoría en el Orlando Tattoo Show, que pide aspecto «futuristic or coded» y no nombra la línea fina ⚠️.
+
+**De dónde bebe**
+- H. R. Giger ✅. La filósofa Kimberly Baltzer-Jaray lo ve como evolución de lo biomecánico ⚠️.
+- Logotipos de grupos de metal ✅; *032c* cita los de Christophe Szpajdel ⚠️.
+- El estilo occidental que *Tattootime* llamó «New Tribalism» en 1982 (ver Blackwork), con Leo Zulueta como pionero ✅, y que en los 90 se llamó «tribal» ✅.
+
+**Referentes.** Ninguno es fundador probado.
+
+| Quién | Qué consta |
+|---|---|
+| **Giuliano Bolivar** (Ámsterdam) | Participó en «Post-Tribal» ✅. |
+| **Yatzil Ramirez** (Ciudad de México), **Jumi Su** (Berlín) | Hablan en *032c*. Su dice que el nombre no define su obra ⚠️. |
+| **Siete recomendados por *Dazed*** (2025) | De Londres, París, Montreal, Berlín, Los Ángeles, Nueva York y Seúl. Ninguno opina ahí sobre la etiqueta ⚠️. |
+
+**Por qué aquí no se llama «tribal»**
+- La palabra junta pueblos concretos con una moda occidental. La cuestionan por separado la historiadora Anna Felicity Friedman y Aingelblood ✅, que pide reservarla a las culturas que la practican con significado ⚠️.
+- La mezcla de motivos maoríes, hawaianos y aztecas de los 90 se ve hoy a menudo como apropiación ✅. La crítica alcanza a este estilo ✅≠; *ELLE Australia*, citada por *Screenshot*, lo ve libre de ella.
+- Aquí no se ha localizado linaje ni código 🔎; el significado es abierto ⚠️.
+
+### Principios técnicos
+
+- **Línea.** Fina ✅. Afilada, acabada en punta ✅. Cambia de grosor de golpe ⚠️.
+- **Color.** Negro o grises; hay casos en blanco y en rojo ✅.
+- **Sombreado.** De la línea limpia, sin relleno, a la aguada gris o el brillo metálico ✅.
+- **Composición.** Avanza en curvas y sigue el contorno del cuerpo ✅. La piel libre es parte del dibujo 📰. Simetría frecuente, pero opcional 📰. Zonas: parte baja de la espalda, esternón, columna, clavícula y brazo ✅.
+- **Motivos.** Forma abstracta, a veces con corazones, estrellas, alas, cruces, mariposas o dagas ✅. La vena es la comparación más repetida ✅. Mezcla aspecto orgánico y mecánico ✅. Trazo de circuito, opcional ✅. *Esquire India* añade motivos de inspiración polinesia, nórdica y celta ⚠️: con los de un pueblo vivo, se para y se aclara.
+
+**Riesgos de la línea fina**
+- Más propensa al *blowout*, el borde emborronado ⚠️. Demasiado hondo, contorno borroso; demasiado superficial, color perdido ⚠️. Es general (ver Fine line).
+- Lo pequeño se pierde antes, según un modelo matemático; iNKPPL lo aplica a los huecos estrechos de este estilo ✅. No hay seguimiento medido.
+
+**Antes de tatuar, resuelve** 🛠: cómo sale la aguja para cerrar la punta sin dejar un punto; dónde engorda el trazo; el calco con el cliente de pie, si la pieza es simétrica; y si el gris claro o el blanco se verán en esa piel.
+
+**¿Estilo o subestilo?** *032c* lo define como una forma de blackwork ⚠️. El canon lo trata como estilo de la familia Negro 🛠: fija línea, paleta y forma, y con el blackwork comparte solo el negro. Del estilo de los 90 lo separa el trazo, fino en lugar de grueso ✅.
+
+### Rasgos habituales y señales para revisar
+
+**Rasgos habituales.** Orientan; ninguno excluye.
+1. Línea fina y afilada ✅.
+2. Negro o grises ✅.
+3. Forma abstracta ✅ que sigue el cuerpo ✅.
+4. Piel libre entre líneas 📰.
+
+**Señales para revisar, no para rechazar**
+1. Masas negras gruesas, sin puntas finas: puede ser blackwork 🛠.
+2. Volumen modelado y materia fingida: puede ser biomecánico 🛠.
+3. Patrón repetido, geometría o mandala: puede ser ornamental 🛠.
+4. Huecos muy estrechos: revisar la separación.
+5. Motivo reconocible de una tradición viva: parar y aclararlo con el cliente ⚠️.
+
+### Vocabulario técnico (inglés — español)
+
+1. cyber sigilism tattoo — tatuaje cyber sigilism
+2. sharp tapered lines — líneas afiladas que acaban en punta
+3. fine black linework — trazo fino en negro
+4. spiky organic forms — formas orgánicas con pinchos
+5. vein-like branching — ramificación en forma de vena
+6. negative space — espacio negativo
+7. body-contour flow — dibujo que sigue el cuerpo
+8. mirrored symmetry — simetría en espejo
+9. abstract sigil shape — forma abstracta de sigilo
+10. organic-mechanical hybrid — híbrido orgánico y mecánico
+11. circuit-style linework — trazo de circuito
+12. chrome highlights — brillos de cromo
+
+**Fuera de los prompts:** «tribal», nombres de pueblos, «Giger», grupos de música, videojuegos y tatuadores.
+
+### Para ampliar
+
+1. George, C. (s. f.). Cybersigilism: The forever trend. 032c.
+2. Yalcinkaya, G. (2022, 2 de marzo). Grimes’ «alien scars» are fuelling the post-human tattoo trend. Dazed.
+3. Meehan, T. (2025, 13 de mayo; act. 26-02-2026). Tattoo inspiration: 7 cybersigilism artists to follow now. Dazed.
+4. Tarafdar, A. (2026; act. 14-01-2026). Why is cybersigilism everywhere? Here’s all you need to know. Esquire India.
+5. Design Museum Den Bosch. (2023). Post-Tribal [Exposición, 1 de abril a 13 de agosto de 2023].
+6. Holmes, H. (2023, 13 de enero). Tattooing’s biggest trend is spooky, sensual cybersigilism. The Daily Beast.
+7. O’Regan-Reidy, E. (2024, 8 de diciembre). Why Gen Z is obsessed with cyber sigilism tattoos and their mystical origins. Screenshot.
+8. Kato, B. (s. f.). Gen Z’s replaces millennial tribal tattoo trend with cybersigilism — what is it? New York Post. (Leído en la reproducción de AOL).
+
+---
+
+## Ignorant
+
+### En 10 segundos
+
+**Qué es.** Tatuaje de trazo negro y dibujo torpe a propósito: figuras toscas o deformadas, casi sin sombra ni color, con humor o provocación. Viene del grafiti de París y bebe del tatuaje carcelario.
+
+**Se reconoce por**
+- Dibujo tosco o de garabato, torpe a propósito.
+- Trazo negro sin relleno, fino o grueso.
+- Poca o ninguna sombra; casi nunca color.
+- Figuras deformadas, con proporciones que no cuadran.
+- Humor, ironía o ganas de incomodar.
+
+**No confundir con**
+- **Línea fina:** puede compartir trazo negro fino y sin sombra, pero busca limpieza y dibujo correcto.
+- **Tradicional americano:** comparte contorno marcado y motivo suelto; usa pocos colores planos y no deforma.
+- **New school:** también bebe del grafiti y deforma, pero con color saturado y volumen.
+
+**Ojo con**
+- La torpeza se pacta: enseña el dibujo final, no solo la idea.
+- Que parezca casero no rebaja la exigencia de higiene ni de tinta autorizada.
+- Sexo, violencia o burla se hablan antes. El odio y la caricatura racial quedan fuera.
+- Personajes y logotipos ajenos tienen dueño, aunque los deformes.
+
+### Historia y maestros
+
+**El nombre**
+- Lo usan tres artículos académicos (Force, 2022; Jerrentrup, 2025; Lebhaft, 2025) y prensa ajena al tatuaje ✅. No es categoría en Orlando 2025 ni en Villain Arts 📰.
+- **Uso fechado más antiguo leído, para el grafiti:** 21 de agosto de 2010, en una entrevista de *All City Blog* a Fuzi, grafitero de París ⚠️.
+- **Para el tatuaje:** 1 de septiembre de 2010; en el blog *Lectrics*, Fuzi dice que mezcla el *old school* con su «ignorant graffiti style» ⚠️. En 2012 ya está en titulares: «Ignorant Style Tattoos» (*Complex*, 19 de mayo) ✅.
+- **De dónde sale.** Tres versiones, y las tres las cuenta Fuzi:
+  - Un insulto vuelto del revés: otros grafiteros veían en lo suyo obra de ignorantes ⚠️≠. Es la más antigua (2010) y la que más repite. Las burlas las recuerdan *Complex* (2011), en el grafiti ⚠️, y Bagot, al presentarlo como tatuador ⚠️.
+  - La expresión de un romano de visita en París, después de un viaje del grupo a Roma en 1996 ⚠️≠ (The Hundreds, hacia 2013).
+  - Una elección propia, por su aire de arte popular ⚠️≠ (Matador Network, 2021).
+
+**Cuándo y dónde**
+- **Años 90.** Antes que tatuaje fue grafiti: el de Fuzi y el grupo UV (Ultra Violent), en París y sus trenes ✅. El libro *Ma ligne* (2011) reúne fotos de 1996 a 2001 ⚠️.
+- **Paso al tatuaje:** hacia 2004, según él, con ensayos entre 2000 y 2005; 2008, según el museo MIMA, algo después ⚠️. Los años 90 solo los da Tattoodo ⚠️≠.
+- **Difusión.** Lebhaft cuenta 2012 entre los momentos clave, con el tatuaje de una actriz famosa ⚠️. Instagram hizo de escaparate ✅. En 2022 ya era tendencia para la prensa de moda ✅. *Dazed* (2023) lo lee como gesto queer ⚠️.
+
+**De dónde bebe**
+- **Grafiti** ✅. Fuzi dice que su modelo fue el neoyorquino de los 70 ⚠️ (en Lebhaft, p. 141).
+- **Tatuaje hecho en prisión.** Influencia que declara Fuzi y que Lebhaft reconoce en su obra ✅. De qué país, sin resolver: Francia, según Force ⚠️≠; Rusia, según Tattoodo ⚠️≠.
+- **Tradicional americano** ✅.
+- **Hazlo tú mismo (DIY):** piezas caseras, a menudo con aguja a mano ✅.
+
+**Citados como ignorant.** Lebhaft llama a Fuzi iniciador del estilo (p. 141); *Complex* y el MIMA se lo atribuyen en el grafiti ✅. No todo sale de él: la propia Lebhaft describe otra corriente, DIY y punk ⚠️.
+
+| Quién | Qué consta |
+|---|---|
+| **FUZI UV TPK** (n. 1975 ⚠️) | Cofundador de UV ✅. Autodidacta; se dio a conocer fuera del estudio ✅. |
+| **auto_christ** | Ignorant en Lebhaft, Tattoodo e *Inked* ✅. |
+| **Egbz** y **Sean from Texas** | Solo en Tattoodo e *Inked* 📰. |
+
+**En un museo.** El MIMA (Bruselas, cerrado en 2025) muestra en su web *Ignorant Style* (2013), de Fuzi ✅. No es un tatuaje.
+
+### Principios técnicos
+
+- **Línea.** Sostiene todo el dibujo, sin masas ni relleno ✅. El grosor no está fijado: contorno uniforme y más bien grueso para Lebhaft, líneas finas para Force ✅. También la hay irregular o temblorosa ✅.
+- **Color.** Casi siempre solo negro ✅.
+- **Sombreado.** Mínimo o ausente ✅.
+- **Forma y composición.** Aspecto tosco, de garabato ✅. Figuras deformadas y desproporcionadas ⚠️. Motivos independientes repartidos por el cuerpo, sin simetría ⚠️. Predomina la pieza pequeña ⚠️.
+- **Motivos.** Humor e ironía ✅. Ganas de incomodar: sexo, violencia, dinero ✅. Asuntos triviales: personajes de dibujos animados, comida, frases al azar ✅. No exige un significado ✅. Texto con faltas a propósito ⚠️.
+
+**¿Mal hecho o torpe a propósito?**
+- **Torpe a propósito.** La intención lo separa del tatuaje casero que sale mal ✅. Force subraya la precisión con que se aplica; Lebhaft, el nivel que muchos de sus autores demuestran en otros estilos ✅≠.
+- **Con reparos.** La barrera técnica es baja, según Lebhaft; Jerrentrup habla de «often poor craftsmanship» ✅≠. Parte del oficio lo mira mal 📰.
+- **Criterio del canon.** El dibujo puede ser torpe; la ejecución, no. El temblor va en el calco, no se improvisa con la aguja 🛠.
+
+**Con sus vecinos**
+- **Handpoke:** es una técnica, aguja a mano y sin máquina. Parte del ignorant se hace así; no lo define ✅.
+- **Patchwork** o *sticker sleeve:* es un formato, motivos sueltos que llenan una zona. Jerrentrup encuentra ahí imágenes cercanas al ignorant ⚠️.
+- **Línea fina:** en la descripción de Force coinciden en el trazo negro delgado y la falta de sombra ⚠️. Cambia el dibujo.
+- **Tradicional americano:** Lebhaft ve un eco en el contorno marcado y el diseño simple ⚠️.
+- **Blackwork:** Force clasifica ahí el ignorant, en sentido amplio ⚠️; el canon reserva el nombre a la masa negra.
+
+### Rasgos habituales y señales para revisar
+
+**¿Es un estilo?** Sí, por la regla del canon: fija paleta, sombreado y forma, y la línea en parte; el tema puede cambiar 🛠.
+
+**Rasgos habituales.** Orientan; ninguno excluye por sí solo.
+1. Dibujo tosco ✅, torpe a propósito ✅.
+2. Trazo negro sin relleno ✅.
+3. Sin sombra o casi ✅.
+4. Solo negro o casi ✅.
+5. Humor ✅ o provocación ✅.
+
+**Señales para revisar, no para rechazar** 🛠
+1. Trazo limpio y dibujo correcto: puede ser línea fina.
+2. Trazo abierto o tinta corrida: fallo de ejecución, no estilo.
+3. Personaje, logotipo o dibujo ajeno reconocible: revisar los derechos.
+
+### Vocabulario técnico (inglés — español)
+
+1. ignorant style tattoo — tatuaje ignorant
+2. naive line drawing — dibujo lineal naíf
+3. deliberately crude — tosco a propósito
+4. wonky proportions — proporciones torcidas
+5. distorted figure — figura deformada
+6. doodle — garabato
+7. black ink only — solo tinta negra
+8. no shading — sin sombra
+9. uniform outline — contorno uniforme
+10. shaky line — línea temblorosa
+11. misspelled lettering — rótulo con faltas a propósito
+12. scattered placement — colocación dispersa
+13. graffiti influence — influencia del grafiti
+
+**Fuera de los prompts:** nombres de tatuadores vivos, personajes y marcas; tampoco «prison» o «gang» como adorno.
+
+### Para ampliar
+
+1. Lebhaft, K. (2025). Ignorant tattoo: Amateurism, nonconformism, deviance as an artistic strategy [En croata; se da el título inglés del resumen]. Narodna umjetnost, 62(1), 137–159. https://doi.org/10.15176/vol62no18
+2. Force, W. R. (2022). Tattooing in the age of Instagram. Deviant Behavior, 43(4), 415–431. https://doi.org/10.1080/01639625.2020.1801176
+3. Marsh, M. (2023, 26 de enero). Why «ignorant style» tattoos are an act of queer defiance. Dazed.
+4. Jerrentrup, M. (2025). Creativity between nihilism and the search for meaning: Zeitgeist and creative innovation in body art. Creativity Studies, 18(1), 301–318. https://doi.org/10.3846/cs.2025.17458
+5. Steber, C. (2022, 27 de diciembre). 10 super cute «ignorant» style tattoo ideas. Bustle.
+6. Schonberger, N., y Choay, T. (2011, 16 de noviembre). The 25 greatest Paris graffiti writers. Complex.
+7. Mackay, R. J. (2014, 15 de abril). Tattooing with Fuzi UVTPK. Vice.
+8. Juliana. (2021, 6 de diciembre). Fuzi, the world’s most famous graffiti artist and tattooist extraordinaire, is coming to Miami. Matador Network.
+
+---
+
+## Ilustrativo
+
+### En 10 segundos
+
+**Qué es.** Familia de tatuajes que imitan un dibujo: grabado antiguo, boceto o ilustración a tinta. La une la técnica (línea, trama, punto), no un aspecto único. No es un estilo cerrado.
+
+**Se reconoce por**
+- Parece dibujado a mano, a pluma o a lápiz.
+- Sombra de trama o punto; suave, a veces, en boceto y dibujo.
+- Piel libre que hace de papel.
+- Negro en grabado y casi siempre en boceto.
+
+**No confundir con**
+- **Blackwork:** solo negro. El grabado cabe en los dos: si manda la trama, míralo aquí; si manda la masa, allí.
+- **Neotradicional:** contorno grueso del tradicional, con adorno, volumen y color.
+- **New school:** deforma la figura y satura el color, como un dibujo animado.
+- **Línea fina:** trazo muy fino y limpio, casi sin sombra.
+- **Acuarela:** imita la pintura al agua, no el dibujo.
+
+**Ojo con**
+- La palabra sola no basta: pregunta si es grabado, boceto o dibujo a tinta.
+- La trama fina pide tamaño: el detalle pequeño se pierde antes.
+- Una lámina antigua puede ser libre; la de un libro moderno, casi nunca. Las coloniales y religiosas pueden ofender: mira su contexto.
+
+### Historia y maestros
+
+**El nombre**
+- «Illustrative» lo usan una tesis (McDade, 2021), una revista de arte (*My Modern Met*), prensa y guías del sector y un concurso (Orlando, 2025) ✅.
+- Uso fechado más antiguo leído: 10-2-2016, «illustrative blackwork», en *Inked* ⚠️. Fuera del sector: 23-8-2017, en *My Modern Met* ⚠️. No es el origen. El FAQ de rec.arts.bodyart no lo define en 2002, pero en mayo de 2003 un cliente habla ya de «pen and ink style» ⚠️.
+- Es un paraguas ✅: McDade lo llama «blanket term» y lo descartó para su propia obra por amplio. Martin (2018) no lo recoge ⚠️.
+- Orlando e *Inked* lo definen por la técnica, no por el aspecto 📰.
+
+**Las tres ramas**
+
+| Rama | Qué es |
+|---|---|
+| **Grabado** (*engraving, etching, woodcut*) | Imita la ilustración impresa antigua ✅: tinta negra ✅ y sombra de trama, sin relleno denso ⚠️. |
+| **Boceto** (*sketch*) | En Inez Janiak y según iNKPPL, conserva el dibujo sin terminar: contornos repetidos, trazos rotos y líneas de construcción ⚠️. |
+| **Dibujo a tinta** o de ilustrador | Traslada la ilustración del propio tatuador, como Sollefe (Ciudad de México) ⚠️. |
+
+**El grabado tiene dos casas.** Orlando lo pone en el ilustrativo; McDade lo describe en el blackwork; Tattoodo, en los dos ✅.
+
+**Cuándo y dónde**
+- Origen sin documentar 🔎. Las guías que lo llevan a las cuevas o a principios del siglo XX no aportan pruebas 📰.
+- **Pasar una estampa a la piel sí es antiguo.** En Japón, los héroes que Kuniyoshi llevó a la estampa hacia 1827–1830 fueron modelo del tatuaje ✅ (ver Japonés). El 17-6-1899 un diario de Ohio cuenta que el tatuador Riley perfila en un pecho una estampa, «Mrs. Pelham», según Reynolds, y llama «etching» a tatuar en una espalda un cuadro de Landseer ⚠️: ahí la palabra nombra el acto de tatuar, no un aspecto.
+- **En un museo.** En otoño de 2026 la Casa Museo de Rembrandt (Ámsterdam) acogió dos semanas a Henk Schiffmacher y su estudio, que tatuaron dibujos y aguafuertes del pintor ✅; ya lo habían hecho en 2023 ⚠️. En equipo llevaron a una espalda «The Descent from the Cross» (1633) ✅.
+
+**Quién lo practica.** Nadie consta como fundador.
+
+| Quién | Qué consta |
+|---|---|
+| **Otto D’Ambra** (Londres), grabado | Ilustrador, tatuador y aguafuertista ✅. *My Modern Met* ve la misma trama en sus tatuajes y sus aguafuertes ⚠️. |
+| **Peter Aurisch** y **Carlo Amen** | Ilustrativos en la tesis de McDade y en Tattoodo ✅. |
+
+Con menos apoyo: **Marco C. Matarese** (Milán), grabado 📰, e **Inez Janiak** (Łódź), boceto ⚠️.
+
+### Principios técnicos
+
+Lo que sigue a *grabado*, *boceto* o *dibujo* solo vale para esa rama.
+
+- **Línea.** Aspecto de dibujo hecho a mano ✅. Puede mezclar grosores ⚠️. *Grabado:* fina ✅; más gruesa si imita la xilografía ⚠️. *Boceto:* repetida, rota, con la construcción a la vista ⚠️.
+- **Color.** La etiqueta no fija paleta ✅. *Grabado:* negro ✅. *Boceto:* casi siempre negro, a veces con acento de color ⚠️.
+- **Sombreado.** Trama de líneas paralelas o cruzadas ✅. Punteado ✅, que es técnica y no estilo 🛠. *Grabado:* el volumen sale de la trama ⚠️. *Boceto:* sombra suelta, de trama rápida o aire de carboncillo ⚠️. *Dibujo:* sombra moteada y contraste ⚠️.
+- **Composición.** La piel libre es parte del dibujo ✅. *Boceto:* inacabado a propósito ⚠️.
+- **Motivos.** Libres. Sin código simbólico localizado 🔎.
+
+**Qué toma el grabado de la estampa**
+- **Trama** para dar volumen ✅ y **reserva**, el espacio negativo dentro del dibujo ✅.
+- **Línea modulada.** El Met la atribuye a Cornelis Cort. En el *Hércules Farnesio* de Goltzius (c. 1592) el trazo engorda y adelgaza al rodear la forma ✅. En tatuaje, sin fuente 🔎.
+- **Modelos.** Tattoodo cita a Durero, Doré y Goya ⚠️.
+
+**Ejecución**
+- El detalle pequeño se pierde antes que la línea gruesa, según un modelo (Eames, 2011); McDade pide menos detalle en piezas pequeñas ✅.
+- **Antes de tatuar, resuelve** 🛠: qué líneas quitas al pasar la lámina a calco; el tamaño mínimo para que la trama respire; y qué aguja separa contorno y trama. Sin piel entre líneas, agranda la pieza.
+
+**Con sus vecinos**
+- **Neotradicional:** iNKPPL cita la ilustración clásica entre sus influencias ⚠️.
+- **New school:** la prensa de Richmond llama ilustrativo a Jesse Smith ✅.
+
+### Rasgos habituales y señales para revisar
+
+**¿Es un estilo?** No: por la regla del canon es familia. Exige medios de dibujo, pero no fija línea, paleta, forma ni composición. Grabado y boceto sí fijan tres variables cada uno 🛠.
+
+**Rasgos habituales.** Aspecto de dibujo hecho a mano ✅, sombra de trama o de punto ✅ y piel libre como parte del dibujo ✅. Orientan; ninguno excluye.
+
+**Señales para revisar, no para rechazar** 🛠
+1. Manda la masa negra, el adorno, la deformación, la mancha de color o la línea fina sola: mira la ficha vecina.
+2. Lámina, ilustración o personaje reconocible: comprobar autor y plazo.
+
+### Vocabulario técnico (inglés — español)
+
+1. illustrative tattoo — tatuaje ilustrativo
+2. engraving style tattoo — tatuaje estilo grabado
+3. etching style — estilo aguafuerte
+4. woodcut style — estilo xilografía
+5. crosshatching — trama cruzada
+6. stipple shading — sombra punteada
+7. swelling and tapering line — línea que engorda y adelgaza
+8. pen and ink drawing — dibujo a pluma y tinta
+9. sketch style tattoo — tatuaje estilo boceto
+10. visible construction lines — líneas de construcción a la vista
+11. black ink only — solo tinta negra
+12. bare skin highlights — luces de piel libre
+
+**Fuera de los prompts:** nombres de tatuadores vivos, ilustradores con derechos y personajes.
+
+### Para ampliar
+
+1. McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].
+2. Stewart, J. (2016, 30 de noviembre). Surreal animal hybrid tattoos look like quirky sketchbook drawings. My Modern Met.
+3. Richman-Abdou, K. (2017, 23 de agosto). Illustrator turns her beautiful line drawings into charming tattoos. My Modern Met.
+4. My Modern Met. (s. f.). [Artículo sobre los tatuajes de Inez Janiak].
+5. Steyels, M. (2016, 10 de diciembre). Enter this surreal world of tattoo line work. Vice.
+6. Siegal, N. (2026, 26 de noviembre). A Rembrandt on your skin: Museum hosts a tattoo parlor in Amsterdam. The New York Times. (Leído en la reproducción de The Philadelphia Inquirer; la fecha es la de esa copia).
+7. España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).
+8. Hunt, A., Larson, H., y Lim, M. (2026, 10 de noviembre). Tattoo artists are carrying Rembrandt’s art into a new era — and a new medium [Transcripción de radio]. NPR. (Leído en St. Louis Public Radio).
+

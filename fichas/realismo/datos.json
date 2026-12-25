@@ -1,0 +1,2693 @@
+{
+ "id": "realismo",
+ "nombre": "Realismo",
+ "alias": [
+  "realistic tattoo",
+  "photorealism",
+  "black and gray realism",
+  "color realism",
+  "fotorrealismo",
+  "hiperrealismo"
+ ],
+ "clase": "estilo",
+ "familia": "realismo",
+ "version_ficha": "v3",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "nombre": "Medio-alto",
+  "historia": "Medio",
+  "maestros": "Medio",
+  "espana": "Bajo",
+  "tecnica": "Medio-bajo",
+  "variantes": "Bajo",
+  "legal": "Alto"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje que busca el aspecto de una fotografía. El volumen lo dan la sombra y el color, no el contorno. Se hace en negro y gris o a color.",
+  "se_reconoce_por": [
+   "Degradado continuo, sin saltos de tono",
+   "Línea fina o ausente: el borde lo marca el tono",
+   "Luces limpias junto a negros profundos",
+   "Textura de piel, pelo o tela",
+   "Parecido con una imagen de referencia"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "chicano",
+    "diferencia": "Comparte origen y gris suave, pero tiene repertorio, letra e historia propios."
+   },
+   {
+    "id": "neotradicional",
+    "diferencia": "Conserva el contorno marcado y estiliza la figura; el realismo se apoya en el tono."
+   },
+   {
+    "id": "blackwork",
+    "diferencia": "Solo tinta negra; en concurso no admite degradado suave, que es la base del realismo."
+   },
+   {
+    "id": "fine-line",
+    "diferencia": "Dibuja con línea y casi sin sombra; el realismo se construye con sombra, también en pequeño."
+   }
+  ],
+  "ojo_con": [
+   "La foto de referencia tiene autor: pide permiso antes de copiarla.",
+   "El detalle pequeño es lo que peor aguanta: decide el tamaño antes que el dibujo."
+  ]
+ },
+ "etiqueta": {
+  "texto": "«Realismo» y «realista» circulan en la academia y en la prensa general. El uso fechado más antiguo localizado es de 2003 (Metro Times, Detroit). No se ha localizado quién acuñó el nombre.",
+  "af": [
+   "realismo/af/001",
+   "realismo/af/002"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1899",
+   "inicio": 1899,
+   "fin": 1899,
+   "hecho": "Un diario de Ohio cuenta que visitantes de las colonias volvían de Inglaterra con el retrato de la reina tatuado.",
+   "af": [
+    "realismo/af/004"
+   ]
+  },
+  {
+   "visible": "c. 1900",
+   "inicio": 1899,
+   "fin": 1910,
+   "hecho": "Tatuadores británicos copian cuadros conocidos sobre la piel.",
+   "af": [
+    "realismo/af/003"
+   ]
+  },
+  {
+   "visible": "1901",
+   "inicio": 1901,
+   "fin": 1901,
+   "hecho": "La prensa describe a un tatuador que copia en la piel la fotografía de un amigo del cliente.",
+   "af": [
+    "realismo/af/005"
+   ]
+  },
+  {
+   "visible": "1938",
+   "inicio": 1938,
+   "fin": 1938,
+   "hecho": "Betty Broadbent posa con retratos de famosos tatuados.",
+   "af": [
+    "realismo/af/006"
+   ]
+  },
+  {
+   "visible": "c. 1975",
+   "inicio": 1974,
+   "fin": 1976,
+   "hecho": "Good Time Charlie's Tattooland lleva al estudio la aguja única de la cárcel, en East Los Angeles.",
+   "af": [
+    "realismo/af/061",
+    "realismo/af/007"
+   ]
+  },
+  {
+   "visible": "1984",
+   "inicio": 1984,
+   "fin": 1984,
+   "hecho": "Kari Barba hace su primer retrato realista en color.",
+   "af": [
+    "realismo/af/068"
+   ]
+  },
+  {
+   "visible": "c. 1986",
+   "inicio": 1985,
+   "fin": 1987,
+   "hecho": "Brian Everett abre Route 66 Fine Line Tattoo en Albuquerque.",
+   "af": [
+    "realismo/af/013"
+   ]
+  },
+  {
+   "visible": "c. 2000",
+   "inicio": 1999,
+   "fin": 2001,
+   "hecho": "McDade relaciona un tatuaje de David Beckham con la demanda de realismo en negro y gris.",
+   "af": [
+    "realismo/af/010"
+   ]
+  },
+  {
+   "visible": "2001",
+   "inicio": 2001,
+   "fin": 2001,
+   "hecho": "Unos premios del sector separan mejor retrato y mejor pieza realista.",
+   "af": [
+    "realismo/af/009"
+   ]
+  },
+  {
+   "visible": "2003",
+   "inicio": 2003,
+   "fin": 2003,
+   "hecho": "Uso fechado más antiguo localizado de «black-and-gray realism» en prensa general.",
+   "af": [
+    "realismo/af/002"
+   ]
+  },
+  {
+   "visible": "2024",
+   "inicio": 2024,
+   "fin": 2024,
+   "hecho": "Un tribunal de apelación de Luxemburgo falla que un cuadro copiado de una foto infringe derechos de autor.",
+   "af": [
+    "realismo/af/050"
+   ]
+  },
+  {
+   "visible": "2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Un juzgado de Colonia condena a un tatuador por copiar el diseño de otra artista que le llevó un cliente.",
+   "af": [
+    "realismo/af/051"
+   ]
+  },
+  {
+   "visible": "2026",
+   "inicio": 2026,
+   "fin": 2026,
+   "hecho": "El Noveno Circuito revisa en pleno el caso Sedlik contra Kat Von D.",
+   "af": [
+    "realismo/af/053",
+    "realismo/af/055"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Jack Rudy",
+   "vida": "",
+   "papel": "Pionero del retrato de línea fina en East Los Angeles. Detalle en la ficha Chicano.",
+   "af": [
+    "realismo/af/011"
+   ]
+  },
+  {
+   "nombre": "Freddy Negrete",
+   "vida": "",
+   "papel": "Detalle fotográfico con aguja única. Una reseña le atribuye el origen del negro y gris moderno. Detalle en la ficha Chicano.",
+   "af": [
+    "realismo/af/007",
+    "realismo/af/008"
+   ]
+  },
+  {
+   "nombre": "Brian Everett",
+   "vida": "",
+   "papel": "Referente del retrato en negro y gris (Albuquerque). Aprendió observando a Rudy.",
+   "af": [
+    "realismo/af/012",
+    "realismo/af/013"
+   ]
+  },
+  {
+   "nombre": "Tom Renshaw",
+   "vida": "n. c. 1962",
+   "papel": "Fotorrealismo en Michigan. Premio al mejor retrato y a la mejor pieza realista en 2001.",
+   "af": [
+    "realismo/af/014",
+    "realismo/af/009"
+   ]
+  },
+  {
+   "nombre": "Bob Tyrrell",
+   "vida": "",
+   "papel": "Referente del realismo en negro y gris. Se formó con Renshaw.",
+   "af": [
+    "realismo/af/016",
+    "realismo/af/015"
+   ]
+  },
+  {
+   "nombre": "Nikko Hurtado",
+   "vida": "",
+   "papel": "Referente del realismo, conocido por sus retratos a color.",
+   "af": [
+    "realismo/af/017",
+    "realismo/af/063"
+   ]
+  },
+  {
+   "nombre": "Steve Butcher",
+   "vida": "",
+   "papel": "Referente del realismo.",
+   "af": [
+    "realismo/af/018"
+   ]
+  },
+  {
+   "nombre": "Laura Juan",
+   "vida": "",
+   "papel": "Retrato hiperrealista (Madrid). Obra en la exposición de CaixaForum de 2021-2022.",
+   "af": [
+    "realismo/af/019",
+    "realismo/af/020"
+   ]
+  },
+  {
+   "nombre": "Miguel Ángel Bohigues",
+   "vida": "",
+   "papel": "Tatuajes de esculturas y diseños realistas (Aldaia, Valencia).",
+   "af": [
+    "realismo/af/021"
+   ]
+  },
+  {
+   "nombre": "Charles Huurman",
+   "vida": "n. 1982",
+   "papel": "«Hiperrealismo abstracto»: motivo central realista con fuertes contrastes (Valencia).",
+   "af": [
+    "realismo/af/022"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "La línea no manda: en concurso se pide que no pese.",
+    "af": [
+     "realismo/af/024"
+    ]
+   },
+   {
+    "texto": "Que no haya línea no es norma: muchos mantienen una fina.",
+    "af": [
+     "realismo/af/025"
+    ]
+   },
+   {
+    "texto": "El calco es un mapa de tonos que guía la sombra.",
+    "af": [
+     "realismo/af/026"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Saturación alta y completa.",
+    "ambito": "realismo a color",
+    "af": [
+     "realismo/af/030"
+    ]
+   },
+   {
+    "texto": "Tonos carne ya mezclados.",
+    "ambito": "realismo a color",
+    "af": [
+     "realismo/af/031"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Los grises salen de diluir el negro.",
+    "ambito": "negro y gris",
+    "af": [
+     "realismo/af/028"
+    ]
+   },
+   {
+    "texto": "La sombra lisa se construye por capas de distinta concentración.",
+    "af": [
+     "realismo/af/029"
+    ]
+   },
+   {
+    "texto": "La magnum es herramienta de sombra, sobre todo en piezas grandes.",
+    "af": [
+     "realismo/af/032"
+    ]
+   },
+   {
+    "texto": "En concurso, el blanco vale como punto de luz, no para degradar.",
+    "ambito": "negro y gris",
+    "af": [
+     "realismo/af/059"
+    ]
+   },
+   {
+    "texto": "El contraste evita que el gris quede turbio.",
+    "ambito": "negro y gris",
+    "af": [
+     "realismo/af/060"
+    ]
+   },
+   {
+    "texto": "Antes de tatuar, comprueba que la foto se lee en grises y decide el tamaño mínimo de la cara y el orden de oscuros y luces.",
+    "af": [
+     "realismo/af/065"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "El retrato parte de una fotografía de referencia.",
+    "af": [
+     "realismo/af/033"
+    ]
+   },
+   {
+    "texto": "La referencia tiene que estar en alta resolución.",
+    "af": [
+     "realismo/af/034"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Retratos de personas, animales y escenas.",
+    "af": [
+     "realismo/af/036"
+    ]
+   },
+   {
+    "texto": "Retrato en recuerdo de un ser querido.",
+    "af": [
+     "realismo/af/037"
+    ]
+   },
+   {
+    "texto": "El retrato es un tema, no un estilo: los concursos lo juzgan aparte.",
+    "af": [
+     "realismo/af/038"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Aspecto de fotografía, con una imagen de referencia detrás.",
+   "af": [
+    "realismo/af/033"
+   ]
+  },
+  {
+   "texto": "Volumen por degradado, no por contorno.",
+   "af": [
+    "realismo/af/043"
+   ]
+  },
+  {
+   "texto": "Línea fina o de guía.",
+   "af": [
+    "realismo/af/025",
+    "realismo/af/026"
+   ]
+  },
+  {
+   "texto": "Negro diluido o color saturado.",
+   "af": [
+    "realismo/af/028",
+    "realismo/af/030"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Contorno marcado como recurso principal: puede ser neotradicional.",
+   "af": [
+    "realismo/af/043"
+   ]
+  },
+  {
+   "texto": "Grises sin contraste: la imagen queda turbia.",
+   "af": [
+    "realismo/af/060"
+   ]
+  },
+  {
+   "texto": "Mucho detalle en poco tamaño.",
+   "af": [
+    "realismo/af/035"
+   ]
+  },
+  {
+   "texto": "Copia de una foto o de un diseño sin permiso de su autor.",
+   "af": [
+    "realismo/af/046",
+    "realismo/af/050",
+    "realismo/af/051"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "linea_modulacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 4,
+   "base": "fuente",
+   "nota": "Variante a color. En negro y gris, valor 1."
+  },
+  "degradado": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 4,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "deformacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 2,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "configuracion_aguja",
+   "valor": "magnum para la sombra, sobre todo en piezas grandes",
+   "af": [
+    "realismo/af/032"
+   ],
+   "nota": "Sin número de agujas con fuente propia del estilo."
+  },
+  {
+   "parametro": "reparto_linea_sombra",
+   "valor": "99 % sombra a mano alzada en una pieza documentada (2017)",
+   "af": [
+    "realismo/af/027"
+   ],
+   "nota": "Un solo tatuaje: no es una media."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": null,
+   "af": [],
+   "nota": "No se ha localizado fuente."
+  },
+  {
+   "parametro": "paleta",
+   "valor": "negro y sus diluciones, o color a saturación alta",
+   "af": [
+    "realismo/af/028",
+    "realismo/af/030"
+   ],
+   "nota": ""
+  },
+  {
+   "parametro": "tamano_microrrealismo",
+   "valor": "alrededor de 10 cm o menos",
+   "af": [
+    "realismo/af/041"
+   ],
+   "nota": "Dos tatuadores entrevistados en una misma revista."
+  },
+  {
+   "parametro": "tamano_minimo_retrato",
+   "valor": null,
+   "af": [],
+   "nota": "No se ha localizado fuente."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "realistic tattoo",
+   "es": "tatuaje realista"
+  },
+  {
+   "en": "photorealistic portrait",
+   "es": "retrato fotorrealista"
+  },
+  {
+   "en": "black and grey realism",
+   "es": "realismo en negro y gris"
+  },
+  {
+   "en": "color realism",
+   "es": "realismo a color"
+  },
+  {
+   "en": "smooth shading",
+   "es": "sombra lisa"
+  },
+  {
+   "en": "grey wash",
+   "es": "aguada de gris"
+  },
+  {
+   "en": "no bold outlines",
+   "es": "sin contornos marcados"
+  },
+  {
+   "en": "strong light and shadow",
+   "es": "luz y sombra marcadas"
+  },
+  {
+   "en": "skin texture",
+   "es": "textura de piel"
+  },
+  {
+   "en": "skin-tone palette",
+   "es": "paleta de tonos carne"
+  },
+  {
+   "en": "animal portrait",
+   "es": "retrato de animal"
+  },
+  {
+   "en": "micro-realism",
+   "es": "microrrealismo"
+  },
+  {
+   "en": "surreal composition",
+   "es": "composición surrealista"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "influido_por",
+   "con": "chicano",
+   "texto": "La aguja única chicana de los setenta está en la raíz del realismo en negro y gris.",
+   "af": [
+    "realismo/af/007"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "neotradicional",
+   "texto": "Los dos dan volumen; el neotradicional conserva el contorno marcado.",
+   "af": [
+    "realismo/af/043"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "blackwork",
+   "texto": "El blackwork usa solo tinta negra; el realismo necesita grises o color.",
+   "af": [
+    "realismo/af/042",
+    "realismo/af/028"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "fine-line",
+   "texto": "El microrrealismo comparte su escala; el fine line de concurso apenas admite sombra.",
+   "af": [
+    "realismo/af/044",
+    "realismo/af/041"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "trash-polka",
+   "texto": "El Trash Polka mezcla realismo y abstracción.",
+   "af": [
+    "realismo/af/045"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Betty Broadbent, the 'Tattooed Venus'",
+   "autor": "Fotógrafo de la revista PIX",
+   "fecha": "1938",
+   "institucion": "State Library of New South Wales",
+   "inventario": "ON 388/Box 033/Item 171",
+   "url": "https://www.sl.nsw.gov.au/collection-items/betty-broadbent-tattooed-venus-1938-pix-magazine-388box-033item-171",
+   "derechos": "La ficha remite al catálogo para el estado de los derechos: comprobar antes de publicar.",
+   "af": [
+    "realismo/af/006"
+   ]
+  },
+  {
+   "titulo": "Sutherland Macdonald tattoo artist London",
+   "autor": "Registro de derechos de autor, Stationers' Company",
+   "fecha": "1906",
+   "institucion": "The National Archives (Reino Unido)",
+   "inventario": "COPY 1/241 (61)",
+   "url": "https://images.nationalarchives.gov.uk/asset/56444",
+   "derechos": "Sin permiso previo salvo derechos de terceros, según la ficha; comprobar antes de publicar.",
+   "af": [
+    "realismo/af/003"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "La fotografía de referencia tiene autor. Si es original, hace falta su permiso para copiarla o adaptarla en un tatuaje (TRLPI, arts. 10, 17, 18 y 21).",
+  "Un retrato fotográfico puede ser obra protegida, con la misma protección que cualquier otra (TJUE, Painer, 2011).",
+  "La mera fotografía tiene un derecho más corto: 25 años desde el 1 de enero siguiente a la toma (TRLPI, art. 128).",
+  "Pasar la foto a otro soporte no elimina el problema: en 2024 un tribunal de Luxemburgo falló contra un pintor que copió una fotografía.",
+  "Que el modelo lo traiga el cliente no libra al tatuador: un juzgado de Colonia lo condenó a pagar 1.500 euros en 2025 por tatuar el dibujo de otra artista y subirlo a Instagram sin nombrarla.",
+  "Pastiche: la ley lo admite si mezcla rasgos ajenos hasta parecer obra propia, sin confundir ni perjudicar (RDL 24/2021, art. 70). No cubre copiar una foto.",
+  "El caso Sedlik contra Kat Von D es estadounidense y sigue abierto: no sirve como permiso en España.",
+  "La persona retratada y el cliente tienen derecho sobre su imagen: hace falta consentimiento expreso antes de anunciar la pieza (Ley Orgánica 1/1982).",
+  "Los plazos de obra son vida del autor más 70 años, u 80 si murió antes del 7-12-1987.",
+  "No se ha localizado ninguna sentencia española sobre un tatuaje hecho a partir de una fotografía.",
+  "No es asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "media",
+  "aviso": "Muchos retratos son de personas reales, a menudo fallecidas o menores. Trato cuidadoso con quien encarga, y permiso antes de publicar la pieza."
+ },
+ "vacios": [
+  "No se ha localizado ninguna historia académica del realismo en el tatuaje: solo menciones de paso y una fila en la tabla de Martin (2018).",
+  "No se ha localizado quién acuñó el nombre ni un uso anterior a 2003.",
+  "No se han leído revistas del sector de 1980 a 2000, donde debería estar el paso al fotorrealismo.",
+  "Las noticias de 1899 y 1901 se han leído en transcripción; falta cotejar el original.",
+  "No se ha localizado prensa generalista sobre Robert Hernández, muy citado en el sector, ni una historia del realismo en España.",
+  "No se ha localizado fuente para el porcentaje de negro, el número de agujas, el tamaño mínimo de un retrato ni las diluciones de gris.",
+  "Microrrealismo y surrealismo solo están descritos por el sector.",
+  "No se ha localizado jurisprudencia española sobre tatuaje y fotografía, ni el fallo del pleno en el caso Sedlik."
+ ],
+ "fuentes": [
+  {
+   "id": "src:lodder-2015",
+   "apa": "Lodder, M. (2015). The new old style: Tradition, archetype and rhetoric in contemporary Western tattooing. En A. Lepine, M. Lodder y R. McKever (Eds.), Revival: Memories, identities, utopias (pp. 103-119). Courtauld Books Online.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo académico revisado",
+   "grupo": "lodder",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://repository.essex.ac.uk/17169/1/8.%20LODDER.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:jerrentrup-2025",
+   "apa": "Jerrentrup, M. (2025). Creativity between nihilism and the search for meaning: Zeitgeist and creative innovation in body art. Creativity Studies, 18(1), 301-318. https://doi.org/10.3846/cs.2025.17458",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica",
+   "grupo": "jerrentrup",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://journals.vilniustech.lt/index.php/CS/article/download/17458/12794",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:brugnoni-2016",
+   "apa": "Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University].",
+   "anio": 2016,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "brugnoni",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/CSGS/DLitt/2016/Brugnoni/openaccess/TBrugnoni.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:fabiani-2017",
+   "apa": "Fabiani, C. (2017). Betty Broadbent: \"The lady who's different\". The Graduate History Review, 6(1), 29-62.",
+   "anio": 2017,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica de historia",
+   "grupo": "fabiani",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://journals.uvic.ca/index.php/ghr/article/view/16551/7455",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lima-daily-news-1899",
+   "apa": "Royalty and tattoo. (1899, 17 de junio). Lima Daily News (Ohio). Transcrito en BME News.",
+   "anio": 1899,
+   "clase": "A",
+   "motivo_clase": "prensa de época; leída en transcripción, original no cotejado",
+   "grupo": "lima-daily-news",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://news.bme.com/tag/from-old-newspapers/page/2",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:washington-post-1901",
+   "apa": "Queer trades to live. (1901, 25 de agosto). The Washington Post (tomado del San Francisco Chronicle). Transcrito en BME News.",
+   "anio": 1901,
+   "clase": "A",
+   "motivo_clase": "prensa de época; leída en transcripción, original no cotejado",
+   "grupo": "washington-post",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://news.bme.com/tag/from-old-newspapers/page/2",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:miranda-2024",
+   "apa": "Human skin as canvas: Tattooing and fine art in Edwardian Britain. (2024). Miranda: Revue pluridisciplinaire du monde anglophone.",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica; solo se ha leído el resumen",
+   "grupo": "miranda",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doaj.org/article/533aa310897242e5a8cd1bc9f4d6621f",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ripoll-ruiz-2022",
+   "apa": "Ripoll Ruiz, J. M. (2022). Análisis de los tatuajes tras la pandemia del Covid-19. Caso: Granada, 2020. Concept. Revista de investigación e innovación en diseño, 1. ESADA Design Press.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "revista de escuela superior de diseño; no consta en lo leído la revisión por pares",
+   "grupo": "ripoll-ruiz",
+   "tipo": "articulo",
+   "idioma": "es",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/8947834.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Serup, J., Kluger, N., y Bäumler, W. (Eds.). (2015). Tattooed skin and health (Current Problems in Dermatology, 48). Karger. Capítulos de F. Rosenkilde (pp. 21-30) y L. Kristensen (pp. 31-36).",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "monografía académica de dermatología",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria sobre un modelo matemático; no es un estudio con personas",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:klein-2003",
+   "apa": "Klein, S. (2003, 5 de febrero). Portrait of a tattoo artist. Metro Times (Detroit).",
+   "anio": 2003,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa general",
+   "grupo": "metro-times",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.metrotimes.com/arts/portrait-of-a-tattoo-artist-2175440/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lopez-2014",
+   "apa": "Lopez, M. (2014). Fine lines and flesh: A brief history of tattooing in the Duke City. Weekly Alibi (Albuquerque). [Año deducido del calendario del evento que anuncia]",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa general",
+   "grupo": "alibi",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://alibi.com/?p=49800",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:chesler-2017-hurtado",
+   "apa": "Chesler, J. (2017, 28 de noviembre). Meet the local tattoo artist making headlines for Dwayne Johnson's new ink. LA Weekly.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa general",
+   "grupo": "chesler",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.laweekly.com/?p=33373",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:chesler-2015",
+   "apa": "Chesler, J. (2015, 18 de mayo). Jack Rudy on tattoos' stigma and why it's good they hurt. OC Weekly.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "entrevista firmada en prensa general; habla el interesado",
+   "grupo": "chesler",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.ocweekly.com/?p=66716",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:meraji-2018",
+   "apa": "Meraji, S. M. (2018, 12 de abril). The roots of black and gray realism tattoos. NPR (leído en WUNC).",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.wunc.org/2018-04-12/the-roots-of-black-and-gray-realism-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:sexton-2017",
+   "apa": "Sexton, J. S. (2017, 20 de julio). Black-and-gray realism. Los Angeles Review of Books.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "reseña firmada en revista cultural",
+   "grupo": "larb",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://lareviewofbooks.org/article/black-and-gray-realism/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:roncero-2021",
+   "apa": "Roncero, L. (2021, 1 de noviembre). 16 questions about one historical photo: Tattooed lady Betty Broadbent. Flickr Blog (foto de la State Library of New South Wales).",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "artículo firmado sobre una foto de archivo público",
+   "grupo": "flickr-slnsw",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://blog.flickr.net/en/2021/11/01/16-questions-about-one-historical-photo-tattooed-lady-betty-broadbent/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ebert-2021",
+   "apa": "Ebert, G. (2021, 3 de mayo). Miniature scenes, cross-stitch flowers, and works from art history nestle into Eva Krbdk's tiny tattoos. Colossal.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "revista de arte, artículo firmado",
+   "grupo": "colossal",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.thisiscolossal.com/2021/05/eva-krbdk-tattoos/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:univision-2011",
+   "apa": "Univision. (2011, 15 de noviembre). Entrevista al tatuador español Miguel Ángel Bohigues.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "medio generalista; entrevista sin firma personal",
+   "grupo": "univision",
+   "tipo": "entrevista",
+   "idioma": "es",
+   "url": "https://www.univision.com/entretenimiento/cultura-pop/entrevista-al-tatuador-espanol-miguel-angel-bohigues",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cavanilles-2015",
+   "apa": "Cavanilles, J. (2015, 24 de octubre). El tattoo solo necesita su Banksy para entrar en los museos. Valencia Plaza.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "prensa general, artículo firmado",
+   "grupo": "huurman-2015",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://valenciaplaza.com/noticas-cultura-valencia-comunitat-valenciana/el-tattoo-solo-necesita-su-banksy-para-entrar-en-los-museos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ruiz-2015",
+   "apa": "Ruiz, J. (2015, 27 de octubre). Tatuarse: moda, vuelta a la normalidad. CulturaMakma, elDiario.es.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "prensa general, artículo firmado",
+   "grupo": "huurman-2015",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.eldiario.es/cv/culturamakma/Tatuarse-moda-vuelta-normalidad_6_445915423.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:la-caixa-2021",
+   "apa": "Fundación \"la Caixa\". (2021, 2 de diciembre). CaixaForum Madrid presents the biggest exhibition ever devoted to the history of tattooing [Nota de prensa].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "institución organizadora, sobre su propia exposición",
+   "grupo": "la-caixa",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://mediahub.fundacionlacaixa.org/en/culture-science/culture/museums-cultural-centres/2021-12-02/caixaforum-madrid-presents-biggest-exhibition-ever-devoted-history-tattooing-957.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento de los concursos [12-14 de septiembre de 2025].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "reglamento de una convención",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:villain-arts-2026",
+   "apa": "Villain Arts. (2026). Tattoo contests [Lista de categorías; página modificada el 24-12-2026].",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "organizador de convenciones",
+   "grupo": "villain-arts",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://villainarts.com/tattoo-contests/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inkppl-sf-estilos",
+   "apa": "iNKPPL. (s. f.). Tattoo styles [Guía de estilos; leída la versión alemana].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "de",
+   "url": "https://inkppl.com/de/magazine/styles",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:green-2019",
+   "apa": "Green, Y. (2019, 28 de febrero). Tatuajes vivos de Laura Juan. iNKPPL.",
+   "anio": 2019,
+   "clase": "C",
+   "motivo_clase": "prensa del sector",
+   "grupo": "inkppl",
+   "tipo": "prensa_sector",
+   "idioma": "es",
+   "url": "https://inkppl.com/es/magazine/tattoo-artists/tatuajes-vivos-de-laura-juan",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-realismo",
+   "apa": "Tattoodo. (s. f.). Style guide: Realism [Guía de estilo; sin firma ni fecha].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía del sector",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/realism",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:preston-2019",
+   "apa": "Preston, D. (2019, 30 de abril). 20 most sought-after tattoo styles of all time. Inked.",
+   "anio": 2019,
+   "clase": "C",
+   "motivo_clase": "prensa del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/?p=9535",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:things-and-ink-2026",
+   "apa": "Things & Ink. (2024-2026). Entrevistas a Mooji (17-7-2024), Nando (8-8-2024), Viktoriia (21-8-2025) y Dionne (3-11-2026) [Etiqueta micro-realism].",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "things-and-ink",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://th-ink.co.uk/tag/micro-realism",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE n.º 97, de 22 de abril de 1996.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lo-1-1982",
+   "apa": "Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. BOE n.º 115, de 14 de mayo de 1982.",
+   "anio": 1982,
+   "clase": "A",
+   "motivo_clase": "ley",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.congreso.es/constitucion/ficheros/leyes_espa/lo_001_1982.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tjue-2011-painer",
+   "apa": "Tribunal de Justicia de la Unión Europea. (2011, 1 de diciembre). Eva-Maria Painer contra Standard VerlagsGmbH y otros, asunto C-145/10 [Copia en CERLALC].",
+   "anio": 2011,
+   "clase": "A",
+   "motivo_clase": "sentencia",
+   "grupo": "tjue",
+   "tipo": "sentencia",
+   "idioma": "es",
+   "url": "https://cerlalc.org/wp-content/uploads/dar/jurisprudencia/2251.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trapova-2026",
+   "apa": "Trapova, A. (2026, 17 de marzo). Author's own personality reflected in works of applied art? CJEU rules on subsistence and infringement in Mio/konektra. Kluwer Copyright Blog.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "comentario firmado por una profesora de Derecho",
+   "grupo": "kluwer-copyright",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://legalblogs.wolterskluwer.com/copyright-blog/authors-own-personality-reflected-in-works-of-applied-art-cjeu-rules-on-subsistence-and-infringement-in-miokonektra/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ue-ip-helpdesk-2025",
+   "apa": "European Innovation Council and SMEs Executive Agency. (2025, 5 de diciembre). CJEU confirms utilitarian objects are subject to the same originality requirements as any other work [Asuntos C-580/23 y C-795/23]. European IP Helpdesk.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "nota informativa de un organismo de la UE",
+   "grupo": "ue-eismea",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/cjeu-confirms-utilitarian-objects-are-subject-same-originality-requirements-any-other-work-2025-12-05_en",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cour-appel-lux-2024",
+   "apa": "Cour d'appel du Grand-Duché de Luxembourg, 7.ª sala. (2024, 8 de mayo). Sentencia n.º 061/24 - VII - CIV, rol CAL-2023-00061 [versión seudonimizada].",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "sentencia",
+   "grupo": "cour-appel-lux",
+   "tipo": "sentencia",
+   "idioma": "fr",
+   "url": "https://download.data.public.lu/resources/cour-superieure-de-justice-chambre-7-refere/20240827-193025/20240508-ca7-cal-2023-00061-pseudonymise-accessible.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:plutte-2026",
+   "apa": "Plutte, N. (2026, 15 de marzo). [Comentario de la sentencia del Amtsgericht Köln de 22 de diciembre de 2025, 137 C 162/25, sobre un tatuaje copiado de un diseño ajeno]. Kanzlei Plutte.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "comentario firmado por un abogado; sentencia no leída",
+   "grupo": "plutte",
+   "tipo": "articulo",
+   "idioma": "de",
+   "url": "https://www.ra-plutte.de/ag-koeln-tattoo-vorlage-urheberrechtsverletzung/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nyssen-2023",
+   "apa": "Nyssen, A. (2023). Peaux tatouées comme œuvres d'art et objets de collection : enjeux éthiques et légaux. Droit et Cultures, (85). L'Harmattan.",
+   "anio": 2023,
+   "clase": "A",
+   "motivo_clase": "artículo de revista académica",
+   "grupo": "nyssen",
+   "tipo": "articulo",
+   "idioma": "fr",
+   "url": "https://orbi.uliege.be/bitstream/2268/312057/1/droitcultures-9324.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:zaballos-2021",
+   "apa": "Zaballos, M., y Oyarzabal, N. (2021, 15 de abril). Tattoos and copyright infringement. Cuatrecasas.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "análisis firmado de un despacho de abogados",
+   "grupo": "cuatrecasas",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.cuatrecasas.com/en/spain/article/tattoos-copyright-infringement",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:teindas-2026",
+   "apa": "Teindas, J.-Y. (2026, 13 de julio). Proyecto de Ley Orgánica de derecho al honor, intimidad e imagen. Cuatrecasas.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "análisis firmado de un despacho de abogados",
+   "grupo": "cuatrecasas",
+   "tipo": "articulo",
+   "idioma": "es",
+   "url": "https://www.cuatrecasas.com/es/spain/propiedad-intelectual/art/proyecto-ley-organica-derecho-honor-intimidad-imagen",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ca9-2026-enero",
+   "apa": "United States Court of Appeals for the Ninth Circuit. (2026, 2 de enero). Sedlik v. Von Drachenberg, n.º 24-3367 [Opinión de la sala; anulada el 9-6-2026].",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "resolución judicial",
+   "grupo": "ca9",
+   "tipo": "sentencia",
+   "idioma": "en",
+   "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/01/02/24-3367.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ca9-2026-junio",
+   "apa": "United States Court of Appeals for the Ninth Circuit. (2026, 9 de junio). Sedlik v. Von Drachenberg, n.º 24-3367 [Orden de revisión por el pleno].",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "resolución judicial",
+   "grupo": "ca9",
+   "tipo": "sentencia",
+   "idioma": "en",
+   "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/06/09/24-3367.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:daily-journal-2026",
+   "apa": "Daily Journal. (2026, 30 de septiembre). 9th Circuit weighs overhaul of decades-old copyright infringement test [Firma no visible; texto cortado por suscripción].",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "diario jurídico",
+   "grupo": "daily-journal",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://dailyjournal.com/article/394902-9th-circuit-weighs-overhaul-of-decades-old-copyright-infringement-test",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nichols-2012",
+   "apa": "Nichols, C. (2012, 26 de diciembre). DispL.A. case #25: Black and grey tattoos. Los Angeles Magazine.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "artículo firmado en revista generalista",
+   "grupo": "la-magazine",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.lamag.com/askchris/displa-case-25-black-and-grey-tattoos/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:taylor-2024",
+   "apa": "Taylor, C. (2024, 6 de diciembre). How do you preserve tattoo history when skin and memory fail? Defector.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en medio ajeno al tatuaje",
+   "grupo": "taylor",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://defector.com/how-do-you-preserve-tattoo-history-when-skin-and-memory-fail",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:meraji-2018-b",
+   "apa": "NPR Code Switch. (2018, 15 de abril). Black and gray… and brown: A tattoo style’s Chicano roots. NPR.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje de radio pública, misma autora que Meraji (2018)",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/sections/codeswitch/2018/04/15/602169159/black-and-gray-and-brown-a-tattoo-styles-chicano-roots",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rdl-24-2021",
+   "apa": "Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la Unión Europea (libro cuarto, art. 70, Pastiche). BOE n.º 263, de 3 de noviembre de 2021.",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "ley; texto leído en una reproducción y en comentario académico",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:martin-2018",
+   "apa": "Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral de sociología",
+   "grupo": "martin",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:chesler-2017",
+   "apa": "Chesler, J. (2017, 16 de octubre). Long Beach legend Kari Barba broke tattooing’s glass ceiling without even realizing it. LA Weekly.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "prensa generalista con autor",
+   "grupo": "chesler",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.laweekly.com/long-beach-legend-kari-barba-broke-tattooings-glass-ceiling-without-even-realizing-it/",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "realismo/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La bibliografía académica usa «realismo» o «realista» como nombre de un estilo o de una especialidad de tatuador.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 116",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 304",
+     "interesada": false
+    },
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104, tabla 4.1: «Portraiture/Photo-Realism»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La prensa general de Estados Unidos llama «black-and-gray realism» a este trabajo; el ejemplo más antiguo localizado es de 2003.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:sexton-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y cuerpo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entradilla",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/003",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Hacia 1900, tatuadores británicos como Tom Riley copiaban cuadros conocidos sobre la piel de sus clientes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lima-daily-news-1899",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Riley, Landseer y «Mrs. Pelham» (transcripción de BME)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miranda-2024",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resumen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/004",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Un diario de Ohio cuenta en 1899 que visitantes de las colonias volvían de Inglaterra con el retrato de la reina tatuado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lima-daily-news-1899",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo que empieza «Colonials visiting England» (transcripción de BME)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/005",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 1901 la prensa describe a un tatuador que copiaba en la piel del cliente la fotografía de un amigo por 3,50 dólares.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:washington-post-1901",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de tarifas (transcripción de BME)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/006",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Betty Broadbent, artista de circo fotografiada en 1938, llevaba tatuados retratos de famosos, entre ellos el de Charles Lindbergh.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fabiani-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 37",
+     "interesada": false
+    },
+    {
+     "fuente": "src:roncero-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre los tatuajes de las piernas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/007",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El realismo en negro y gris tiene raíz en la aguja única chicana de las cárceles de California; las fuentes comparan su detalle fino con una fotografía. No consta para el realismo a color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 34",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-realismo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo histórico",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/008",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Una reseña (Sexton, 2017) atribuye a Freddy Negrete el origen del negro y gris moderno.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:sexton-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo de la reseña",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 2001, unos premios del sector ya separaban mejor retrato y mejor pieza realista; los dos fueron para Tom Renshaw.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los Golden Star Awards",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/010",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "McDade, que cita a Barron (2017), relaciona la demanda de realismo en negro y gris con un tatuaje de David Beckham de hacia el año 2000.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 32",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/011",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Jack Rudy figura como pionero del retrato de línea fina y, junto a Negrete, del detalle fotográfico con aguja única.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lopez-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Everett y Rudy",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 34",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/012",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Brian Everett, de Albuquerque, fue un nombre de referencia del retrato tatuado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el viaje a Anaheim",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lopez-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Everett",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/013",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Everett aprendió el retrato de línea fina observando a Jack Rudy mientras este lo tatuaba. Hacia 1986 abrió Route 66 Fine Line Tattoo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lopez-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Everett",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/014",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Tom Renshaw, de Michigan (40 años en 2003), se hizo tatuar un retrato por Everett y convirtió el fotorrealismo en su especialidad.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos biográficos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/015",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Bob Tyrrell se formó en retrato y realismo con Renshaw, en el estudio Eternal Tattoos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Tyrrell",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/016",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Bob Tyrrell es un referente del realismo en negro y gris.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chesler-2017-hurtado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre influencias",
+     "interesada": false
+    },
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Tyrrell",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 62, lista de tatuadores",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/017",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Nikko Hurtado es un referente del realismo, conocido por sus retratos a color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chesler-2017-hurtado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos iniciales",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 62, lista de tatuadores",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entradas Portrait y Color Realism",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/018",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Steve Butcher es un referente del realismo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 62, lista de tatuadores",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-realismo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de artistas a color",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada Portrait",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/019",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Laura Juan, de Madrid, trabaja el retrato hiperrealista.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:green-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos iniciales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/020",
+   "seccion": "maestros",
+   "tipo": "catalogo",
+   "texto": "Laura Juan participó con obra propia en la exposición Tattoo. Arte bajo la piel (CaixaForum Madrid, 2021-2022).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:la-caixa-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de artistas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/021",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Miguel Ángel Bohigues, con estudio en Aldaia (Valencia), estaba especializado en 2011 en tatuajes de esculturas y diseños realistas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:univision-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de la entrevista",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/022",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "En 2015 la prensa presentó a Charles Huurman (Madrid, 1982), que abría estudio en Valencia, como autor de un «hiperrealismo abstracto»: motivo central realista, a menudo un rostro, y fuertes contrastes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ruiz-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Huurman",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cavanilles-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación y declaraciones del artista",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/023",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En una muestra de diez tatuadores de Granada (2020, cinco obras de cada uno), el 60 % de las piezas era realista y el 70 %, en blanco y negro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ripoll-ruiz-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 6 y 17",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/024",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El reglamento de Orlando (2025) pide que en el realismo, a color o en negro y gris, la línea no tenga un peso excesivo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías Color Realism y B&G Realism",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/025",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Que no haya ninguna línea no es norma: muchos realistas mantienen algo de línea.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-realismo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre contorno",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ripoll-ruiz-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 17 (línea en el 100 % de las piezas)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/026",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El calco del realismo funciona como un mapa: marca dónde va cada tono para guiar la sombra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 62",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ca9-2026-enero",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 8-9",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/027",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el retrato de Miles Davis tatuado por Kat Von D en 2017, el 99 % del trabajo fue sombra a mano alzada, según el relato judicial. La opinión que lo recoge está hoy anulada y no dice de dónde sale la cifra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ca9-2026-enero",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 8-9",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/028",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Los grises del realismo en negro y gris salen de diluir la tinta negra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría B&G Realism",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada Black-and-Grey Realism",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 88 y 474",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/029",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La sombra lisa del realismo se construye con capas de tinta de distinta concentración.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 56 y 88",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El realismo a color se asocia a una saturación alta y completa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría Color Realism",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-realismo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de artistas a color",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "realismo/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el realismo a color se usan tonos carne ya mezclados.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 62",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/032",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La agrupación magnum es una de las herramientas de la sombra: se recomienda en piezas grandes y para sombrear fino.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "Rosenkilde, p. 30",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 55-57 y 86",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El retrato realista se hace a partir de una fotografía de referencia.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ca9-2026-enero",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 8",
+     "interesada": false
+    },
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre encargos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada Portrait",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El retrato exige una referencia en alta resolución y deja menos margen para un sello propio que otros estilos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 102",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El detalle pequeño es lo que peor envejece: lo calcula un modelo matemático y lo asume en su práctica un tatuador-investigador. No hay medición en personas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de prensa",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 72, 104 y 163-164",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/036",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El repertorio documentado reúne retratos de personas, animales y escenas con aspecto de foto.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada Realistik",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada Color Realism",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ebert-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "encargos descritos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/037",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El retrato en recuerdo de un ser querido es un encargo característico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 90",
+     "interesada": false
+    },
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "encargos descritos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meraji-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del reportaje",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/038",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Los concursos de Orlando y Villain Arts juzgan por separado el realismo a color, el realismo en negro y gris y el retrato.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías del sábado y del domingo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:villain-arts-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista del sábado y del domingo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "realismo/af/039",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "El tatuaje surrealista enfrenta escenas o retratos verosímiles con elementos imposibles.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-realismo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre surrealismo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada Surrealism",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "realismo/af/040",
+   "seccion": "normas",
+   "tipo": "hecho",
+   "texto": "Fuentes del sector no tratan el microrrealismo como simple reducción: le atribuyen influencia de la ilustración y un control propio del contraste y la textura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-realismo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre micro-realismo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:things-and-ink-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrevista a Dionne, 3-11-2026",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "realismo/af/041",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "Los tatuadores de microrrealismo entrevistados por Things & Ink trabajan por debajo o alrededor de los diez centímetros, con unas tres horas por pieza.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:things-and-ink-2026",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrevistas a Nando y Dionne",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/042",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El blackwork se hace por entero en tinta negra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría Blackwork",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 59",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/043",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El neotradicional conserva el contorno marcado; el realismo se apoya en el tono.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 61-62",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías Neotraditional y Realism (domingo)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/044",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "En concurso, el fine line admite solo sombra mínima y ninguna zona pesada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría Fineline",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/045",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El reglamento de Orlando define el Trash Polka como mezcla de realismo y abstracción.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría Trash Polka",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/046",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "La ley española protege las obras fotográficas y reserva al autor reproducirlas y transformarlas, durante su vida y 70 años más (80 si murió antes del 7-12-1987).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 10.1.h, 17, 18, 21, 26 y 30 y DT 4.ª (remite a la Ley de 1879)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/047",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Una «mera fotografía», sin originalidad de obra, da a quien la hizo un derecho exclusivo de reproducción, distribución y comunicación pública durante 25 años.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 128",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/048",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "El Tribunal de Justicia de la UE declaró en 2011 que un retrato fotográfico puede ser obra protegida, con la misma protección que cualquier otra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tjue-2011-painer",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "aps. 91-99 y fallo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/049",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Según el Tribunal de Justicia de la UE (4 de diciembre de 2025), hay infracción si en la copia se reconocen los elementos creativos de la obra; la impresión general no decide.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trapova-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comentario a los aps. 85-86",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ue-ip-helpdesk-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre infracción",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/050",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Un tribunal de apelación de Luxemburgo falló en 2024 que un cuadro que copiaba rostro, sombras y mirada de una fotografía infringía los derechos de la fotógrafa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cour-appel-lux-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 25 y 28",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/051",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "Un juzgado de Colonia condenó el 22 de diciembre de 2025 a un tatuador a pagar 1.500 euros por tatuar a un cliente el dibujo de otra artista: 750 de licencia, doblados por subirlo a Instagram sin nombrarla. Su buena fe no lo libró.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:plutte-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen del fallo y de la culpa",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/052",
+   "seccion": "legal",
+   "tipo": "valoracion",
+   "texto": "Dos abogadas de Cuatrecasas sostienen que tatuar una fotografía original exige permiso; con una mera fotografía dependerá de si se reproduce o se transforma.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:zaballos-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "análisis en derecho español",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/053",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En el caso Sedlik contra Kat Von D, el pleno del Noveno Circuito anuló el 9 de junio de 2026 la opinión que había confirmado la victoria de la tatuadora.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ca9-2026-junio",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "orden",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/054",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "El jurado de Sedlik contra Von Drachenberg (juicio de 2024) no vio parecido sustancial entre el tatuaje y la fotografía de Miles Davis.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ca9-2026-enero",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 6 y 10",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/055",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "El pleno oyó el caso Sedlik el 29 de septiembre de 2026.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:daily-journal-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos iniciales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/056",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "La Ley Orgánica 1/1982 exige consentimiento expreso para usar la imagen de una persona con fines publicitarios o comerciales, y permite defender la de los fallecidos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lo-1-1982",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 2.2, 4 y 7.6",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/057",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "En Bélgica se condenó a un tatuador que usó en su publicidad fotos de los tatuajes hechos a un cliente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nyssen-2023",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "nota 39, que remite a Leblois",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/058",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "En julio de 2026 el Gobierno envió al Congreso un proyecto que sustituiría la Ley Orgánica 1/1982.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:teindas-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos iniciales",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/059",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En la categoría de negro y gris de Orlando, el blanco se acepta como punto de luz, pero no para rebajar ni para degradar; para eso hay otra categoría.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías B&G Realism y Opaques Realism",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/060",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El contraste es lo que evita que un realismo en negro y gris quede turbio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada Black-and-Grey Realism",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/061",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Hacia 1975, Good Time Charlie's Tattooland, el estudio de Charlie Cartwright en East Los Angeles, llevó al oficio la aguja única de la cárcel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nichols-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Tattooland"
+    },
+    {
+     "fuente": "src:taylor-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Cartwright"
+    },
+    {
+     "fuente": "src:meraji-2018-b",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el estudio"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/062",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Jack Rudy sostenía que el negro y gris moderno nació en el estudio donde entró a trabajar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chesler-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta de Rudy sobre el origen",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/063",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "LA Weekly (2017) ve en los retratos a color de Nikko Hurtado el color de europeos como Filip Leu y Tin-Tin y el detalle de Bob Tyrrell y Freddy Negrete.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chesler-2017-hurtado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre influencias"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/064",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "La ley española admite sin permiso el pastiche: tomar rasgos de la obra de otro y combinarlos hasta que parezca una creación independiente, sin riesgo de confusión ni daño a la obra o a su autor. Vale también fuera de lo digital.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rdl-24-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 70"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/065",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver si la foto se lee en grises, el tamaño mínimo de la cara, qué oscuros van primero, cómo se verán las luces en esa piel y cuántas sesiones hacen falta.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "realismo/af/066",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Tras la muerte de una persona, defender su imagen corresponde a quien ella designó en testamento y, si no, a su familia.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lo-1-1982",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 4"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/067",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El retrato y el fotorrealismo salen del negro y gris de East Los Angeles de finales del siglo XX, con Freddy Negrete y Jack Rudy entre los pioneros.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104, tabla 4.1, fila «Portraiture/Photo-Realism»"
+    },
+    {
+     "fuente": "src:tattoodo-sf-realismo",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "párrafo histórico"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/068",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 1984 Kari Barba, de California, hizo su primer retrato realista en color; otros tatuadores la desaconsejaban.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chesler-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre 1984: su primer retrato realista en color y las advertencias de otros tatuadores"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}

@@ -1,0 +1,2520 @@
+{
+ "id": "biomecanico",
+ "nombre": "Biomecánico y bio-orgánico",
+ "alias": [
+  "biomechanical tattoo",
+  "bio-mechanical",
+  "biomech",
+  "bio-organic",
+  "bioorganic",
+  "biotech",
+  "bio-orgánico"
+ ],
+ "clase": "estilo",
+ "familia": "realismo",
+ "version_ficha": "v4",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "historia": "Medio",
+  "maestros": "Bajo",
+  "tecnica": "Bajo"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje que finge un interior imaginario del cuerpo: carne con máquina (biomecánico) o solo formas orgánicas (bio-orgánico). Sigue la anatomía y se construye con capas, luz y sombra.",
+  "se_reconoce_por": [
+   "Carne o hueso cruzados con máquina, o formas orgánicas inventadas",
+   "Composición pegada al músculo, sin encuadre",
+   "Volumen y profundidad por capas, luz y sombra",
+   "A veces, piel rasgada que descubre el interior"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "cyber-sigilism",
+    "diferencia": "Dibuja con línea y espacio negativo. Lo biomecánico modela volumen y finge materia."
+   },
+   {
+    "id": "realismo",
+    "diferencia": "Reproduce un referente real. Lo biomecánico lo inventa y lo encaja en el músculo."
+   },
+   {
+    "id": "ornamental-mandala",
+    "diferencia": "Sigue el cuerpo, pero repite patrón. Lo biomecánico finge profundidad."
+   }
+  ],
+  "ojo_con": [
+   "La obra de Giger está protegida en España hasta el 31-12-2084: no se copia.",
+   "Pregunta al cliente si quiere máquina o no: los dos nombres se mezclan.",
+   "En pequeño pierde la relación con el músculo."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Giger llamaba «biomechanics» a su propio lenguaje. «Biomechanical tattoos» aparece impreso en febrero de 1995: es el uso más antiguo localizado, no el origen. Como muy tarde en 2002 circula como nombre de estilo fuera de las revistas. «Bio-orgánico» es vocabulario del sector.",
+  "af": [
+   "biomecanico/af/001",
+   "biomecanico/af/002",
+   "biomecanico/af/003",
+   "biomecanico/af/004",
+   "biomecanico/af/006",
+   "biomecanico/af/007"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1969",
+   "inicio": 1969,
+   "fin": 1969,
+   "hecho": "Se edita la carpeta de serigrafías Biomechanoids, de H. R. Giger.",
+   "af": [
+    "biomecanico/af/010"
+   ]
+  },
+  {
+   "visible": "1975",
+   "inicio": 1975,
+   "fin": 1975,
+   "hecho": "Fecha que da Giger para el tatuaje más antiguo que conocía de una obra suya.",
+   "af": [
+    "biomecanico/af/013"
+   ]
+  },
+  {
+   "visible": "1977",
+   "inicio": 1977,
+   "fin": 1977,
+   "hecho": "Se publica H. R. Giger's Necronomicon.",
+   "af": [
+    "biomecanico/af/011"
+   ]
+  },
+  {
+   "visible": "1979–1980",
+   "inicio": 1979,
+   "fin": 1980,
+   "hecho": "Estreno de Alien, con criatura de Giger, y Óscar a los efectos visuales.",
+   "af": [
+    "biomecanico/af/012"
+   ]
+  },
+  {
+   "visible": "finales de los 80 – primeros 90",
+   "inicio": 1987,
+   "fin": 1993,
+   "hecho": "El estilo gana presencia.",
+   "af": [
+    "biomecanico/af/016"
+   ]
+  },
+  {
+   "visible": "1988",
+   "inicio": 1988,
+   "fin": 1988,
+   "hecho": "Guy Aitchison empieza de aprendiz; recuerda el estilo como poco conocido.",
+   "af": [
+    "biomecanico/af/017"
+   ]
+  },
+  {
+   "visible": "hacia 1991–1994",
+   "inicio": 1991,
+   "fin": 1994,
+   "hecho": "Fotos de tatuajes de Guy Aitchison que conserva un coleccionista: las primeras piezas con fecha localizadas.",
+   "af": [
+    "biomecanico/af/068"
+   ]
+  },
+  {
+   "visible": "1992",
+   "inicio": 1992,
+   "fin": 1992,
+   "hecho": "Primal Urge, el estudio de Aaron Cain y Marcus Pacheco en San Francisco, se muda a Geary Street.",
+   "af": [
+    "biomecanico/af/069"
+   ]
+  },
+  {
+   "visible": "1993",
+   "inicio": 1993,
+   "fin": 1993,
+   "hecho": "La convención Ink-Credible premia a Giger como «Father of Biomechanica».",
+   "af": [
+    "biomecanico/af/018",
+    "biomecanico/af/061"
+   ]
+  },
+  {
+   "visible": "febrero de 1995",
+   "inicio": 1995,
+   "fin": 1995,
+   "hecho": "International Tattoo Art imprime «biomechanical tattoos», en boca de Giger.",
+   "af": [
+    "biomecanico/af/001"
+   ]
+  },
+  {
+   "visible": "1997–2002",
+   "inicio": 1997,
+   "fin": 2002,
+   "hecho": "El FAQ de rec.arts.bodyart define lo biomecánico como estilo.",
+   "af": [
+    "biomecanico/af/003"
+   ]
+  },
+  {
+   "visible": "2003",
+   "inicio": 2003,
+   "fin": 2003,
+   "hecho": "Una escultura de Giger es el premio al mejor tatuaje de su obra en el festival de Woodstock.",
+   "af": [
+    "biomecanico/af/062"
+   ]
+  },
+  {
+   "visible": "2017–2018",
+   "inicio": 2017,
+   "fin": 2018,
+   "hecho": "Aitchison financia la Biomech Encyclopedia.",
+   "af": [
+    "biomecanico/af/020"
+   ]
+  },
+  {
+   "visible": "2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "El Orlando Tattoo Show lo juzga como categoría, junto a bio-orgánico y biotech.",
+   "af": [
+    "biomecanico/af/005"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "H. R. Giger",
+   "vida": "1940–2014",
+   "papel": "Artista suizo. Es la fuente visual del estilo; no figura aquí como tatuador.",
+   "af": [
+    "biomecanico/af/009",
+    "biomecanico/af/015"
+   ]
+  },
+  {
+   "nombre": "Guy Aitchison",
+   "vida": "",
+   "papel": "El ejemplo de tatuador biomecánico que ponen fuentes de dentro y de fuera del sector.",
+   "af": [
+    "biomecanico/af/021"
+   ]
+  },
+  {
+   "nombre": "Aaron Cain",
+   "vida": "",
+   "papel": "Un colega lo cita entre los modelos que se copian al empezar. No se leyó ninguna otra fuente.",
+   "af": [
+    "biomecanico/af/023"
+   ]
+  },
+  {
+   "nombre": "Markus Lenhard",
+   "vida": "",
+   "papel": "Tatuador del estilo. Su entrevista de 2017 sostiene parte del apartado técnico.",
+   "af": [
+    "biomecanico/af/033",
+    "biomecanico/af/034",
+    "biomecanico/af/039",
+    "biomecanico/af/043",
+    "biomecanico/af/051"
+   ]
+  },
+  {
+   "nombre": "Andrea Elston",
+   "vida": "",
+   "papel": "Tatuadora de Nueva York acreditada en el reportaje de 1995 sobre tatuajes de Giger.",
+   "af": [
+    "biomecanico/af/024"
+   ]
+  },
+  {
+   "nombre": "Greg Kulz, Bernie Luther, Eddy Deutsche y Timothy Hoyer",
+   "vida": "",
+   "papel": "Coetáneos innovadores según Aitchison; no consta en lo leído que todos hicieran biomecánico. Luther (Viena) figura además en el reportaje de 1995.",
+   "af": [
+    "biomecanico/af/063",
+    "biomecanico/af/024"
+   ]
+  },
+  {
+   "nombre": "Bob Jones, Jeff Croci y Markus Lenhard",
+   "vida": "",
+   "papel": "Tatuadores de biomecánico en la tesis de McDade (2021).",
+   "af": [
+    "biomecanico/af/064"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "El estilo no fija un grosor de línea.",
+    "af": [
+     "biomecanico/af/047"
+    ]
+   },
+   {
+    "texto": "Lenhard parte de líneas negras firmes.",
+    "af": [
+     "biomecanico/af/034"
+    ]
+   },
+   {
+    "texto": "McDade ve grosores distintos para separar piezas.",
+    "af": [
+     "biomecanico/af/065"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Base gris o apagada con acentos vivos.",
+    "af": [
+     "biomecanico/af/035"
+    ]
+   },
+   {
+    "texto": "La paleta queda libre.",
+    "af": [
+     "biomecanico/af/047"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Luces, sombras y contrastes construyen el volumen.",
+    "af": [
+     "biomecanico/af/031"
+    ]
+   },
+   {
+    "texto": "Una sola dirección de luz.",
+    "af": [
+     "biomecanico/af/032"
+    ]
+   },
+   {
+    "texto": "Lenhard añade bastante sombra negra.",
+    "af": [
+     "biomecanico/af/034"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Sigue el contorno del cuerpo.",
+    "af": [
+     "biomecanico/af/026"
+    ]
+   },
+   {
+    "texto": "Formato grande.",
+    "af": [
+     "biomecanico/af/027"
+    ]
+   },
+   {
+    "texto": "Texturas que cubren el miembro mejor que imágenes sueltas, según Giger.",
+    "af": [
+     "biomecanico/af/028"
+    ]
+   },
+   {
+    "texto": "Capas que se solapan para fingir profundidad.",
+    "af": [
+     "biomecanico/af/030"
+    ]
+   },
+   {
+    "texto": "El fondo destaca la figura por contraste.",
+    "af": [
+     "biomecanico/af/033"
+    ]
+   },
+   {
+    "texto": "Trazado sin método único: Magni dibuja a mano alzada sobre la piel; Lenhard diseña en digital.",
+    "af": [
+     "biomecanico/af/037",
+     "biomecanico/af/039"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Anatomía cruzada con máquina.",
+    "af": [
+     "biomecanico/af/040"
+    ]
+   },
+   {
+    "texto": "Motores, tubos, calaveras y formas óseas dentadas.",
+    "af": [
+     "biomecanico/af/041"
+    ]
+   },
+   {
+    "texto": "Formas orgánicas sin máquina en lo bio-orgánico.",
+    "af": [
+     "biomecanico/af/042"
+    ]
+   },
+   {
+    "texto": "Piel rasgada que descubre el interior.",
+    "af": [
+     "biomecanico/af/029"
+    ]
+   },
+   {
+    "texto": "Detalle y acabado realista en algo imaginario.",
+    "af": [
+     "biomecanico/af/036"
+    ]
+   },
+   {
+    "texto": "No hace falta reconocer lo que muestra, según Lenhard.",
+    "af": [
+     "biomecanico/af/043"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Forma orgánica, sola o cruzada con máquina.",
+   "af": [
+    "biomecanico/af/040",
+    "biomecanico/af/042"
+   ]
+  },
+  {
+   "texto": "Composición que sigue el cuerpo.",
+   "af": [
+    "biomecanico/af/026"
+   ]
+  },
+  {
+   "texto": "Volumen por luces, sombras y capas.",
+   "af": [
+    "biomecanico/af/030",
+    "biomecanico/af/031"
+   ]
+  },
+  {
+   "texto": "Formato grande.",
+   "af": [
+    "biomecanico/af/027"
+   ]
+  },
+  {
+   "texto": "Piel rasgada, sin ser obligatoria.",
+   "af": [
+    "biomecanico/af/029"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Línea plana y espacio negativo, sin volumen: puede ser cyber sigilism.",
+   "af": [
+    "biomecanico/af/044"
+   ]
+  },
+  {
+   "texto": "Máquina o anatomía copiada de la realidad, sin adaptarla al cuerpo: puede ser realismo.",
+   "af": [
+    "biomecanico/af/045"
+   ]
+  },
+  {
+   "texto": "Motivo pequeño y suelto: revisar la escala.",
+   "af": [
+    "biomecanico/af/046"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "linea_modulacion": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 2,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 4,
+   "base": "taller"
+  },
+  "detalle": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "figuracion": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "deformacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 3,
+   "base": "fuente"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "configuracion_aguja",
+   "valor": null,
+   "af": [],
+   "nota": "No se ha localizado ninguna cifra con fuente."
+  },
+  {
+   "parametro": "grosor_linea",
+   "valor": null,
+   "af": [
+    "biomecanico/af/047"
+   ],
+   "nota": "El estilo no lo fija."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "30–50 %",
+   "af": [
+    "biomecanico/af/053"
+   ],
+   "nota": "Estimación de taller sobre foto plana."
+  },
+  {
+   "parametro": "paleta",
+   "valor": "base gris o apagada + acentos vivos",
+   "af": [
+    "biomecanico/af/035"
+   ],
+   "nota": "Frecuente, no obligatoria."
+  },
+  {
+   "parametro": "direcciones_de_luz",
+   "valor": "1",
+   "af": [
+    "biomecanico/af/032"
+   ],
+   "nota": "Convención de taller."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "biomechanical tattoo",
+   "es": "tatuaje biomecánico"
+  },
+  {
+   "en": "bio-organic tattoo",
+   "es": "tatuaje bio-orgánico"
+  },
+  {
+   "en": "torn skin reveal",
+   "es": "piel rasgada que descubre el interior"
+  },
+  {
+   "en": "exposed tubing and pistons",
+   "es": "tubos y pistones a la vista"
+  },
+  {
+   "en": "jagged bone ridges",
+   "es": "crestas óseas dentadas"
+  },
+  {
+   "en": "sinew and tendon texture",
+   "es": "textura de tendón y fibra"
+  },
+  {
+   "en": "anatomical flow",
+   "es": "composición que sigue la anatomía"
+  },
+  {
+   "en": "overlapping layers",
+   "es": "capas solapadas"
+  },
+  {
+   "en": "single light source",
+   "es": "una sola fuente de luz"
+  },
+  {
+   "en": "deep black recesses",
+   "es": "huecos en negro profundo"
+  },
+  {
+   "en": "muted gray base",
+   "es": "base gris apagada"
+  },
+  {
+   "en": "bright color accents",
+   "es": "acentos de color vivo"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "se_confunde_con",
+   "con": "cyber-sigilism",
+   "texto": "Los separa el volumen: el cyber sigilism dibuja con línea y espacio negativo.",
+   "af": [
+    "biomecanico/af/044"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "cyber-sigilism",
+   "texto": "El cyber sigilism toma recursos del lenguaje biomecánico de Giger.",
+   "af": [
+    "biomecanico/af/048",
+    "biomecanico/af/049"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "realismo",
+   "texto": "El realismo reproduce un referente real; aquí se inventa y se adapta al músculo.",
+   "af": [
+    "biomecanico/af/045"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "realismo",
+   "texto": "Comparten detalle e ilusión realista; McDade admite el acabado fotorrealista.",
+   "af": [
+    "biomecanico/af/036",
+    "biomecanico/af/038"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "ornamental-mandala",
+   "texto": "Un mismo reglamento pide fluidez en las dos categorías.",
+   "af": [
+    "biomecanico/af/052"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "new-school",
+   "texto": "Comparten generación, no lenguaje: Aitchison cita a Marcus Pacheco, referente del new school, entre sus coetáneos.",
+   "af": [
+    "biomecanico/af/063"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Biomechanoids (carpeta de serigrafías)",
+   "autor": "H. R. Giger",
+   "fecha": "1969",
+   "institucion": "Edición de Bruno Bischofberger; dato del HR Giger Museum",
+   "inventario": "",
+   "url": "https://hrgigermuseum.com/en/hr-giger/full-biography",
+   "derechos": "Protegida en España hasta el 31-12-2084. Solo consulta.",
+   "af": [
+    "biomecanico/af/010",
+    "biomecanico/af/055"
+   ]
+  },
+  {
+   "titulo": "H. R. Giger's Necronomicon",
+   "autor": "H. R. Giger",
+   "fecha": "1977",
+   "institucion": "Sphinx Verlag, Basilea",
+   "inventario": "",
+   "url": "https://www.hrgigermuseum.com/bibliography",
+   "derechos": "Protegida en España hasta el 31-12-2084. Solo consulta.",
+   "af": [
+    "biomecanico/af/011",
+    "biomecanico/af/055"
+   ]
+  },
+  {
+   "titulo": "H.R. Giger Under Your Skin! (reportaje con tatuajes acreditados)",
+   "autor": "G. T. Movie y L. Stathis",
+   "fecha": "1995-02",
+   "institucion": "International Tattoo Art",
+   "inventario": "",
+   "url": "https://www.littlegiger.com/articles/files/IntTattooArt_Feb1995.pdf",
+   "derechos": "Texto, fotografías y tatuajes protegidos. Solo consulta.",
+   "af": [
+    "biomecanico/af/001",
+    "biomecanico/af/024"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "La obra de H. R. Giger está protegida en España hasta el 31 de diciembre de 2084.",
+  "No se copian ni se calcan sus cuadros, esculturas o criaturas.",
+  "Tampoco las criaturas y personajes de cine, como los de Alien o Terminator.",
+  "Que Giger aceptara en 1995 los tatuajes de su obra no es una licencia. No conviene apoyar en ello apps, láminas ni venta de diseños.",
+  "Son recursos comunes la piel rasgada, los tubos, el hueso, los tendones, las capas y el flujo con el músculo. La composición concreta de otro autor no lo es.",
+  "La obra de los tatuadores vivos citados no se copia.",
+  "No se ha localizado quién gestiona hoy los derechos de Giger. El interlocutor público es el HR Giger Museum de Gruyères.",
+  "Es orientación, no asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "baja",
+  "aviso": "El repertorio descrito incluye calaveras, fetos y carne abierta. Conviene avisar antes de enseñarlo a menores o en escaparate."
+ },
+ "vacios": [
+  "No se ha localizado ningún estudio académico dedicado al tatuaje biomecánico: la tesis de McDade (2021, p. 58) le da una fila de tabla.",
+  "Greg Kulz: su paso por Modern Primitives (1989, p. 152) y la entrada de DeMello (2014, p. 58) están localizados, no leídos.",
+  "No se sabe quién llevó ni quién hizo el tatuaje de 1975 que menciona Giger.",
+  "Faltan usos de «biomechanical tattoo» anteriores a 1995: no se han leído Tattootime ni las revistas de 1980 a 1994.",
+  "«Biotech» no tiene definición propia en lo leído.",
+  "La luz única no tiene fuente. El dibujo a mano alzada consta en un solo tatuador, y otro trabaja en digital.",
+  "No se ha localizado la publicación del libro H.R. Giger Under Your Skin.",
+  "Entre 1975 y 1988 no habla ningún tatuador ni hay pieza con fecha: falta quién llevó el cuadro a la piel."
+ ],
+ "fuentes": [
+  {
+   "id": "src:movie-1995",
+   "apa": "Movie, G. T., y Stathis, L. (1995, febrero). H.R. Giger under your skin! [Entrevista a H. R. Giger y reportaje]. International Tattoo Art. Copia digital en littlegiger.com.",
+   "anio": 1995,
+   "clase": "C",
+   "motivo_clase": "Revista del sector; es además documento de época, con fecha dada por el archivo que la conserva",
+   "grupo": "giger-testimonio",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.littlegiger.com/articles/files/IntTattooArt_Feb1995.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:riehm-1995",
+   "apa": "Riehm, T. (1995). Giger Special [Entrevista a H. R. Giger]. Tätowier Magazin, (1). Copia digital en littlegiger.com.",
+   "anio": 1995,
+   "clase": "C",
+   "motivo_clase": "Revista del sector; mismo informante que las otras entrevistas a Giger",
+   "grupo": "giger-testimonio",
+   "tipo": "prensa_sector",
+   "idioma": "de",
+   "url": "https://littlegiger.com/articles/files/TaetowierMagazin_1_1995.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cerio-1994",
+   "apa": "Cerio, S. (1994). H.R. Giger alienated [Entrevista a H. R. Giger]. Seconds, (25). Reproducida por el autor el 25-05-2010.",
+   "anio": 1994,
+   "clase": "B",
+   "motivo_clase": "Autor identificado y revista ajena al tatuaje",
+   "grupo": "giger-testimonio",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.stevencerio.com/2010/05/interview-with-h-r-giger-seconds-25/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hrgigermuseum-sf-biografia",
+   "apa": "HR Giger Museum. (s. f.). Biography of HR Giger [Cronología]. Gruyères.",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "Museo sobre el artista cuya obra conserva; interesado cuando habla de su éxito",
+   "grupo": "museo-giger",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://hrgigermuseum.com/en/hr-giger/full-biography",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hrgigermuseum-sf-bibliografia",
+   "apa": "HR Giger Museum. (s. f.). HR Giger bibliography [Libros, premios y exposiciones]. Gruyères.",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "Repertorio del museo sobre la obra que conserva",
+   "grupo": "museo-giger",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.hrgigermuseum.com/bibliography",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:qcc-sf-giger",
+   "apa": "QCC Art Gallery, City University of New York. (s. f.). H.R. Giger (1940–2014) [Semblanza].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "Galería de una universidad pública, ajena al sector",
+   "grupo": "qcc-cuny",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://artgallery.qcc.cuny.edu/?p=4047",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ap-2014-giger",
+   "apa": "Associated Press. (2014, 13 de mayo). H.R. Giger, \"Alien\" artist, dies at 74. CBS News.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "Agencia de noticias, ajena al tatuaje",
+   "grupo": "associated-press",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.cbsnews.com/amp/news/h-r-giger-alien-artist-dies-at-74",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:martinez-1993",
+   "apa": "Martínez de Pisón, J., y Cano, P. (1993, 17 de diciembre). H.R. Giger: un artista del futuro que nos habla de los hombres-máquina. La Opinión, pp. 9–11. Copia digital en littlegiger.com.",
+   "anio": 1993,
+   "clase": "B",
+   "motivo_clase": "Diario generalista, autores identificados",
+   "grupo": "la-opinion",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://littlegiger.com/articles/files/LaOpinion_12_1993.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:stark-2006",
+   "apa": "Stark, E. (2006). Skin on the internet: Tattooing, consumption and the Body Modification Ezine [Tesina de Honours, dir. T. Dalziell]. Academia.edu.",
+   "anio": 2006,
+   "clase": "B",
+   "motivo_clase": "Tesina universitaria de grado con directora; no es tesis doctoral. En este punto resume la enciclopedia de BME (Larratt y Cobb, 21-04-2006); en este punto cita al archivo BME, que es sector",
+   "grupo": "bme",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://www.academia.edu/2177240/Skin_on_the_Internet_Tattooing_consumption_and_the_Body_Modification_Ezine",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:johnson-2021",
+   "apa": "Johnson, R. A. (2021). Marked membership: Anthropological perspectives on North American contemporary tattooing [Honors undergraduate thesis, University of Central Florida]. STARS.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "Trabajo de grado en antropología, en repositorio universitario; no es tesis doctoral",
+   "grupo": "johnson",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=2128&context=honorstheses",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:teshima-1997",
+   "apa": "Teshima-Miller, L. (1997; versión de 31-05-2002). rec.arts.bodyart: Tattoo FAQ 2/9 — Getting a tattoo (S. Schwarz, mant.). faqs.org.",
+   "anio": 1997,
+   "clase": "C",
+   "motivo_clase": "Documento de una comunidad de aficionados al tatuaje",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "http://www.faqs.org/faqs/bodyart/tattoo-faq/part2/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento y categorías de concurso, 12–14 de septiembre de 2025 [Documento público].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "Convención del sector",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-biomecanico",
+   "apa": "Brownholtz, M. (s. f.). Style guide: Biomechanical & bioorganic tattoos. Tattoodo.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Guía de una plataforma comercial del sector",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattoodo.com/guides/styles/biomechanical",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tikhoretsky-2021",
+   "apa": "Tikhoretsky, A. (2021, 15 de febrero). Biomechanical tattoo style. iNKPPL.",
+   "anio": 2021,
+   "clase": "C",
+   "motivo_clase": "Revista comercial del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/styles/biomechanical",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rapno-2017",
+   "apa": "Rapno, S. (2017, 22 de diciembre). Something beautiful you don't understand [Entrevista a Markus Lenhard; publicada en enero de 2017 en Color My Skin]. Medium.",
+   "anio": 2017,
+   "clase": "C",
+   "motivo_clase": "Revista digital del sector; habla un tatuador del estilo",
+   "grupo": "color-my-skin",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://stephanerapno.medium.com/something-beautiful-you-dont-understand-4a2667870b71",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aitchison-2014",
+   "apa": "Aitchison, G. (2014, 3 de enero). Ask Guy [Respuestas a lectores]. guyaitchison.com.",
+   "anio": 2014,
+   "clase": "C",
+   "motivo_clase": "Tatuador que habla de su propia trayectoria y método",
+   "grupo": "aitchison",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://www.guyaitchison.com/Ask_Guy_Aitchison/Ask_Guy__January_3_2014.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aitchison-sf-perfil",
+   "apa": "Hyperspace Studios. (s. f.). Guy Aitchison: Color tattoo artist.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Web del estudio del propio artista",
+   "grupo": "aitchison",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://hyperspacestudios.com/tattoo-artists/guy-aitchison~b62670c2-4b4d-4d69-ae4c-7df42b4b2883",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aitchison-sf-reinventing",
+   "apa": "Aitchison, G. (s. f.). Reinventing the Tattoo [Página del libro; ediciones de 2001 y 2009]. guyaitchison.com.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Página de venta del propio autor",
+   "grupo": "aitchison",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://guyaitchison.com/Reinventing_the_Tattoo.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aitchison-2018",
+   "apa": "Aitchison, G. (2017–2018). Biomech Encyclopedia [Proyecto de micromecenazgo]. Kickstarter.",
+   "anio": 2018,
+   "clase": "C",
+   "motivo_clase": "Campaña de venta del propio autor; las cifras las publica la plataforma",
+   "grupo": "aitchison",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://www.kickstarter.com/projects/139266974/biomech-encyclopedia",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aitchison-sf-libros",
+   "apa": "Aitchison, G. (s. f.). Tattoo books [Catálogo]. guyaitchison.com.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Catálogo de venta del propio autor",
+   "grupo": "aitchison",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://www.guyaitchison.com/Tattoo-Books",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:magni-2015",
+   "apa": "Magni, J. (2015, 1 de abril). Biomech nightmare. jerrymagni.com.",
+   "anio": 2015,
+   "clase": "C",
+   "motivo_clase": "Tatuador que describe su propio trabajo",
+   "grupo": "magni",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://jerrymagni.com/en/biomech-nightmare/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:george-sf-032c",
+   "apa": "George, C. (s. f.). Cybersigilism: The forever trend. 032c.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "Revista de cultura y moda ajena al sector, autora identificada",
+   "grupo": "032c",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://032c.com/magazine/cybersigilism-the-forever-trend",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:meehan-2025",
+   "apa": "Meehan, T. (2025, 13 de mayo; act. 26-02-2026). Tattoo inspiration: 7 cybersigilism artists to follow now. Dazed.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "Revista de cultura ajena al sector, autora identificada",
+   "grupo": "dazed",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.dazeddigital.com/beauty/article/65676/1/tattoo-inspiration-7-cybersigilism-artists-follow-nu-tribal-giger-y2k-instagram",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:darkstar-sf",
+   "apa": "Dark Star: HR Gigers Welt. (s. f.). Carmen Giger [Web oficial del documental de B. Sallin].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "Producción documental ajena al tatuaje",
+   "grupo": "dark-star",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "http://marc-vannuffel-bgra.squarespace.com/en/carmen-giger",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "Ley, leída en copia oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:levy-2008",
+   "apa": "Levy, J. (2008). Tattoos in modern society. Rosen Publishing. ISBN 978-1-4042-1829-1.",
+   "anio": 2008,
+   "clase": "B",
+   "motivo_clase": "Editorial educativa ajena al sector; no leído",
+   "grupo": "levy",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoosinmoderns0000levy",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:demello-2014",
+   "apa": "DeMello, M. (2014). Inked: Tattoos and body art around the world (2 vols.). ABC-CLIO. ISBN 978-1-61069-075-1.",
+   "anio": 2014,
+   "clase": "A",
+   "motivo_clase": "Obra de referencia de una antropóloga; no leída",
+   "grupo": "demello",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://perlego.com/book/4199089/inked-tattoos-and-body-art-around-the-world-2-volumes-pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:vale-1989",
+   "apa": "Vale, V., y Juno, A. (Eds.). (1989). Modern primitives (RE/Search n.º 12). RE/Search Publications. ISBN 978-0-940642-14-0.",
+   "anio": 1989,
+   "clase": "B",
+   "motivo_clase": "Libro de entrevistas de editorial independiente; no leído",
+   "grupo": "re-search",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://researchpubs.com/shop/p/modern-primitives",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tmview-2026",
+   "apa": "TMview. (2026). Búsqueda «contiene» de «cybersigilism» y «cyber sigilism» [Consulta propia del 25 de diciembre de 2026].",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "base de marcas de la red europea de oficinas; avisa de que no es registro oficial",
+   "grupo": "tmview",
+   "tipo": "registro",
+   "idioma": "es",
+   "url": "https://www.tmdn.org/tmview/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:porter-2016",
+   "apa": "Porter, S. (2016, 30 de mayo). No Tasmanian devils allowed. Occult Vibrations.",
+   "anio": 2016,
+   "clase": "C",
+   "motivo_clase": "blog de un coleccionista del sector, con sus propias fotos",
+   "grupo": "occult-vibrations",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://occultvibrations.wordpress.com/category/tattoo-artists/guy-aitchison/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:engel-a-2007",
+   "apa": "Engel, A. (2007, 23 de abril). Laura Sadaati – Biography. YellowMan Blog.",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "blog de una marca del sector",
+   "grupo": "yellowman",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://yellowmanblog.wordpress.com/2007/04/23/laura-sadaati-biography/",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "biomecanico/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Biomechanical tattoos» aparece impreso en International Tattoo Art en febrero de 1995. Giger lo aplica también a tatuajes que no salen de un cuadro suyo. Es el uso más antiguo localizado en esta investigación, no el origen.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 29–34 del escaneo (paginación aproximada)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/002",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Giger eligió «biomechanics» para nombrar su propio lenguaje visual y dató la idea a principios de los años 60, cuando estudiaba.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 30–31 del escaneo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El FAQ de tatuaje del foro rec.arts.bodyart (copyright de 1997; versión leída, de 2002) define lo biomecánico como estilo: anatomía entrelazada con dibujo técnico de máquinas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:teshima-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "parte 2/9, entrada «BIO-MECHANICAL»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Biomecánico» funciona como nombre de estilo de tatuaje en fuentes ajenas entre sí: un foro (versión de 2002), el archivo BME (2006), la agencia AP (2014) y un concurso (2025).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:teshima-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "parte 2/9, entrada «BIO-MECHANICAL»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stark-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 y nota 24",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ap-2014-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre tatuajes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «Bioorganic/Biomech/Biotech», viernes 12-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El Orlando Tattoo Show de 2025 juzgó juntos «Bioorganic/Biomech/Biotech», sin definir cada término por separado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «Bioorganic/Biomech/Biotech», viernes 12-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/006",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Las fuentes del sector tratan «bio-orgánico» como vecino o continuación de lo biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tikhoretsky-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje final sobre «Bioorganic»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «Bioorganic/Biomech/Biotech», viernes 12-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "biomecanico/af/007",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Para la guía de Tattoodo, la frontera es la máquina: con piezas mecánicas es biomecánico; sin ellas y con naturaleza, bio-orgánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de ambos estilos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre vocabulario",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/008",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En español, el diario La Opinión ya usaba «biomecánico» y «biomecanoides» el 17 de diciembre de 1993, a propósito de Giger y no de tatuajes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martinez-1993",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 9–11 del escaneo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Hans Ruedi Giger nació en Coira (Suiza) en 1940 y murió el 12 de mayo de 2014.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hrgigermuseum-sf-biografia",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entradas 1940 y 2014",
+     "interesada": false
+    },
+    {
+     "fuente": "src:qcc-sf-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos biográficos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ap-2014-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "primeros párrafos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/010",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "La carpeta de serigrafías Biomechanoids, de Giger, se editó en 1969 a cargo de Bruno Bischofberger.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hrgigermuseum-sf-biografia",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 1969",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/011",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "H. R. Giger's Necronomicon se publicó en 1977.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hrgigermuseum-sf-bibliografia",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "libros, 1977 (Sphinx Verlag, Basilea)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:qcc-sf-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Necronomicon",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/012",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Giger diseñó la criatura de Alien (1979), de Ridley Scott, y recibió por la película el Óscar a los efectos visuales, entregado en 1980.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ap-2014-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Alien y el Óscar",
+     "interesada": false
+    },
+    {
+     "fuente": "src:qcc-sf-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el Óscar",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hrgigermuseum-sf-biografia",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 1980",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/013",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Giger fechó en 1975, antes de Alien, el tatuaje más antiguo que conocía de una obra suya. No dijo quién lo llevaba ni quién lo hizo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 33–34 del escaneo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/014",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El relato habitual, leído aquí en la guía de Tattoodo, sitúa la moda del tatuaje biomecánico tras el éxito de Alien (1979).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:levy-2008",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 54",
+     "interesada": false
+    },
+    {
+     "fuente": "src:movie-1995",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "pp. 33–34 del escaneo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/015",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La obra de Giger es la fuente visual del tatuaje biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ap-2014-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre tatuajes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stark-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota 24",
+     "interesada": false
+    },
+    {
+     "fuente": "src:teshima-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «BIO-MECHANICAL»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tikhoretsky-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "primer párrafo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/016",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje biomecánico gana presencia a finales de los años 80 y principios de los 90.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stark-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota 24, que cita al archivo BME",
+     "interesada": true
+    },
+    {
+     "fuente": "src:tikhoretsky-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "biomecanico/af/017",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Guy Aitchison, aprendiz desde octubre de 1988, recuerda que al empezar el estilo biomecánico era poco conocido, aunque ya había visto trabajos a la manera de Giger.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aitchison-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta a Wile",
+     "interesada": true
+    },
+    {
+     "fuente": "src:aitchison-sf-perfil",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/018",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 1993 la convención de tatuaje Ink-Credible, en Nueva Jersey, premió a H. R. Giger.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 29–30 del escaneo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hrgigermuseum-sf-bibliografia",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "premios, 1993",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "biomecanico/af/019",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Hacia 1994–1995 Giger reunía fotografías de tatuajes de su obra para un libro anunciado como H.R. Giger Under Your Skin.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cerio-1994",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entradilla",
+     "interesada": false
+    },
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 32 y 51 del escaneo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hrgigermuseum-sf-biografia",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 1995",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/020",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Guy Aitchison financió la Biomech Encyclopedia en Kickstarter entre diciembre de 2017 y enero de 2018. Anuncia dos volúmenes, más de 600 páginas y casi 150 artistas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aitchison-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del proyecto",
+     "interesada": true
+    },
+    {
+     "fuente": "src:aitchison-sf-libros",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada del libro",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/021",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Guy Aitchison es el tatuador que fuentes de dentro y de fuera del sector ponen como ejemplo de lo biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:johnson-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 29",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 58, tabla 2 (notas de lectura del canon)"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/022",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Guy Aitchison publicó Reinventing the Tattoo en 2001 y lo amplió en 2009 (368 páginas). Él mismo avisa de que no es un manual de biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aitchison-sf-reinventing",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del libro",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/023",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Markus Lenhard, tatuador bio-orgánico, nombra a Aaron Cain junto a Giger entre los modelos que se copian al aprender lo biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre los inicios",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/024",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "El reportaje de International Tattoo Art sobre Giger (febrero de 1995) acredita a más de treinta tatuadores de una decena de países; entre ellos, Andrea Elston y Anil Gupta (Nueva York), Filip Leu (Lausana), Tin-Tin (París), Luke Atkinson (Stuttgart) y Bernie Luther (Viena).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto y pies de foto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/025",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Greg Kulz, tatuador, figuraría en dos libros no leídos como especialista temprano en lo biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:vale-1989",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 152",
+     "interesada": false
+    },
+    {
+     "fuente": "src:demello-2014",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 58",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "🔎"
+  },
+  {
+   "id": "biomecanico/af/026",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El diseño biomecánico o bio-orgánico se adapta al contorno del cuerpo y fluye con la anatomía.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «Bioorganic/Biomech/Biotech», viernes 12-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre colocación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre composición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 31–32 del escaneo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 58, tabla 2 (notas de lectura del canon)"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/027",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El formato de lo biomecánico es a menudo grande: espalda, torso, hombro, pierna o cuerpo entero. iNKPPL admite también piezas pequeñas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre colocación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tikhoretsky-2021",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre tamaño",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación con el japonés",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "biomecanico/af/028",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "Giger prefería cubrir un brazo o una pierna con texturas biomecánicas antes que tatuar imágenes sueltas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 31–32 del escaneo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:riehm-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre imágenes sueltas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/029",
+   "seccion": "motivos",
+   "tipo": "tecnica",
+   "texto": "La piel rasgada que descubre un mecanismo es el recurso clásico de lo biomecánico, aunque no obligatorio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tikhoretsky-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre el diseño clásico",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre el efecto «rip»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "biomecanico/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el método de Guy Aitchison, la profundidad se finge solapando capas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aitchison-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta a Nick",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El volumen de una pieza biomecánica depende de planificar luces, sombras y contrastes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aitchison-2014",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "consejo general, sin hablar de biomecánico",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aitchison-sf-perfil",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "consejo general, sin hablar de biomecánico",
+     "interesada": false
+    },
+    {
+     "fuente": "src:magni-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del texto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/032",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Una sola dirección de luz domina toda la pieza biomecánica.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En lo biomecánico, el fondo hace de escenario: su contraste destaca la figura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el fondo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/034",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "En sus piezas biomecánicas, Markus Lenhard parte de líneas negras firmes y bastante sombra negra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre su método",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En lo biomecánico a color es frecuente una base gris o apagada con acentos vivos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre color",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tikhoretsky-2021",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "pies de foto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En lo biomecánico cuentan el detalle y la ilusión realista, aunque lo representado sea imaginario.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tikhoretsky-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre detalle",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aitchison-sf-perfil",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de su trabajo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre el efecto «rip»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "biomecanico/af/037",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "Jerry Magni dibuja siempre a mano alzada, con rotulador, sobre la piel del cliente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:magni-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del texto",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/038",
+   "seccion": "relaciones",
+   "tipo": "atribucion",
+   "texto": "Adam McDade, tatuador e investigador, admite en su tesis doctoral que lo biomecánico puede tener acabado fotorrealista.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 58, tabla 2 (notas de lectura del canon)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/039",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "Markus Lenhard diseña en digital antes de tatuar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre dibujo digital",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/040",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Lo biomecánico cruza anatomía y máquina.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:teshima-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «BIO-MECHANICAL»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stark-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota 24",
+     "interesada": true
+    },
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tikhoretsky-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 58, tabla 2: el cuerpo como máquina"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/041",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La enciclopedia de BME, resumida en una tesina de 2006, describe un repertorio de motores, tubos, calaveras y formas óseas dentadas, a menudo sobre un rostro, una mujer o un feto.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stark-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota 24, que resume BME",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/042",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La vertiente bio-orgánica admite piezas sin máquina, solo con formas orgánicas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-biomecanico",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categoría «Bioorganic/Biomech/Biotech», viernes 12-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "biomecanico/af/043",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "Para Markus Lenhard, una pieza biomecánica no necesita que se reconozca lo que muestra: le basta con funcionar como forma o transmitir una emoción.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación con el japonés",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/044",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Una pieza biomecánica con línea plana y espacio negativo, sin volumen, se acerca al cyber sigilism.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/045",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Una máquina o una anatomía copiada de la realidad, sin adaptarla al cuerpo, se acerca al realismo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/046",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Un motivo biomecánico pequeño y suelto pierde la relación con el músculo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/047",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Clasificación del canon: lo biomecánico es estilo porque fija forma, composición y sombreado. Línea y paleta quedan libres. Por eso es un caso límite.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/048",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El cyber sigilism toma recursos del lenguaje biomecánico de Giger.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del artículo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción, que cita a G. Yalcinkaya",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/049",
+   "seccion": "relaciones",
+   "tipo": "atribucion",
+   "texto": "La investigadora Kimberly Baltzer-Jaray entiende el cyber sigilism como evolución de la idea de lo biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaración de Baltzer-Jaray",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/050",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "La obra de Giger se describe como surrealista.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:qcc-sf-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre su obra",
+     "interesada": false
+    },
+    {
+     "fuente": "src:meehan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stark-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota 24",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cerio-1994",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entradilla",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/051",
+   "seccion": "relaciones",
+   "tipo": "atribucion",
+   "texto": "Markus Lenhard ve lo biomecánico y lo japonés igual de aptos para tatuajes muy grandes, aunque avisa de que sabe poco de cultura japonesa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rapno-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación con el japonés",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/052",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El reglamento de Orlando 2025 pide fluidez tanto en la categoría biomecánica como en la ornamental.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "categorías Bioorganic y Ornamental",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/053",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Negro en una pieza biomecánica: entre el 30 y el 50 %, estimado sobre una foto plana del diseño.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/054",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España, los derechos de explotación duran la vida del autor más setenta años, contados desde el 1 de enero siguiente a su muerte.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 26 y 30",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/055",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "La obra de H. R. Giger está protegida en España hasta el 31 de diciembre de 2084, por el plazo general de setenta años tras su muerte.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 26 y 30",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ap-2014-giger",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fecha de la muerte",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/056",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "Explotar o transformar una obra protegida, sea plástica o cinematográfica, exige permiso del titular, salvo excepción legal.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 10.1, 17 y 21.1",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "biomecanico/af/057",
+   "seccion": "propiedad_intelectual",
+   "tipo": "atribucion",
+   "texto": "En 1995 Giger no reclamaba regalías por los tatuajes de su obra, que veía como publicidad. Sí protestaba por carteles y camisetas vendidos sin permiso, a propósito del grupo Danzig.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 31–36 del escaneo",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/058",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Carmen Giger asumió en 2001 la dirección del HR Giger Museum de Gruyères, junto a Ingrid Lehner.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hrgigermuseum-sf-biografia",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 2001",
+     "interesada": true
+    },
+    {
+     "fuente": "src:darkstar-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "semblanza de Carmen Giger",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/059",
+   "seccion": "propiedad_intelectual",
+   "tipo": "valoracion",
+   "texto": "Una app o una lámina a la venta se parece más al uso comercial que Giger rechazaba que al tatuaje único que aceptaba.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/060",
+   "seccion": "propiedad_intelectual",
+   "tipo": "valoracion",
+   "texto": "Piel rasgada, tubos, hueso, tendones, capas y flujo con el músculo se tratan como recursos comunes. La composición concreta de otro autor, no.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/061",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El premio de 1993 a Giger lo presentaba como «Father of Biomechanica», según International Tattoo Art.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:movie-1995",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 29–30 del escaneo"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/062",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 2003 una escultura de Giger, Tattoo Biomechanoid, fue el premio al mejor tatuaje de su obra en el festival de tatuaje de Woodstock.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hrgigermuseum-sf-biografia",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "año 2003",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/063",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Guy Aitchison cita entre los tatuadores jóvenes que innovaban a finales de los 80 a Greg Kulz, Aaron Cain, Bernie Luther, Marcus Pacheco, Eddy Deutsche y Timothy Hoyer. No dice que todos hicieran biomecánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aitchison-sf-perfil",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre sus coetáneos",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/064",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "La tesis de McDade (2021) pone como tatuadores de lo biomecánico a Bob Jones, Guy Aitchison, Jeff Croci y Markus Lenhard.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 58, tabla 2 (notas de lectura del canon)"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/065",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade ve en lo biomecánico grosores de línea distintos para separar piezas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 58, tabla 2 (notas de lectura del canon)"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/066",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "El 25 de diciembre de 2026 TMview mostraba ochenta marcas con «biomechanical»; las treinta vistas eran de medicina, deporte y dental.",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:tmview-2026",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "consulta por palabra, 25-12-2026"
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "biomecanico/af/067",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver el tamaño mínimo en la zona, las sesiones, el orden (negros y fondo primero), cómo se mueve el músculo y el contraste si la piel es oscura.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "biomecanico/af/068",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Un coleccionista, S. Porter, publica fotos suyas de tatuajes de Guy Aitchison que fecha entre 1991 y 1994; de su primera etapa dice que era biomecánico influido por Giger.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:porter-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada del 30-05-2016: «Giger influenced biomech»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/069",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Aaron Cain y Marcus Pacheco montaron juntos el estudio Primal Urge, en San Francisco; en 1992 se mudó a Geary Street.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:engel-a-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía de Laura Sadaati: «had teamed up to open Primal Urge»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}

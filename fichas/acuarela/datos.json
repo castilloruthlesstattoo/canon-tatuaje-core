@@ -1,0 +1,2551 @@
+{
+ "id": "acuarela",
+ "nombre": "Acuarela",
+ "alias": [
+  "watercolor tattoo",
+  "watercolour tattoo",
+  "tatuaje acuarela"
+ ],
+ "clase": "estilo",
+ "familia": "pictorica",
+ "version_ficha": "v4",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "historia": "Medio",
+  "maestros": "Medio-bajo",
+  "tecnica": "Medio-bajo",
+  "envejecimiento_y_piel": "Medio-bajo",
+  "legal": "Alto"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje que imita la pintura al agua: aguadas, salpicaduras y bordes suaves, con el contorno negro suprimido o disimulado.",
+  "se_reconoce_por": [
+   "Figura sin línea negra cerrada, o con la línea disimulada",
+   "Aguadas, salpicaduras y derrames de color",
+   "Bordes suaves y degradados",
+   "Color que rebasa el dibujo",
+   "Piel libre que hace de papel"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "trash-polka",
+    "diferencia": "La trash polka fija negro y rojo, mezcla realismo y abstracción y añade tipografía; la acuarela no impone paleta ni letra."
+   },
+   {
+    "id": "realismo",
+    "diferencia": "También puede ir sin contorno, pero busca fidelidad; en la acuarela manda el aspecto de pintura."
+   },
+   {
+    "id": "ilustrativo",
+    "diferencia": "Se apoya en técnicas de dibujo, como trama o punteado; la acuarela imita la mancha de agua y color."
+   },
+   {
+    "id": "blackwork",
+    "diferencia": "Una pincelada hecha solo en negro suele clasificarse como blackwork; la acuarela trabaja con color."
+   }
+  ],
+  "ojo_con": [
+   "«Sin línea negra no aguanta» no está medido: ningún estudio localizado compara piezas con y sin contorno.",
+   "La luz puede restar color, y unos pigmentos resisten mejor que otros.",
+   "Un cuadro ajeno que siga protegido no se copia en la piel sin permiso."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Nombre puesto desde fuera, por el público y los museos. Uso más antiguo localizado: junio de 2010, en un blog; en julio de 2009 la prensa ya describía la técnica sin esa palabra. En 2025 es categoría de concurso en Orlando.",
+  "af": [
+   "acuarela/af/001",
+   "acuarela/af/002",
+   "acuarela/af/003",
+   "acuarela/af/004",
+   "acuarela/af/066"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1984",
+   "inicio": 1984,
+   "fin": 1984,
+   "hecho": "Kari Barba hace su primer retrato realista en color; colegas sostienen que su color detallado no aguantará.",
+   "af": [
+    "acuarela/af/013"
+   ]
+  },
+  {
+   "visible": "c. 2008",
+   "inicio": 2007,
+   "fin": 2009,
+   "hecho": "Arranca el giro pictórico y abstracto de Amanda Wachob, según ella misma.",
+   "af": [
+    "acuarela/af/005"
+   ]
+  },
+  {
+   "visible": "julio de 2009",
+   "inicio": 2009,
+   "fin": 2009,
+   "hecho": "La prensa de diseño describe sus marcas de pincel abstractas, sin llamarlas acuarela.",
+   "af": [
+    "acuarela/af/003"
+   ]
+  },
+  {
+   "visible": "c. 2009",
+   "inicio": 2008,
+   "fin": 2010,
+   "hecho": "Ondrash sitúa aquí el nacimiento de su estilo propio.",
+   "af": [
+    "acuarela/af/007"
+   ]
+  },
+  {
+   "visible": "21 de junio de 2010",
+   "inicio": 2010,
+   "fin": 2010,
+   "hecho": "Uso más antiguo localizado de «watercolor» para un tatuaje, en un blog.",
+   "af": [
+    "acuarela/af/002"
+   ]
+  },
+  {
+   "visible": "c. 2010–2015",
+   "inicio": 2010,
+   "fin": 2015,
+   "hecho": "Auge del estilo, según Business Insider.",
+   "af": [
+    "acuarela/af/009"
+   ]
+  },
+  {
+   "visible": "3 de mayo de 2013",
+   "inicio": 2013,
+   "fin": 2013,
+   "hecho": "Primera institución localizada que usa «watercolor tattoo»: el Burchfield Penney Art Center.",
+   "af": [
+    "acuarela/af/066"
+   ]
+  },
+  {
+   "visible": "diciembre de 2014",
+   "inicio": 2014,
+   "fin": 2014,
+   "hecho": "Sesiones de Amanda Wachob con el New Museum de Nueva York.",
+   "af": [
+    "acuarela/af/010"
+   ]
+  },
+  {
+   "visible": "2015",
+   "inicio": 2015,
+   "fin": 2015,
+   "hecho": "La prensa generalista recoge la polémica sobre la falta de línea oscura.",
+   "af": [
+    "acuarela/af/036"
+   ]
+  },
+  {
+   "visible": "2016",
+   "inicio": 2016,
+   "fin": 2016,
+   "hecho": "Vice presenta los tatuajes de pincelada de Lee Stewart.",
+   "af": [
+    "acuarela/af/020"
+   ]
+  },
+  {
+   "visible": "2019",
+   "inicio": 2019,
+   "fin": 2019,
+   "hecho": "El MCA Denver expone «Amanda Wachob: Tattoo This».",
+   "af": [
+    "acuarela/af/011"
+   ]
+  },
+  {
+   "visible": "4 de enero de 2023",
+   "inicio": 2023,
+   "fin": 2023,
+   "hecho": "La UE aplica la restricción de los pigmentos azul 15:3 y verde 7.",
+   "af": [
+    "acuarela/af/045"
+   ]
+  },
+  {
+   "visible": "2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "El Orlando Tattoo Show la premia como categoría propia, con definición escrita.",
+   "af": [
+    "acuarela/af/004"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Amanda Wachob",
+   "vida": "en activo",
+   "papel": "Referente mejor documentada: viene de las bellas artes y trabaja en Brooklyn; expuso en el MCA Denver en 2019.",
+   "af": [
+    "acuarela/af/015",
+    "acuarela/af/005",
+    "acuarela/af/008",
+    "acuarela/af/011",
+    "acuarela/af/016"
+   ]
+  },
+  {
+   "nombre": "Ondřej Konupčík, «Ondrash»",
+   "vida": "en activo",
+   "papel": "Tatuador de Znojmo (Chequia); sitúa su estilo propio hacia 2009, sin relación probada con Wachob.",
+   "af": [
+    "acuarela/af/017",
+    "acuarela/af/007"
+   ]
+  },
+  {
+   "nombre": "Gene Coffey",
+   "vida": "en activo",
+   "papel": "Acuarela con abundante trazo oscuro, en Brooklyn; crítico con los malos usos del estilo.",
+   "af": [
+    "acuarela/af/018",
+    "acuarela/af/023",
+    "acuarela/af/039"
+   ]
+  },
+  {
+   "nombre": "Sasha Unisex",
+   "vida": "en activo",
+   "papel": "Acuarela de siluetas nítidas y degradados precisos, en San Petersburgo.",
+   "af": [
+    "acuarela/af/019",
+    "acuarela/af/031"
+   ]
+  },
+  {
+   "nombre": "Lee Stewart",
+   "vida": "en activo",
+   "papel": "Referencia del subestilo de pincelada, cercana a la pintura a tinta de Asia oriental.",
+   "af": [
+    "acuarela/af/020",
+    "acuarela/af/056",
+    "acuarela/af/055"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "El contorno negro que cierra la figura se suprime.",
+    "af": [
+     "acuarela/af/021"
+    ]
+   },
+   {
+    "texto": "A veces la línea está, pero disimulada con negro diluido («greylining»).",
+    "af": [
+     "acuarela/af/022"
+    ]
+   },
+   {
+    "texto": "Hay acuarela con línea fina o con mucho trazo oscuro.",
+    "af": [
+     "acuarela/af/023"
+    ]
+   },
+   {
+    "texto": "Según un modelo matemático, el detalle pequeño se pierde antes que la línea gruesa.",
+    "af": [
+     "acuarela/af/044"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Aguadas, salpicaduras y derrames de color.",
+    "af": [
+     "acuarela/af/025"
+    ]
+   },
+   {
+    "texto": "La acuarela clásica prescinde del negro; en la piel se añade a menudo por contraste.",
+    "af": [
+     "acuarela/af/028"
+    ]
+   },
+   {
+    "texto": "Parte del oficio pone una base negra bajo el color.",
+    "af": [
+     "acuarela/af/029"
+    ]
+   },
+   {
+    "texto": "La luz descompone parte de los pigmentos; en laboratorio, los azoicos resistieron peor.",
+    "af": [
+     "acuarela/af/040",
+     "acuarela/af/041"
+    ]
+   },
+   {
+    "texto": "Un mismo tono puede verse distinto según el color de la piel.",
+    "af": [
+     "acuarela/af/047"
+    ]
+   },
+   {
+    "texto": "En la UE, el azul 15:3 y el verde 7 están restringidos: se describe el aspecto, no el pigmento.",
+    "af": [
+     "acuarela/af/045"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Bordes o transiciones suaves y degradado.",
+    "af": [
+     "acuarela/af/026"
+    ]
+   },
+   {
+    "texto": "Efectos de húmedo sobre húmedo junto a marcas opacas.",
+    "af": [
+     "acuarela/af/027"
+    ]
+   },
+   {
+    "texto": "Aguja superficial, color perdido; aguja honda, borde borroso.",
+    "af": [
+     "acuarela/af/030"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "El color rebasa el dibujo.",
+    "af": [
+     "acuarela/af/024"
+    ]
+   },
+   {
+    "texto": "La piel sin tatuar hace de papel.",
+    "af": [
+     "acuarela/af/033"
+    ]
+   },
+   {
+    "texto": "El contraste entre tonos sostiene la lectura cuando no hay línea.",
+    "af": [
+     "acuarela/af/035"
+    ]
+   },
+   {
+    "texto": "Subestilo provisional, la pincelada (brushstroke): el gesto del pincel es el motivo.",
+    "af": [
+     "acuarela/af/020",
+     "acuarela/af/056",
+     "acuarela/af/055"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Flores, animales, retratos, paisajes y abstracción.",
+    "af": [
+     "acuarela/af/032"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Contorno negro ausente o disimulado.",
+   "af": [
+    "acuarela/af/021",
+    "acuarela/af/022"
+   ]
+  },
+  {
+   "texto": "Aguadas, salpicaduras o derrames.",
+   "af": [
+    "acuarela/af/025"
+   ]
+  },
+  {
+   "texto": "Bordes suaves y degradado.",
+   "af": [
+    "acuarela/af/026"
+   ]
+  },
+  {
+   "texto": "Color que rebasa el dibujo.",
+   "af": [
+    "acuarela/af/024"
+   ]
+  },
+  {
+   "texto": "Piel libre como papel.",
+   "af": [
+    "acuarela/af/033"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Negro y rojo con tipografía: puede ser trash polka.",
+   "af": [
+    "acuarela/af/052"
+   ]
+  },
+  {
+   "texto": "Transición fotográfica, sin mancha: puede ser realismo.",
+   "af": [
+    "acuarela/af/034"
+   ]
+  },
+  {
+   "texto": "Trama, punteado o aguafuerte como recurso principal: puede ser ilustrativo.",
+   "af": [
+    "acuarela/af/053"
+   ]
+  },
+  {
+   "texto": "Gesto de pincel solo en negro: pincelada o blackwork.",
+   "af": [
+    "acuarela/af/055"
+   ]
+  },
+  {
+   "texto": "Claro sobre claro, sin contraste: comprobar la lectura a distancia.",
+   "af": [
+    "acuarela/af/035"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "linea_modulacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 4,
+   "base": "taller"
+  },
+  "degradado": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 2,
+   "base": "fuente"
+  },
+  "deformacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 1,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "perdida_de_pigmento_rojo_en_piel_humana",
+   "valor": "87–99 % (estimación)",
+   "af": [
+    "acuarela/af/042"
+   ],
+   "nota": "Cinco muestras medibles de nueve; el margen sale de la dosis inicial supuesta. No mide color visible ni compara piezas con y sin contorno."
+  },
+  {
+   "parametro": "pigmento_rojo_22_en_raton_a_42_dias",
+   "valor": "pérdida en torno al 32 %",
+   "af": [
+    "acuarela/af/043"
+   ],
+   "nota": "Modelo animal; no se traslada a personas."
+  },
+  {
+   "parametro": "pigmento_rojo_22_descompuesto_por_radiacion_solar",
+   "valor": "cerca del 60 % con 32 días de simulador",
+   "af": [
+    "acuarela/af/043"
+   ],
+   "nota": "Modelo animal."
+  },
+  {
+   "parametro": "restriccion_ue_azul_15_3_y_verde_7",
+   "valor": "desde el 4-1-2023",
+   "af": [
+    "acuarela/af/045"
+   ],
+   "nota": "Norma de seguridad, no de duración."
+  },
+  {
+   "parametro": "grosor_de_linea",
+   "valor": null,
+   "af": [],
+   "nota": "Sin fuente: no se da cifra."
+  },
+  {
+   "parametro": "configuracion_aguja",
+   "valor": null,
+   "af": [],
+   "nota": "Sin fuente: no se da cifra."
+  },
+  {
+   "parametro": "porcentaje_de_negro",
+   "valor": null,
+   "af": [],
+   "nota": "Sin fuente. El 1 del perfil visual es estimación de taller."
+  },
+  {
+   "parametro": "numero_de_tonos",
+   "valor": null,
+   "af": [],
+   "nota": "Sin fuente: no se da cifra."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "watercolor tattoo",
+   "es": "tatuaje acuarela"
+  },
+  {
+   "en": "no black outline",
+   "es": "sin contorno negro"
+  },
+  {
+   "en": "diluted gray linework",
+   "es": "línea gris diluida"
+  },
+  {
+   "en": "soft edges",
+   "es": "bordes suaves"
+  },
+  {
+   "en": "color gradient",
+   "es": "degradado de color"
+  },
+  {
+   "en": "watercolor wash",
+   "es": "aguada"
+  },
+  {
+   "en": "paint splatter",
+   "es": "salpicadura de pintura"
+  },
+  {
+   "en": "wet-on-wet effect",
+   "es": "efecto húmedo sobre húmedo"
+  },
+  {
+   "en": "color bleeding past the lines",
+   "es": "color que rebasa la línea"
+  },
+  {
+   "en": "black underpainting",
+   "es": "base negra bajo el color"
+  },
+  {
+   "en": "bare skin as negative space",
+   "es": "piel libre como espacio negativo"
+  },
+  {
+   "en": "brushstroke tattoo",
+   "es": "tatuaje de pincelada"
+  },
+  {
+   "en": "abstract painterly tattoo",
+   "es": "tatuaje abstracto de aspecto pictórico"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "trash-polka",
+   "texto": "Marcas de pincel y abstracción en ambos; la trash polka añade negro y rojo, realismo y letra.",
+   "af": [
+    "acuarela/af/052"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "realismo",
+   "texto": "Los dos pueden ir sin contorno; hay obra mixta, como la de Gene Coffey.",
+   "af": [
+    "acuarela/af/012",
+    "acuarela/af/054"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "ilustrativo",
+   "texto": "El ilustrativo parte del dibujo; la acuarela, de la pintura al agua.",
+   "af": [
+    "acuarela/af/053"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "blackwork",
+   "texto": "La pincelada solo en negro queda en el límite entre los dos.",
+   "af": [
+    "acuarela/af/055"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Amanda Wachob: Tattoo This (exposición)",
+   "autor": "Amanda Wachob",
+   "fecha": "15 de febrero–26 de mayo de 2019",
+   "institucion": "Museum of Contemporary Art Denver",
+   "inventario": "Sin inventario: exposición temporal",
+   "url": "https://mcadenver.org/node/456",
+   "derechos": "Obra de artista viva, protegida. Solo se enlaza; no se reproduce.",
+   "af": [
+    "acuarela/af/011"
+   ]
+  },
+  {
+   "titulo": "Sesiones de tatuaje con el New Museum",
+   "autor": "Amanda Wachob",
+   "fecha": "diciembre de 2014",
+   "institucion": "New Museum, Nueva York",
+   "inventario": "Sin inventario",
+   "url": "https://www.adweek.com/?p=689820",
+   "derechos": "Obra de artista viva, protegida. Solo se enlaza; no se reproduce.",
+   "af": [
+    "acuarela/af/010"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "El estilo no tiene dueño: el derecho de autor cubre expresiones concretas, no ideas, procedimientos ni métodos (ADPIC, art. 9.2).",
+  "Un cuadro ajeno sí lo tiene: la ley española protege la pintura y el dibujo, y reserva al autor su reproducción y su transformación (arts. 10.1.e, 17, 18 y 21 TRLPI).",
+  "Tatuar una obra protegida, entera o adaptada, pide permiso de quien tenga los derechos. Es la lectura del canon, no asesoramiento legal.",
+  "Plazo: vida del autor más 70 años. Si murió antes del 7 de diciembre de 1987, rige el de la Ley de 1879, que el canon aplica como 80 años.",
+  "Hans Hofmann murió en 1966: con cualquiera de los dos plazos, su obra sigue protegida en 2026, salvo excepción que habría que comprobar cuadro a cuadro.",
+  "Los diseños de los tatuadores citados están protegidos: no se copian ni se calcan.",
+  "«Acuarela» y «watercolor» son nombres genéricos de una técnica pictórica. No se ha consultado ningún registro de marcas."
+ ],
+ "sensibilidad": {
+  "nivel": "baja",
+  "aviso": "Al hablar de tono de piel, describir cómo se ve el color, nunca pieles «mejores» o «difíciles». Al ofrecer pincelada a tinta, nombrar la tradición de Asia oriental de la que parte."
+ },
+ "vacios": [
+  "No se sabe quién aplicó primero la palabra «acuarela» al tatuaje ni si hay usos anteriores a junio de 2010.",
+  "No se ha localizado un tatuaje pictórico sin contorno con fecha anterior a 2008. Pista sin abrir: «Tattoo: The State of the Art», en Artforum.",
+  "No consta en lo leído si Amanda Wachob acepta o rechaza la etiqueta.",
+  "No se ha localizado ningún estudio académico dedicado al estilo.",
+  "No se ha localizado ningún estudio que compare cómo envejecen piezas con y sin contorno, ni sobre tonos pastel.",
+  "No se ha localizado ninguna fuente específica sobre acuarela en piel oscura.",
+  "Faltan fechas contrastadas de Ondrash, Gene Coffey, Sasha Unisex y Joey Pang.",
+  "Los proyectos de Amanda Wachob con el Whitney y el Metropolitan solo constan en el MCA Denver; no se ha localizado nada en The New York Times.",
+  "No se han localizado cifras de línea, aguja, porcentaje de negro ni número de tonos.",
+  "No se ha localizado una simbología propia del estilo."
+ ],
+ "fuentes": [
+  {
+   "id": "src:mca-denver-2019",
+   "apa": "Museum of Contemporary Art Denver. (2019). Amanda Wachob: Tattoo This [Exposición, 15 de febrero–26 de mayo de 2019; comisario: Adam Lerner].",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "texto institucional de un museo ajeno al tatuaje, sin firma, sobre una artista que expone en él",
+   "grupo": "mca-denver",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://mcadenver.org/node/456",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:franklin-2013",
+   "apa": "Franklin, B. (2013, 3 de mayo). Amanda Wachob on making the temporary permanent. Burchfield Penney Art Center.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "autora identificada en la web de un centro de arte ajeno al tatuaje",
+   "grupo": "burchfield-penney",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://burchfieldpenney.org/about/news/article:05-03-2013-5-30am-amanda-wachob-on-making-the-temporary-permanent-by-britt-franklin/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mad-2014",
+   "apa": "Museum of Arts and Design. (2014, 18 de septiembre). Innovation in tattoo with Amanda Wachob [Demostración].",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "programa de un museo ajeno al tatuaje",
+   "grupo": "mad-museum",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://madmuseum.org/node/2063",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ostrow-2019",
+   "apa": "Ostrow, J. (2019, 1 de marzo). Tattoo artist Amanda Wachob marks people and canvases for the long haul. The Colorado Sun.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "prensa generalista con autora; se agrupa con el MCA Denver porque su frase sobre 2008 repite casi a la letra la del museo",
+   "grupo": "mca-denver",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://coloradosun.com/2019/03/01/tattoo-artist-amanda-wachob-marks-people-and-canvases-for-the-long-haul/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:stringer-2019",
+   "apa": "Stringer, G. (2019, 27 de febrero). I of the needle: Artist Amanda Wachob brings her unique tattoo style to Denver’s Museum of Contemporary Art. Sentinel Colorado.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "prensa generalista con autor",
+   "grupo": "sentinel-colorado",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://sentinelcolorado.com/0trending/i-of-the-needle-artist-amanda-wachob-brings-her-unique-tattoo-style-to-denvers-museum-of-contemporary-art/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:wbur-2013",
+   "apa": "WBUR. (2013, 6 de mayo). Turning tattoos into fine art [Programa de radio]. Here & Now.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "radio pública, con la artista y un fotógrafo como invitados",
+   "grupo": "wbur",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.wbur.org/hereandnow/2013/05/06/tattoo-fine-art",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:huffpost-2014",
+   "apa": "HuffPost. (2014, diciembre). Tattoo artist Amanda Wachob transforms skin into watercolor paintings. [Página sin fecha ni firma; fecha deducida de las sesiones que anuncia y de Adweek].",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "prensa generalista",
+   "grupo": "huffpost",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.huffpost.com/entry/amanda-wachob-new-museum_n_6304136",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:murg-2014",
+   "apa": "Murg, S. (2014, 10 de diciembre). New Museum offers gift that keeps on giving: Tattoos by Amanda Wachob. Adweek.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "prensa de publicidad y diseño, con autora",
+   "grupo": "adweek",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.adweek.com/?p=689820",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:baxter-2017",
+   "apa": "Baxter, H. (2017, 10 de octubre). Meet the artist behind Instagram’s most beautiful tattoos. Coveteur.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "revista de moda con autora",
+   "grupo": "coveteur",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://coveteur.com/amanda-wachob-tattoo-artist-watercolor-designs",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:cool-hunting-2009",
+   "apa": "Cool Hunting. (2009, julio). Amanda Wachob tattoos. [Página sin firma ni fecha; el mes sale del enlace que cita Trend Hunter].",
+   "anio": 2009,
+   "clase": "B",
+   "motivo_clase": "revista de diseño ajena al tatuaje",
+   "grupo": "cool-hunting",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://coolhunting.com/design/amanda-wachob-t/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:walsh-2009",
+   "apa": "Walsh, S. L. (2009, 21 de julio). Paint splatter tattoos: Amanda Wachob ventures from cloth to skin tats. Trend Hunter.",
+   "anio": 2009,
+   "clase": "C",
+   "motivo_clase": "medio de tendencias que resume a Cool Hunting; solo sirve para fecharlo",
+   "grupo": "cool-hunting",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.trendhunter.com/trends/paint-splatter-tattoos-amanda-wachob",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:silverman-2014",
+   "apa": "Silverman, J. (2014, 28 de julio). 10 tattoo artists who are breaking the rules. Complex.",
+   "anio": 2014,
+   "clase": "B",
+   "motivo_clase": "revista generalista con autora",
+   "grupo": "complex",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.complex.com/style/a/julia-silverman/10-tattoo-artists-who-are-breaking-the-rules",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:business-insider-2015",
+   "apa": "Business Insider India. (2015, 7 de septiembre). Why some tattoo artists are warning their clients against this new ink trend. [Sin firma visible].",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "prensa generalista que reúne opiniones de tatuadores con nombre",
+   "grupo": "business-insider",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://businessinsider.in/latest/why-some-tattoo-artists-are-warning-their-clients-against-this-new-ink-trend/slidelist/48859822.cms",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ct24-2015",
+   "apa": "hac. (2015, 25 de julio). Čekací doba na tetování? U znojemského tatéra Ondrashe tři roky. ČT24, Česká televize.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "televisión pública checa",
+   "grupo": "ct24",
+   "tipo": "prensa",
+   "idioma": "cs",
+   "url": "https://ct24.ceskatelevize.cz/clanek/regiony/cekaci-doba-na-tetovani-u-znojemskeho-tatera-ondrashe-tri-roky-131446",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:melicharova-2025",
+   "apa": "Melicharová, V. (2025, 19 de junio). Lidské tělo jako malířské plátno: Za Ondrashem létají lidé z celého světa. Forbes Česko.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "revista generalista con autora",
+   "grupo": "forbes-cesko",
+   "tipo": "prensa",
+   "idioma": "cs",
+   "url": "https://forbes.cz/lidske-telo-jako-malirske-platno-za-ondrashem-letaji-lide-z-celeho-sveta/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ebert-2020",
+   "apa": "Ebert, G. (2020, 24 de abril). [Artículo sobre los tatuajes de Sasha Unisex]. Colossal.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "revista de arte y diseño con autora",
+   "grupo": "colossal",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.thisiscolossal.com/2020/04/sasha-unisex-watercolor-tattoos/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ainley-2016",
+   "apa": "Ainley, N. (2016, 18 de mayo). [Artículo sobre los tatuajes de pincelada de Lee Stewart]. Vice.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "revista generalista con autor",
+   "grupo": "vice",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.vice.com/en/article/paintbrush-brushstroke-black-ink-tattoo-artist/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:scmp-sf-pang",
+   "apa": "South China Morning Post. (s. f.). Irresistibly drawn [Perfil de Joey Pang]. [Fecha y firma no visibles].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "prensa generalista de Hong Kong",
+   "grupo": "scmp",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.scmp.com/lifestyle/arts-culture/article/1324315/irresistibly-drawn",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:chesler-2017",
+   "apa": "Chesler, J. (2017, 16 de octubre). Long Beach legend Kari Barba broke tattooing’s glass ceiling without even realizing it. LA Weekly.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "prensa generalista con autor",
+   "grupo": "chesler",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.laweekly.com/long-beach-legend-kari-barba-broke-tattooings-glass-ceiling-without-even-realizing-it/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcnab-2020",
+   "apa": "McNab, K. (2020, 4 de noviembre). Melanin should not be an obstacle for tattoo artists. Allure [republicado en Yahoo Life].",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "revista generalista con autora; cita a tatuadores y a una dermatóloga",
+   "grupo": "allure",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.yahoo.com/lifestyle/melanin-not-obstacle-tattoo-artists-130000657.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:usa-today-2021",
+   "apa": "USA Today. (2021, 11 de junio). Ending myths of white skin being ideal for ink. [Vía PressReader; firma no visible; fecha según la URL].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "prensa generalista",
+   "grupo": "usa-today",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.pressreader.com/usa/usa-today-us-edition/20210611/281513639095841",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inked-2015",
+   "apa": "Inked Mag Staff. (2015, 26 de marzo). Wearing watercolors. Inked.",
+   "anio": 2015,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/art/wearing-watercolors",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ledovskih-2018",
+   "apa": "Ledovskih, A. (2018, 13 de abril). Lee Stewart’s brushstroke tattoos. iNKPPL.",
+   "anio": 2018,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/tattoo-artists/lee-stewarts-brushstroke-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:novikov-2019",
+   "apa": "Novikov, A. (2019, 16 de octubre). Watercolor [Artículo de estilo]. iNKPPL.",
+   "anio": 2019,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/styles/watercolor",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inkppl-sf-estilos",
+   "apa": "iNKPPL. (s. f.). Tattoo styles [Guía de estilos].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/styles",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-acuarela",
+   "apa": "Tattoodo. (s. f.). Watercolor [Guía de estilo].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "plataforma de reservas del sector",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/watercolor",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento de los concursos [12–14 de septiembre de 2025].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "reglamento de una convención",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hauri-2015",
+   "apa": "Hauri, U., & Hohl, C. (2015). Photostability and breakdown products of pigments currently used in tattoo inks. Current Problems in Dermatology, 48, 164–169. https://doi.org/10.1159/000369225",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo con revisión académica",
+   "grupo": "hauri",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25833639/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Kristensen, L. (2015). The technique and craftsmanship of tattooing in the professional tattoo parlour. En J. Serup, N. Kluger y W. Bäumler (Eds.), Tattooed skin and health (pp. 31–36). Karger.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo de un tatuador en un libro académico de acceso abierto: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lehner-2011",
+   "apa": "Lehner, K., Santarelli, F., Penning, R., Vasold, R., Engel, E., Maisch, T., Gastl, K., König, B., Landthaler, M., & Baeumler, W. (2011). The decrease of pigment concentration in red tattooed skin years after tattooing. Journal of the European Academy of Dermatology and Venereology, 25(11), 1340–1345.",
+   "anio": 2011,
+   "clase": "A",
+   "motivo_clase": "artículo con revisión académica",
+   "grupo": "regensburg",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pred.uni-regensburg.de/id/eprint/19907/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:engel-2008",
+   "apa": "Engel, E. (2008). Tattoo pigments in skin: Determination and quantitative extraction of red tattoo pigments [Tesis doctoral, Universität Regensburg]. https://doi.org/10.5283/epub.10673",
+   "anio": 2008,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "regensburg",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://epub.uni-regensburg.de/10673/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schreiver-2016",
+   "apa": "Schreiver, I., & Luch, A. (2016). At the dark end of the rainbow: Data gaps in tattoo toxicology. Archives of Toxicology, 90, 1763–1765. https://doi.org/10.1007/s00204-016-1740-9",
+   "anio": 2016,
+   "clase": "A",
+   "motivo_clase": "artículo en revista académica; autores del BfR",
+   "grupo": "bfr",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4894929",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bfr-2020",
+   "apa": "Bundesinstitut für Risikobewertung. (2020, 8 de septiembre). Tattoo inks: Risk assessment for Pigment Blue 15:3 and Pigment Green 7 (BfR Opinion No 039/2020).",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "dictamen de un organismo oficial",
+   "grupo": "bfr",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.bfr.bund.de/cm/349/tattoo-inks-risk-assessment-for-pigment-blue-15-3-and-pigment-green-7.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2021",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2021, 3 de diciembre). Entrada en aplicación del Reglamento 2020/2081 que restringe el uso de determinadas sustancias en tintas para tatuaje o maquillaje permanente (COS 9/2021).",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "nota de la autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/notasinformativas/cosmeticos-cuidado-personal/entrada-en-aplicacion-del-reglamento-2020-2081-que-restringe-el-uso-de-determinadas-sustancias-en-tintas-para-tatuaje-o-maquillaje-permanente/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria firmada sobre un modelo publicado en Mathematics Today; el artículo no se leyó",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eadv-2022",
+   "apa": "EADV Tattoo and Body Art Task Force. (2022). Tattoos on skin of color [Folleto para pacientes]. European Academy of Dermatology and Venereology.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "folleto divulgativo de una sociedad científica, sin firma personal",
+   "grupo": "eadv",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://eadv.org/wp-content/uploads/2023/04/EADV-Tattoo-and-Body-Art-TF_Tattoos-on-skin-of-color.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE n.º 97, 22 de abril de 1996. [Copia oficial de WIPO Lex, consolidada hasta 2011].",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "texto legal",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.wipo.int/wipolex/es/text/469362",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adpic-1994",
+   "apa": "Organización Mundial del Comercio. (1994). Acuerdo sobre los ADPIC (TRIPS), art. 9.2.",
+   "anio": 1994,
+   "clase": "A",
+   "motivo_clase": "tratado internacional",
+   "grupo": "omc",
+   "tipo": "ley",
+   "idioma": "en",
+   "url": "https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:engel-2010",
+   "apa": "Engel, E., Vasold, R., Santarelli, F., Maisch, T., Gopee, N. V., Howard, P. C., Landthaler, M., y Bäumler, W. (2010). Tattooing of skin results in transportation and light-induced decomposition of tattoo pigments: A first quantification in vivo using a mouse model. Experimental Dermatology, 19(1), 54–60.",
+   "anio": 2010,
+   "clase": "A",
+   "motivo_clase": "artículo con revisión por pares; leído el resumen",
+   "grupo": "regensburg",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://pred.uni-regensburg.de/id/eprint/25451/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:12linden-2010",
+   "apa": "Eliza Kate. (2010, 21 de junio). Amanda Wachob. 12 linden [Blog]. https://12linden.blogspot.com/2010/06/amanda-wachob.html",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "blog personal; vale como documento de cuándo se usa la palabra",
+   "grupo": "12linden",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://12linden.blogspot.com/2010/06/amanda-wachob.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:twistedsifter-2010",
+   "apa": "TwistedSifter. (2010, 24 de mayo). Abstract ink: Tattoos with a twist. https://twistedsifter.com/2010/05/abstract-tattoos-amanda-wachob/",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "web de curiosidades visuales, sin autor identificado",
+   "grupo": "twistedsifter",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://twistedsifter.com/2010/05/abstract-tattoos-amanda-wachob/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:martin-2018",
+   "apa": "Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral de sociología",
+   "grupo": "martin",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "acuarela/af/001",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Las fuentes tratan «acuarela» como nombre puesto desde fuera: el MCA Denver cuenta que el estilo de Amanda Wachob acabó llamándose así, y Ondrash dice que es la palabra de los profanos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mca-denver-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «This style became known as…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ct24-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Ten je podle něj známý mezi laiky…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso más antiguo localizado de «watercolor» para el tatuaje es del 21 de junio de 2010: un blog personal habla de las «abstract watercolor strokes» de Amanda Wachob.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:12linden-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «The abstract watercolor strokes…»; fecha de la entrada"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En julio de 2009 la prensa de diseño describía marcas de pincel abstractas en los tatuajes de Amanda Wachob sin usar la palabra «watercolor».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cool-hunting-2009",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Amanda Wachob’s tattoo art ranges from…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:walsh-2009",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "texto completo (tres frases), 21-7-2009",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El Orlando Tattoo Show de 2025 tiene una categoría de concurso llamada «Watercolor», con definición escrita.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "día 1, categoría 6",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/005",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Amanda Wachob sitúa hacia 2008 el arranque de su tatuaje pictórico y abstracto; lo recogen dos centros de arte, uno de los cuales la expuso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mca-denver-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase con «2008»",
+     "interesada": true
+    },
+    {
+     "fuente": "src:franklin-2013",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "frase «About five years ago, inspired by…»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/006",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El MCA Denver atribuye a Amanda Wachob la iniciativa de un estilo propio, inspirado en la pintura moderna.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mca-denver-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase con «2008»",
+     "interesada": true
+    },
+    {
+     "fuente": "src:ostrow-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase con «2008»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/007",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Ondřej Konupčík, «Ondrash», declaró en 2015 que había formado su estilo propio unos seis años antes, es decir, hacia 2009.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ct24-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…asi před šesti lety vlastní styl»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/008",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La referencia pictórica que Amanda Wachob declara es Hans Hofmann, pintor del expresionismo abstracto.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:franklin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «About five years ago, inspired by…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stringer-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Wachob’s major inspiration as an artist»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wbur-2013",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre los rectángulos de Hofmann y el cuerpo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Business Insider situaba en 2015 el auge del tatuaje acuarela en los cinco años anteriores.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción, frase «…in the last five years»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/010",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En diciembre de 2014 el New Museum de Nueva York ofreció una docena de sesiones de tatuaje con Amanda Wachob, a elegir entre 23 diseños abstractos de color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:murg-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «one of 23 unique designs…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:huffpost-2014",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre sesiones, precio y diseños",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/011",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El MCA Denver expuso «Amanda Wachob: Tattoo This» del 15 de febrero al 26 de mayo de 2019.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mca-denver-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y fechas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stringer-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/012",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Evitar el contorno marcado no es exclusivo de la acuarela: el realismo también lo hace.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:silverman-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil de Nikko Hurtado, frase «Like other realists…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías de realismo, regla «No heavy use of lines»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/013",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 1984 Kari Barba hizo su primer retrato realista en color; otros tatuadores la desaconsejaban y sostenían que su color detallado no aguantaría.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:chesler-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre 1984 y las advertencias de colegas",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/014",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El trabajo de Joey Pang, en Hong Kong, remite a la caligrafía y a la pintura a tinta con pincel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:silverman-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil de Joey Pang, frase «almost fully resemble…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:scmp-sf-pang",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular, «Calligraphy tattoo artist»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/015",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Amanda Wachob trabaja en Brooklyn (Nueva York) y procede de las bellas artes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mca-denver-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "nota biográfica",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mad-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Amanda Wachob is a Brooklyn-based artist…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wbur-2013",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "presentación de la invitada",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/016",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "El MCA Denver enumera proyectos de Amanda Wachob con el New Museum, el Whitney Museum y el Metropolitan Museum.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mca-denver-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «She has completed projects with…»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/017",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Ondřej Konupčík, «Ondrash», tatuador de Znojmo (Chequia), es conocido por su acuarela y recibe clientela extranjera.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ct24-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frases sobre el tatuador de Znojmo y «akvarelový styl»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha de Ondrash, pieza de finales de 2012",
+     "interesada": false
+    },
+    {
+     "fuente": "src:melicharova-2025",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre su público internacional",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/018",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Gene Coffey, de Tattoo Culture (Brooklyn), es uno de los nombres que la prensa asocia a la acuarela.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Gene Coffey is a skilled watercolor tattoo artist…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inked-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de Gene Coffey",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/019",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "La prensa presenta a Sasha Unisex, afincada en San Petersburgo, como tatuadora de acuarela.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ebert-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frases «Based in St. Petersburg…» y «look strikingly similar to…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha de Sasha Unisex",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/020",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Lee Stewart, que empezó en Estonia, hace tatuajes de pincelada: imitan el recorrido de un pincel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ainley-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Lee recreates the trailing flare…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ledovskih-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «smooth, graceful lines and strokes…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/021",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El rasgo que más repiten las fuentes es suprimir el contorno negro que cierra la figura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:silverman-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil de Amanda Wachob, frase «Completely eliminating the black outline…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:franklin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «By taking away the clean, solid black lines…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:baxter-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita de Wachob sobre el contorno",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ostrow-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «The style was leaving the black outline out…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-acuarela",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «The lack of black outline…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "frase «…might have a thin drawn contour…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/022",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En muchos tatuajes de Amanda Wachob la línea no falta: se disimula con tinta negra diluida en agua, recurso llamado «greylining».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:franklin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre «greylining»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/023",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "También hay acuarela con línea visible: un contorno fino que el color rebasa, o abundante trazo oscuro, como en Gene Coffey.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…might have a thin drawn contour…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…lots of dark linework»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/024",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En la acuarela el color puede rebasar los bordes del dibujo en lugar de rellenarlo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…pools of blue or pink drifting across its edges»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/025",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Aguadas, salpicaduras y derrames de color son recursos habituales de la acuarela.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mca-denver-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…brushstrokes, washes, paint splatters, and spills»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de «Watercolor»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de «Watercolor»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/026",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El reglamento de Orlando y las guías de iNKPPL describen la acuarela con bordes o transiciones suaves y degradados.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de «Watercolor»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Tattoos have characteristic watercolor smears…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "acuarela/af/027",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En los tatuajes de Amanda Wachob conviven efectos de húmedo sobre húmedo y marcas opacas de pincel fino.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:franklin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frases «Some of the tattoos look as though…» y «Others look as opaque…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/028",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Según iNKPPL, la acuarela clásica prescinde del negro, pero muchos tatuadores lo añaden para ganar contraste.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «In classical watercolor, there is no black» y siguiente",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/029",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Parte del oficio trabaja la acuarela con una base negra bajo el color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita de Deanna Wardin",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-acuarela",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el «skeleton» negro como «underpainting»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Si la aguja queda demasiado superficial, el color se pierde; si entra demasiado, el borde queda borroso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kristensen, p. 34",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En Sasha Unisex la acuarela tiene siluetas nítidas y degradados precisos, no mancha suelta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ebert-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «She fills arrangements of stark shapes…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/032",
+   "seccion": "motivos",
+   "tipo": "tecnica",
+   "texto": "Los ejemplos publicados de acuarela incluyen flores, animales, retratos, paisajes y abstracción.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:baxter-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Her renderings of watercolor flowers…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ebert-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el lobo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «It can be landscapes, animals, portraits…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En la acuarela, la piel sin tatuar hace de papel y se reserva como luz.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "acuarela/af/034",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Una transición fotográfica, sin mancha ni salpicadura, apunta a realismo más que a acuarela.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "acuarela/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Sin línea que cierre, el contraste entre tonos es lo que sostiene la lectura a distancia.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "acuarela/af/036",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "La crítica habitual del oficio es que, sin línea oscura definida, el color de la acuarela se dispersa y se apaga antes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «The concern with watercolor tattoos is…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-acuarela",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Without that black carbon wall…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/037",
+   "seccion": "tecnica",
+   "tipo": "valoracion",
+   "texto": "La tatuadora Deanna Wardin concede que una acuarela casi sin negro y de tonos suaves se apagará probablemente bastante antes, y por eso pide contraste y base negra. Joel Wright dice que puede apagarse antes, no que lo hará.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fichas de Deanna Wardin (2014) y Joel Wright (2013)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/038",
+   "seccion": "tecnica",
+   "tipo": "valoracion",
+   "texto": "Amanda Wachob sostiene que todos los tatuajes envejecen, se apagan y pierden nitidez con el tiempo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ostrow-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita «All tattoos age and fade…»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/039",
+   "seccion": "tecnica",
+   "tipo": "valoracion",
+   "texto": "Gene Coffey, que practica la acuarela, lamentó en 2014 que el estilo sirviera de excusa para malos tatuajes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:business-insider-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha de Gene Coffey, entrevista de 2014",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/040",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La luz puede restar color a un tatuaje: descompone parte de los pigmentos en laboratorio y en ratón. En piel humana no consta una descomposición intensa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hauri-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen, frases 1 y 2",
+     "interesada": false
+    },
+    {
+     "fuente": "src:engel-2008",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen, pasaje sobre radiación solar",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schreiver-2016",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre exposición solar: no consta una descomposición intensa",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/041",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "En ensayo de laboratorio, los pigmentos azoicos se degradaron con luz; ftalocianinas y quinacridonas resistieron mejor. Las dioxazinas, según una sola fuente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hauri-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schreiver-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje «more lightfast pigments like quinacridones…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/042",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "En cinco muestras de piel humana tatuada en rojo se estimó una pérdida del 87 al 99 % de la concentración de pigmento con el paso de los años. El margen sale de la dosis inicial supuesta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lehner-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/043",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "En ratón, a los 42 días se había perdido en torno al 32 % del pigmento rojo 22; con 32 días de simulador solar, cerca del 60 %, que los autores suponen descompuesto.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:engel-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen"
+    },
+    {
+     "fuente": "src:engel-2008",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "cifra anterior del mismo grupo: quedaba el 72 %"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/044",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El detalle pequeño de un tatuaje se pierde antes que las líneas gruesas: lo predice un modelo matemático y lo asume en su práctica un tatuador-investigador.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «the small details in a tattoo…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 72, 104 y 163-164"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/045",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En la UE, el azul 15:3 y el verde 7 están restringidos en tintas de tatuaje desde el 4 de enero de 2023.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre el azul 15:3 y el verde 7",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/046",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "El pigmento azul 15 es una ftalocianina de cobre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bfr-2020",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "bibliografía, entrada de la OCDE (1997)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schreiver-2016",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre la ftalocianina de cobre azul",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/047",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Se puede tatuar en color sobre piel oscura, y un mismo tono puede verse distinto según el color de la piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «Can I get a colored tattoo on my dark skin?»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:usa-today-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «may also show up differently on darker skin»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/048",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Según la Academia Europea de Dermatología (EADV), la variedad de colores utilizable es mayor cuanto más clara es la piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «The lighter your skin is…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:usa-today-2021",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "cita de Quiara Capellan",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/049",
+   "seccion": "salud",
+   "tipo": "valoracion",
+   "texto": "Para la tatuadora Quiara Capellan, quien rechaza el color sobre piel oscura lo hace por falta de conocimiento, no por un límite de la piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:usa-today-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita de Quiara Capellan",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/050",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La EADV desmiente que la piel oscura sea más gruesa, más seca o cure de otro modo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «A reminder of the myths of dark skins»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/051",
+   "seccion": "salud",
+   "tipo": "valoracion",
+   "texto": "El tatuador Kru aconseja preguntar por trabajos en pieles negras y morenas cuando el portafolio no los enseña.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcnab-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cita de Kru",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/052",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "La trash polka comparte con la acuarela las marcas de pincel y la abstracción, pero se define por el negro y el rojo, el realismo y la tipografía.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de «Trash Polka»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Trash polka»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "acuarela/af/053",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "El reglamento de Orlando define el ilustrativo por técnicas de dibujo (boceto, trama, punteado, aguafuerte) y la acuarela por imitar la pintura al agua.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definiciones de «Illustrative» y «Watercolor»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/054",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "Inked describe el trabajo de Gene Coffey como mezcla de realismo, imágenes abstractas y acuarela.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inked-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Mixing realism with abstract images…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/055",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "iNKPPL encuadra en el blackwork la pincelada solo en negro de Lee Stewart.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ledovskih-2018",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "descripción del estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/056",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "La pincelada de Lee Stewart se inspira en la pintura a tinta de Asia oriental y en el arte urbano de Berlín.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ainley-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Influenced by the street art of Berlin…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/057",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "El Acuerdo sobre los ADPIC (art. 9.2) limita el derecho de autor a las expresiones y deja fuera las ideas, los procedimientos y los métodos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adpic-1994",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 9.2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/058",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "La ley española protege las obras de pintura y dibujo, y reserva a su autor la reproducción y la transformación.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 10.1.e, 17, 18 y 21.1",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/059",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En España los derechos de explotación duran la vida del autor y 70 años más; si murió antes del 7 de diciembre de 1987, rige el plazo de la Ley de 1879.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 26 y 30; disposición transitoria cuarta",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/060",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Hans Hofmann vivió de 1880 a 1966.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:franklin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "paréntesis tras el nombre de Hofmann",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/061",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El queloide sobre un tatuaje es una complicación excepcional; el riesgo es mayor en jóvenes, con antecedentes familiares o con ascendencia subsahariana, según la EADV.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eadv-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre queloides"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/062",
+   "seccion": "salud",
+   "tipo": "tecnica",
+   "texto": "Conviene preguntar a toda la clientela por antecedentes de queloides.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "acuarela/af/063",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "El láser puede romper la ftalocianina azul.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schreiver-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre irradiación láser"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/064",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar conviene resolver con qué se diluye, qué aguja y qué mano pide la aguada, si va base negra y cuándo se revisa el color.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "acuarela/af/065",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El 24 de mayo de 2010 TwistedSifter describía una pieza de Amanda Wachob como un tatuaje con aspecto de «waterpainting», sin usar «watercolor».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:twistedsifter-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripciones de las imágenes; fecha de la entrada"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/066",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso más antiguo localizado de «watercolor tattoo» en un centro de arte es del Burchfield Penney Art Center, el 3 de mayo de 2013, que ya duda de que el nombre encaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:franklin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cierre del artículo, frase «Should a tattoo that looks like…»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/067",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Watercolor» es nombre de estilo en una tesis doctoral (Martin, 2018), que le da una fila en su tabla, y categoría de concurso en Orlando (2025).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103, tabla 4.1, fila «Watercolor»"
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "día 1, categoría 6"
+    }
+   ],
+   "marca_ficha": "✅"
+  }
+ ]
+}

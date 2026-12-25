@@ -1,0 +1,12 @@
+[
+ {"id": "tradicional", "nombre": "Tradicional", "estilos": ["tradicional-americano", "neotradicional", "new-school"]},
+ {"id": "japones", "nombre": "Japonés", "estilos": ["japones"]},
+ {"id": "chicano", "nombre": "Chicano", "estilos": ["chicano"]},
+ {"id": "realismo", "nombre": "Realismo", "estilos": ["realismo", "biomecanico"]},
+ {"id": "negro", "nombre": "Negro", "estilos": ["blackwork", "cyber-sigilism"]},
+ {"id": "ornamento", "nombre": "Ornamento", "estilos": ["ornamental-mandala"]},
+ {"id": "letra", "nombre": "Letra", "estilos": ["gotico-blackletter"]},
+ {"id": "fine-line", "nombre": "Línea fina", "estilos": ["fine-line"]},
+ {"id": "pictorica", "nombre": "Pictórica", "estilos": ["acuarela", "trash-polka"]},
+ {"id": "dibujo", "nombre": "Dibujo", "estilos": ["ilustrativo", "ignorant"]}
+]

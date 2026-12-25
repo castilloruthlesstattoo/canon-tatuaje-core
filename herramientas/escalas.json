@@ -1,0 +1,13 @@
+{
+ "escala": "0 a 4. Criterio de taller 🛠 salvo base «medicion» o «fuente». Sirve para comparar estilos entre sí, no para puntuar un diseño.",
+ "linea_peso": "0 sin línea · 1 muy fina · 2 media · 3 gruesa · 4 muy gruesa",
+ "linea_modulacion": "0 uniforme · 4 muy variable",
+ "negro": "0 menos del 5 % · 1 del 5 al 15 · 2 del 15 al 30 · 3 del 30 al 60 · 4 más del 60",
+ "color": "0 solo negro · 1 negro y grises · 2 uno o dos acentos · 3 paleta corta · 4 paleta amplia",
+ "degradado": "0 plano · 4 degradado continuo como recurso principal",
+ "detalle": "0 mínimo · 4 muy alto",
+ "figuracion": "0 letra o abstracto · 4 aspecto fotográfico",
+ "deformacion": "0 proporciones naturales, letra o abstracto · 4 la deformación o la caricatura es el recurso principal",
+ "simetria": "0 ninguna · 4 organiza la pieza",
+ "cobertura": "0 motivo suelto · 4 zona o cuerpo entero"
+}

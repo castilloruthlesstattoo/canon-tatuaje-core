@@ -1,0 +1,357 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/castilloruthlesstattoo/canon-tatuaje-core/main/esquema/canon-resumido.schema.json",
+  "title": "canon-resumido.json",
+  "type": "object",
+  "required": [
+    "version",
+    "fecha",
+    "estilos",
+    "politicas_globales",
+    "familias",
+    "clave_identificacion",
+    "leyenda_verificacion",
+    "base_comun"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "fecha": {
+      "type": "string",
+      "format": "date"
+    },
+    "estado": {
+      "type": "string"
+    },
+    "politicas_globales": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "accion"
+        ],
+        "properties": {
+          "accion": {
+            "enum": [
+              "bloquear_generacion",
+              "pasar_a_persona",
+              "avisar_cliente",
+              "no_usar_como_significado"
+            ]
+          }
+        }
+      }
+    },
+    "familias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "nombre",
+          "estilos"
+        ]
+      }
+    },
+    "estilos": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/estilo"
+      }
+    },
+    "base_comun": {
+      "type": "object",
+      "description": "Piel, curación, tintas y ley: común a todos los estilos.",
+      "required": [
+        "id",
+        "version_ficha",
+        "en_10_segundos",
+        "apartados",
+        "avisos_para_apps"
+      ],
+      "properties": {
+        "apartados": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/parte"
+            }
+          }
+        },
+        "avisos_para_apps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/aviso"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "marca": {
+      "enum": [
+        "✅",
+        "📏",
+        "📰",
+        "⚠️",
+        "🔎",
+        "🛠",
+        "sin marca"
+      ]
+    },
+    "afs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z-]+/af/\\d{3}$"
+      }
+    },
+    "parte": {
+      "type": "object",
+      "required": [
+        "texto",
+        "verificacion"
+      ],
+      "properties": {
+        "texto": {
+          "type": "string"
+        },
+        "verificacion": {
+          "$ref": "#/$defs/marca"
+        },
+        "af": {
+          "$ref": "#/$defs/afs"
+        },
+        "ambito": {
+          "type": "string"
+        }
+      }
+    },
+    "eje": {
+      "type": "object",
+      "required": [
+        "valor",
+        "base"
+      ],
+      "properties": {
+        "valor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "base": {
+          "enum": [
+            "medicion",
+            "fuente",
+            "taller"
+          ]
+        }
+      }
+    },
+    "estilo": {
+      "type": "object",
+      "required": [
+        "id",
+        "nombre",
+        "clase",
+        "familia",
+        "version_ficha",
+        "nivel_verificacion",
+        "en_10_segundos",
+        "etiqueta",
+        "principios",
+        "rasgos_habituales",
+        "senales_para_revisar",
+        "perfil_visual",
+        "numeros",
+        "vocabulario",
+        "propiedad_intelectual",
+        "sensibilidad"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z-]+$"
+        },
+        "nombre": {
+          "type": "string"
+        },
+        "alias": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "clase": {
+          "enum": [
+            "estilo",
+            "subestilo",
+            "familia"
+          ]
+        },
+        "en_10_segundos": {
+          "type": "object",
+          "required": [
+            "que_es",
+            "se_reconoce_por",
+            "no_confundir_con",
+            "ojo_con"
+          ]
+        },
+        "etiqueta": {
+          "$ref": "#/$defs/parte"
+        },
+        "principios": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "texto",
+              "verificacion",
+              "partes"
+            ],
+            "properties": {
+              "partes": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/parte"
+                }
+              },
+              "verificacion": {
+                "$ref": "#/$defs/marca"
+              }
+            }
+          }
+        },
+        "rasgos_habituales": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/parte"
+          }
+        },
+        "senales_para_revisar": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/parte"
+          }
+        },
+        "perfil_visual": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/eje"
+          },
+          "minProperties": 10
+        },
+        "numeros": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "parametro",
+              "valor",
+              "verificacion",
+              "validado"
+            ],
+            "properties": {
+              "valor": {
+                "type": [
+                  "string",
+                  "number",
+                  "null"
+                ]
+              },
+              "validado": {
+                "type": "boolean"
+              },
+              "verificacion": {
+                "$ref": "#/$defs/marca"
+              }
+            }
+          }
+        },
+        "vocabulario": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "en",
+              "es"
+            ]
+          }
+        },
+        "relaciones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "tipo",
+              "con"
+            ],
+            "properties": {
+              "tipo": {
+                "enum": [
+                  "deriva_de",
+                  "influido_por",
+                  "subestilo_de",
+                  "se_confunde_con",
+                  "comparte_recursos_con"
+                ]
+              }
+            }
+          }
+        },
+        "sensibilidad": {
+          "type": "object",
+          "required": [
+            "nivel"
+          ],
+          "properties": {
+            "nivel": {
+              "enum": [
+                "ninguna",
+                "baja",
+                "media",
+                "alta"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "aviso": {
+      "type": "object",
+      "required": [
+        "cuando",
+        "aviso",
+        "accion",
+        "verificacion",
+        "af"
+      ],
+      "properties": {
+        "cuando": {
+          "type": "string"
+        },
+        "aviso": {
+          "type": "string"
+        },
+        "accion": {
+          "enum": [
+            "pasar_a_persona",
+            "avisar_cliente",
+            "orientar_tatuador"
+          ]
+        },
+        "verificacion": {
+          "$ref": "#/$defs/marca"
+        },
+        "af": {
+          "$ref": "#/$defs/afs"
+        }
+      }
+    }
+  }
+}

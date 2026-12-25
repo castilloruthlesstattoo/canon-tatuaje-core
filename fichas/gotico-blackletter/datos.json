@@ -1,0 +1,2958 @@
+{
+ "id": "gotico-blackletter",
+ "nombre": "Gótico / Blackletter",
+ "alias": [
+  "textura",
+  "rotunda",
+  "bastarda",
+  "schwabacher",
+  "fraktur",
+  "Old English",
+  "letra gótica"
+ ],
+ "clase": "estilo",
+ "familia": "letra",
+ "version_ficha": "v6",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "global": "Medio",
+  "historia": "Medio (letra e imprenta, medio-alto; decreto de 1941, alto; uso en el tatuaje, medio-bajo)",
+  "maestros": "Medio-bajo (calígrafos, medio; tatuadores, solo prensa y testimonio)",
+  "tecnica": "Medio en la letra escrita e impresa; bajo en la piel (🛠)",
+  "extremismo": "Medio-alto; en tatuajes, bajo (una fuente expresa)",
+  "propiedad_intelectual": "Medio"
+ },
+ "en_10_segundos": {
+  "que_es": "Letra de pluma ancha, vertical y quebrada, nacida en los manuscritos medievales y heredada por la primera imprenta. En el tatuaje se la llama Old English.",
+  "se_reconoce_por": [
+   "Contraste fuerte entre trazo grueso y fino",
+   "Astas verticales apretadas, a ritmo regular",
+   "Curvas quebradas y pies en rombo (la rotunda: redonda, de pies planos)",
+   "Negro macizo, sin sombra interior"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "chicano",
+    "diferencia": "Usa a menudo esta letra, pero dentro de un repertorio propio en negro y gris. Aquí la letra es la pieza."
+   },
+   {
+    "id": "cyber-sigilism",
+    "diferencia": "Puntas y filamentos abstractos que no forman palabras. La letra gótica se lee."
+   },
+   {
+    "id": "fine-line",
+    "diferencia": "Su rotulación es de trazo fino y parejo. La gótica vive del contraste entre grueso y fino."
+   }
+  ],
+  "ojo_con": [
+   "Lee siempre el texto y los números: algunos son códigos de odio. La letra en sí no lo es.",
+   "Los blancos interiores pequeños: es lo primero que peligra.",
+   "Una fuente comercial en una app necesita licencia de app."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Rama del lettering (rotulación). Textura, fraktur y bastarda ya tienen reglas propias en Jan van de Velde (1605). En inglés, «black letter» consta desde 1639 y «Old English» es su sinónimo. En el tatuaje, «Old English» nombra la letra gótica en general, no la fuente Old English Text MT.",
+  "af": [
+   "gotico-blackletter/af/001",
+   "gotico-blackletter/af/002",
+   "gotico-blackletter/af/003",
+   "gotico-blackletter/af/004",
+   "gotico-blackletter/af/005",
+   "gotico-blackletter/af/006",
+   "gotico-blackletter/af/007"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "finales del s. XII",
+   "inicio": 1175,
+   "fin": 1200,
+   "hecho": "La letra gótica de libro, derivada de la carolingia, se copia por toda Europa.",
+   "af": [
+    "gotico-blackletter/af/008"
+   ]
+  },
+  {
+   "visible": "siglos XIV–XV",
+   "inicio": 1300,
+   "fin": 1499,
+   "hecho": "La bastarda, forma de la cursiva gótica, se usa en manuscritos de lujo de Francia y Flandes.",
+   "af": [
+    "gotico-blackletter/af/011"
+   ]
+  },
+  {
+   "visible": "hacia 1455",
+   "inicio": 1450,
+   "fin": 1460,
+   "hecho": "La Biblia de 42 líneas se imprime en textura, en Maguncia.",
+   "af": [
+    "gotico-blackletter/af/013"
+   ]
+  },
+  {
+   "visible": "década de 1470",
+   "inicio": 1470,
+   "fin": 1479,
+   "hecho": "La Schwabacher, bastarda de los impresores alemanes, aparece en Augsburgo.",
+   "af": [
+    "gotico-blackletter/af/012"
+   ]
+  },
+  {
+   "visible": "1 de abril de 1486",
+   "inicio": 1486,
+   "fin": 1486,
+   "hecho": "Erhard Ratdolt fecha una hoja de muestras de sus tipos góticos.",
+   "af": [
+    "gotico-blackletter/af/014"
+   ]
+  },
+  {
+   "visible": "1513–1517",
+   "inicio": 1513,
+   "fin": 1517,
+   "hecho": "Fraktur temprana: Libro de oraciones de Maximiliano I y Theuerdank, de diseño atribuido a Vinzenz Rockner.",
+   "af": [
+    "gotico-blackletter/af/015",
+    "gotico-blackletter/af/017"
+   ]
+  },
+  {
+   "visible": "1519",
+   "inicio": 1519,
+   "fin": 1519,
+   "hecho": "Segunda edición del Theuerdank, en Augsburgo; la primera es de Núremberg.",
+   "af": [
+    "gotico-blackletter/af/016"
+   ]
+  },
+  {
+   "visible": "1605",
+   "inicio": 1605,
+   "fin": 1605,
+   "hecho": "Jan van de Velde publica reglas escritas de textura, fraktur y bastarda.",
+   "af": [
+    "gotico-blackletter/af/003"
+   ]
+  },
+  {
+   "visible": "1639",
+   "inicio": 1639,
+   "fin": 1639,
+   "hecho": "Primer uso conocido de «black letter» en inglés, según Merriam-Webster.",
+   "af": [
+    "gotico-blackletter/af/001"
+   ]
+  },
+  {
+   "visible": "1906",
+   "inicio": 1906,
+   "fin": 1906,
+   "hecho": "Edward Johnston publica Writing & Illuminating, & Lettering.",
+   "af": [
+    "gotico-blackletter/af/029"
+   ]
+  },
+  {
+   "visible": "c. 1938",
+   "inicio": 1935,
+   "fin": 1938,
+   "hecho": "Una tela de flash de Holger Jürgens (Copenhague) lleva dos nombres en letra gótica, «Erna» y «Eva»: lo más antiguo visto aquí en el tatuaje.",
+   "af": [
+    "gotico-blackletter/af/062"
+   ]
+  },
+  {
+   "visible": "3 de enero de 1941",
+   "inicio": 1941,
+   "fin": 1941,
+   "hecho": "Una circular de Martin Bormann retira la letra gótica, con un argumento antisemita falso, e impone la Antiqua.",
+   "af": [
+    "gotico-blackletter/af/019",
+    "gotico-blackletter/af/020",
+    "gotico-blackletter/af/021"
+   ]
+  },
+  {
+   "visible": "1973",
+   "inicio": 1973,
+   "fin": 1973,
+   "hecho": "Black Sabbath usa letra gótica en el disco Sabbath Bloody Sabbath.",
+   "af": [
+    "gotico-blackletter/af/023"
+   ]
+  },
+  {
+   "visible": "1980",
+   "inicio": 1980,
+   "fin": 1980,
+   "hecho": "Chaz Bojórquez pinta Placa/Rollcall, hoy en el Smithsonian American Art Museum.",
+   "af": [
+    "gotico-blackletter/af/031"
+   ]
+  },
+  {
+   "visible": "1991",
+   "inicio": 1991,
+   "fin": 1991,
+   "hecho": "Tattootime 5, de Ed Hardy, trata la dificultad de rotular en tatuaje.",
+   "af": [
+    "gotico-blackletter/af/027"
+   ]
+  },
+  {
+   "visible": "1992",
+   "inicio": 1992,
+   "fin": 1992,
+   "hecho": "Susan A. Phillips documenta rotulación Old English en un mural de Los Ángeles.",
+   "af": [
+    "gotico-blackletter/af/026"
+   ]
+  },
+  {
+   "visible": "2002",
+   "inicio": 2002,
+   "fin": 2002,
+   "hecho": "La NPR describe el Old English de Mister Cartoon: la mención fechada más antigua en tatuaje que hemos leído.",
+   "af": [
+    "gotico-blackletter/af/004",
+    "gotico-blackletter/af/032"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Jan van de Velde",
+   "vida": "activo en 1605",
+   "papel": "Calígrafo neerlandés. Reglas escritas de textura, fraktur y bastarda. Referente de la letra, no del tatuaje.",
+   "af": [
+    "gotico-blackletter/af/003"
+   ]
+  },
+  {
+   "nombre": "Edward Johnston",
+   "vida": "1872–1944",
+   "papel": "Calígrafo. Su manual de 1906 es referencia de la caligrafía moderna. Referente de la letra, no del tatuaje.",
+   "af": [
+    "gotico-blackletter/af/029"
+   ]
+  },
+  {
+   "nombre": "Gerrit Noordzij",
+   "vida": "",
+   "papel": "Teórico del trazo: distingue el contraste de la pluma ancha del de la pluma flexible.",
+   "af": [
+    "gotico-blackletter/af/030"
+   ]
+  },
+  {
+   "nombre": "Chaz Bojórquez",
+   "vida": "n. 1949",
+   "papel": "Llevó al museo el grafiti cholo de Los Ángeles. Testigo del prestigio del Old English.",
+   "af": [
+    "gotico-blackletter/af/031",
+    "gotico-blackletter/af/025"
+   ]
+  },
+  {
+   "nombre": "Mister Cartoon",
+   "vida": "",
+   "papel": "Tatuador de Los Ángeles; rotula en Old English. Trayectoria en la ficha Chicano.",
+   "af": [
+    "gotico-blackletter/af/032"
+   ]
+  },
+  {
+   "nombre": "Freddy Negrete",
+   "vida": "",
+   "papel": "Tatuador de Good Time Charlie’s desde 1977; afirma que ellos empezaron la rotulación en su estilo.",
+   "af": [
+    "gotico-blackletter/af/033"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "El contraste entre grueso y fino nace de la pluma ancha: lo dan su plano y su filo.",
+    "af": [
+     "gotico-blackletter/af/034"
+    ]
+   },
+   {
+    "texto": "El eje del contraste es diagonal, propio de la pluma ancha.",
+    "af": [
+     "gotico-blackletter/af/030"
+    ]
+   },
+   {
+    "texto": "Cabezas y pies en rombo, mejor sin unir; travesaños a media pluma, a la altura de las cabezas.",
+    "af": [
+     "gotico-blackletter/af/036"
+    ],
+    "ambito": "textura (Van de Velde, 1605)"
+   },
+   {
+    "texto": "Cuerpo algo graso y finales finos y afilados.",
+    "af": [
+     "gotico-blackletter/af/037"
+    ],
+    "ambito": "fraktur (Van de Velde, 1605)"
+   },
+   {
+    "texto": "Ascendentes bifurcadas; el Theuerdank añade adornos curvos a algunas mayúsculas.",
+    "af": [
+     "gotico-blackletter/af/039"
+    ],
+    "ambito": "fraktur"
+   },
+   {
+    "texto": "Casi fraktur, con el cuerpo más redondo; ascendentes y descendentes tan largas como el cuerpo.",
+    "af": [
+     "gotico-blackletter/af/038"
+    ],
+    "ambito": "bastarda (Van de Velde, 1605)"
+   },
+   {
+    "texto": "En aguja se construye: contorno y relleno del grueso, fino con pocas agujas, un solo eje.",
+    "af": [
+     "gotico-blackletter/af/042"
+    ]
+   },
+   {
+    "texto": "El orden de trabajo publicado es dibujo, contorno, negro y sombra, y color.",
+    "af": [
+     "gotico-blackletter/af/041"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Negro sólido.",
+    "af": [
+     "gotico-blackletter/af/043"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Ajeno a la letra; opcional y aparte (degradado o sombra proyectada).",
+    "af": [
+     "gotico-blackletter/af/043"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Ritmo regular de verticales.",
+    "af": [
+     "gotico-blackletter/af/009"
+    ]
+   },
+   {
+    "texto": "En las letras medidas, el blanco entre astas va de 1,1 a 1,75 veces el asta.",
+    "af": [
+     "gotico-blackletter/af/047"
+    ]
+   },
+   {
+    "texto": "Ligaduras y abreviaturas históricas.",
+    "af": [
+     "gotico-blackletter/af/013"
+    ]
+   },
+   {
+    "texto": "En la piel, ligaduras solo si el cliente las lee.",
+    "af": [
+     "gotico-blackletter/af/043"
+    ]
+   },
+   {
+    "texto": "Las palabras con muchos mínimos seguidos (m, n, u, i) se leen mal.",
+    "af": [
+     "gotico-blackletter/af/040"
+    ]
+   },
+   {
+    "texto": "Mayúsculas góticas solo como iniciales, salvo intención (lettering chicano).",
+    "af": [
+     "gotico-blackletter/af/043"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Prestigio en la escritura callejera chicana.",
+    "af": [
+     "gotico-blackletter/af/025"
+    ]
+   },
+   {
+    "texto": "Tradición e institución: cabeceras de periódico y diplomas.",
+    "af": [
+     "gotico-blackletter/af/022"
+    ]
+   },
+   {
+    "texto": "Origen litúrgico.",
+    "af": [
+     "gotico-blackletter/af/009"
+    ]
+   },
+   {
+    "texto": "Logotipos de heavy metal desde los años setenta.",
+    "af": [
+     "gotico-blackletter/af/023"
+    ]
+   },
+   {
+    "texto": "Bandas de Nueva York y hip-hop, sin filiación demostrada con el uso chicano.",
+    "af": [
+     "gotico-blackletter/af/024"
+    ]
+   },
+   {
+    "texto": "El riesgo está en qué dice el texto, no en la letra: revisarlo siempre.",
+    "af": [
+     "gotico-blackletter/af/055",
+     "gotico-blackletter/af/049",
+     "gotico-blackletter/af/050",
+     "gotico-blackletter/af/051"
+    ],
+    "politica_relacionada": "textos_de_odio"
+   },
+   {
+    "texto": "La extrema derecha usa la fraktur en ropa y artículos con lemas.",
+    "af": [
+     "gotico-blackletter/af/052"
+    ]
+   },
+   {
+    "texto": "Atribuir la fraktur a los nazis no se sostiene: su régimen la retiró en 1941.",
+    "af": [
+     "gotico-blackletter/af/054"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Contraste grueso/fino coherente con una pluma ancha.",
+   "af": [
+    "gotico-blackletter/af/034"
+   ]
+  },
+  {
+   "texto": "Vertical y angulosa, con pies apuntados o en rombo.",
+   "af": [
+    "gotico-blackletter/af/009"
+   ],
+   "ambito": "textura"
+  },
+  {
+   "texto": "Curvas amplias, astas cortas, pies planos.",
+   "af": [
+    "gotico-blackletter/af/010"
+   ],
+   "ambito": "rotunda"
+  },
+  {
+   "texto": "Quebrada, ascendentes bifurcadas y finales afilados; admite adornos en mayúsculas.",
+   "af": [
+    "gotico-blackletter/af/037",
+    "gotico-blackletter/af/039"
+   ],
+   "ambito": "fraktur"
+  },
+  {
+   "texto": "Ritmo vertical regular.",
+   "af": [
+    "gotico-blackletter/af/009"
+   ]
+  },
+  {
+   "texto": "Una variante identificable, sin mezclas al azar.",
+   "af": [
+    "gotico-blackletter/af/042"
+   ]
+  },
+  {
+   "texto": "Legible para el cliente a la distancia prevista.",
+   "af": [
+    "gotico-blackletter/af/043"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Letra de un solo grosor: Van de Velde ya la criticaba en 1605.",
+   "af": [
+    "gotico-blackletter/af/037"
+   ]
+  },
+  {
+   "texto": "Ejes de contraste contradictorios.",
+   "af": [
+    "gotico-blackletter/af/042"
+   ]
+  },
+  {
+   "texto": "Variantes distintas en una palabra, sin intención.",
+   "af": [
+    "gotico-blackletter/af/042"
+   ]
+  },
+  {
+   "texto": "Trazos finos y blancos interiores muy pequeños: las líneas tienden a perder definición con los años.",
+   "af": [
+    "gotico-blackletter/af/044"
+   ]
+  },
+  {
+   "texto": "Que el blanco interior se cierre es deducción de oficio.",
+   "af": [
+    "gotico-blackletter/af/043"
+   ]
+  },
+  {
+   "texto": "Mayúsculas góticas seguidas, sin intención.",
+   "af": [
+    "gotico-blackletter/af/043"
+   ]
+  },
+  {
+   "texto": "Texto de odio (se aplica siempre, como política).",
+   "af": [
+    "gotico-blackletter/af/055",
+    "gotico-blackletter/af/049",
+    "gotico-blackletter/af/050",
+    "gotico-blackletter/af/051"
+   ],
+   "politica_relacionada": "textos_de_odio"
+  },
+  {
+   "texto": "Fuente comercial sin licencia en apps (se aplica siempre, como política).",
+   "af": [
+    "gotico-blackletter/af/059",
+    "gotico-blackletter/af/057",
+    "gotico-blackletter/af/058"
+   ],
+   "politica_relacionada": "tipografias_comerciales"
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "linea_modulacion": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "negro": {
+   "valor": 3,
+   "base": "taller",
+   "nota": "Lo medido es letra impresa, no tatuaje."
+  },
+  "color": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "degradado": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "detalle": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "deformacion": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 1,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "grosor_asta_regla_1605",
+   "valor": "1/8 a 1/6 de la altura; Van de Velde prefiere 1/6",
+   "af": [
+    "gotico-blackletter/af/035"
+   ],
+   "nota": "textura; un solo autor, neerlandés, 1605; no es norma medieval ni de tatuaje"
+  },
+  {
+   "parametro": "grosor_asta_medido",
+   "valor": "1/4,5 a 1/6,2 de la altura de la x",
+   "af": [
+    "gotico-blackletter/af/046"
+   ],
+   "nota": "Biblia de 42 líneas (textura) 1/4,8, 204 tramos de línea; Ratdolt (rotunda) 1/4,6, 41; Theuerdank de 1519 (fraktur) 1/5,3, 13; muestra de Van de Velde (textura) 1/6, 2 líneas; en el Theuerdank el asta mide 8–9 píxeles: uno más o menos lleva la cifra de 1/4,6 a 1/6,4. Letra impresa o caligrafiada, no tatuada",
+   "alcance": "caso_de_estudio"
+  },
+  {
+   "parametro": "proporciones_pluma",
+   "valor": "Altura x de 6 a 8 plumillas (textura, Van de Velde, 1605) o de 5 (guía comercial actual)",
+   "af": [
+    "gotico-blackletter/af/035",
+    "gotico-blackletter/af/048"
+   ],
+   "nota": "dos fuentes que no coinciden, una por cada valor; la letra impresa medida da de 4,5 a 5,4"
+  },
+  {
+   "parametro": "ascendentes",
+   "valor": "Bastarda de 1605: tan largas como el cuerpo; d y t, la mitad",
+   "af": [
+    "gotico-blackletter/af/038"
+   ],
+   "nota": "una guía comercial actual da 2 plumillas para la letra gótica en general"
+  },
+  {
+   "parametro": "travesanos_textura",
+   "valor": "media anchura de pluma: la mitad que el asta",
+   "af": [
+    "gotico-blackletter/af/036"
+   ],
+   "nota": "única relación entre trazo grueso y trazo menor con fuente escrita"
+  },
+  {
+   "parametro": "angulo_pluma",
+   "valor": "35–45°",
+   "af": [
+    "gotico-blackletter/af/048"
+   ],
+   "nota": "solo una guía comercial; Van de Velde no lo da en grados"
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "Impresos: 35 a 53 % de la banda de la x; lámina grabada de Van de Velde: 29 a 34 %",
+   "af": [
+    "gotico-blackletter/af/047"
+   ],
+   "nota": "letra impresa o caligrafiada; textura impresa 52–53, rotunda 35–40, fraktur 37–43, textura de Van de Velde 29–34. No es el % de negro de un tatuaje",
+   "alcance": "caso_de_estudio"
+  },
+  {
+   "parametro": "blanco_entre_astas",
+   "valor": "Impresos: 1,1 a 1,3 veces el asta; lámina grabada: hasta 1,75",
+   "af": [
+    "gotico-blackletter/af/047"
+   ],
+   "nota": "letra impresa o caligrafiada; 1,1 en la Biblia de 42 líneas",
+   "alcance": "caso_de_estudio"
+  },
+  {
+   "parametro": "altura_x_para_dibujar",
+   "valor": "5 a 6 veces el asta (asta de 2 mm, minúscula de 10 a 12 mm)",
+   "af": [
+    "gotico-blackletter/af/042"
+   ],
+   "nota": "convención de taller; sale de la regla de 1605 y de la medición propia, no de tatuajes"
+  },
+  {
+   "parametro": "relacion_grueso_fino_y_agujas",
+   "valor": null,
+   "af": [
+    "gotico-blackletter/af/042"
+   ],
+   "nota": "sin fijar: ninguna fuente leída da la relación con el trazo más fino ni agujas"
+  },
+  {
+   "parametro": "altura_y_separacion_minimas_en_piel",
+   "valor": null,
+   "af": [
+    "gotico-blackletter/af/043"
+   ],
+   "nota": "sin fuente ni medición; no estimar"
+  },
+  {
+   "parametro": "paleta",
+   "valor": "1 color (negro)",
+   "af": [
+    "gotico-blackletter/af/043"
+   ],
+   "nota": "convención de taller"
+  },
+  {
+   "parametro": "densidad_sombreado",
+   "valor": "Baja; media en lettering chicano",
+   "af": [
+    "gotico-blackletter/af/043"
+   ],
+   "nota": "convención de taller"
+  },
+  {
+   "parametro": "envejecimiento",
+   "valor": "El detalle fino se pierde antes; depende de lo finas que sean las líneas",
+   "af": [
+    "gotico-blackletter/af/045"
+   ],
+   "nota": "modelo matemático, no estudio clínico; no se publican cifras de años"
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "Blackletter",
+   "es": "letra gótica, quebrada"
+  },
+  {
+   "en": "Textura (textualis quadrata)",
+   "es": "textura"
+  },
+  {
+   "en": "Rotunda",
+   "es": "rotunda"
+  },
+  {
+   "en": "Fraktur",
+   "es": "fraktur"
+  },
+  {
+   "en": "Bastarda / Schwabacher",
+   "es": "bastarda / schwabacher"
+  },
+  {
+   "en": "Old English lettering",
+   "es": "rotulación «Old English»"
+  },
+  {
+   "en": "Cholo lettering",
+   "es": "letra chola"
+  },
+  {
+   "en": "Broad-nib pen",
+   "es": "pluma de punta ancha"
+  },
+  {
+   "en": "Pen angle",
+   "es": "ángulo de pluma"
+  },
+  {
+   "en": "Thick-thin contrast",
+   "es": "contraste grueso-fino"
+  },
+  {
+   "en": "Hairline",
+   "es": "trazo fino"
+  },
+  {
+   "en": "Minims",
+   "es": "mínimos"
+  },
+  {
+   "en": "Diamond feet",
+   "es": "pies en rombo"
+  },
+  {
+   "en": "Ligature",
+   "es": "ligadura"
+  },
+  {
+   "en": "Lombardic capital",
+   "es": "capitular gótica"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "chicano",
+   "texto": "El Old English es letra de prestigio en la escritura chicana y se usa en su tatuaje.",
+   "af": [
+    "gotico-blackletter/af/004",
+    "gotico-blackletter/af/025"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "cyber-sigilism",
+   "texto": "El cyber sigilism bebe de los logotipos de metal, que usan letra gótica desde los setenta.",
+   "af": [
+    "gotico-blackletter/af/023",
+    "gotico-blackletter/af/060"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "blackwork",
+   "texto": "Comparten el negro macizo; aquí manda la letra.",
+   "af": [
+    "gotico-blackletter/af/043"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Biblia latina (Biblia de 42 líneas)",
+   "autor": "Atribuida a Johannes Gutenberg",
+   "fecha": "hacia 1455",
+   "institucion": "The Morgan Library & Museum, Nueva York",
+   "inventario": "PML 19206-7",
+   "url": "https://www.themorgan.org/collections/works/gutenberg/invention-of-printing",
+   "derechos": "Obra en dominio público; condiciones de la imagen del museo, sin comprobar.",
+   "af": [
+    "gotico-blackletter/af/013"
+   ]
+  },
+  {
+   "titulo": "Index characterum diversarum manerierum impressioni paratarum",
+   "autor": "Erhard Ratdolt",
+   "fecha": "1 de abril de 1486",
+   "institucion": "Bayerische Staatsbibliothek, Múnich",
+   "inventario": "Einbl. VIII,6",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/565GD22Z2DXWZDUX5PBCEXCSZWMMELFS",
+   "derechos": "Obra en dominio público; la digitalización consta como CC BY-NC-SA 4.0.",
+   "af": [
+    "gotico-blackletter/af/014"
+   ]
+  },
+  {
+   "titulo": "Theuerdank (2.ª edición)",
+   "autor": "Melchior Pfintzing; impreso por Hans Schönsperger",
+   "fecha": "1519",
+   "institucion": "The Metropolitan Museum of Art, Nueva York",
+   "inventario": "1981.1178.25",
+   "url": "https://www.metmuseum.org/art/collection/search/355314",
+   "derechos": "Dominio público según el museo.",
+   "af": [
+    "gotico-blackletter/af/016",
+    "gotico-blackletter/af/056"
+   ]
+  },
+  {
+   "titulo": "Spieghel der schrijfkonste: textura, fraktur y bastarda",
+   "autor": "Jan van de Velde; grabado por Simon Frisius",
+   "fecha": "1605",
+   "institucion": "Rijksmuseum, Ámsterdam",
+   "inventario": "BI-1885-1327-78(V), 79(R) y 79(V)",
+   "url": "http://hdl.handle.net/10934/RM0001.COLLECT.624421",
+   "derechos": "Dominio público (CC0).",
+   "af": [
+    "gotico-blackletter/af/003"
+   ]
+  },
+  {
+   "titulo": "Placa/Rollcall",
+   "autor": "Chaz Bojórquez",
+   "fecha": "1980",
+   "institucion": "Smithsonian American Art Museum, Washington",
+   "inventario": "1992.64.1",
+   "url": "https://americanart.si.edu/artwork/placarollcall-32848",
+   "derechos": "Obra de autor vivo: se cita, no se reproduce ni se copia.",
+   "af": [
+    "gotico-blackletter/af/031"
+   ]
+  },
+  {
+   "titulo": "Tatoveringsplakat (tela de flash con los nombres «Erna» y «Eva» en letra gótica)",
+   "autor": "Holger Jürgens",
+   "fecha": "c. 1938",
+   "institucion": "Norsk Maritimt Museum, Oslo",
+   "inventario": "NSM.K03283",
+   "url": "https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938",
+   "derechos": "Derechos sin comprobar: solo consulta.",
+   "af": [
+    "gotico-blackletter/af/062"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "Formas históricas (Biblia de 42 líneas, Theuerdank, muestras de 1605): dominio público.",
+  "Fuentes digitales: los caracteres tipográficos pueden protegerse como diseño en la UE y su archivo tiene licencia propia.",
+  "La licencia de Adobe Fonts prohíbe compartir los archivos, incrustar la fuente en apps y que el cliente la aplique a su propio texto, en digital o en producto físico; remite a la fundición. No vale para otras fundiciones.",
+  "Las apps necesitan licencia de app o fuentes de licencia libre (OFL); pendiente de revisión jurídica.",
+  "Lettering de autor: no se copian piezas, alfabetos ni firmas de Bojórquez (Señor Suerte, Placa/Rollcall), Mister Cartoon ni otros artistas vivos.",
+  "Logotipos de bandas: obras o marcas de terceros; no se reproducen."
+ ],
+ "sensibilidad": {
+  "nivel": "media",
+  "aviso": "La letra gótica no es un símbolo de odio; algunos textos sí. Se revisa siempre lo que dice el encargo, también los números (88, 14, 1488), y si hay duda decide una persona del estudio."
+ },
+ "informacion_legal": {
+  "fecha": "2026-12-25",
+  "aviso": "Información a 25-12-2026; no es asesoramiento legal.",
+  "contenido": [
+   "Alemania: «Meine Ehre heißt Treue» figura entre los lemas prohibidos (Ministerio del Interior de Renania-Palatinado, 2023, p. 24).",
+   "España: el artículo 510 del Código Penal (delitos de odio) no se ha revisado para este canon; sigue pendiente cómo se aplicaría a un tatuaje.",
+   "Unión Europea: los caracteres tipográficos son «producto» protegible como diseño (Reglamento 6/2002, art. 3.2.b, redacción del Reglamento (UE) 2024/2822, aplicable desde el 1-5-2025).",
+   "España: los derechos de explotación duran la vida del autor y 70 años más (LPI, art. 26); 80 si murió antes del 7-12-1987 (disposición transitoria 4.ª)."
+  ]
+ },
+ "notas_estilo": [
+  "Evitar «gothic font» a secas: en EE. UU. también significa sin serifa.",
+  "Lettering (rotulación) es la familia; el gótico es una de sus ramas. No hay ficha propia de lettering.",
+  "Decreto de 1941: la circular de Bormann (3-1-1941) retiró la letra gótica con un argumento antisemita falso, «Schwabacher Judenlettern». Por eso no es cierto que la gótica sea «la letra de los nazis»."
+ ],
+ "vacios": [
+  "No se ha localizado cuándo entra la letra gótica en el tatuaje ni quién la introduce. Lo más antiguo visto es una tela de flash de Copenhague de c. 1938, con dos nombres; la mención escrita más antigua leída es de 2002.",
+  "No se ha localizado ningún estudio académico ni ficha de museo sobre la letra gótica en el tatuaje. Sin leer: Landfester, Stichworte (2012), sobre tatuaje y cultura escrita, y el artículo sobre rotulación de Tattootime 5 (1991).",
+  "Ninguna fuente no comercial leída da el ángulo de pluma en grados.",
+  "No hay número con fuente para la piel: altura mínima, separación entre mínimos, relación con el trazo más fino y agujas.",
+  "Punk y hardcore: sin fuente fiable tras tres búsquedas.",
+  "Impresor del Libro de oraciones de Maximiliano I (1513): sin confirmar.",
+  "La medición usa pocos tramos en la fraktur (13) y en Van de Velde (2 líneas); no se ha identificado qué ejemplar de la Biblia de 42 líneas reproduce la imagen medida.",
+  "La transcripción de Van de Velde es propia y no la ha revisado un neerlandista.",
+  "Por leer en papel: Derolez (2003), Kapr (1993), Bain y Shaw (1998), Hartmann (1998), Chastanet y Gribble (2009), Romotsky y Romotsky (1976).",
+  "Sin revisar: artículo 510 del Código Penal aplicado a tatuajes y licencias tipográficas que mencionen el tatuaje."
+ ],
+ "fuentes": [
+  {
+   "id": "src:van-de-velde-1605",
+   "apa": "Van de Velde, J. (1605). Spieghel der schrijfkonste, parte «Fondement-Boeck». Róterdam. (Muestras grabadas por S. Frisius; ejemplar del Rijksmuseum, BI-1885-1327-78(V), 79(R) y 79(V)).",
+   "anio": 1605,
+   "clase": "A",
+   "motivo_clase": "documento de época leído sobre la imagen del museo",
+   "grupo": "van-de-velde",
+   "tipo": "libro",
+   "idioma": "nl",
+   "url": "http://hdl.handle.net/10934/RM0001.COLLECT.624421",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:johnston-1906",
+   "apa": "Johnston, E. (1906). Writing & illuminating, & lettering. John Hogg. (Ed. digital, Project Gutenberg, n.º 47089).",
+   "anio": 1906,
+   "clase": "B",
+   "motivo_clase": "autor identificado, manual de caligrafía con editorial",
+   "grupo": "johnston",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://gutenberg.org/cache/epub/47089/pg47089-images.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:southward-1875",
+   "apa": "Southward, J. (1875). A dictionary of typography and its accessory arts (2.ª ed.; por entregas, 1870–1871). (Ed. digital de N. Rougeux, c82.net).",
+   "anio": 1875,
+   "clase": "A",
+   "motivo_clase": "documento de época que prueba el uso del término",
+   "grupo": "southward",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://www.c82.net/typography/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:merriam-webster-sf-black-letter",
+   "apa": "Merriam-Webster. (s. f.). Black letter. En Merriam-Webster.com dictionary.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "diccionario general con editorial",
+   "grupo": "merriam-webster",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://www.merriam-webster.com/dictionary/black%20letter",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:merriam-webster-sf-old-english",
+   "apa": "Merriam-Webster. (s. f.). Old English. En Merriam-Webster.com dictionary.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "diccionario general con editorial",
+   "grupo": "merriam-webster",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://www.merriam-webster.com/dictionary/Old%20English",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:columbia-sf",
+   "apa": "Columbia University Libraries. (s. f.). Biblia latina [Biblia de 42 líneas]. En Type to print: The book & the type specimen book [Exposición en línea].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página de exposición de una biblioteca sobre su ejemplar",
+   "grupo": "columbia",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://exhibitions.library.columbia.edu/exhibits/show/type_to_print/gutenberg/biblia_latina",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:morgan-sf",
+   "apa": "The Morgan Library & Museum. (s. f.). The invention of printing.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página divulgativa de un museo sobre sus ejemplares",
+   "grupo": "morgan",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.themorgan.org/collections/works/gutenberg/invention-of-printing",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:guelph-sf",
+   "apa": "University of Guelph Library. (s. f.). Calligraphy. En Illuminating life: Manuscript pages of the Middle Ages [Exposición en línea].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página de exposición de una biblioteca universitaria",
+   "grupo": "guelph",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://digex.lib.uoguelph.ca/exhibits/show/medieval/power-and-community/bible/calligraphy",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:piazzoni-sf",
+   "apa": "Piazzoni, A. M. (s. f.). 16.2 The different types of Gothic. En Latin paleography from antiquity to the Renaissance. Biblioteca Apostolica Vaticana.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "especialista identificado, publicado por la biblioteca depositaria",
+   "grupo": "vaticana",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://spotlight.vatlib.it/latin-paleography/feature/16-2-the-different-types-of-gothic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:stanford-sf",
+   "apa": "Stanford University. (s. f.). Recognizing Southern Textualis (Rotunda) [Guía de paleografía, proyecto Bartholomew].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "guía universitaria; revisión por pares no comprobada",
+   "grupo": "stanford",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://bartholomew.stanford.edu/onleprosybart/paletext.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hmml-sf",
+   "apa": "Hill Museum & Manuscript Library. (s. f.). Bastarda [Léxico]; Latin: Gothic Cursiva; Folio 4 [Textualis meridional]. HMML School. (Páginas /lexicon/14398/, /latin-gothic-cursiva/ y /folio/4/).",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "recurso docente de un museo de manuscritos",
+   "grupo": "hmml",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://hmmlschool.org/lexicon/14398/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mackay-2015",
+   "apa": "Mackay, L. (2015, mayo). Negative typecasting. London Review of Books Blog.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "autor identificado, medio de calidad ajeno al tatuaje",
+   "grupo": "mackay",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://lrb.co.uk/blog/2015/may/negative-typecasting",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:reynolds-2023",
+   "apa": "Reynolds, D. (2023, 6 de septiembre). Augsburg typefoundries [Traducción anotada de F. Bauer, Chronik der Schriftgießereien, 1928]. typeoff.de.",
+   "anio": 2023,
+   "clase": "B",
+   "motivo_clase": "especialista identificado, con notas y fuentes",
+   "grupo": "reynolds",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.typeoff.de/2023/09/augsburg-typefoundries",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:reynolds-sf",
+   "apa": "Reynolds, D. (s. f.). Blackletter today. Communication Arts.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "autor identificado, revista de diseño",
+   "grupo": "reynolds",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.commarts.com/columns/blackletter-today",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bsb-einbl-viii-6",
+   "apa": "Ratdolt, E. (1486, 1 de abril). Index characterum diversarum manerierum impressioni paratarum. Augsburgo. Bayerische Staatsbibliothek, Einbl. VIII,6 [Ficha en la Deutsche Digitale Bibliothek].",
+   "anio": 1486,
+   "clase": "A",
+   "motivo_clase": "objeto de época con ficha de su biblioteca",
+   "grupo": "bsb",
+   "tipo": "objeto",
+   "idioma": "de",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/565GD22Z2DXWZDUX5PBCEXCSZWMMELFS",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:gardham-2005",
+   "apa": "Gardham, J. (2005, febrero). Teuerdank [Book of the month]. University of Glasgow Library, Special Collections.",
+   "anio": 2005,
+   "clase": "B",
+   "motivo_clase": "página divulgativa de una biblioteca universitaria sobre su ejemplar",
+   "grupo": "glasgow",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.gla.ac.uk/myglasgow/library/files/special/exhibns/month/feb2005.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kunast-2007",
+   "apa": "Künast, H.-J. (2007). Schönsperger, Johann (Hans) der Jüngere. En Neue Deutsche Biographie (vol. 23, pp. 422–423). Duncker & Humblot.",
+   "anio": 2007,
+   "clase": "A",
+   "motivo_clase": "diccionario biográfico académico",
+   "grupo": "ndb",
+   "tipo": "articulo",
+   "idioma": "de",
+   "url": "https://www.deutsche-biographie.de/pnd119539101.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:vogt-1891",
+   "apa": "Vogt, W. (1891). Schönsperger, Johann (Buchdrucker). En Allgemeine Deutsche Biographie (vol. 32, pp. 320–321). Duncker & Humblot. (Leído en Wikisource).",
+   "anio": 1891,
+   "clase": "A",
+   "motivo_clase": "diccionario biográfico académico que transcribe el colofón",
+   "grupo": "adb",
+   "tipo": "articulo",
+   "idioma": "de",
+   "url": "https://de.wikisource.org/wiki/ADB:Sch%C3%B6nsperger,_Johann_(Buchdrucker)",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:stadtbibliothek-ulm-2019",
+   "apa": "Stadtbibliothek Ulm. (2019, febrero). Theuerdank [Buch des Monats].",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "página divulgativa de una biblioteca sobre su ejemplar",
+   "grupo": "ulm",
+   "tipo": "museo",
+   "idioma": "de",
+   "url": "https://www.ulm.de/-/media/bibliothek/downloads/buch-des-monats/2019/februar-2019--theuerdank.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:met-1981-1178-25",
+   "apa": "Pfintzing, M. (1519). Theuerdank [Libro impreso por H. Schönsperger]. The Metropolitan Museum of Art, 1981.1178.25 [Ficha y datos abiertos].",
+   "anio": 1519,
+   "clase": "A",
+   "motivo_clase": "objeto de museo con ficha",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/355314",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:beck-2006",
+   "apa": "Beck, F. (2006). «Schwabacher Judenlettern»: Schriftverruf im Dritten Reich. En Die Kunst des Vernetzens: Festschrift für Wolfgang Hempel (pp. 251–270). Verlag für Berlin-Brandenburg.",
+   "anio": 2006,
+   "clase": "B",
+   "motivo_clase": "archivero identificado, con signaturas de archivo",
+   "grupo": "beck",
+   "tipo": "capitulo",
+   "idioma": "de",
+   "url": "https://opus4.kobv.de/opus4-fhpotsdam/files/32/Beck.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:reibold-2010",
+   "apa": "Reibold, J. (2010, 7 de julio). Verbot der Frakturschriften durch die Nationalsozialisten. un!mut, 206. Universität Heidelberg.",
+   "anio": 2010,
+   "clase": "B",
+   "motivo_clase": "autora identificada; reproduce el facsímil de la circular",
+   "grupo": "reibold",
+   "tipo": "prensa",
+   "idioma": "de",
+   "url": "https://www.uni-heidelberg.de/unimut/themen/fraktur-verbot.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:sehayek-2016",
+   "apa": "Sehayek, M. (2016, 15 de octubre). These fonts shred: A typographical survey of heavy metal. Vice.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "autor identificado, prensa general",
+   "grupo": "vice",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://vice.com/en/article/heavy-metal-typographical-survey-fonts",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:sowersby-2017",
+   "apa": "Sowersby, K. (2017). Heavy metal typography. Klim Type Foundry Blog. (Original en Smith Journal, 20, 2016).",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "autor identificado, publicado antes en una revista general",
+   "grupo": "sowersby",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://klim.co.nz/blog/heavy-metal-typography/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hypebeast-2016",
+   "apa": "Hypebeast. (2016, octubre). Why you’ve never heard of the most popular font in streetwear history.",
+   "anio": 2016,
+   "clase": "C",
+   "motivo_clase": "prensa de moda, sin autor visible",
+   "grupo": "hypebeast",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://hypebeast.com/2016/10/life-of-pablo-font-streetwear-deeper-history",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:davalos-2013",
+   "apa": "Davalos, K. M. (2013). Charles “Chaz” Bojórquez [Entrevista de 2007] (CSRC Oral Histories Series, n.º 5). UCLA Chicano Studies Research Center Press.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "historia oral publicada por un centro universitario",
+   "grupo": "davalos",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.chicano.ucla.edu/files/05Bojorquez.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:norris-2002",
+   "apa": "Norris, M. (2002, 31 de diciembre). Mister Cartoon’s growing tattoo empire. NPR. (Leído en la copia de TPR).",
+   "anio": 2002,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.tpr.org/2002-12-31/mister-cartoons-growing-tattoo-empire",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:npr-code-switch-2018",
+   "apa": "NPR Code Switch. (2018, 16 de mayo). What’s black and gray and inked all over? [Pódcast, transcripción; S. M. Meraji y G. Demby]. NPR.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "periodistas identificados, radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/transcripts/611306395",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:harshaw-2022",
+   "apa": "Harshaw, P. y Medina-Cadena, M. (2022, 2 de septiembre; actualizado en 2024). Miguel “Bounce” Perez’s culture flows through his ink. KQED.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "periodistas identificados; emisora pública con redacción propia, asociada a NPR",
+   "grupo": "kqed",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.kqed.org/arts/13958831/permanent-behavior-repping-cali-chicano-tattoo-style",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:phillips-1999",
+   "apa": "Phillips, S. A. (1999). Wallbangin’: Graffiti and gangs in L.A. University of Chicago Press. (Extracto de las pp. 95–99 y 117–119).",
+   "anio": 1999,
+   "clase": "A",
+   "motivo_clase": "monografía etnográfica de editorial universitaria",
+   "grupo": "phillips",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://press.uchicago.edu/Misc/Chicago/667723.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lodder-2015",
+   "apa": "Lodder, M. (2015). The new old style: Tradition, archetype and rhetoric in contemporary Western tattooing. En A. Lepine, M. Lodder y R. McKever (Eds.), Revival: Memories, identities, utopias (pp. 103–119). Courtauld Books Online.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo académico de historia del arte",
+   "grupo": "lodder",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://repository.essex.ac.uk/17169/1/8.%20LODDER.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:kumschick-2021",
+   "apa": "Kumschick, S. (2021). Tattoos zeigen: Darstellungsformen von Tätowierungen in der kuratorischen Theorie und Praxis [Tesis doctoral, HafenCity Universität Hamburg].",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral publicada en abierto",
+   "grupo": "kumschick",
+   "tipo": "tesis",
+   "idioma": "de",
+   "url": "https://library.oapen.org/bitstream/20.500.12657/88561/1/9783839460757.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bartl-2014",
+   "apa": "Bartl, A. (2014). Sex, Schmerz, Erinnerung – Kunst: Zum Motiv der Tätowierung in Literatur und Film der Gegenwart. En A. Bartl y H.-J. Schott (Eds.), Naturgeschichte, Körpergedächtnis (pp. 409–432). Königshausen & Neumann.",
+   "anio": 2014,
+   "clase": "A",
+   "motivo_clase": "capítulo académico en repositorio universitario",
+   "grupo": "bartl",
+   "tipo": "capitulo",
+   "idioma": "de",
+   "url": "https://fis.uni-bamberg.de/bitstreams/47cf3f17-a8e6-4ed4-8c40-7a17155bc295/download",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-life-2025",
+   "apa": "Tattoo Life Crew. (2025, 10 de noviembre). Lettering: Bold, powerful script etched in skin. Tattoo Life.",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "tattoo-life",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.tattoolife.com/lettering-bold-powerful-script-etched-in-skin/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento y categorías de concurso, 12–14 de septiembre de 2025 [Documento público].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:villain-arts-2026",
+   "apa": "Villain Arts. (2026). Tattoo contests [Categorías de concurso, página vigente en diciembre de 2026].",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "villain-arts",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://villainarts.com/tattoo-contests/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:george-sf-032c",
+   "apa": "George, C. (s. f.). Cybersigilism: The forever trend. 032c.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "revista de cultura y moda ajena al sector, autora identificada",
+   "grupo": "032c",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://032c.com/magazine/cybersigilism-the-forever-trend",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ditchling-2026",
+   "apa": "Ditchling Museum of Art + Craft. (2026, 21 de abril). Edward Johnston.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "página divulgativa de un museo sobre el artista de su colección",
+   "grupo": "ditchling",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.ditchlingmuseumartcraft.org.uk/2026/04/21/edward-johnston/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:dnb-sf-johnston",
+   "apa": "Deutsche Nationalbibliothek, Deutsches Buch- und Schriftmuseum. (s. f.). Edward Johnston. En Mediengeschichte [Exposición en línea].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "página de exposición del museo del libro de una biblioteca nacional",
+   "grupo": "dnb",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/FontDesign/05-johnston-edward-en.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:middendorp-2006",
+   "apa": "Middendorp, J. (2006). [Reseña de The stroke: Theory of writing, de G. Noordzij]. Eye, 15(59).",
+   "anio": 2006,
+   "clase": "B",
+   "motivo_clase": "autor identificado, revista de diseño",
+   "grupo": "eye",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://eyemagazine.com/review/article/fruitful-lines-of-graphic-type-analysis",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:saam-1992-64-1",
+   "apa": "Bojórquez, C. (1980). Placa/Rollcall. Smithsonian American Art Museum, 1992.64.1 [Ficha de colección].",
+   "anio": 1980,
+   "clase": "A",
+   "motivo_clase": "objeto de museo con ficha",
+   "grupo": "smithsonian",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://americanart.si.edu/artwork/placarollcall-32848",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lopez-rivas-2020",
+   "apa": "Lopez Rivas, P. J. (2020). A critical account of Charles Bojorquez’s graffiti art in Los Angeles [Tesis de máster, University of California, San Diego]. eScholarship.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "tesis de máster, no doctoral",
+   "grupo": "lopez-rivas",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://escholarship.org/content/qt87z76047/qt87z76047.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:villa-sf",
+   "apa": "Villa, E. (s. f.). Blackletter calligraphy. Lettering Daily.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía comercial de caligrafía",
+   "grupo": "lettering-daily",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.lettering-daily.com/blackletter-calligraphy/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Kristensen, L. (2015). The technique and craftsmanship of tattooing in the professional tattoo parlour. En J. Serup, N. Kluger y W. Bäumler (Eds.), Tattooed skin and health (pp. 31–36). Karger.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo de un tatuador en un libro académico: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria sobre un modelo publicado en Mathematics Today; el artículo no se leyó",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:draelos-2026",
+   "apa": "Draelos, Z. D. (2026, 19 de agosto). The art and the science of tattoos. Dermatology Times.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "dermatóloga identificada, prensa médica",
+   "grupo": "draelos",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.dermatologytimes.com/view/the-art-and-the-science-of-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mdi-rlp-2023",
+   "apa": "Ministerium des Innern und für Sport Rheinland-Pfalz. (2023, abril). Rechtsextremismus: Symbole und Kennzeichen (5.ª ed.). Maguncia.",
+   "anio": 2023,
+   "clase": "A",
+   "motivo_clase": "informe oficial de un ministerio",
+   "grupo": "mdi-rlp",
+   "tipo": "informe",
+   "idioma": "de",
+   "url": "https://mdi.rlp.de/fileadmin/03/Themen/Verfassungsschutz/Dokumente/Broschuere_Symbole_und_Kennzeichen_im_Rechtsextremismus.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adl-sf-88",
+   "apa": "Anti-Defamation League. (s. f.). 88. En Hate symbols database.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "base de datos de una organización identificada",
+   "grupo": "adl",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.adl.org/education/references/hate-symbols/88",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adl-sf-14",
+   "apa": "Anti-Defamation League. (s. f.). 14 Words. En Hate symbols database.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "base de datos de una organización identificada",
+   "grupo": "adl",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.adl.org/resources/hate-symbol/14-words",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adl-sf-1488",
+   "apa": "Anti-Defamation League. (s. f.). 1488. En Hate symbols database.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "base de datos de una organización identificada",
+   "grupo": "adl",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.adl.org/resources/hate-symbol/1488",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adl-sf-meht",
+   "apa": "Anti-Defamation League. (s. f.). Meine Ehre heisst Treue. En Hate symbols database.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "base de datos de una organización identificada",
+   "grupo": "adl",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.adl.org/resources/hate-symbol/meine-ehre-heisst-treue",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:myfonts-sf-old-english",
+   "apa": "MyFonts. (s. f.). Old English Text. Monotype Imaging.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "vendedor de la propia fuente",
+   "grupo": "monotype",
+   "tipo": "fabricante",
+   "idioma": "en",
+   "url": "https://www.myfonts.com/collections/old-english-text-font-monotype-imaging",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:microsoft-sf-old-english",
+   "apa": "Microsoft. (s. f.). Old English Text MT font family. Microsoft Learn.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "distribuidor de la fuente",
+   "grupo": "microsoft",
+   "tipo": "fabricante",
+   "idioma": "en",
+   "url": "https://learn.microsoft.com/en-us/typography/font-list/old-english-text-mt",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adobe-2026",
+   "apa": "Adobe. (2026, 27 de marzo). Font licensing. Adobe Fonts.",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "empresa sobre sus propios términos; no vale para otras",
+   "grupo": "adobe",
+   "tipo": "fabricante",
+   "idioma": "en",
+   "url": "https://helpx.adobe.com/fonts/using/font-licensing.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual (art. 26 y disposición transitoria 4.ª). BOE n.º 97, 22 de abril de 1996.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley; leída en copia no oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.supercontable.com/informacion/ley_gestion/Art._26._R.D.Leg._1-1996-_Ley_de_Propiedad_Intelectual.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rodrigo-2015",
+   "apa": "Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. Legal Today.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "jurista identificada, medio jurídico",
+   "grupo": "legaltoday",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/nuevas-tecnologias-civil/la-proteccion-en-espana-de-las-obras-de-autores-europeos-fallecidos-antes-de-1987-2015-07-13/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:reglamento-ue-2024-2822",
+   "apa": "Reglamento (UE) 2024/2822 del Parlamento Europeo y del Consejo, de 23 de octubre de 2024, por el que se modifica el Reglamento (CE) n.º 6/2002 sobre los dibujos y modelos comunitarios.",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "texto legal",
+   "grupo": "ue-2024-2822",
+   "tipo": "ley",
+   "idioma": "en",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2822/oj/eng/pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:norskmaritimt-jurgens",
+   "apa": "Norsk Maritimt Museum. (s. f.). *Tatoveringsplakater, ca. 1938* [Seis láminas de flash de Holger Jürgens, NSM.K03287 y otras]. DigitaltMuseum. https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "Catálogo de museo sobre su propia colección.",
+   "grupo": "norskmaritimt",
+   "tipo": "museo",
+   "idioma": "no",
+   "url": "https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "gotico-blackletter/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Black letter» consta en inglés desde 1639 como nombre de la letra gruesa y angulosa de los primeros impresores, basada en la escritura de los siglos XIII a XV.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:merriam-webster-sf-black-letter",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «black letter», First Known Use",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En inglés, «Old English» es sinónimo de black letter: así lo recogen el diccionario de imprenta de John Southward (1870–1875) y el Merriam-Webster.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:southward-1875",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Black letter»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:merriam-webster-sf-old-english",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Old English», acepción 2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/003",
+   "seccion": "etiqueta",
+   "tipo": "catalogo",
+   "texto": "En 1605, Jan van de Velde publicó en Róterdam el Spieghel der schrijfkonste, manual de caligrafía con reglas separadas para la textura («Textur Letter»), la fraktur («Fractuer Letter») y la bastarda («Bastaerdt Letter»).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "títulos de las tres instrucciones (textura, fol. E1v)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En el tatuaje, «Old English» nombra un estilo de letra gótica: así lo usan la radio NPR (2002 y 2018) y la KQED (2022).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la letra de Mister Cartoon",
+     "interesada": false
+    },
+    {
+     "fuente": "src:npr-code-switch-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción: S. M. Meraji y F. Negrete",
+     "interesada": false
+    },
+    {
+     "fuente": "src:harshaw-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción: P. Harshaw",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/005",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "Old English Text MT es una fuente digital concreta de Monotype (1990–1992). Su modelo se discute: Caslon Black, de hacia 1760, según MyFonts; Microsoft le ve parecido con Cloister Black (1904).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:myfonts-sf-old-english",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de la familia",
+     "interesada": true
+    },
+    {
+     "fuente": "src:microsoft-sf-old-english",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "descripción de la fuente y copyright",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "gotico-blackletter/af/006",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El sector trata el lettering o rotulación como disciplina propia: tiene categoría de concurso en Orlando (2025), centrada en la tipografía, y en el circuito Villain Arts.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "día 2, categoría «Lettering»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:villain-arts-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sábado, «Best Lettering»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "gotico-blackletter/af/007",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La revista Tattoo Life (2025) sitúa la letra gótica entre las raíces del lettering de tatuaje; este canon toma el lettering como familia y el gótico como una de sus ramas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-life-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el origen de las letras",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/008",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La letra gótica de libro deriva de la minúscula carolingia y se copió en Europa desde finales del siglo XII: trazos verticales uniformes, curvas quebradas o fundidas y muchas abreviaturas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:guelph-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "página «Calligraphy», párrafo sobre la gótica",
+     "interesada": false
+    },
+    {
+     "fuente": "src:johnston-1906",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 46–47",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La textura es la variante vertical y angulosa, de ritmo regular y pies apuntados o en rombo, propia de libros litúrgicos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:columbia-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cartela de la Biblia latina",
+     "interesada": false
+    },
+    {
+     "fuente": "src:morgan-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los tipos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:piazzoni-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "§16.2",
+     "interesada": false
+    },
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "instrucción de la textura, fol. E1v",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/010",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La rotunda, formada en Italia, es ancha y redonda, con astas cortas y pies planos sobre la línea base.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:piazzoni-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "§16.2",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stanford-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "guía de la textualis meridional",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hmml-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "folio 4",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/011",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La bastarda medieval es una forma de la cursiva gótica usada sobre todo en manuscritos de lujo de Francia y Flandes, siglos XIV y XV; su s larga es gruesa y muy apuntada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hmml-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "léxico «Bastarda» y página «Latin: Gothic Cursiva»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/012",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La Schwabacher, una de las bastardas de los impresores alemanes, aparece en Augsburgo en la década de 1470. Bauer ve sus primeros indicios en Johann Bämler (1472); Riccardo Olocco lo discute y ve en Colonia la primera bastarda impresa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mackay-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la Schwabacher",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reynolds-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sección «1472», Johann Bämler",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reynolds-2023",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "nota 12 (objeción de Olocco)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reynolds-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la bastarda",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "gotico-blackletter/af/013",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La Biblia de 42 líneas, atribuida a Gutenberg (Maguncia, hacia 1455), se imprimió en textura con unos 270 o 300 caracteres, ligaduras y abreviaturas incluidas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:columbia-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cartela de la Biblia latina (~300)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:morgan-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los tipos (~270)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/014",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "Erhard Ratdolt fechó el 1 de abril de 1486 una hoja con muestras de sus tipos góticos; un ejemplar se conserva en la Bayerische Staatsbibliothek (Einbl. VIII,6).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bsb-einbl-viii-6",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del ejemplar",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reynolds-2023",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "sección de Ratdolt (lo sitúa aún en Venecia)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/015",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La fraktur temprana aparece en el Libro de oraciones de Maximiliano I (1513) y en el Theuerdank (1517).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gardham-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tipo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kunast-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "NDB 23, pp. 422–423",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/016",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El Theuerdank de 1517 lo imprimió Johann Schönsperger el Viejo en Núremberg, según el colofón. Ulm cataloga su ejemplar en Augsburgo, lugar de la segunda edición (1519).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:vogt-1891",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ADB 32, pp. 320–321 (colofón)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:gardham-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "encabezado de la ficha",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reynolds-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sección de Schönsperger el Viejo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stadtbibliothek-ulm-2019",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "línea bibliográfica",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "gotico-blackletter/af/017",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "El diseño de los tipos del Theuerdank se atribuye a Vinzenz Rockner, secretario imperial, sin documento citado; el corte y la fundición se asignan, con dudas, a los Schönsperger.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stadtbibliothek-ulm-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los tipos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reynolds-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota 17",
+     "interesada": false
+    },
+    {
+     "fuente": "src:kunast-2007",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "NDB 23, pp. 422–423 («Vermutlich»)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/018",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En Alemania, la fraktur y la Schwabacher resistieron frente a la Antiqua en una disputa con carga nacionalista y religiosa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mackay-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre la disputa",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/019",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Una circular de Martin Bormann de enero de 1941 llamó a la letra gótica «Schwabacher Judenlettern» («letras judías de Schwabach») y fijó la Antiqua como escritura normal.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:beck-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 252",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reibold-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "facsímil y párrafos sobre la circular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/020",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La circular de Bormann lleva fecha de 3 de enero de 1941, según Beck, que da su signatura de archivo, y el facsímil de Reibold; Mackay la data el 9 de enero.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:beck-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 252 y nota de archivo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reibold-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "facsímil",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mackay-2015",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la circular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅≠"
+  },
+  {
+   "id": "gotico-blackletter/af/021",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El origen judío que la circular de 1941 atribuye a la letra gótica no tiene base histórica: es propaganda.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mackay-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la teoría",
+     "interesada": false
+    },
+    {
+     "fuente": "src:beck-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 251–270",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/022",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Tras la Segunda Guerra Mundial, Alemania, Austria y Suiza siguieron a los demás países y dejaron la letra gótica para usos decorativos; fuera ya vivía en cabeceras de periódico y diplomas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:reynolds-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la posguerra",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mackay-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos finales",
+     "interesada": false
+    },
+    {
+     "fuente": "src:guelph-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "página «Calligraphy»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/023",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El heavy metal usa letra gótica en sus logotipos desde los años setenta: Black Sabbath (1973) y Motörhead (1977).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:sehayek-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre la letra gótica",
+     "interesada": false
+    },
+    {
+     "fuente": "src:sowersby-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Motörhead",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/024",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En Nueva York, la letra gótica pasó de las bandas callejeras a los b-boys y al hip-hop, según Hypebeast (2016).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hypebeast-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Nueva York",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/025",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En la escritura callejera chicana de Los Ángeles, el Old English es letra de autoridad y prestigio; Chaz Bojórquez dice que era la de más prestigio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:davalos-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 23, testimonio de C. Bojórquez",
+     "interesada": false
+    },
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la letra Old English",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/026",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En el extracto leído de Wallbangin’ (Phillips, 1999), etnografía académica, la rotulación Old English aparece en un mural de 1992, no en la piel.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:phillips-1999",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "extracto de las pp. 95–99 y 117–119, fig. 3.6",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/027",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Matt Lodder (2015, p. 105) recoge que Tattootime 5 (1991), de Ed Hardy, trataba lo engañosamente complejo que es rotular en tatuaje; no nombra la letra gótica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 105 y nota 5",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/028",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En la búsqueda del 25-12-2026 no se localizó ningún estudio académico ni ficha de museo sobre la letra gótica en el tatuaje; dos obras académicas leídas en parte solo hablan de letras tatuadas en general.",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:kumschick-2021",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 42",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bartl-2014",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 415",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "gotico-blackletter/af/029",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Edward Johnston (1872–1944) es referencia de la caligrafía moderna: su manual de 1906 es un clásico para la Biblioteca Nacional Alemana y el arranque del movimiento moderno para el Ditchling Museum.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ditchling-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía",
+     "interesada": false
+    },
+    {
+     "fuente": "src:dnb-sf-johnston",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el libro de 1906",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/030",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Gerrit Noordzij distingue la traslación, contraste de eje diagonal propio de la pluma ancha, de la expansión, propia de la pluma flexible.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:middendorp-2006",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reseña de The Stroke",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/031",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Chaz Bojórquez (n. 1949) llevó al museo el grafiti cholo de Los Ángeles: su Placa/Rollcall (1980) está en el Smithsonian American Art Museum (1992.64.1).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:saam-1992-64-1",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lopez-rivas-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "tesis de máster, trayectoria",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/032",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Mister Cartoon, tatuador de Los Ángeles con clientela del hip-hop, rotula en Old English, según la NPR (2002).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:norris-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la letra Old English",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/033",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "Freddy Negrete, al describir el estilo chicano, afirma que ellos empezaron la rotulación, «like Old English on the stomach». No da fecha ni lugar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:npr-code-switch-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción, intervención de Negrete tras hablar del estudio",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El contraste brusco entre grueso y fino de la letra gótica nace de la pluma ancha: lo dan su plano y su filo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:johnston-1906",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 118–119",
+     "interesada": false
+    },
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "instrucciones de la textura y la fraktur",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/035",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Van de Velde (1605) da al asta de la textura entre 1/8 y 1/6 de su altura y prefiere 1/6, porque así se mantiene mejor la medida; equivale a una altura x de 6 a 8 plumillas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "instrucción de la textura, fol. E1v",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En la textura, Van de Velde (1605) hace cabezas y pies en rombo, que prefiere sin unir porque se lee mejor, y traza los travesaños con media anchura de pluma, a la altura de las cabezas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "instrucción de la textura, fol. E1v",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/037",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En la fraktur, Van de Velde (1605) pide cuerpo algo graso y finales finos y afilados, y critica la letra flaca con cuerpo y extremos del mismo grosor.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "instrucción de la fraktur",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/038",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "La bastarda de Van de Velde (1605) es casi una fraktur de cuerpo más redondo; ascendentes y descendentes miden lo que el cuerpo, y la d y la t sobresalen la mitad.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "instrucción de la bastarda",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/039",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Las ascendentes bifurcadas son rasgo distintivo de la fraktur; la del Theuerdank añade adornos curvos en forma de S a algunas mayúsculas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:reynolds-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comparación de Coroner y Monarchia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stadtbibliothek-ulm-2019",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los adornos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/040",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Las palabras con muchos mínimos seguidos (m, n, u, i) se leen mal, porque sus trazos verticales son iguales.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hmml-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "folio 4",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El orden de trabajo publicado en el oficio es dibujo, contorno, negro y sombra, y color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "Kristensen, p. 33, fig. 3",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/042",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: en aguja el contraste se construye (contorno y relleno del grueso, fino con pocas agujas), con un eje y una variante por palabra. Para dibujar, altura x de 5 a 6 astas (asta de 2 mm, minúscula de 10 a 12 mm).",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "gotico-blackletter/af/043",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Convención de taller: negro sólido; sombra opcional y aparte; mayúsculas góticas solo como iniciales, salvo intención; ligaduras si el cliente las lee; blancos interiores abiertos, porque es de suponer que se cierren; palabra legible a su distancia.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "gotico-blackletter/af/044",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Las líneas de un tatuaje tienden a perder definición con los años.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los detalles pequeños",
+     "interesada": false
+    },
+    {
+     "fuente": "src:draelos-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el desdibujado de las líneas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/045",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "El detalle fino se pierde antes y las líneas gruesas resisten mejor, según un modelo matemático de Ian Eames (2011), no un estudio clínico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los detalles pequeños",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/046",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "Medición propia en nueve bloques de cuatro obras (Biblia de 42 líneas, Ratdolt, un Theuerdank de 1519 y Van de Velde; 260 tramos): el asta mide entre 1/4,5 y 1/6,2 de la altura de la x.",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:met-1981-1178-25",
+     "rol": "matiza",
+     "lectura": "integra",
+     "localizador": "objeto medido (imagen DP-15465-001)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bsb-einbl-viii-6",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "objeto medido",
+     "interesada": false
+    },
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "matiza",
+     "lectura": "integra",
+     "localizador": "objeto medido (muestra de textura)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "gotico-blackletter/af/047",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "Medición propia: en los tres impresos, el negro ocupa entre el 35 y el 53 % de la banda de la x y el blanco mide de 1,1 a 1,3 astas; en la lámina grabada de Van de Velde, 29–34 % y hasta 1,75.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "gotico-blackletter/af/048",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Una guía comercial de caligrafía propone pluma a 35–45°, altura x de 5 plumillas y ascendentes y descendentes de 2.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:villa-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de ángulo y proporciones",
+     "interesada": true
+    },
+    {
+     "fuente": "src:van-de-velde-1605",
+     "rol": "matiza",
+     "lectura": "integra",
+     "localizador": "da 6–8 plumillas en la textura; no da ángulo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/049",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El 88 («Heil Hitler») y el 14 (lema del neonazi estadounidense David Lane) son códigos de odio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mdi-rlp-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 24–25",
+     "interesada": false
+    },
+    {
+     "fuente": "src:adl-sf-88",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha «88»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:adl-sf-14",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha «14 Words»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/050",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El 1488 une los códigos 14 y 88; la Anti-Defamation League lo describe como muy extendido, también en tatuajes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adl-sf-1488",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha «1488»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/051",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "«Meine Ehre heißt Treue» es lema de las SS y figura entre los lemas prohibidos en Alemania.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mdi-rlp-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 24",
+     "interesada": false
+    },
+    {
+     "fuente": "src:adl-sf-meht",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del lema",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/052",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La fraktur se usa a veces en círculos de extrema derecha, sobre todo en ropa y otros artículos con lemas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mdi-rlp-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 22",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reibold-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo final",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/053",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El uso de letra gótica en tatuajes neonazis lo nombra expresamente una sola fuente leída, Mackay (2015); Reibold habla de «partes del cuerpo».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mackay-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "enumeración de usos actuales",
+     "interesada": false
+    },
+    {
+     "fuente": "src:reibold-2010",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "«Körperteilen»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/054",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Presentar la fraktur como letra de los nazis no es históricamente sostenible: llevaba siglos en uso y el propio régimen la retiró en 1941 (un folleto oficial alemán escribe 1940).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mdi-rlp-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 22",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mackay-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre la circular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/055",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Política del canon: el riesgo está en lo que dice el texto, no en la letra; el texto se revisa siempre, también los números.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "gotico-blackletter/af/056",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "Las formas históricas están en dominio público: en España los derechos duran la vida del autor y 70 años más, u 80 si murió antes del 7 de diciembre de 1987.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26 (70 años) y disposición transitoria 4.ª (remite a la Ley de 1879)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "conclusión (80 años)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:met-1981-1178-25",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "ficha del objeto: dominio público",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/057",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En la UE, los caracteres tipográficos pueden protegerse como diseño: Reglamento 6/2002, art. 3.2.b, en la redacción del Reglamento (UE) 2024/2822, aplicable desde el 1 de mayo de 2025.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:reglamento-ue-2024-2822",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición de «producto», art. 3, punto 2, letra b",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "gotico-blackletter/af/058",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "La licencia de Adobe Fonts prohíbe compartir los archivos, incrustar la fuente en apps y que el cliente la aplique a su propio texto, en digital o en producto físico; remite a la fundición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adobe-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "preguntas frecuentes de licencia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/059",
+   "seccion": "propiedad_intelectual",
+   "tipo": "valoracion",
+   "texto": "Las apps que dejen escribir al cliente con letra gótica necesitan licencia de app o fuentes de licencia libre (OFL); queda pendiente de revisión jurídica.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adobe-2026",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "preguntas frecuentes de licencia (solo vale para Adobe)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "🔎"
+  },
+  {
+   "id": "gotico-blackletter/af/060",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "La revista 032c cita los logotipos de metal entre las influencias del cyber sigilism.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:george-sf-032c",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafos sobre influencias",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/061",
+   "seccion": "legal",
+   "tipo": "hecho",
+   "texto": "El Ministerio del Interior de Renania-Palatinado, en Alemania (2023, p. 24), recoge también el 18, por «Adolf Hitler», entre los códigos numéricos de la extrema derecha.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mdi-rlp-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 24"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/062",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En una tela de flash de Holger Jürgens (Copenhague, c. 1938; Norsk Maritimt Museum, NSM.K03283), los nombres «Erna» y «Eva» están escritos en letra gótica roja: trazos quebrados, remates en rombo y E de media luna. Comprobado en la imagen ampliada del museo.",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:norskmaritimt-jurgens",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "objeto observado: tela NSM.K03283, arriba a la derecha («Erna») y arriba a la izquierda («Eva»)"
+    }
+   ],
+   "marca_ficha": "📏"
+  }
+ ]
+}

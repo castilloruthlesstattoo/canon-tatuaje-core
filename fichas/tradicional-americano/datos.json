@@ -1,0 +1,3886 @@
+{
+ "id": "tradicional-americano",
+ "nombre": "Tradicional Americano",
+ "alias": [
+  "American Traditional",
+  "Old School",
+  "Western traditional",
+  "trad"
+ ],
+ "clase": "estilo",
+ "familia": "tradicional",
+ "version_ficha": "v8",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "historia": "Medio",
+  "maestros": "Medio (Collins y varias fechas de vida, bajo)",
+  "tecnica": "Medio",
+  "numeros": "Bajo (papel medido sin revisión externa; nada en piel)",
+  "propiedad_intelectual": "Alto en registros y leyes; bajo en los derechos del flash de Collins"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje de contorno negro marcado, pocos colores planos y motivos directos, fijado en las hojas de diseños (flash) que los talleres de Estados Unidos copiaban entre sí. El nombre llegó después.",
+  "se_reconoce_por": [
+   "Contorno negro marcado",
+   "Cuatro o cinco colores, planos y en bloque",
+   "Sombra negra, a veces a látigo (whip shading)",
+   "Un motivo claro y suelto: ancla, golondrina, rosa, águila",
+   "Se lee de lejos"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "neotradicional",
+    "diferencia": "Conserva la línea marcada, pero abre la paleta y sombrea con volumen."
+   },
+   {
+    "id": "japones",
+    "diferencia": "Compone figura y fondo para el cuerpo; el tradicional suma piezas sueltas."
+   },
+   {
+    "id": "new-school",
+    "diferencia": "Deforma la figura como un dibujo animado y varía más el grosor de línea."
+   }
+  ],
+  "ojo_con": [
+   "Las hojas de Sailor Jerry y de Ed Hardy tienen marca o derechos: no se copian.",
+   "El significado de un motivo es tradición oral, no un código: pregunta al cliente.",
+   "El flash antiguo incluye caricaturas raciales: se estudian, no se ofrecen."
+  ]
+ },
+ "etiqueta": {
+  "texto": "«Traditional» y «old school» son nombres puestos después, mirando hacia atrás. Lo más antiguo localizado es de 1989: Ed Hardy se llama «old-school tattooer». El primer uso como nombre del estilo no se ha encontrado.",
+  "af": [
+   "tradicional-americano/af/001",
+   "tradicional-americano/af/002"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1796–1818",
+   "inicio": 1796,
+   "fin": 1818,
+   "hecho": "Los registros de marineros estadounidenses recogen motivos del mar, del amor y patrióticos.",
+   "af": [
+    "tradicional-americano/af/004"
+   ]
+  },
+  {
+   "visible": "c. 1853–1865",
+   "inicio": 1853,
+   "fin": 1865,
+   "hecho": "Cuaderno de diseños anónimo de Winterthur: patria, religión, amor y mar, en rojo y azul.",
+   "af": [
+    "tradicional-americano/af/005"
+   ]
+  },
+  {
+   "visible": "1859",
+   "inicio": 1859,
+   "fin": 1859,
+   "hecho": "Martin Hildebrandt tiene negocio de tatuaje en Nueva York.",
+   "af": [
+    "tradicional-americano/af/007"
+   ]
+  },
+  {
+   "visible": "1891",
+   "inicio": 1891,
+   "fin": 1891,
+   "hecho": "Patente de la máquina eléctrica de O’Reilly.",
+   "af": [
+    "tradicional-americano/af/012"
+   ]
+  },
+  {
+   "visible": "1904",
+   "inicio": 1904,
+   "fin": 1904,
+   "hecho": "Patente de Charlie Wagner.",
+   "af": [
+    "tradicional-americano/af/012"
+   ]
+  },
+  {
+   "visible": "c. 1920–1925",
+   "inicio": 1920,
+   "fin": 1925,
+   "hecho": "Hojas y muestrarios de flash hoy en The Henry Ford; Waters vende por catálogo.",
+   "af": [
+    "tradicional-americano/af/075",
+    "tradicional-americano/af/021"
+   ]
+  },
+  {
+   "visible": "1929",
+   "inicio": 1929,
+   "fin": 1929,
+   "hecho": "Patente de Percy Waters.",
+   "af": [
+    "tradicional-americano/af/012"
+   ]
+  },
+  {
+   "visible": "1936",
+   "inicio": 1936,
+   "fin": 1936,
+   "hecho": "The Mariners’ Museum compra material de taller de Cap Coleman.",
+   "af": [
+    "tradicional-americano/af/025"
+   ]
+  },
+  {
+   "visible": "1961–1997",
+   "inicio": 1961,
+   "fin": 1997,
+   "hecho": "Nueva York prohíbe tatuar.",
+   "af": [
+    "tradicional-americano/af/016"
+   ]
+  },
+  {
+   "visible": "1962–2000",
+   "inicio": 1962,
+   "fin": 2000,
+   "hecho": "Massachusetts prohíbe tatuar; Milwaukee, de 1967 a 1998.",
+   "af": [
+    "tradicional-americano/af/017"
+   ]
+  },
+  {
+   "visible": "1982",
+   "inicio": 1982,
+   "fin": 1982,
+   "hecho": "Un artículo de Hardy en Tattootime ayuda a fijar la fama de Sailor Jerry.",
+   "af": [
+    "tradicional-americano/af/031"
+   ]
+  },
+  {
+   "visible": "1989–1990",
+   "inicio": 1989,
+   "fin": 1990,
+   "hecho": "Hardy se llama «old-school tattooer» y anuncia el «new old style».",
+   "af": [
+    "tradicional-americano/af/002"
+   ]
+  },
+  {
+   "visible": "Años 90 y 2000",
+   "inicio": 1990,
+   "fin": 2009,
+   "hecho": "El estilo vuelve como «traditional» u «old school».",
+   "af": [
+    "tradicional-americano/af/002",
+    "tradicional-americano/af/001"
+   ]
+  },
+  {
+   "visible": "2013–2020",
+   "inicio": 2013,
+   "fin": 2020,
+   "hecho": "Exposiciones en museos de Milwaukee, Nueva York, San Francisco y Hamburgo.",
+   "af": [
+    "tradicional-americano/af/018"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Martin Hildebrandt",
+   "vida": "activo en el siglo XIX",
+   "papel": "Primer tatuador profesional documentado del país; negocio en Nueva York en 1859.",
+   "af": [
+    "tradicional-americano/af/006",
+    "tradicional-americano/af/007"
+   ]
+  },
+  {
+   "nombre": "Samuel F. O’Reilly",
+   "vida": "m. 1908 o 1909",
+   "papel": "Primera patente de máquina eléctrica (1891); 11 de Chatham Square.",
+   "af": [
+    "tradicional-americano/af/012",
+    "tradicional-americano/af/013"
+   ]
+  },
+  {
+   "nombre": "Charlie Wagner",
+   "vida": "m. 1953",
+   "papel": "Patente de 1904; siguió en el local de O’Reilly.",
+   "af": [
+    "tradicional-americano/af/012",
+    "tradicional-americano/af/013"
+   ]
+  },
+  {
+   "nombre": "Lew «the Jew» Alberts",
+   "vida": "n. 1880",
+   "papel": "Diseñador de papel pintado; trabajó con Wagner.",
+   "af": [
+    "tradicional-americano/af/019"
+   ]
+  },
+  {
+   "nombre": "Percy Waters",
+   "vida": "1888–1952",
+   "papel": "Proveedor de flash y máquinas desde Detroit; patente de 1929.",
+   "af": [
+    "tradicional-americano/af/021",
+    "tradicional-americano/af/012"
+   ]
+  },
+  {
+   "nombre": "Mildred Hull",
+   "vida": "activa en los años 30 y 40",
+   "papel": "Tatuadora con estudio propio en el Bowery.",
+   "af": [
+    "tradicional-americano/af/022"
+   ]
+  },
+  {
+   "nombre": "Amund Dietzel",
+   "vida": "1891–1974 (MAM) o 1890–1973 (Strini)",
+   "papel": "Marinero noruego; Milwaukee desde 1912–1913; flash náutico y patriótico.",
+   "af": [
+    "tradicional-americano/af/023",
+    "tradicional-americano/af/024"
+   ]
+  },
+  {
+   "nombre": "August «Cap» Coleman",
+   "vida": "c. 1884–1973",
+   "papel": "Norfolk; un museo compró su material en 1936.",
+   "af": [
+    "tradicional-americano/af/025",
+    "tradicional-americano/af/026"
+   ]
+  },
+  {
+   "nombre": "Bert Grimm",
+   "vida": "1900–1985",
+   "papel": "St. Louis y Long Beach; piezas de espalda completa.",
+   "af": [
+    "tradicional-americano/af/027",
+    "tradicional-americano/af/028",
+    "tradicional-americano/af/051"
+   ]
+  },
+  {
+   "nombre": "Franklin Paul Rogers",
+   "vida": "1905–1990",
+   "papel": "Dibujante de flash; trabajó con Coleman y Spaulding.",
+   "af": [
+    "tradicional-americano/af/029",
+    "tradicional-americano/af/026"
+   ]
+  },
+  {
+   "nombre": "Norman K. Collins, «Sailor Jerry»",
+   "vida": "1911–1973",
+   "papel": "Honolulu; maestro de Hardy. Sus innovaciones son atribuciones del entorno de la marca.",
+   "af": [
+    "tradicional-americano/af/030",
+    "tradicional-americano/af/031",
+    "tradicional-americano/af/032"
+   ]
+  },
+  {
+   "nombre": "Don Ed Hardy",
+   "vida": "n. 1945",
+   "papel": "Editor del archivo clásico; parte interesada en la marca Sailor Jerry.",
+   "af": [
+    "tradicional-americano/af/033",
+    "tradicional-americano/af/034"
+   ]
+  },
+  {
+   "nombre": "Jessie Knight",
+   "vida": "activa desde 1927",
+   "papel": "Reino Unido: estudio en Barry (Gales).",
+   "af": [
+    "tradicional-americano/af/035"
+   ]
+  },
+  {
+   "nombre": "Christian Warlich",
+   "vida": "1891–1964",
+   "papel": "Hamburgo: tabernero y tatuador de St. Pauli.",
+   "af": [
+    "tradicional-americano/af/037"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Contorno negro, marcado y grueso en la versión actual.",
+    "af": [
+     "tradicional-americano/af/038"
+    ]
+   },
+   {
+    "texto": "Grosor en general uniforme.",
+    "af": [
+     "tradicional-americano/af/039"
+    ]
+   },
+   {
+    "texto": "Contorno continuo que cierra las formas.",
+    "af": [
+     "tradicional-americano/af/063"
+    ]
+   },
+   {
+    "texto": "El flash antiguo no siempre es grueso: el trazo medido en papel ronda 0,5 mm.",
+    "af": [
+     "tradicional-americano/af/040",
+     "tradicional-americano/af/057"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Color plano y en bloque.",
+    "af": [
+     "tradicional-americano/af/041"
+    ]
+   },
+   {
+    "texto": "Saturado, a capa completa, con transiciones admitidas.",
+    "af": [
+     "tradicional-americano/af/063"
+    ]
+   },
+   {
+    "texto": "Paleta corta: cuatro o cinco colores.",
+    "af": [
+     "tradicional-americano/af/042"
+    ]
+   },
+   {
+    "texto": "Osterud nombra verde, amarillo, rojo y azul.",
+    "af": [
+     "tradicional-americano/af/043"
+    ]
+   },
+   {
+    "texto": "Antes de la máquina dominaban el azul y el rojo.",
+    "af": [
+     "tradicional-americano/af/044"
+    ]
+   },
+   {
+    "texto": "Pigmentos documentados: negro, rojo, verde, amarillo y marrón.",
+    "af": [
+     "tradicional-americano/af/045"
+    ]
+   },
+   {
+    "texto": "Se reproduce el aspecto, no la química: la UE restringe sustancias en las tintas.",
+    "af": [
+     "tradicional-americano/af/046"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Contorno y sombra en negro.",
+    "af": [
+     "tradicional-americano/af/047"
+    ]
+   },
+   {
+    "texto": "Escaso según Osterud; McDade describe sombra densa.",
+    "af": [
+     "tradicional-americano/af/048"
+    ]
+   },
+   {
+    "texto": "El whip shading es un recurso documentado, no una norma.",
+    "af": [
+     "tradicional-americano/af/049"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Motivo único y frontal, legible a distancia.",
+    "af": [
+     "tradicional-americano/af/064"
+    ]
+   },
+   {
+    "texto": "En el flash de Dietzel domina la pieza pequeña, para antebrazo o bíceps.",
+    "af": [
+     "tradicional-americano/af/024"
+    ]
+   },
+   {
+    "texto": "También hay espaldas completas clásicas.",
+    "af": [
+     "tradicional-americano/af/051"
+    ]
+   },
+   {
+    "texto": "Se trabaja en este orden: contorno, negro y sombra, color.",
+    "af": [
+     "tradicional-americano/af/050"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón, calavera, pantera, serpiente, daga y «HOLD FAST».",
+    "af": [
+     "tradicional-americano/af/052"
+    ]
+   },
+   {
+    "texto": "Mar, patria y amor son ejes desde el siglo XIX; también la suerte.",
+    "af": [
+     "tradicional-americano/af/053"
+    ]
+   },
+   {
+    "texto": "Los significados marineros (golondrina, cerdo y gallo) son tradición oral y no prueban la intención de quien los lleva.",
+    "af": [
+     "tradicional-americano/af/054"
+    ]
+   },
+   {
+    "texto": "El flash de época incluye caricaturas raciales: se estudian, no se reproducen.",
+    "af": [
+     "tradicional-americano/af/055"
+    ],
+    "politica_relacionada": "caricaturas_raciales"
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Contorno negro marcado.",
+   "af": [
+    "tradicional-americano/af/038"
+   ]
+  },
+  {
+   "texto": "Línea continua que cierra las formas.",
+   "af": [
+    "tradicional-americano/af/063"
+   ]
+  },
+  {
+   "texto": "Cuatro o cinco colores planos.",
+   "af": [
+    "tradicional-americano/af/042",
+    "tradicional-americano/af/041"
+   ]
+  },
+  {
+   "texto": "Sombra en negro.",
+   "af": [
+    "tradicional-americano/af/047"
+   ]
+  },
+  {
+   "texto": "Repertorio marinero, patriótico, amoroso o de suerte.",
+   "af": [
+    "tradicional-americano/af/052",
+    "tradicional-americano/af/053"
+   ]
+  },
+  {
+   "texto": "Silueta simple y legible a distancia, en cualquier formato; otro tema resuelto así no queda excluido.",
+   "af": [
+    "tradicional-americano/af/064"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Línea fina o modulada como recurso principal.",
+   "af": [
+    "tradicional-americano/af/065"
+   ]
+  },
+  {
+   "texto": "Pasteles o volumen realista dominantes.",
+   "af": [
+    "tradicional-americano/af/065"
+   ]
+  },
+  {
+   "texto": "Detalle interno que resta lectura.",
+   "af": [
+    "tradicional-americano/af/065"
+   ]
+  },
+  {
+   "texto": "Fondo continuo que integra toda la pieza; el gran formato por sí solo no cuenta.",
+   "af": [
+    "tradicional-americano/af/065"
+   ]
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "linea_modulacion": {
+   "valor": 0,
+   "base": "fuente"
+  },
+  "negro": {
+   "valor": 1,
+   "base": "taller",
+   "nota": "Orientado por la medición de flash en papel; la cifra es de la muestra, no del estilo."
+  },
+  "color": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 1,
+   "base": "fuente"
+  },
+  "detalle": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "deformacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 1,
+   "base": "fuente"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "Mediana del 9 al 13 % según la mano; media 10,5 (intervalo 8,7–12,4)",
+   "af": [
+    "tradicional-americano/af/056"
+   ],
+   "nota": "medición propia (programa 3.4) sobre 101 diseños de flash de cinco manos, dos danesas; una es tela y se midió con otro umbral. Ninguna lámina de Coleman, Dietzel, Rogers, Grimm ni Collins. No es piel ni norma del estilo.",
+   "alcance": "rango_provisional"
+  },
+  {
+   "parametro": "linea_en_papel",
+   "valor": "Contorno: 0,42 mm (Clark & Sellers) y 0,57 mm (SAAM)",
+   "af": [
+    "tradicional-americano/af/057"
+   ],
+   "nota": "medición propia sobre papel, dos manos; no equivale a aguja",
+   "alcance": "caso_de_estudio"
+  },
+  {
+   "parametro": "masas_oscuras_c_1890",
+   "valor": "Casi ninguna: sombra de pluma, con puntos y rayas",
+   "af": [
+    "tradicional-americano/af/076"
+   ],
+   "nota": "16 páginas de un solo cuaderno (Peabody Essex Museum)",
+   "alcance": "caso_de_estudio"
+  },
+  {
+   "parametro": "numero_colores",
+   "valor": "4–5",
+   "af": [
+    "tradicional-americano/af/042"
+   ],
+   "nota": "sustituye al 4–6 de taller; las fuentes no aclaran si cuentan el negro"
+  },
+  {
+   "parametro": "paleta",
+   "valor": "Verde, amarillo, rojo y azul, más negro",
+   "af": [
+    "tradicional-americano/af/043",
+    "tradicional-americano/af/038"
+   ],
+   "nota": "los cuatro colores los nombra una sola fuente; el marrón, solo como pigmento disponible"
+  },
+  {
+   "parametro": "configuracion_aguja",
+   "valor": "Contorno 7RL–14RL; detalle 3RL–5RL",
+   "af": [
+    "tradicional-americano/af/062"
+   ],
+   "nota": "convención de oficio Ruthless, sin validar"
+  },
+  {
+   "parametro": "agrupacion_publicada_linea",
+   "valor": "De 3 a 15 agujas en redondo",
+   "af": [
+    "tradicional-americano/af/059"
+   ],
+   "nota": "vale para cualquier estilo"
+  },
+  {
+   "parametro": "calibre_aguja",
+   "valor": "#12 (0,35 mm), el más usado; #10 (0,30 mm), sobre todo para línea",
+   "af": [
+    "tradicional-americano/af/058"
+   ],
+   "nota": "una sola fuente, un tatuador danés; vale para cualquier estilo"
+  },
+  {
+   "parametro": "montaje_historico",
+   "valor": "EE. UU., 1912, a mano: 6–8 puntas para contorno y 10–12 para color. Dinamarca, sin fecha: 3 para línea y 7 para color",
+   "af": [
+    "tradicional-americano/af/060",
+    "tradicional-americano/af/058"
+   ],
+   "nota": "una fuente para cada dato; el manual de 1912, leído a través de una tesis"
+  },
+  {
+   "parametro": "separacion_entre_lineas",
+   "valor": "1,5 mm o más",
+   "af": [
+    "tradicional-americano/af/061"
+   ],
+   "nota": "convención publicada por un tatuador-investigador, sin medir; vale para cualquier estilo"
+  },
+  {
+   "parametro": "densidad_sombreado",
+   "valor": "Baja",
+   "af": [
+    "tradicional-americano/af/048"
+   ],
+   "nota": "las fuentes no coinciden: Osterud la ve escasa y McDade, densa"
+  },
+  {
+   "parametro": "reparto_de_taller",
+   "valor": "Un tercio negro, un tercio color, un tercio piel",
+   "af": [
+    "tradicional-americano/af/079"
+   ],
+   "nota": "regla de taller, sin fuente"
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "American traditional tattoo",
+   "es": "tatuaje tradicional americano"
+  },
+  {
+   "en": "old school tattoo flash",
+   "es": "flash old school"
+  },
+  {
+   "en": "bold black outline",
+   "es": "contorno negro grueso"
+  },
+  {
+   "en": "limited color palette",
+   "es": "paleta de color limitada"
+  },
+  {
+   "en": "solid / packed color",
+   "es": "color sólido / relleno saturado"
+  },
+  {
+   "en": "flat color",
+   "es": "color plano"
+  },
+  {
+   "en": "black shading",
+   "es": "sombreado en negro"
+  },
+  {
+   "en": "whip shading",
+   "es": "sombreado a látigo"
+  },
+  {
+   "en": "nautical motifs",
+   "es": "motivos náuticos"
+  },
+  {
+   "en": "swallow, anchor, nautical star",
+   "es": "golondrina, ancla, estrella náutica"
+  },
+  {
+   "en": "pin-up girl / sailor girl",
+   "es": "chica pin-up / marinera"
+  },
+  {
+   "en": "rose and banner",
+   "es": "rosa con banderola"
+  },
+  {
+   "en": "dagger through heart",
+   "es": "daga que atraviesa un corazón"
+  },
+  {
+   "en": "iconic silhouette, readable at a distance",
+   "es": "silueta icónica, legible de lejos"
+  },
+  {
+   "en": "vintage flash sheet, aged paper",
+   "es": "hoja de flash antigua, papel envejecido"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "se_confunde_con",
+   "con": "neotradicional",
+   "texto": "Sale del tradicional: conserva la línea marcada y añade paleta amplia y sombra según la luz.",
+   "af": [
+    "tradicional-americano/af/066"
+   ]
+  },
+  {
+   "tipo": "influido_por",
+   "con": "japones",
+   "texto": "Toma dragones, geishas y otros motivos japoneses desde finales del siglo XIX.",
+   "af": [
+    "tradicional-americano/af/067"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "new-school",
+   "texto": "El new school deforma la figura, bebe del dibujo animado y varía más el grosor de línea.",
+   "af": [
+    "tradicional-americano/af/068"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Tattoo Flash (seis hojas)",
+   "autor": "No identificado",
+   "fecha": "s. XX",
+   "institucion": "Smithsonian American Art Museum",
+   "inventario": "1998.84.50A–F",
+   "url": "https://americanart.si.edu/artwork/tattoo-flash-78742",
+   "derechos": "«Free to use»; en B, E y F consta además «Unrestricted (Public Domain)»",
+   "af": [
+    "tradicional-americano/af/074",
+    "tradicional-americano/af/056"
+   ]
+  },
+  {
+   "titulo": "Tattoo flash book (17 páginas en su tienda de láminas)",
+   "autor": "Artista no identificado, Estados Unidos",
+   "fecha": "c. 1890",
+   "institucion": "Peabody Essex Museum, Salem",
+   "inventario": "página 505258 y otras (número de la web, no de inventario)",
+   "url": "https://customprints.pem.org/search/collection/maritime/subject/tattoos",
+   "derechos": "«Copyright © Peabody Essex Museum»: enlazar, no reproducir",
+   "af": [
+    "tradicional-americano/af/056",
+    "tradicional-americano/af/076"
+   ]
+  },
+  {
+   "titulo": "Tattoo designs",
+   "autor": "Clark & Sellers",
+   "fecha": "c. 1900–1945",
+   "institucion": "The Metropolitan Museum of Art",
+   "inventario": "46.24.6, 46.24.9, 46.24.15, 46.24.21, 46.24.28, 46.24.29 y 46.24.32",
+   "url": "https://www.metmuseum.org/art/collection/search/654181",
+   "derechos": "El Met los marca hoy como no libres; Wikimedia Commons los tiene como CC0: no reproducir sin aclararlo",
+   "af": [
+    "tradicional-americano/af/056",
+    "tradicional-americano/af/057"
+   ]
+  },
+  {
+   "titulo": "Large Military Tattoo Flash",
+   "autor": "B. King",
+   "fecha": "1914",
+   "institucion": "Smithsonian American Art Museum",
+   "inventario": "1998.84.22",
+   "url": "https://americanart.si.edu/node/45358",
+   "derechos": "«Unrestricted (Public Domain)»",
+   "af": [
+    "tradicional-americano/af/074"
+   ]
+  },
+  {
+   "titulo": "Tattoo Flash Portfolio",
+   "autor": "«Possibly» Percy Waters o Charles Wagner",
+   "fecha": "c. 1925",
+   "institucion": "The Henry Ford",
+   "inventario": "80.63.2",
+   "url": "https://www.thehenryford.org/collections/explore/artifact/380248",
+   "derechos": "sin declaración de derechos en la ficha: consultar antes de usar",
+   "af": [
+    "tradicional-americano/af/075",
+    "tradicional-americano/af/055"
+   ]
+  },
+  {
+   "titulo": "Tattoo Flash, n.º 9",
+   "autor": "Percy Waters",
+   "fecha": "c. 1920",
+   "institucion": "The Henry Ford",
+   "inventario": "80.63.4",
+   "url": "https://www.thehenryford.org/collections/explore/artifact/380258",
+   "derechos": "sin declaración de derechos en la ficha: consultar antes de usar",
+   "af": [
+    "tradicional-americano/af/075"
+   ]
+  },
+  {
+   "titulo": "Tätowiermusterblatt (rosa atravesada por una daga)",
+   "autor": "No identificado, Dinamarca (iniciales B.W. en la daga)",
+   "fecha": "antes de 1936",
+   "institucion": "Museum Europäischer Kulturen, Staatliche Museen zu Berlin",
+   "inventario": "II A 1226",
+   "url": "https://smb.museum-digital.de/pdf/object/108495.pdf?lang=de",
+   "derechos": "CC BY-NC-SA según la ficha",
+   "af": [
+    "tradicional-americano/af/052"
+   ]
+  },
+  {
+   "titulo": "Tatueringsförlaga (modelos firmados «Tegnet af P. Petersen»)",
+   "autor": "P. Petersen, Dinamarca",
+   "fecha": "sin fecha en la ficha",
+   "institucion": "Sjöhistoriska museet, Estocolmo",
+   "inventario": "SB 1052, SB 1059, SB 1156 y SB 1157",
+   "url": "https://digitaltmuseum.org/011024830508/tatueringsforlaga",
+   "derechos": "CC BY-SA según la ficha",
+   "af": [
+    "tradicional-americano/af/056"
+   ]
+  },
+  {
+   "titulo": "Tatoveringsplakater, ca. 1938 (seis telas de flash)",
+   "autor": "Holger Jürgens («Tattoo-Holger»), Copenhague",
+   "fecha": "c. 1938",
+   "institucion": "Norsk Maritimt Museum, Oslo",
+   "inventario": "NSM.K03281, K03282, K03283, K03285, K03286 y K03287",
+   "url": "https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938",
+   "derechos": "Consultar al museo",
+   "af": [
+    "tradicional-americano/af/056",
+    "tradicional-americano/af/078"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "Sailor Jerry: no se reproducen sus hojas, plantillas, firma, logotipo ni trade dress. «SAILOR JERRY» es marca registrada en Estados Unidos (n.º 2562207), hoy de William Grant & Sons.",
+  "Si la venta del local de Collins incluyó los derechos de su flash está en disputa: razón de más para no copiarlo.",
+  "Ed Hardy: artista vivo; su obra no se copia.",
+  "Hojas con autor o en explotación comercial: no se copian. Las fotos y reediciones de colecciones (Reiter, Shaw, museos) pueden tener derechos propios.",
+  "Plazo en España: vida del autor y 70 años; 80 si murió antes del 7-12-1987. A la obra estadounidense se le aplica su plazo de origen, con ese tope.",
+  "El estilo no tiene dueño. Cada pieza se comprueba: la tabla de B. King (1914; SAAM 1998.84.22) está en dominio público según el museo y otras no. En caso de duda, no se copia. No es asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "media",
+  "aviso": "El flash de época incluye caricaturas raciales y estereotipos de pueblos indígenas y asiáticos: se documentan, no se ofrecen como motivo. Las imágenes religiosas (cruz, Cristo, «Rock of Ages») se usan con su contexto."
+ },
+ "vacios": [
+  "No se ha encontrado el primer uso de «traditional» u «old school» como nombre del estilo; lo de 1989 califica a un tatuador.",
+  "La monografía de Matt Lodder (Yale, 2024; Hoaki, 2025) no se ha leído: se cita lo que dicen sus reseñas.",
+  "Dye (1989), Parry (1933), Morgan (1912) y Modern Primitives (1989) se citan a través de otros autores.",
+  "Las innovaciones atribuidas a Collins solo tienen fuentes de su entorno comercial, y Taylor (2021) las discute.",
+  "No está claro quién tiene los derechos del flash de Collins ni cómo se reparte hoy la marca Ed Hardy.",
+  "No hay medición de negro ni de grosor de línea en piel, solo en flash; y ninguna lámina medida es de Coleman, Dietzel, Rogers, Grimm o Collins.",
+  "La cantidad de sombra del estilo se discute: Osterud la ve escasa y McDade, densa.",
+  "La escuela europea (Copenhague, Hamburgo, Reino Unido) está solo apuntada: de su flash solo se han medido dos manos danesas.",
+  "Varias fechas de vida (Coleman, Rogers, Grimm, Dietzel) dependen de una sola fuente o de fuentes interesadas.",
+  "No se ha comprobado si hay marcas «Sailor Jerry» o «Ed Hardy» registradas en la Unión Europea."
+ ],
+ "fuentes": [
+  {
+   "id": "src:lodder-2015",
+   "apa": "Lodder, M. (2015). The new old style: Tradition, archetype and rhetoric in contemporary Western tattooing. En A. Lepine, M. Lodder y R. McKever (Eds.), Revival: Memories, identities, utopias (pp. 103–119). Courtauld Books Online.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo académico con notas, editado por The Courtauld",
+   "grupo": "lodder",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://repository.essex.ac.uk/17169/1/8.%20LODDER.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lodder-2024",
+   "apa": "Lodder, M. (2024). Tattoos: The untold history of a modern art. Yale University Press. (Ed. en español: Tatuaje. La historia jamás contada de un arte moderno. Hoaki, 2025).",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "monografía de editorial universitaria; no leída, se cita a través de reseñas",
+   "grupo": "lodder",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://yalebooks.yale.edu/book/9780300269390/tattoos/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hogan-2025",
+   "apa": "Hogan, E. (2025, 6 de noviembre). An anchor and a cross [Reseña de Tattoos: The untold history of a modern art, de M. Lodder]. London Review of Books, 47(20).",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "reseña firmada en revista literaria de referencia; sus datos salen del libro de Lodder, de ahí el grupo",
+   "grupo": "lodder",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.lrb.co.uk/the-paper/v47/n20/em-hogan/an-anchor-and-a-cross",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:critic-2025",
+   "apa": "Life stories writ large [Reseña de Tattoos: The untold history of a modern art, de M. Lodder]. (2025, febrero). The Critic.",
+   "anio": 2025,
+   "clase": "B",
+   "motivo_clase": "reseña en revista cultural; la copia leída no muestra la firma y está cortada por suscripción; sus datos salen del libro de Lodder",
+   "grupo": "lodder",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://thecritic.co.uk/issues/february-2025/life-stories-writ-large/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:essex-2024-lodder",
+   "apa": "University of Essex. (2024, 27 de noviembre). Researcher reveals lost story of the «linchpin» of the 20th century tattoo industry [nota de prensa].",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "nota de la universidad del autor sobre su libro; mismo grupo que Lodder",
+   "grupo": "lodder",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.essex.ac.uk/news/2024/11/27/matt-lodder-tattoo-industry-book",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:yeoh-2026",
+   "apa": "Yeoh, B. (2026, 28 de mayo). [Entrevista a Matt Lodder]. Then Do Better.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "entrevista a un historiador del arte en medio ajeno al tatuaje; transcripción con erratas",
+   "grupo": "lodder",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.thendobetter.com/arts/2026/5/28/matt-lodder-on-tattoos-memory-and-the-history-written-on-skin",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schonberger-2005",
+   "apa": "Schonberger, N. (2005). Inking identity: Tattoo design and the emergence of an American industry, 1875 to 1930 [Tesis de máster, University of Delaware].",
+   "anio": 2005,
+   "clase": "B",
+   "motivo_clase": "tesis de máster dirigida en un programa universitario de cultura material",
+   "grupo": "schonberger",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://udspace.udel.edu/server/api/core/bitstreams/52f2cb95-6cf5-4142-b68c-67d55aeaf19f/content",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis doctoral de un tatuador sobre su propia práctica: experiencia publicada, no medición",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:force-2022",
+   "apa": "Force, W. R. (2022). Tattooing in the age of Instagram. Deviant Behavior, 43(4), 415–431. https://doi.org/10.1080/01639625.2020.1801176",
+   "anio": 2022,
+   "clase": "A",
+   "motivo_clase": "artículo revisado por pares; páginas de la versión en línea de 2020",
+   "grupo": "force",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doi.org/10.1080/01639625.2020.1801176",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Serup, J., Kluger, N., y Bäumler, W. (Eds.). (2015). Tattooed skin and health (Current Problems in Dermatology, vol. 48). Karger. [Capítulos de F. Rosenkilde, pp. 21–30, y L. Kristensen, pp. 31–36].",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "volumen académico de dermatología; los dos capítulos de técnica los firman tatuadores daneses",
+   "grupo": "serup",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:roenigk-1971",
+   "apa": "Roenigk, H. H., Jr. (1971). Tattooing: History, technics, complications, removal. Cleveland Clinic Quarterly, 38(4), 179–186.",
+   "anio": 1971,
+   "clase": "A",
+   "motivo_clase": "artículo en revista médica",
+   "grupo": "roenigk",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ccjm.org/content/ccjom/38/4/179.full.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:dye-1989",
+   "apa": "Dye, I. (1989). The tattoos of early American seafarers, 1796–1818. Proceedings of the American Philosophical Society, 133(4), 520–554.",
+   "anio": 1989,
+   "clase": "A",
+   "motivo_clase": "artículo académico; no leído, citado por Lodder",
+   "grupo": "dye",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:vale-1989",
+   "apa": "Vale, V., y Juno, A. (Eds.). (1989). Modern primitives (RE/Search, 12). RE/Search Publications.",
+   "anio": 1989,
+   "clase": "B",
+   "motivo_clase": "libro de entrevistas con autores identificados; no leído, citado por Lodder",
+   "grupo": "re-search",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:morgan-1912",
+   "apa": "Morgan, L. (1912). The modern tattooist. [Editorial sin comprobar].",
+   "anio": 1912,
+   "clase": "A",
+   "motivo_clase": "manual de época; no leído, citado por Schonberger",
+   "grupo": "morgan",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ridinger-2020",
+   "apa": "Ridinger, R. (2020, 17 de febrero). Off the shelf #26: Making their mark: The literature of tattooing. American Library Association, GLBTRT.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "reseña bibliográfica firmada por un bibliotecario",
+   "grupo": "ridinger",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.glbtrt.ala.org/reviews/off-the-shelf-26/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:fletcher-1883",
+   "apa": "Fletcher, R. (1883). Tattooing among civilized people. Judd & Detweiler. (National Library of Medicine, ejemplar digitalizado).",
+   "anio": 1883,
+   "clase": "A",
+   "motivo_clase": "documento de época digitalizado por una biblioteca nacional",
+   "grupo": "fletcher",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101627363-bk",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:smithhoward-1910",
+   "apa": "Smith & Howard. (c. 1910). Tattooing directions [hoja de instrucciones, Boston]. Colección de Derin Bray, reproducida en la web de Eustis Estate.",
+   "anio": 1910,
+   "clase": "A",
+   "motivo_clase": "documento de época: instrucciones de un taller y proveedor de Boston",
+   "grupo": "smith-howard",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://eustis.estate/?p=7768",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:winterthur-doc22",
+   "apa": "Autor no identificado. (c. 1853–1865). Tattoo pattern book [manuscrito]. Winterthur Library, Joseph Downs Collection, Doc. 22.",
+   "anio": 1860,
+   "clase": "A",
+   "motivo_clase": "manuscrito de época en una biblioteca de museo",
+   "grupo": "winterthur",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://digitalcollections.winterthur.org/Documents/Detail/tattoo-pattern-book/32537",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:winterthur-christiansen",
+   "apa": "Christiansen, W. (s. XIX). Tattoo pattern book [manuscrito, Copenhague]. Winterthur Library.",
+   "anio": 1890,
+   "clase": "A",
+   "motivo_clase": "manuscrito de época en una biblioteca de museo; fecha exacta no visible en la ficha",
+   "grupo": "winterthur",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://digitalcollections.winterthur.org/Documents/Detail/tattoo-pattern-book/32435",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:smb-iia1226",
+   "apa": "Autor no identificado. (antes de 1936). Tätowiermusterblatt [pluma y acuarela, Dinamarca]. Museum Europäischer Kulturen, Staatliche Museen zu Berlin, II A 1226.",
+   "anio": 1936,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de museo público",
+   "grupo": "smb",
+   "tipo": "objeto",
+   "idioma": "de",
+   "url": "https://smb.museum-digital.de/pdf/object/108495.pdf?lang=de",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:saam-1998-84-50",
+   "apa": "Autor no identificado. (s. XX). Tattoo flash [seis hojas, pluma y tinta de color sobre cartón; 1998.84.50A–F]. Smithsonian American Art Museum.",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "fichas de objeto de museo público",
+   "grupo": "smithsonian",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://americanart.si.edu/artwork/tattoo-flash-78742",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:saam-1998-84-22",
+   "apa": "King, B. (1914). Large military tattoo flash [esmalte sobre tabla; 1998.84.22]. Smithsonian American Art Museum.",
+   "anio": 1914,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de museo público",
+   "grupo": "smithsonian",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://americanart.si.edu/node/45358",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:saam-2020",
+   "apa": "Smithsonian American Art Museum. (2020, 20 de agosto). A revolution in tattooing [Smithsonian Snapshot].",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "texto de museo público sobre un equipo de tatuar de su colección",
+   "grupo": "smithsonian",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://dashboard.si.edu/es/node/639739",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:henryford-80-63-2",
+   "apa": "The Henry Ford. (s. f.). Tattoo flash portfolio, circa 1925 [80.63.2].",
+   "anio": 1925,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de museo",
+   "grupo": "henryford",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.thehenryford.org/collections/explore/artifact/380248",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:henryford-80-63-4",
+   "apa": "Waters, P. (c. 1920). Tattoo flash, n.º 9 [80.63.4]. The Henry Ford.",
+   "anio": 1920,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de museo",
+   "grupo": "henryford",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.thehenryford.org/collections/explore/artifact/380258",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:gallerneaux-2014",
+   "apa": "Gallerneaux, K. (2014, 10 de octubre). An artist with the needles. The Henry Ford.",
+   "anio": 2014,
+   "clase": "A",
+   "motivo_clase": "artículo de una conservadora sobre el fondo de su museo",
+   "grupo": "henryford",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.thehenryford.org/collections/explore/articles/tatoo-history-at-thf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:museumwales-knight",
+   "apa": "Amgueddfa Cymru – Museum Wales. (s. f.). Knight, Jessie [ficha de autora; fondo F2021.21].",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo nacional",
+   "grupo": "amgueddfa",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://museum.wales/collections/online/agent/88cf1076-3f19-365f-978f-4f30c2f39faf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hne-ms068",
+   "apa": "Historic New England. (s. f.). Tattoo collection, 1890–2022 (MS068; GUSN-360134) [guía de archivo].",
+   "anio": 2022,
+   "clase": "A",
+   "motivo_clase": "guía de archivo de una institución patrimonial",
+   "grupo": "hne",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.historicnewengland.org/explore/collections-access/capobject/?refd=MS068",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:willozegnor-2020",
+   "apa": "Willoz-Egnor, J. (2020, 29 de octubre). Tattooing… a dead art? The Mariners’ Museum and Park.",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "artículo de una conservadora sobre el fondo de su museo",
+   "grupo": "marinersmuseum",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.marinersmuseum.org/2020/10/tattooinga-dead-art/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:lacma-227739",
+   "apa": "Hardy, D. E. (2007). Moniker [litografía; M.2017.310.123]. Los Angeles County Museum of Art.",
+   "anio": 2007,
+   "clase": "A",
+   "motivo_clase": "ficha de objeto de museo",
+   "grupo": "lacma",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://collections.lacma.org/object/227739",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:oreilly-1891",
+   "apa": "O’Reilly, S. F. (1891). Tattooing-machine (U.S. Patent No. 464,801). U.S. Patent Office.",
+   "anio": 1891,
+   "clase": "A",
+   "motivo_clase": "patente",
+   "grupo": "uspto",
+   "tipo": "patente",
+   "idioma": "en",
+   "url": "https://patents.google.com/patent/US464801",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:wagner-1904",
+   "apa": "Wagner, C. (1904). Tattooing device (U.S. Patent No. 768,413). U.S. Patent Office.",
+   "anio": 1904,
+   "clase": "A",
+   "motivo_clase": "patente",
+   "grupo": "patente-wagner",
+   "tipo": "patente",
+   "idioma": "en",
+   "url": "https://patents.google.com/patent/US768413",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:waters-1929",
+   "apa": "Waters, P. (1929). Electric tattooing device (U.S. Patent No. 1,724,812). U.S. Patent Office.",
+   "anio": 1929,
+   "clase": "A",
+   "motivo_clase": "patente",
+   "grupo": "patente-waters",
+   "tipo": "patente",
+   "idioma": "en",
+   "url": "https://patents.google.com/patent/US1724812",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nyhs-2017",
+   "apa": "New-York Historical Society. (2017). Tattooed New York [nota de prensa y textos de la exposición, 3 feb.–30 abr. 2017; reproducidos en Art Blart].",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "texto de un museo de historia, leído en la reproducción de un blog de arte",
+   "grupo": "nyhs",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://artblart.com/tag/the-original-tattooed-lady/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mam-2013",
+   "apa": "Milwaukee Art Museum. (2013). Tattoo: Flash art of Amund Dietzel [página de la exposición, 3 jul.–13 oct. 2013].",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "página de exposición de museo; la colección es de Jon Reiter",
+   "grupo": "reiter-mam",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://mam.org/exhibitions/amund-dietzel/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:strini-2013",
+   "apa": "Strini, T. (2013, 20 de julio). Tattoo art history at the Milwaukee Art Museum. Urban Milwaukee.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "crítica firmada en prensa local; sus datos salen de la exposición del MAM",
+   "grupo": "reiter-mam",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://urbanmilwaukee.com/2013/07/20/tattoo-art-history-at-the-milwaukee-art-museum/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:osterud-2026",
+   "apa": "Osterud, A. K. (entrevistada). (2026, 31 de julio). How Milwaukee changed tattoo history [episodio y transcripción]. En The Look Back. PBS Wisconsin.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "historiadora entrevistada en televisión pública; la transcripción no rotula a quien habla",
+   "grupo": "osterud-pbs",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "https://mmingest.pbswi.wisc.edu/Education/6TLB0401.web.txt",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:famsf-2019",
+   "apa": "Fine Arts Museums of San Francisco. (2019). The de Young announces first-ever museum retrospective of renowned tattoo icon Ed Hardy [nota de prensa].",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "nota de prensa de museo",
+   "grupo": "famsf",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.famsf.org/press-room/de-young-announces-first-ever-museum-retrospective-renowned-tattoo-icon-ed-hardy",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:miller-2018",
+   "apa": "Miller, R. N. (2018, 24 de julio). Tattoos and taboos: New CJM exhibit features famed Jewish body artist. J. The Jewish News of Northern California.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en prensa ajena al tatuaje",
+   "grupo": "miller-cjm",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.jweekly.com/2018/07/24/tattoos-and-taboos-new-cjm-exhibit-features-famed-jewish-body-artist/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:stlouismag-2021",
+   "apa": "Who was St. Louis’ first professional tattoo artist? (2021, 11 de enero). St. Louis Magazine.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "revista local ajena al tatuaje",
+   "grupo": "stlouismag",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.stlmag.com/history/st-louis-sage/who-was-st-louis%E2%80%99-first-professional-tattoo-artist/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:oatman-2012",
+   "apa": "Oatman-Stanford, H. (2012, 10 de diciembre). The nautical roots of the modern tattoo. Collectors Weekly.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en revista de coleccionismo",
+   "grupo": "collectorsweekly",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.collectorsweekly.com/articles/the-nautical-roots-of-the-modern-tattoo/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:everett-2017",
+   "apa": "Everett, S. (2017, 20 de junio). Grimm’s wonderland. Lift Trucks Project.",
+   "anio": 2017,
+   "clase": "C",
+   "motivo_clase": "espacio de arte que expone las piezas de las que habla",
+   "grupo": "lift-trucks",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://www.ltproject.com/201754grimms-wonderland",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hudnall-2022",
+   "apa": "Hudnall, D. (2022, 7 de julio). In midtown Kansas City, a legend of the tattoo trade finds a permanent home. The Kansas City Star.",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "prensa generalista, apoyada en el museo familiar de los Grimm",
+   "grupo": "familia-grimm",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.aol.com/midtown-kansas-city-legend-tattoo-100000510.html",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:chesler-2016",
+   "apa": "Chesler, J. (2016, 2 de marzo). [Bert Grimm y Outer Limits Tattoo]. OC Weekly.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "prensa local, apoyada en el estudio heredero del local de Grimm",
+   "grupo": "outer-limits",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.ocweekly.com/?p=21375",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:cohen-2017",
+   "apa": "Cohen, M. (2017, 2 de marzo). The history of tattooing in NYC — and its 36-year ban. 6sqft.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "artículo firmado en revista de ciudad",
+   "grupo": "cohen",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.6sqft.com/the-history-of-tattooing-in-nyc-and-its-36-year-ban/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:smith-2021",
+   "apa": "Smith, G. (2021, 2 de febrero). [Loud, Naked & In Three Colors: The Liberty Boys & The History of Tattooing in Boston]. Antiques and The Arts Weekly.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "artículo firmado en semanario de antigüedades, sobre el libro de D. Bray y M. Hodges",
+   "grupo": "bray-hodges",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://antiquesandthearts.com/loud-naked-in-three-colors-the-liberty-boys-the-history-of-tattooing-in-boston",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nhhc-sf",
+   "apa": "Naval History and Heritage Command. (s. f.). Sailor’s tattoos.",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "archivo histórico oficial de la Armada de EE. UU.",
+   "grupo": "nhhc",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.history.navy.mil/browse-by-topic/heritage/customs-and-traditions0/sailor-s-tattoos.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:sonder-2019",
+   "apa": "Sonder, L. (2019, 16 de julio). Sea stories on the skin: A brief consideration of maritime tattoos. National Park Service.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "texto firmado de un parque histórico nacional",
+   "grupo": "nps",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://www.nps.gov/safr/blogs/sea-stories-on-the-skin-a-brief-consideration-of-maritime-tattoos.htm",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rasmussen-2010",
+   "apa": "Rasmussen, P. (2010, 22 de julio). Hori Smoku Sailor Jerry [reseña]. KQED Arts.",
+   "anio": 2010,
+   "clase": "B",
+   "motivo_clase": "reseña firmada en medio público, sobre un documental producido por la marca y tras un pase promocional",
+   "grupo": "circulo-hardy-collins",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://kqed.org/arts/31163/hori_smoku_sailor_jerry",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mifflin-2013",
+   "apa": "Mifflin, M. (2013, 25 de agosto). Hate the brand, love the man: Why Ed Hardy matters. Los Angeles Review of Books.",
+   "anio": 2013,
+   "clase": "B",
+   "motivo_clase": "reseña firmada de la autobiografía de Hardy; parafrasea su relato",
+   "grupo": "larb",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://lareviewofbooks.org/article/hate-the-brand-love-the-man-why-ed-hardy-matters/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:quakercity-sf",
+   "apa": "Quaker City Mercantile. (s. f.). The story of Sailor Jerry.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "agencia cofundadora de la marca: habla de su propio trabajo",
+   "grupo": "circulo-hardy-collins",
+   "tipo": "fabricante",
+   "idioma": "en",
+   "url": "https://quakercitymercantile.com/work/the-story-of-sailor-jerry/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:taylor-2021",
+   "apa": "Taylor, C. (2021, 11 de agosto). Ed Hardy went to Japan and brought back a myth. Defector.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado en medio ajeno al tatuaje; su testigo, K. Hellenbrand, es parte en la disputa",
+   "grupo": "taylor",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://defector.com/ed-hardy-went-to-japan-and-brought-back-a-myth",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:staradvertiser-2012",
+   "apa": "[Reportaje sobre la exposición Tattoo Honolulu, Honolulu Museum of Art]. (2012, fecha deducida). Honolulu Star-Advertiser.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "prensa generalista; cita a una programadora del museo",
+   "grupo": "staradvertiser",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://staradvertiser.com/?p=348021",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:wittmann-2019",
+   "apa": "Wittmann, O. (Ed.). (2019). Christian Warlich: Tattoo flash book. Prestel. [Muestra de las pp. 75–85].",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "edición de un historiador del arte en editorial ajena al tatuaje; leída solo una muestra",
+   "grupo": "wittmann",
+   "tipo": "libro",
+   "idioma": "de",
+   "url": "https://www.lehmanns.ch/media/87216469",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:zdf-2019",
+   "apa": "Christian Warlich: Tätowierer [galería]. (2019, 27 de noviembre). ZDFheute.",
+   "anio": 2019,
+   "clase": "B",
+   "motivo_clase": "televisión pública; se apoya en la exposición comisariada por Wittmann",
+   "grupo": "wittmann",
+   "tipo": "prensa",
+   "idioma": "de",
+   "url": "https://www.zdfheute.de/bilder/christian-warlich-taetowierer-fotos-100.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:roedel-2022",
+   "apa": "Rödel, D.-B. (2022, 11 de julio). Looking back in tattoo history [entrevista a O. Wittmann]. Tattoo Life.",
+   "anio": 2022,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "wittmann",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.tattoolife.com/looking-back-in-tattoo-history/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hmdb-2016",
+   "apa": "Bowery Alliance of Neighbors. (2016). Birthplace of modern tattooing! [placa]. Historical Marker Database, 132310.",
+   "anio": 2016,
+   "clase": "C",
+   "motivo_clase": "placa de una asociación vecinal con texto de una tatuadora",
+   "grupo": "myles",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.hmdb.org/m.asp?m=132310",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattooarchive-wagner",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Charlie Wagner.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattooarchive.com/history/wagner_charlie.php",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattooarchive-oreilly",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Samuel O’Reilly.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattooarchive.com/history/oreilly_samuel.php",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattooarchive-alberts",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Lewis «Lew the Jew» Alberts.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattooarchive.com/history/alberts_lew_the_jew.php",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattooarchive-hull",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Mildred Hull.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattooarchive.com/history/hull_mildred.php",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattooarchive-dietzel",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Amund Dietzel.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattooarchive.com/history/dietzel_amund.php",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattooarchive-coleman",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). August «Cap» Coleman.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattooarchive.com/history/coleman_august_cap.php",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattooarchive-grimm",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Bert Grimm.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattooarchive.com/history/grimm_bert.php",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattooarchive-rogers",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Paul Rogers.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattooarchive.com/history/rogers_paul.php",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattooarchive-waters",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Percy Waters.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattooarchive.com/history/waters_percy.php",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattooarchive-pigment",
+   "apa": "Tattoo Archive [Eldridge, C. W., Cohen, H., y McKay, E.]. (s. f.). Pigment.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "archivo privado del sector (C. W. Eldridge); todas sus fichas cuentan como una sola fuente",
+   "grupo": "tattoo-archive",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://tattooarchive.com/history/pigment.php",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:nyc-1997",
+   "apa": "City of New York, Mayor’s Press Office. (1997, 12 de marzo). [Audiencia sobre la Introduction 832-A, Tattoo Regulation Act] (Release 128-97).",
+   "anio": 1997,
+   "clase": "A",
+   "motivo_clase": "documento oficial del ayuntamiento",
+   "grupo": "ayuntamiento-ny",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.nyc.gov/html/om/html/97/sp128-97.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:grossman-1966",
+   "apa": "Grossman v. Baumgartner, 17 N.Y.2d 345 (N.Y. 1966).",
+   "anio": 1966,
+   "clase": "A",
+   "motivo_clase": "sentencia",
+   "grupo": "tribunal-ny",
+   "tipo": "sentencia",
+   "idioma": "en",
+   "url": "https://www.leagle.com/decision/196636217ny2d3451309",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2021",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2021, 3 de diciembre). Entrada en aplicación del Reglamento 2020/2081 que restringe el uso de determinadas sustancias en tintas para tatuaje o maquillaje permanente (COS 9/2021).",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "nota oficial de la autoridad sanitaria",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/notasinformativas/cosmeticos-cuidado-personal/entrada-en-aplicacion-del-reglamento-2020-2081-que-restringe-el-uso-de-determinadas-sustancias-en-tintas-para-tatuaje-o-maquillaje-permanente/",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual.",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.juntadeandalucia.es/cultura/archivos_html/sites/default/contenidos/archivos/ahpmalaga/documentos/19960412-1-RDL_LPI",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:justia-75716126",
+   "apa": "SAILOR JERRY, Serial No. 75716126, Reg. No. 2562207 [registro de la USPTO]. Justia Trademarks.",
+   "anio": 2002,
+   "clase": "A",
+   "motivo_clase": "registro oficial de marca",
+   "grupo": "uspto",
+   "tipo": "registro",
+   "idioma": "en",
+   "url": "https://trademarks.justia.com/757/16/sailor-75716126.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:nkcollins-2020",
+   "apa": "N.K. Collins, LLC v. William Grant & Sons, Inc., 472 F. Supp. 3d 806 (D. Haw. 2020).",
+   "anio": 2020,
+   "clase": "A",
+   "motivo_clase": "sentencia",
+   "grupo": "tribunal-hawai",
+   "tipo": "sentencia",
+   "idioma": "en",
+   "url": "https://leagle.com/decision/infdco20200720768",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:hawaii-2021",
+   "apa": "Estado de Hawái. (2021). Act 37 (S.B. 714), Relating to publicity rights.",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "ley",
+   "grupo": "estado-hawai",
+   "tipo": "ley",
+   "idioma": "en",
+   "url": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2021/SLH2021_Act37.pdf",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:brittain-2020",
+   "apa": "Brittain, B. (2020, 24 de septiembre). Sailor Jerry’s heirs settle claims against same-named rum maker. Bloomberg Law.",
+   "anio": 2020,
+   "clase": "B",
+   "motivo_clase": "prensa jurídica firmada",
+   "grupo": "bloomberg",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://news.bloomberglaw.com/ip-law/sailor-jerrys-heirs-settle-claims-against-same-named-rum-maker",
+   "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:sec-iconix-2012",
+   "apa": "Iconix Brand Group. (2012). Form 10-K, ejercicio 2011. U.S. Securities and Exchange Commission.",
+   "anio": 2012,
+   "clase": "A",
+   "motivo_clase": "informe anual registrado ante el supervisor bursátil",
+   "grupo": "iconix",
+   "tipo": "registro",
+   "idioma": "en",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000857737/000114420412011985/v245291_10k.htm",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:belgum-2011",
+   "apa": "Belgum, D. (2011, 27 de abril). Iconix acquires majority of Ed Hardy license. California Apparel News.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "prensa económica firmada",
+   "grupo": "apparelnews",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.apparelnews.net/news/2011/apr/27/iconix-acquires-majority-of-ed-hardy-license/",
+   "acceso": "2026-12-12"
+  },
+  {
+   "id": "src:norskmaritimt-jurgens",
+   "apa": "Norsk Maritimt Museum. (s. f.). *Tatoveringsplakater, ca. 1938* [Seis láminas de flash de Holger Jürgens, NSM.K03287 y otras]. DigitaltMuseum. https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "Catálogo de museo sobre su propia colección.",
+   "grupo": "norskmaritimt",
+   "tipo": "museo",
+   "idioma": "no",
+   "url": "https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "tradicional-americano/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Traditional» y «old school» son nombres puestos a posteriori: así se llama hoy a un repertorio occidental anterior.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 104, 112 y 116-117",
+     "interesada": false
+    },
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta que empieza «Sure, so what we now call old school»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Ed Hardy se llama «old-school tattooer» en una entrevista de 1989 y anuncia el «new old style» en una carta de 1990; el estilo vuelve en los años 90 y 2000, según Lodder.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 103-105 y notas 4-6",
+     "interesada": false
+    },
+    {
+     "fuente": "src:vale-1989",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 60, según Lodder (2015), nota 6; no leído",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Flash», el nombre de las hojas de diseños, viene de la jerga de feria: lo que salta a la vista.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 59, nota 86 (cita a McCabe)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ridinger-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Reiter (2010): «rooted in the carnival trade»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/004",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Los registros de marineros estadounidenses de 1796 a 1818 ya recogen tatuajes del mar, del amor, patrióticos, de animales y de flores.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 106-107, sobre Dye (1989)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:dye-1989",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "pp. 520-554; no leído",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/005",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "Un cuaderno de diseños anónimo de mediados del siglo XIX, guardado en Winterthur, reúne temas patrióticos, religiosos, amorosos y marineros, dibujados en rojo y azul.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:winterthur-doc22",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto: descripción y temas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 44-46 (Doc. 22, c. 1865)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/006",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "A Martin Hildebrandt, inmigrante alemán, se le suele llamar primer tatuador profesional: de la ciudad de Nueva York, según la New-York Historical Society; de Occidente, según la reseña del libro de Lodder (2024).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Hildebrandt",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 47",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyhs-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de prensa, «Exhibition highlights»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lodder-2024",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "no leído; es la base de la reseña",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/007",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Hildebrandt tenía negocio de tatuaje en Nueva York en 1859.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nyhs-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de prensa, «Exhibition highlights»: «as early as 1859»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el directorio de Nueva York de 1859",
+     "interesada": false
+    },
+    {
+     "fuente": "src:winterthur-doc22",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "lo nombra como tatuador en la ciudad hacia 1853-1860",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lodder-2024",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "no leído; es la base de la reseña",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/008",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Hildebrandt aprendió a tatuar de otro marinero mientras servía en la Armada estadounidense, en la década de 1840.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Hildebrandt",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El marinero fue la base del primer negocio del tatuaje en Estados Unidos, pero no su único cliente: hacia 1876 ya se tatuaban hombres y mujeres de clase alta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 46 y 49-51",
+     "interesada": false
+    },
+    {
+     "fuente": "src:saam-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los tatuadores de la costa este",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Hildebrandt y sobre la clientela de finales del XIX",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/010",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Según Lodder, los archivos agrandan el papel del marinero porque registran sobre todo cuerpos vigilados, como los de marineros y presos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yeoh-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el registro histórico: «surveilled populations»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/011",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Según una reseña del libro de Lodder (2024), la guerra de 1914-1918 multiplicó los estudios en Gran Bretaña, y el paso de clientes ricos a otros más modestos, del siglo XIX al XX, hizo los diseños más pequeños y baratos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:critic-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre la guerra y la clientela: «designs grew smaller, cheaper»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lodder-2024",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "no leído; es la base de la reseña",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/012",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "O’Reilly obtuvo en 1891 la primera patente estadounidense de máquina de tatuar (US 464,801), que adapta la pluma eléctrica de Edison; siguieron Wagner (US 768,413, 1904) y Waters (US 1,724,812, 1929).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:oreilly-1891",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "concedida el 8-12-1891",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wagner-1904",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "concedida el 23-08-1904",
+     "interesada": false
+    },
+    {
+     "fuente": "src:waters-1929",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "concedida el 13-08-1929",
+     "interesada": false
+    },
+    {
+     "fuente": "src:saam-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre O’Reilly",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 72-74",
+     "interesada": false
+    },
+    {
+     "fuente": "src:gallerneaux-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la máquina",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre O’Reilly y Edison",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/013",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El n.º 11 de Chatham Square, en el Bowery de Nueva York, fue el local de Samuel O’Reilly y, tras su muerte (1908 o 1909), el de Charlie Wagner, hasta 1953.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 56",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hmdb-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la placa (muerte en 1908)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-oreilly",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica (muerte en 1909)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-wagner",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/014",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El flash circulaba por puertos, ferias y museos de rarezas, y a comienzos del siglo XX ya se vendía por correo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 52-63 y 80-81",
+     "interesada": false
+    },
+    {
+     "fuente": "src:gallerneaux-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "venta por correo, c. 1918-1939",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 106",
+     "interesada": false
+    },
+    {
+     "fuente": "src:saam-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "tatuadores itinerantes entre puertos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/015",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Los tatuadores copiaban los diseños unos de otros por rutina; por eso el origen de muchos no se puede fijar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 105-107",
+     "interesada": false
+    },
+    {
+     "fuente": "src:sonder-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre las hojas de flash",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/016",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Nueva York prohibió tatuar de 1961 a 1997; la ciudad lo justificó con un brote de hepatitis B.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nyc-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "intervención del alcalde en la audiencia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:grossman-1966",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sección 181.15 del código sanitario",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cohen-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre la prohibición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyhs-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la prohibición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre 1961",
+     "interesada": false
+    },
+    {
+     "fuente": "src:essex-2024-lodder",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre el Tattoo Club of America, 1963",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/017",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tatuaje estuvo prohibido en Massachusetts de 1962 a 2000 y en Milwaukee de 1967 a 1998.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hne-ms068",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota histórica de la guía (Massachusetts)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:smith-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la prohibición (Massachusetts)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:strini-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la prohibición (Milwaukee)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mam-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "1 de julio de 1967 (Milwaukee)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación: «from 1967 all the way until the late 1990s»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-dietzel",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "prohibición de 1967 (Milwaukee)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/018",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Museos de Milwaukee (2013), Nueva York (2017), San Francisco (2018) y Hamburgo (2019-2020) han dedicado exposiciones a tatuadores de esta tradición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mam-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y fechas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyhs-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y fechas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miller-2018",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "datos de la exposición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:zdf-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "datos de la exposición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/019",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Lew «the Jew» Alberts (n. 1880) estudió diseño de papel pintado y trabajó con Charlie Wagner en Nueva York.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:miller-2018",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafos biográficos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-alberts",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos biográficos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 56-57 (trabajo con Wagner)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/020",
+   "seccion": "maestros",
+   "tipo": "leyenda",
+   "texto": "A Alberts se le atribuye haber desarrollado y popularizado el flash; el Tattoo Archive lo da por leyenda y recoge la versión contraria de Bert Grimm.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nyhs-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "sección sobre el flash: «developed and popularised by Lew Alberts»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-alberts",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el rediseño del flash",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "tradicional-americano/af/021",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Percy Waters (1888-1952) vendía desde Detroit, por catálogo, hojas de flash, máquinas y pigmentos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:gallerneaux-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía y venta por correo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 74 y 80 (catálogo de 1925)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-waters",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/022",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Mildred Hull tuvo estudio propio en el n.º 16 del Bowery, en Nueva York, entre los años 30 y 40.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Hull: estudio en el Bowery, años 40",
+     "interesada": false
+    },
+    {
+     "fuente": "src:nyhs-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de prensa: «first and only» tatuadora del Bowery",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-hull",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica: 16 Bowery, años 30",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hmdb-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la placa (1939)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/023",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Amund Dietzel, marinero noruego, se instaló en Milwaukee en 1912 o 1913.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mam-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía (1913)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:strini-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía (1913)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«worked in Milwaukee from 1912»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-dietzel",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica (1913; estable desde 1919)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/024",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "El museo de Milwaukee fecha a Dietzel en 1891-1974 y Strini, en 1890-1973; su flash es sobre todo náutico y patriótico, en piezas pequeñas para antebrazo o bíceps.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mam-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fechas de vida: 1891-1974",
+     "interesada": false
+    },
+    {
+     "fuente": "src:strini-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fechas de vida y descripción: «badges fit for forearm or bicep»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/025",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "August «Cap» Coleman tatuaba en Norfolk (Virginia) hacia 1918; en 1936 The Mariners’ Museum le compró tintas, plantillas, agujas y máquinas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:willozegnor-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Coleman y la compra de julio de 1936",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-coleman",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/026",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Según el Tattoo Archive, Cap Coleman vivió de c. 1884 a 1973 y Paul Rogers, de 1905 a 1990; Rogers trabajó con Coleman y con Spaulding, y construyó máquinas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattooarchive-coleman",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-rogers",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/027",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Bert Grimm tatuó en St. Louis desde los años 20 y en Long Beach (California) desde los 50.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stlouismag-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre Market Street y 22 Chestnut",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-grimm",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica",
+     "interesada": false
+    },
+    {
+     "fuente": "src:everett-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo biográfico",
+     "interesada": false
+    },
+    {
+     "fuente": "src:chesler-2016",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "historia del local",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/028",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Bert Grimm vivió de 1900 a 1985, según prensa apoyada en su familia y en el estudio heredero de su local.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hudnall-2022",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafos biográficos",
+     "interesada": true
+    },
+    {
+     "fuente": "src:chesler-2016",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafos biográficos",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "tradicional-americano/af/029",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Paul Rogers dibujó flash: hay hojas suyas en la colección de Jonathan Shaw.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ridinger-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Shaw (2016)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-rogers",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "ficha biográfica; no menciona flash",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/030",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Norman K. Collins, «Sailor Jerry» (1911-1973), tuvo estudio en Honolulu y fue maestro de Ed Hardy.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ridinger-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre las cartas de Collins (1911-1973)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:staradvertiser-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaraciones de Gina Caruso",
+     "interesada": false
+    },
+    {
+     "fuente": "src:taylor-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«star pupil»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mifflin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Collins",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rasmussen-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía (murió en 1973)",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/031",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Un artículo de Ed Hardy en Tattootime (1982) ayudó a fijar la fama de Collins como tatuador arquetípico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 111",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/032",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "La fusión con lo japonés, los colores nuevos y la esterilización que se atribuyen a Collins salen del entorno de la marca; Taylor (2021) cuestiona ese relato.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rasmussen-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre las innovaciones de Collins",
+     "interesada": true
+    },
+    {
+     "fuente": "src:mifflin-2013",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "parafrasea a Hardy: color y mezcla con lo japonés",
+     "interesada": false
+    },
+    {
+     "fuente": "src:staradvertiser-2012",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "tintes y tecnología, según Caruso",
+     "interesada": false
+    },
+    {
+     "fuente": "src:taylor-2021",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "testimonio de K. Hellenbrand",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "tradicional-americano/af/033",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Ed Hardy (n. 1945) editó buena parte del archivo clásico, en la revista Tattootime y en la editorial Hardy Marks.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 104-105 y notas 4-5",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ridinger-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Collins (Hardy Marks, 1994)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mifflin-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fundación de Tattootime",
+     "interesada": false
+    },
+    {
+     "fuente": "src:famsf-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pie de foto: «American, b. 1945»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:lacma-227739",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del objeto: «born 1945»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/034",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "En los años 90, Hardy y Mike Malone licenciaron el arte de Collins con una agencia de Filadelfia, origen de Sailor Jerry Ltd.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:taylor-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la licencia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:quakercity-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la fundación",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/035",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Jessie Knight llevó desde 1927 el estudio de su padre, en Barry (Gales).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:museumwales-knight",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía de la autora",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hogan-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Knight",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/036",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El cuaderno de diseños de W. Christiansen (Copenhague, siglo XIX), guardado en Winterthur, dibuja en rojo y azul motivos corrientes, con emblemas daneses y estadounidenses.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:winterthur-christiansen",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto y página de la colección",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/037",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Christian Warlich (1891-1964) fue tabernero y tatuador en St. Pauli, Hamburgo; hacia 1930 él y Karl Finke llevaban los únicos estudios estables del barrio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:wittmann-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 75 y 80",
+     "interesada": false
+    },
+    {
+     "fuente": "src:zdf-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:roedel-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas de Wittmann",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/038",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El contorno del tradicional, tal como se hace hoy, es negro, marcado y grueso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104: «thick, black lines»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 62: «bold black outlines»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/039",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El grosor del contorno es, en general, uniforme.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el estilo: «generally uniform line outlines»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/040",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "El flash antiguo no siempre es de trazo grueso: Lodder ve «thicker, heavier and more sparse» las líneas de Hardy (1990) frente a las de Dietzel (c. 1916) en un motivo similar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 108-109, figs. 5.2 y 5.3",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El color se aplica plano y en bloque.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 104: «heavy blocks of colour»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el estilo: «very flat colors»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/042",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La paleta clásica es corta: cuatro o cinco colores.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 63: «limited to four or five colours»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea: «traditional four»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el estilo: «limited color palette»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/043",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Osterud nombra cuatro colores del estilo: verde, amarillo, rojo y azul.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/044",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "En el tatuaje estadounidense anterior a la máquina eléctrica dominaban el azul y el rojo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 50",
+     "interesada": false
+    },
+    {
+     "fuente": "src:winterthur-doc22",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto: dibujos en rojo y azul; es papel, no piel",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/045",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Negro, rojo, verde, amarillo y marrón constan como pigmentos de tatuaje en Estados Unidos en el siglo XX.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:roenigk-1971",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 180, tabla de pigmentos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattooarchive-pigment",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre el orden de aparición y el catálogo de Waters",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/046",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "El Reglamento (UE) 2020/2081 restringe sustancias en las tintas de tatuaje desde el 4-01-2022.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "nota COS 9/2021",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/047",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El contorno y la sombra se hacen en negro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:smithhoward-1910",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«always used for the outlines and shading in all designs»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rasmussen-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre Cap Coleman: «black shading»",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/048",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El sombreado del tradicional es escaso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el estilo: «not a lot of shading»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "p. 62: «heavy block/whip shading»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "tradicional-americano/af/049",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El whip shading, una sombra de acabado entrecortado, es recurso de quienes trabajan hoy el estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 115-116",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 55-56 y 62",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/050",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El orden de trabajo es contorno, negro y sombra, y después color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kristensen, p. 33, pie de la fig. 3",
+     "interesada": false
+    },
+    {
+     "fuente": "src:smithhoward-1910",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "instrucciones, de principio a fin",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 54-57",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 71 (sobre Morgan, 1912)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/051",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Junto a la pieza pequeña hay espaldas clásicas, como las completas de Bert Grimm o la que diseñó «Sailor» George Fosdick.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:everett-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«both full back pieces»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oatman-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pie de foto de Captain Elvy: «his beautiful back piece»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 55 (tarifas de espalda de Getchell)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/052",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El repertorio habitual reúne golondrina, ancla, estrella náutica, barco, águila, bandera, pin-up, rosa, corazón, calavera, pantera, serpiente, daga y la leyenda «HOLD FAST».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 63",
+     "interesada": false
+    },
+    {
+     "fuente": "src:gallerneaux-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de motivos del cuaderno de Waters",
+     "interesada": false
+    },
+    {
+     "fuente": "src:oatman-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "motivos navales comunes, con «Hold Fast»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:sonder-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "motivos comunes y «HOLD FAST»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:strini-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "motivos del flash de Dietzel",
+     "interesada": false
+    },
+    {
+     "fuente": "src:smb-iia1226",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "rosa atravesada por una daga",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/053",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Mar, patria, amor y suerte son ejes del repertorio clásico; los tres primeros ya constan en el siglo XIX.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fletcher-1883",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 8: barcos, «patriotic symbols, and amorous devices»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 15-28 (la suerte, p. 24)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:gallerneaux-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de motivos: patrióticos, corazones, barcos y suerte",
+     "interesada": false
+    },
+    {
+     "fuente": "src:ridinger-2020",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Parry (1933): patria y amor",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/054",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La tradición marinera da 5.000 millas náuticas a cada golondrina y protección contra el ahogamiento al cerdo y el gallo; es saber oral y no prueba la intención de quien lo lleva.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nhhc-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción («largely non-academic») y entradas de cada motivo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:sonder-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "significados y razones para tatuarse",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/055",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El muestrario 80.63.2 de The Henry Ford incluye una caricatura racista de una persona negra (imagen THF232908).",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "tradicional-americano/af/056",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "En 101 diseños de flash de cinco manos, dos danesas, el negro ocupa de mediana entre el 9 y el 13 % según la mano (media, 10,5; intervalo, 8,7–12,4). La mitad de los diseños queda entre el 6 y el 14 %.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "tradicional-americano/af/057",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "En papel, el contorno mide de mediana 0,42 mm en Clark & Sellers y 0,57 mm en las hojas del SAAM; en las cuatro manos medidas va de 6 a 9 milésimas de la raíz del área. No equivale a una aguja.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "tradicional-americano/af/058",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Rosenkilde, tatuador danés, da el #12 (0,35 mm) como calibre más usado y el #10 (0,30 mm) para línea; antes lo común eran 3 agujas para línea y 7 para color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Rosenkilde, pp. 29-30",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/059",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Para línea se publican agrupaciones redondas de 3 a 15 agujas, sin distinguir estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Rosenkilde, p. 26, fig. 9 (hasta 15)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 54-55 (de 3 a 14)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/060",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "El manual estadounidense de Morgan (1912) aconseja, para tatuar a mano, de 6 a 8 puntas en el contorno y de 10 a 12 en el color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 71",
+     "interesada": false
+    },
+    {
+     "fuente": "src:morgan-1912",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 42, según Schonberger; no leído",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/061",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Al diseñar se recomienda dejar 1,5 mm o más entre líneas: convención publicada, no medida, y válida para cualquier estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 163: «around 1.5mm or more between lines»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/062",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Taller Ruthless: contorno con 7RL-14RL y detalle con 3RL-5RL.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "tradicional-americano/af/063",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "El contorno es continuo y cierra las formas; el color va saturado, a capa completa, y admite transiciones.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "tradicional-americano/af/064",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "El motivo es único y frontal, de silueta simple y legible a distancia, en cualquier formato; un tema ajeno al repertorio no queda excluido.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "tradicional-americano/af/065",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Conviene revisar, sin rechazar, la pieza donde dominan línea fina o modulada, pasteles o volumen realista, detalle que resta lectura o un fondo continuo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "tradicional-americano/af/066",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "El neotradicional parte del tradicional: conserva la línea marcada y añade paleta amplia y sombra según la luz.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61",
+     "interesada": false
+    },
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea: «another extension of the old ways»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/067",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El flash estadounidense incorpora dragones, geishas y otros motivos de origen japonés desde finales del siglo XIX.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schonberger-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 28-33",
+     "interesada": false
+    },
+    {
+     "fuente": "src:gallerneaux-2014",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "dragones en el cuaderno de Waters",
+     "interesada": false
+    },
+    {
+     "fuente": "src:strini-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "obra temprana de Dietzel: «ornate, Japanese style»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/068",
+   "seccion": "relaciones",
+   "tipo": "tecnica",
+   "texto": "Según McDade, el japonés se ordena por la composición y el flujo con el cuerpo, y el new school deforma la figura y varía más el grosor de línea que el tradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 60-61",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/069",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "«SAILOR JERRY» es marca registrada en Estados Unidos (n.º 2562207), solicitada en 1999 por Sailor Jerry Ltd.; el titular es William Grant & Sons y la cancelación se denegó el 28-10-2020.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:justia-75716126",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "ficha del registro e historial",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/070",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "La demanda de los herederos de Collins acabó en 2020 en un acuerdo confidencial; un fallo previo no le aplicó la ley de imagen de Hawái, y en 2021 la Act 37 extendió esa ley a fallecidos antes de 2009.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:nkcollins-2020",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "resolución del 17-07-2020",
+     "interesada": false
+    },
+    {
+     "fuente": "src:brittain-2020",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "noticia del acuerdo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:taylor-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "acuerdo del otoño de 2020",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hawaii-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "texto de la Act 37",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/071",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Malone compró el local de Collins a su viuda por un acuerdo oral; si incluía los derechos del flash está en disputa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brittain-2020",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre la venta",
+     "interesada": false
+    },
+    {
+     "fuente": "src:taylor-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la venta",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/072",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "Iconix pasó en 2011 del 50 % al 85 % de la licencia maestra mundial de Ed Hardy, y Hardy conservó el 15 %.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:sec-iconix-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota sobre Hardy Way",
+     "interesada": false
+    },
+    {
+     "fuente": "src:belgum-2011",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "noticia de la compra",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/073",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España los derechos duran la vida del autor y 70 años, u 80 si murió antes del 7-12-1987; la obra de un tercer país tiene su plazo de origen, con ese tope.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 26 y 30, art. 199.4 (160.4 en la copia leída) y disposición transitoria 4.ª",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/074",
+   "seccion": "propiedad_intelectual",
+   "tipo": "catalogo",
+   "texto": "El SAAM da por dominio público la tabla de B. King (1914; 1998.84.22) y marca «Free to use» las seis hojas de flash 1998.84.50A-F.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:saam-1998-84-22",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaración de derechos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:saam-1998-84-50",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaración de derechos de cada hoja",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/075",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "The Henry Ford atribuye con reservas («possibly») a Percy Waters o Charles Wagner el muestrario 80.63.2, de c. 1925, y a Waters la hoja firmada 80.63.4, de c. 1920.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:henryford-80-63-2",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de autoría",
+     "interesada": false
+    },
+    {
+     "fuente": "src:henryford-80-63-4",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "inscripción y nota de autoría",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/076",
+   "seccion": "numeros",
+   "tipo": "hecho",
+   "texto": "En un cuaderno estadounidense de c. 1890 (Peabody Essex Museum) casi no hay masas oscuras: la sombra se hace a pluma, con puntos y rayas. Tres de sus dieciséis páginas sí las tienen.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "tradicional-americano/af/077",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El Norsk Maritimt Museum de Oslo conserva láminas de flash de Holger Jürgens, de Copenhague, de los años treinta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:norskmaritimt-jurgens",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "texto de la carpeta «Tatoveringsplakater, ca. 1938»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/078",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Las láminas danesas de Jürgens repiten el repertorio estadounidense: banderas, águilas, barcos, enfermeras, rosas y estrellas náuticas.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "tradicional-americano/af/079",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Regla de taller para repartir la pieza: un tercio negro, un tercio color y un tercio piel.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "tradicional-americano/af/080",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La agrupación magnum es una de las herramientas de sombra y relleno, sin distinguir estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "Rosenkilde, p. 30"
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 55-57 y 86"
+    }
+   ],
+   "marca_ficha": "✅"
+  }
+ ]
+}

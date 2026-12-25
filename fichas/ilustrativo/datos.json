@@ -1,0 +1,2825 @@
+{
+ "id": "ilustrativo",
+ "nombre": "Ilustrativo",
+ "alias": [
+  "illustrative",
+  "illustrative tattoo",
+  "tatuaje ilustrativo",
+  "tatuaje de ilustración"
+ ],
+ "clase": "familia",
+ "familia": "dibujo",
+ "version_ficha": "v4",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "nombre": "Medio (uso probado dentro y fuera del sector; origen, sin documentar)",
+  "historia": "Bajo (sin origen fechado; casos sueltos bien documentados)",
+  "maestros": "Medio-bajo (tres nombres con dos fuentes, una de clase B; otro, solo sector)",
+  "rasgos_visuales": "Medio",
+  "tecnica_y_numeros": "Bajo",
+  "propiedad_intelectual": "Alto en la ley; medio en su aplicación al tatuaje"
+ },
+ "en_10_segundos": {
+  "que_es": "Familia de tatuajes que imitan un dibujo: grabado antiguo, boceto o ilustración a tinta. La une la técnica (línea, trama, punto), no un aspecto único. No es un estilo cerrado.",
+  "se_reconoce_por": [
+   "Parece dibujado a mano, a pluma o a lápiz",
+   "Sombra de trama o de punto, no de mancha",
+   "Piel libre que hace de papel",
+   "Negro en grabado y casi siempre en boceto; el color es opcional"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "blackwork",
+    "diferencia": "Solo negro, en masas o tramas. El grabado cabe en los dos: si manda la trama, míralo aquí; si manda la masa, allí."
+   },
+   {
+    "id": "neotradicional",
+    "diferencia": "Parte del contorno grueso del tradicional y adorna con volumen y color. El ilustrativo parte de un dibujo."
+   },
+   {
+    "id": "new-school",
+    "diferencia": "Deforma la figura y satura el color, como un dibujo animado. El ilustrativo se apoya en trama, boceto o grabado."
+   },
+   {
+    "id": "fine-line",
+    "diferencia": "Línea muy fina y limpia, casi sin sombra. El ilustrativo puede ser fino, pero construye con trama o punto."
+   },
+   {
+    "id": "acuarela",
+    "diferencia": "Imita la pintura al agua, con mancha y borde suave. El ilustrativo imita el dibujo."
+   }
+  ],
+  "ojo_con": [
+   "La palabra sola no basta: pregunta si quiere grabado, boceto o dibujo a tinta.",
+   "La trama fina pide tamaño: el detalle pequeño se pierde antes.",
+   "Una lámina antigua puede ser libre; la ilustración de un libro moderno, casi nunca."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Lo usan una tesis (2021), una revista de arte (2017), prensa y guías del sector y un concurso (2025). El uso fechado más antiguo leído es del 10 de febrero de 2016, en Inked. Es una etiqueta paraguas y su origen no está documentado.",
+  "af": [
+   "ilustrativo/af/001",
+   "ilustrativo/af/002",
+   "ilustrativo/af/003",
+   "ilustrativo/af/005"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "1498",
+   "inicio": 1498,
+   "fin": 1498,
+   "hecho": "Referente gráfico: San Miguel y el dragón, xilografía de Durero.",
+   "af": [
+    "ilustrativo/af/051"
+   ]
+  },
+  {
+   "visible": "c. 1592",
+   "inicio": 1592,
+   "fin": 1592,
+   "hecho": "Referente gráfico: Hércules Farnesio, de Goltzius, con línea de buril que engorda y adelgaza.",
+   "af": [
+    "ilustrativo/af/050"
+   ]
+  },
+  {
+   "visible": "c. 1827–1830",
+   "inicio": 1827,
+   "fin": 1830,
+   "hecho": "Kuniyoshi lleva a la estampa a los héroes del Suikoden, modelo del tatuaje pictórico japonés.",
+   "af": [
+    "ilustrativo/af/007"
+   ]
+  },
+  {
+   "visible": "1866",
+   "inicio": 1866,
+   "fin": 1866,
+   "hecho": "Referente gráfico: La Sainte Bible ilustrada por Doré, en grabado en madera.",
+   "af": [
+    "ilustrativo/af/051"
+   ]
+  },
+  {
+   "visible": "17 de junio de 1899",
+   "inicio": 1899,
+   "fin": 1899,
+   "hecho": "Un diario de Ohio cuenta que el tatuador Riley copia una estampa en un pecho y llama «etching» a su trabajo.",
+   "af": [
+    "ilustrativo/af/006"
+   ]
+  },
+  {
+   "visible": "2002–2003",
+   "inicio": 2002,
+   "fin": 2003,
+   "hecho": "El FAQ de rec.arts.bodyart no lo define; una reseña de mayo de 2003 habla ya de «pen and ink style».",
+   "af": [
+    "ilustrativo/af/004"
+   ]
+  },
+  {
+   "visible": "10 de febrero de 2016",
+   "inicio": 2016,
+   "fin": 2016,
+   "hecho": "Inked habla de «illustrative blackwork»: uso fechado más antiguo leído.",
+   "af": [
+    "ilustrativo/af/002"
+   ]
+  },
+  {
+   "visible": "23 de agosto de 2017",
+   "inicio": 2017,
+   "fin": 2017,
+   "hecho": "My Modern Met llama a Sollefe «illustrative tattoo artist»: uso más antiguo leído fuera del sector.",
+   "af": [
+    "ilustrativo/af/003"
+   ]
+  },
+  {
+   "visible": "30 de abril de 2019",
+   "inicio": 2019,
+   "fin": 2019,
+   "hecho": "Inked lo incluye en su lista de veinte estilos.",
+   "af": [
+    "ilustrativo/af/018"
+   ]
+  },
+  {
+   "visible": "2021",
+   "inicio": 2021,
+   "fin": 2021,
+   "hecho": "La tesis de McDade lo define como término paraguas.",
+   "af": [
+    "ilustrativo/af/005"
+   ]
+  },
+  {
+   "visible": "12 de septiembre de 2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Categoría propia en el Orlando Tattoo Show.",
+   "af": [
+    "ilustrativo/af/001"
+   ]
+  },
+  {
+   "visible": "2023",
+   "inicio": 2023,
+   "fin": 2023,
+   "hecho": "Primera colaboración de Schiffmacher con la Casa Museo de Rembrandt.",
+   "af": [
+    "ilustrativo/af/061"
+   ]
+  },
+  {
+   "visible": "otoño de 2026",
+   "inicio": 2026,
+   "fin": 2026,
+   "hecho": "La Casa Museo de Rembrandt acoge dos semanas de tatuajes de sus dibujos y aguafuertes.",
+   "af": [
+    "ilustrativo/af/008"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Otto D’Ambra",
+   "vida": "nacimiento sin comprobar",
+   "papel": "Grabado. Italiano en Londres; ilustrador, tatuador y aguafuertista.",
+   "ambito": "grabado",
+   "af": [
+    "ilustrativo/af/011",
+    "ilustrativo/af/012"
+   ]
+  },
+  {
+   "nombre": "Peter Aurisch",
+   "vida": "nacimiento no localizado",
+   "papel": "Ilustrativo según una tesis y una guía del sector.",
+   "ambito": "general",
+   "af": [
+    "ilustrativo/af/013"
+   ]
+  },
+  {
+   "nombre": "Carlo Amen",
+   "vida": "nacimiento no localizado",
+   "papel": "Ilustrativo según una tesis y una guía del sector.",
+   "ambito": "general",
+   "af": [
+    "ilustrativo/af/014"
+   ]
+  },
+  {
+   "nombre": "Marco C. Matarese",
+   "vida": "nacimiento no localizado",
+   "papel": "Grabado. Milán. Solo prensa y guías del sector.",
+   "ambito": "grabado",
+   "af": [
+    "ilustrativo/af/015"
+   ]
+  },
+  {
+   "nombre": "Inez Janiak",
+   "vida": "nacimiento no localizado",
+   "papel": "Boceto. Łódź (Polonia). Una sola fuente.",
+   "ambito": "boceto",
+   "af": [
+    "ilustrativo/af/016"
+   ]
+  },
+  {
+   "nombre": "Sollefe",
+   "vida": "nacimiento no localizado",
+   "papel": "Dibujo a tinta. Ciudad de México. Una sola fuente.",
+   "ambito": "dibujo a tinta",
+   "af": [
+    "ilustrativo/af/003",
+    "ilustrativo/af/026"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Aspecto de dibujo hecho a mano.",
+    "af": [
+     "ilustrativo/af/017"
+    ]
+   },
+   {
+    "texto": "Puede mezclar varios grosores o acabados de línea en la misma pieza.",
+    "af": [
+     "ilustrativo/af/023"
+    ]
+   },
+   {
+    "texto": "Línea fina; más gruesa si imita la xilografía.",
+    "af": [
+     "ilustrativo/af/028",
+     "ilustrativo/af/029"
+    ],
+    "ambito": "grabado"
+   },
+   {
+    "texto": "Modelo de línea modulada: en Goltzius, el buril engorda y adelgaza el trazo al rodear la forma. Es una estampa; en tatuaje no hay fuente que lo describa.",
+    "af": [
+     "ilustrativo/af/050"
+    ],
+    "ambito": "grabado"
+   },
+   {
+    "texto": "Contornos repetidos, trazos rotos y líneas de construcción a la vista.",
+    "af": [
+     "ilustrativo/af/032"
+    ],
+    "ambito": "boceto"
+   }
+  ],
+  "color": [
+   {
+    "texto": "La etiqueta no fija paleta.",
+    "af": [
+     "ilustrativo/af/025"
+    ]
+   },
+   {
+    "texto": "Tinta negra.",
+    "af": [
+     "ilustrativo/af/030"
+    ],
+    "ambito": "grabado"
+   },
+   {
+    "texto": "Casi siempre negro.",
+    "af": [
+     "ilustrativo/af/035"
+    ],
+    "ambito": "boceto"
+   },
+   {
+    "texto": "Admite un acento de color suelto.",
+    "af": [
+     "ilustrativo/af/036"
+    ],
+    "ambito": "boceto"
+   },
+   {
+    "texto": "Tinta negra en el caso documentado.",
+    "af": [
+     "ilustrativo/af/026"
+    ],
+    "ambito": "dibujo a tinta"
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Trama de líneas paralelas o cruzadas.",
+    "af": [
+     "ilustrativo/af/019"
+    ]
+   },
+   {
+    "texto": "Punteado. Es técnica, no estilo.",
+    "af": [
+     "ilustrativo/af/020",
+     "ilustrativo/af/021"
+    ]
+   },
+   {
+    "texto": "Sin relleno denso: el volumen sale de la trama.",
+    "af": [
+     "ilustrativo/af/031"
+    ],
+    "ambito": "grabado"
+   },
+   {
+    "texto": "Sombra suelta: trama rápida o aire de carboncillo.",
+    "af": [
+     "ilustrativo/af/034"
+    ],
+    "ambito": "boceto"
+   },
+   {
+    "texto": "Sombra moteada y contraste entre luz y oscuridad, en el caso documentado.",
+    "af": [
+     "ilustrativo/af/026"
+    ],
+    "ambito": "dibujo a tinta"
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "La piel libre forma parte del dibujo.",
+    "af": [
+     "ilustrativo/af/024"
+    ]
+   },
+   {
+    "texto": "Imita la ilustración impresa antigua.",
+    "af": [
+     "ilustrativo/af/027"
+    ],
+    "ambito": "grabado"
+   },
+   {
+    "texto": "Aspecto de dibujo sin terminar, a propósito.",
+    "af": [
+     "ilustrativo/af/033"
+    ],
+    "ambito": "boceto"
+   },
+   {
+    "texto": "Traslada la ilustración del propio autor.",
+    "af": [
+     "ilustrativo/af/026"
+    ],
+    "ambito": "dibujo a tinta"
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Sin repertorio obligado. Los animales se repiten en los ejemplos leídos.",
+    "af": [
+     "ilustrativo/af/038"
+    ]
+   },
+   {
+    "texto": "Láminas e ilustraciones ajenas: comprobar autor y plazo.",
+    "af": [
+     "ilustrativo/af/060"
+    ],
+    "politica_relacionada": "obra_protegida"
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Aspecto de dibujo hecho a mano.",
+   "af": [
+    "ilustrativo/af/017"
+   ],
+   "ambito": "general"
+  },
+  {
+   "texto": "Sombra de trama o de punto.",
+   "af": [
+    "ilustrativo/af/019",
+    "ilustrativo/af/020"
+   ],
+   "ambito": "general"
+  },
+  {
+   "texto": "Piel libre como parte del dibujo.",
+   "af": [
+    "ilustrativo/af/024"
+   ],
+   "ambito": "general"
+  },
+  {
+   "texto": "Tinta negra y línea fina.",
+   "af": [
+    "ilustrativo/af/030",
+    "ilustrativo/af/028"
+   ],
+   "ambito": "grabado"
+  },
+  {
+   "texto": "Construcción a la vista y aspecto inacabado.",
+   "af": [
+    "ilustrativo/af/032",
+    "ilustrativo/af/033"
+   ],
+   "ambito": "boceto"
+  },
+  {
+   "texto": "Ilustración propia del tatuador, llevada a la piel.",
+   "af": [
+    "ilustrativo/af/026"
+   ],
+   "ambito": "dibujo a tinta"
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Masas negras sin trama: puede ser blackwork.",
+   "af": [
+    "ilustrativo/af/058"
+   ]
+  },
+  {
+   "texto": "Contorno grueso con adorno: puede ser neotradicional.",
+   "af": [
+    "ilustrativo/af/058"
+   ]
+  },
+  {
+   "texto": "Figura deformada y color saturado: puede ser new school.",
+   "af": [
+    "ilustrativo/af/058"
+   ]
+  },
+  {
+   "texto": "Línea muy fina, sin trama: puede ser línea fina.",
+   "af": [
+    "ilustrativo/af/058"
+   ]
+  },
+  {
+   "texto": "Mancha de color: puede ser acuarela.",
+   "af": [
+    "ilustrativo/af/058"
+   ]
+  },
+  {
+   "texto": "Trama tan cerrada que no deja piel entre líneas: agrandar o quitar líneas.",
+   "af": [
+    "ilustrativo/af/059",
+    "ilustrativo/af/040"
+   ]
+  },
+  {
+   "texto": "Lámina, ilustración o personaje reconocible: comprobar autor y plazo.",
+   "af": [
+    "ilustrativo/af/060"
+   ],
+   "politica_relacionada": "obra_protegida"
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "linea_modulacion": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "negro": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "degradado": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "detalle": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 2,
+   "base": "taller"
+  },
+  "deformacion": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "simetria": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 1,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "configuracion_aguja",
+   "valor": null,
+   "af": [],
+   "nota": "Ninguna fuente la da para el ilustrativo ni para sus subestilos."
+  },
+  {
+   "parametro": "grosor_linea",
+   "valor": "varios grosores o acabados en la misma pieza",
+   "af": [
+    "ilustrativo/af/023"
+   ],
+   "nota": "Sin milímetros publicados."
+  },
+  {
+   "parametro": "separacion_entre_lineas",
+   "valor": "1,5 mm o más",
+   "af": [
+    "ilustrativo/af/040"
+   ],
+   "nota": "Convención general de diseño para piel; no se refiere a la trama de grabado ni está medida."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "15–30 %",
+   "ambito": "grabado",
+   "af": [
+    "ilustrativo/af/041"
+   ],
+   "nota": "Estimado por criterio de taller, sin medir ninguna pieza."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "5–15 %",
+   "ambito": "boceto",
+   "af": [
+    "ilustrativo/af/041"
+   ],
+   "nota": "Estimado por criterio de taller, sin medir ninguna pieza."
+  },
+  {
+   "parametro": "paleta",
+   "valor": "tinta negra",
+   "ambito": "grabado",
+   "af": [
+    "ilustrativo/af/030"
+   ],
+   "nota": ""
+  },
+  {
+   "parametro": "paleta",
+   "valor": "negro, a veces con un acento de color",
+   "ambito": "boceto",
+   "af": [
+    "ilustrativo/af/035",
+    "ilustrativo/af/036"
+   ],
+   "nota": ""
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "illustrative tattoo",
+   "es": "tatuaje ilustrativo"
+  },
+  {
+   "en": "engraving style tattoo",
+   "es": "tatuaje estilo grabado"
+  },
+  {
+   "en": "etching style",
+   "es": "estilo aguafuerte"
+  },
+  {
+   "en": "woodcut style",
+   "es": "estilo xilografía"
+  },
+  {
+   "en": "crosshatching",
+   "es": "trama cruzada"
+  },
+  {
+   "en": "stipple shading",
+   "es": "sombra punteada"
+  },
+  {
+   "en": "swelling and tapering line",
+   "es": "línea que engorda y adelgaza"
+  },
+  {
+   "en": "pen and ink drawing",
+   "es": "dibujo a pluma y tinta"
+  },
+  {
+   "en": "sketch style tattoo",
+   "es": "tatuaje estilo boceto"
+  },
+  {
+   "en": "visible construction lines",
+   "es": "líneas de construcción a la vista"
+  },
+  {
+   "en": "black ink only",
+   "es": "solo tinta negra"
+  },
+  {
+   "en": "bare skin highlights",
+   "es": "luces de piel libre"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "blackwork",
+   "texto": "El grabado en negro cabe en los dos, según quién clasifique. Aquí manda la trama; allí, la masa.",
+   "af": [
+    "ilustrativo/af/042",
+    "ilustrativo/af/031"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "neotradicional",
+   "texto": "La ilustración clásica influye en el neotradicional, según iNKPPL; hay quien se llama «illustrative traditional».",
+   "af": [
+    "ilustrativo/af/044",
+    "ilustrativo/af/045"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "new-school",
+   "texto": "La prensa generalista describe el new school como tatuaje basado en la ilustración; lo separan la caricatura y el color saturado.",
+   "af": [
+    "ilustrativo/af/046",
+    "ilustrativo/af/047"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "fine-line",
+   "texto": "Comparten línea fina en el grabado. El fine line de concurso apenas admite sombra.",
+   "af": [
+    "ilustrativo/af/048",
+    "ilustrativo/af/028"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "acuarela",
+   "texto": "El ilustrativo parte del dibujo; la acuarela, de la pintura al agua.",
+   "af": [
+    "ilustrativo/af/049"
+   ]
+  }
+ ],
+ "subestilos": [
+  {
+   "ambito": "grabado",
+   "nombre": "Grabado (engraving, etching, woodcut)",
+   "clase": "rama",
+   "alias_busqueda": [
+    "engraving tattoo",
+    "etching tattoo",
+    "woodcut tattoo",
+    "aguafuerte",
+    "xilografía",
+    "buril"
+   ],
+   "que_es": "Imita la ilustración impresa antigua: tinta negra y sombra de trama, sin relleno denso. Línea fina, o más gruesa si imita la xilografía.",
+   "toma_de_la_estampa": [
+    {
+     "texto": "Trama paralela o cruzada para dar volumen.",
+     "af": [
+      "ilustrativo/af/019",
+      "ilustrativo/af/031"
+     ]
+    },
+    {
+     "texto": "Línea que engorda y adelgaza: visto en la estampa, sin fuente que lo describa en tatuaje.",
+     "af": [
+      "ilustrativo/af/050"
+     ]
+    },
+    {
+     "texto": "Reserva: el espacio negativo es parte del dibujo.",
+     "af": [
+      "ilustrativo/af/024"
+     ]
+    }
+   ],
+   "frontera": "Con blackwork: hay fuentes que lo ponen allí y fuentes que lo ponen aquí.",
+   "perfil_visual": {
+    "negro": 2,
+    "color": 0,
+    "detalle": 4,
+    "base": "taller"
+   },
+   "af": [
+    "ilustrativo/af/027",
+    "ilustrativo/af/028",
+    "ilustrativo/af/029",
+    "ilustrativo/af/030",
+    "ilustrativo/af/031",
+    "ilustrativo/af/042"
+   ]
+  },
+  {
+   "ambito": "boceto",
+   "nombre": "Boceto (sketch)",
+   "clase": "rama",
+   "alias_busqueda": [
+    "sketch tattoo",
+    "sketch style",
+    "croquis"
+   ],
+   "que_es": "Conserva el dibujo sin terminar: contornos repetidos, líneas de construcción y sombra suelta.",
+   "frontera": "Se separa de la acuarela en que imita el dibujo, no la aguada.",
+   "perfil_visual": {
+    "negro": 1,
+    "color": 1,
+    "detalle": 2,
+    "base": "taller"
+   },
+   "af": [
+    "ilustrativo/af/032",
+    "ilustrativo/af/033",
+    "ilustrativo/af/034",
+    "ilustrativo/af/035",
+    "ilustrativo/af/036"
+   ]
+  },
+  {
+   "ambito": "dibujo a tinta",
+   "nombre": "Dibujo a tinta o de ilustrador (pen and ink)",
+   "clase": "rama",
+   "alias_busqueda": [
+    "pen and ink tattoo",
+    "ink drawing tattoo"
+   ],
+   "que_es": "Traslada a la piel la ilustración de su autor, a pluma o tinta. Es el menos definido de los tres: cambia con cada dibujante.",
+   "frontera": "Si la figura se deforma y el color se satura, mira new school.",
+   "perfil_visual": {
+    "negro": 1,
+    "color": 1,
+    "detalle": 3,
+    "base": "taller"
+   },
+   "af": [
+    "ilustrativo/af/026"
+   ]
+  }
+ ],
+ "terminos_relacionados": [
+  {
+   "termino": "dotwork / stippling",
+   "clase": "tecnica",
+   "texto": "Imagen o sombra hecha con puntos. Sirve a varios estilos.",
+   "af": [
+    "ilustrativo/af/021",
+    "ilustrativo/af/020"
+   ]
+  },
+  {
+   "termino": "hatching / crosshatching",
+   "clase": "tecnica",
+   "texto": "Trama de líneas paralelas o cruzadas que hace de sombra.",
+   "af": [
+    "ilustrativo/af/019"
+   ]
+  },
+  {
+   "termino": "graphic",
+   "clase": "etiqueta vecina",
+   "texto": "iNKPPL llama «subgenre of graphics» al grabado. El canon no la usa como nombre de estilo.",
+   "af": [
+    "ilustrativo/af/031"
+   ]
+  }
+ ],
+ "notas_estilo": [
+  "Es una familia: conviene que las apps pidan elegir entre grabado, boceto y dibujo a tinta.",
+  "Los grabados y dibujos de museo son referentes gráficos, no tatuajes.",
+  "Los rasgos con ámbito solo valen para esa rama.",
+  "El perfil visual es un punto medio de la familia; cada rama lleva el suyo en «subestilos»."
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Hércules Farnesio",
+   "autor": "Hendrick Goltzius (1558–1617)",
+   "fecha": "c. 1592, fechado en 1617",
+   "institucion": "The Metropolitan Museum of Art, Nueva York",
+   "inventario": "17.37.59",
+   "url": "https://www.metmuseum.org/art/collection/search/343588",
+   "derechos": "Dominio público, según el museo.",
+   "nota": "Buril. Referente gráfico, no tatuaje: línea que engorda y adelgaza.",
+   "af": [
+    "ilustrativo/af/050",
+    "ilustrativo/af/054"
+   ]
+  },
+  {
+   "titulo": "San Miguel y el dragón",
+   "autor": "Alberto Durero (m. 1528)",
+   "fecha": "1498",
+   "institucion": "The Metropolitan Museum of Art, Nueva York",
+   "inventario": "40.139.6(12)",
+   "url": "https://www.metmuseum.org/art/collection/search/360117",
+   "derechos": "Obra en dominio público por la fecha de muerte del autor.",
+   "nota": "Xilografía. Referente gráfico, no tatuaje.",
+   "af": [
+    "ilustrativo/af/051",
+    "ilustrativo/af/054"
+   ]
+  },
+  {
+   "titulo": "Melencolia I",
+   "autor": "Alberto Durero (m. 1528)",
+   "fecha": "1514",
+   "institucion": "Art Institute of Chicago",
+   "inventario": "1938.1452",
+   "url": "https://www.artic.edu/artworks/28260",
+   "derechos": "Obra en dominio público por la fecha de muerte del autor.",
+   "nota": "Buril. Referente gráfico, no tatuaje.",
+   "af": [
+    "ilustrativo/af/051",
+    "ilustrativo/af/054"
+   ]
+  },
+  {
+   "titulo": "De humani corporis fabrica",
+   "autor": "Andrés Vesalio",
+   "fecha": "1555",
+   "institucion": "The Metropolitan Museum of Art, Nueva York",
+   "inventario": "53.682",
+   "url": "https://www.metmuseum.org/art/collection/search/358129",
+   "derechos": "Edición de 1555: obra en dominio público.",
+   "nota": "Láminas anatómicas. Referente gráfico, no tatuaje.",
+   "af": [
+    "ilustrativo/af/051"
+   ]
+  },
+  {
+   "titulo": "La Sainte Bible",
+   "autor": "Gustave Doré (m. 1883)",
+   "fecha": "1866",
+   "institucion": "The Metropolitan Museum of Art, Nueva York",
+   "inventario": "1977.643.13(1–2)",
+   "url": "https://www.metmuseum.org/art/collection/search/335465",
+   "derechos": "Obra en dominio público por la fecha de muerte del autor.",
+   "nota": "Grabado en madera. Referente gráfico, no tatuaje.",
+   "af": [
+    "ilustrativo/af/051",
+    "ilustrativo/af/054"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "El riesgo propio de esta familia es la imagen ajena: láminas, ilustraciones de libro, cómics y personajes tienen autor.",
+  "Reproducir o transformar un dibujo corresponde a su autor. Pasarlo a trama no lo hace tuyo.",
+  "Los derechos duran la vida del autor y 70 años; 80 si murió antes del 7 de diciembre de 1987.",
+  "Durero, Goltzius y Doré están en dominio público. En la UE, la reproducción fiel de su obra no crea derechos nuevos, salvo que el resultado sea original. Un redibujo moderno puede tener autor: compruébalo.",
+  "Un juzgado de Colonia condenó en 2025 a un tatuador a pagar 1.500 euros por tatuar el dibujo de otra artista a petición de un cliente. Actuó de buena fe y no le sirvió.",
+  "El estilo es libre; el dibujo concreto, no.",
+  "La obra de los tatuadores e ilustradores citados no se copia ni se calca.",
+  "«Ilustrativo» e «illustrative» son palabras comunes; los registros de marca no se han consultado 🔎.",
+  "Es orientación, no asesoramiento legal."
+ ],
+ "sensibilidad": {
+  "nivel": "baja",
+  "aviso": "Una lámina libre de derechos puede ser ofensiva o sagrada: las estampas coloniales, etnográficas y religiosas se miran con contexto antes de tatuarlas. Se aplican las políticas de caricaturas raciales, motivos religiosos y tradiciones indígenas."
+ },
+ "vacios": [
+  "Quién llamó primero «illustrative» a un tatuaje: sin localizar. Los usos de 2016 y 2017 son los más antiguos leídos, no el origen.",
+  "No se ha localizado ningún estudio académico dedicado al tatuaje ilustrativo, al de grabado ni al de boceto.",
+  "Sin abrir: Stoll (2012), Colossal, It’s Nice That, Juxtapoz y Hi-Fructose.",
+  "Ninguna fuente leída describe en tatuaje la línea modulada del buril ni dice cómo se hace.",
+  "Boceto y dibujo a tinta: un solo tatuador documentado en cada uno, con una sola fuente.",
+  "Agujas, milímetros de trama y porcentaje de negro: sin cifras publicadas.",
+  "Envejecimiento de la trama: ningún seguimiento medido.",
+  "Código simbólico propio: ninguno localizado.",
+  "Marcas registradas con «illustrative tattoo»: sin consultar."
+ ],
+ "fuentes": [
+  {
+   "id": "src:force-2022",
+   "apa": "Force, W. R. (2022). Tattooing in the age of Instagram. Deviant Behavior, 43(4), 415–431. https://doi.org/10.1080/01639625.2020.1801176",
+   "anio": 2022,
+   "clase": "A",
+   "motivo_clase": "artículo revisado por pares; páginas de la versión en línea de 2020",
+   "grupo": "force",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://doi.org/10.1080/01639625.2020.1801176",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:lima-daily-news-1899",
+   "apa": "Royalty and tattoo. (1899, 17 de junio). Lima Daily News (Ohio). Transcrito en BME News.",
+   "anio": 1899,
+   "clase": "A",
+   "motivo_clase": "prensa de época; leída en transcripción, original no cotejado",
+   "grupo": "lima-daily-news",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://news.bme.com/tag/from-old-newspapers/page/2",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:met-17-37-59",
+   "apa": "The Metropolitan Museum of Art. (s. f.). Farnese Hercules, Hendrick Goltzius, c. 1592 [fechado en 1617] [Ficha del objeto 17.37.59; dominio público].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/343588",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:met-40-139-6-12",
+   "apa": "The Metropolitan Museum of Art. (s. f.). Saint Michael Fighting the Dragon, Albrecht Dürer, 1498 [Ficha del objeto 40.139.6(12)].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/360117",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:met-53-682",
+   "apa": "The Metropolitan Museum of Art. (s. f.). De humani corporis fabrica, Andreas Vesalius, 1555 [Ficha del objeto 53.682].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/358129",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:met-1977-643-13",
+   "apa": "The Metropolitan Museum of Art. (s. f.). La Sainte Bible, Gustave Doré, 1866 [Ficha del objeto 1977.643.13(1–2)].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "met",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.metmuseum.org/art/collection/search/335465",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:aic-1938-1452",
+   "apa": "Art Institute of Chicago. (s. f.). Melencolia I, Albrecht Dürer, 1514 [Ficha del objeto 1938.1452].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto",
+   "grupo": "art-institute-chicago",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.artic.edu/artworks/28260",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:aic-1980-345",
+   "apa": "Art Institute of Chicago. (s. f.). Yan Qing (Rōshi Ensei), Utagawa Kuniyoshi, c. 1827/30 [Ficha del objeto 1980.345; dominio público].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "catálogo de museo sobre su objeto, leído en su API",
+   "grupo": "art-institute-chicago",
+   "tipo": "objeto",
+   "idioma": "en",
+   "url": "https://www.artic.edu/artworks/60464",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Kristensen, L. (2015). The technique and craftsmanship of tattooing in the professional tattoo parlour. En J. Serup, N. Kluger y W. Bäumler (Eds.), Tattooed skin and health (pp. 31–36). Karger.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo de un tatuador en un libro académico de acceso abierto: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, leída en copia oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:adpic-1994",
+   "apa": "Organización Mundial del Comercio. (1994). Acuerdo sobre los ADPIC (TRIPS), art. 9.2.",
+   "anio": 1994,
+   "clase": "A",
+   "motivo_clase": "tratado internacional",
+   "grupo": "omc",
+   "tipo": "ley",
+   "idioma": "en",
+   "url": "https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:directiva-2019-790",
+   "apa": "Directiva (UE) 2019/790 del Parlamento Europeo y del Consejo, de 17 de abril de 2019, sobre los derechos de autor en el mercado único digital.",
+   "anio": 2019,
+   "clase": "A",
+   "motivo_clase": "texto legal",
+   "grupo": "legislacion-ue",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "http://data.europa.eu/eli/dir/2019/790/oj",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25",
+   "nota": "Pp. 59–60 leídas en la copia del autor en Academia.edu (https://www.academia.edu/49262582/); pp. 163–164 y 190, según las notas del proyecto."
+  },
+  {
+   "id": "src:stewart-2016",
+   "apa": "Stewart, J. (2016, 30 de noviembre). Surreal animal hybrid tattoos look like quirky sketchbook drawings. My Modern Met.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "revista de arte y diseño ajena al tatuaje, artículo firmado",
+   "grupo": "my-modern-met",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://mymodernmet.com/otto-dambra-animal-hybrid-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:richman-abdou-2017",
+   "apa": "Richman-Abdou, K. (2017, 23 de agosto). Illustrator turns her beautiful line drawings into charming tattoos. My Modern Met.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "revista de arte y diseño ajena al tatuaje, artículo firmado",
+   "grupo": "my-modern-met",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://mymodernmet.com/illustrative-tattoo-sollefe/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:my-modern-met-sf-janiak",
+   "apa": "My Modern Met. (s. f.). [Artículo sobre los tatuajes de Inez Janiak].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "revista de arte y diseño ajena al tatuaje; sin firma ni fecha visibles",
+   "grupo": "my-modern-met",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://mymodernmet.com/inez-janiak-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:steyels-2016",
+   "apa": "Steyels, M. (2016, 10 de diciembre). Enter this surreal world of tattoo line work. Vice.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "periodista identificado, medio generalista",
+   "grupo": "vice",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://vice.com/en/article/enter-this-surreal-world-of-tattoo-line-work",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hunt-2026",
+   "apa": "Hunt, A., Larson, H., y Lim, M. (2026, 10 de noviembre). Tattoo artists are carrying Rembrandt’s art into a new era — and a new medium [Transcripción de radio]. NPR. (Leído en St. Louis Public Radio).",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "reportaje firmado de una radio pública; transcripción con aviso de posibles errores",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.stlpr.org/npr/2026-11-10/tattoo-artists-are-carrying-rembrandts-art-into-a-new-era-and-a-new-medium",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:siegal-2026",
+   "apa": "Siegal, N. (2026, 26 de noviembre). A Rembrandt on your skin: Museum hosts a tattoo parlor in Amsterdam. The New York Times. (Leído en la reproducción de The Philadelphia Inquirer; la fecha es la de esa copia).",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "periodista identificada, prensa generalista de referencia",
+   "grupo": "nyt",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.inquirer.com/news/nation-world/rembrandt-house-museum-tattoo-popup-amsterdam-20261126.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:leavitt-2011",
+   "apa": "Leavitt, D. (2011, 2 de octubre). Chronicling Japan's indelible art [Reseña de Poysden y Bratt, 2006]. Kyoto Journal.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "reseña firmada en revista cultural",
+   "grupo": "poysden-bratt",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://kyotojournal.org/reviews/chronicling-japans-indelible-art/",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:yamamoto-2017",
+   "apa": "Yamamoto, Y. (2017, 30 de enero). «Irezumi»: The Japanese tattoo unveiled. Nippon.com.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "especialista identificada en medio generalista",
+   "grupo": "yamamoto-yoshimi",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.nippon.com/en/views/b06701/",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria firmada sobre un modelo matemático; no es un estudio con personas",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:fradkin-2016",
+   "apa": "Fradkin, R. (2016, 18 de abril). «Ink Master» competitor ups his game. Richmond Magazine.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "revista local generalista, con firma",
+   "grupo": "richmond-magazine",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://richmondmagazine.com/arts-entertainment/stage-screen/ink-master/",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:style-weekly-sf-festival",
+   "apa": "Style Weekly. (s. f.). Artist Jesse Smith aims to make Richmond Tattoo & Arts Festival the go-to show on the East Coast.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "semanario local generalista; sin firma ni fecha visibles",
+   "grupo": "style-weekly",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.styleweekly.com/?p=16935",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:rodrigo-2015",
+   "apa": "Rodrigo, M. J. (2015, 13 de julio). La protección en España de las obras de autores europeos fallecidos antes de 1987. Legal Today.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "jurista identificada, medio jurídico",
+   "grupo": "legaltoday",
+   "tipo": "prensa",
+   "idioma": "es",
+   "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/nuevas-tecnologias-civil/la-proteccion-en-espana-de-las-obras-de-autores-europeos-fallecidos-antes-de-1987-2015-07-13/",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:plutte-2026",
+   "apa": "Plutte, N. (2026, 15 de marzo). [Comentario de la sentencia del Amtsgericht Köln de 22 de diciembre de 2025, 137 C 162/25, sobre un tatuaje copiado de un diseño ajeno]. Kanzlei Plutte.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "comentario firmado por un abogado; sentencia no leída",
+   "grupo": "plutte",
+   "tipo": "articulo",
+   "idioma": "de",
+   "url": "https://www.ra-plutte.de/ag-koeln-tattoo-vorlage-urheberrechtsverletzung/",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento y categorías de concurso, 12–14 de septiembre de 2025 [Documento público].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inked-2016-sean",
+   "apa": "Inked Mag Staff. (2016, 10 de febrero). Tattoos by Sean From Texas. Inked.",
+   "anio": 2016,
+   "clase": "C",
+   "motivo_clase": "revista del sector; la ficha Fine Line no guardó la dirección",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://www.inkedmag.com/culture/tattoos-sean-texas",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:preston-2019",
+   "apa": "Preston, D. (2019, 30 de abril). 20 most sought-after tattoo styles of all time. Inked.",
+   "anio": 2019,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/?p=9535",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-ilustrativo",
+   "apa": "Tattoodo. (s. f.). Style guide: Illustrative [Guía de estilos; sin firma ni fecha].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía de una plataforma comercial de reservas",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/illustrative",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:inkppl-sf-estilos",
+   "apa": "iNKPPL. (s. f.). Tattoo styles [Guía de estilos].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/styles",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tikhoretsky-2021-grabado",
+   "apa": "Tikhoretsky, A. (2021, 2 de junio; act. 19-09-2026). Engraving tattoo style: What it is, technique & artists. iNKPPL Tattoo Magazine.",
+   "anio": 2021,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/styles/engraving",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:shcherbak-2022",
+   "apa": "Shcherbak, E. (2022, 6 de julio; act. 24-03-2023). Sketch tattoo style. iNKPPL Tattoo Magazine.",
+   "anio": 2022,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/styles/sketch",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:novikov-2024-neotradicional",
+   "apa": "Novikov, A. (2024, 10 de marzo). Tatuaje neotradicional: qué es, origen y rasgos del estilo. iNKPPL Tattoo Magazine.",
+   "anio": 2024,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "es",
+   "url": "https://inkppl.com/es/magazine/styles/neo-traditional",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:cocreate-2024-grabado",
+   "apa": "CO:CREATE e Inked Abroad. (2024, 29 de diciembre). 11 engraving tattoo artists you should know.",
+   "anio": 2024,
+   "clase": "C",
+   "motivo_clase": "plataforma comercial de reservas de tatuaje; artículo sin firma personal",
+   "grupo": "cocreate",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.cocreate.ink/post/11-engraving-tattoo-artists-you-should-know",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schwarz-2007",
+   "apa": "Schwarz, S. (Mant.). (2007, 20 de abril). rec.arts.bodyart: Tattoo FAQ 5/9 — Artist list. faqs.org.",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados, con reseñas fechadas",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "http://www.faqs.org/faqs/bodyart/tattoo-faq/part5/",
+   "acceso": "2026-12-25",
+   "nota": "Leídos 100.000 caracteres de 170.815."
+  },
+  {
+   "id": "src:teshima-1997",
+   "apa": "Teshima-Miller, L. (1997; versión de 31-05-2002). rec.arts.bodyart: Tattoo FAQ 2/9 — Getting a tattoo (S. Schwarz, mant.). faqs.org.",
+   "anio": 1997,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "http://www.faqs.org/faqs/bodyart/tattoo-faq/part2/",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:martin-2018",
+   "apa": "Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral de sociología",
+   "grupo": "martin",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "ilustrativo/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Illustrative» se usa como nombre de tatuaje dentro y fuera del sector: una tesis doctoral (McDade, 2021), una revista de arte (My Modern Met, 2017), una revista y una guía de tatuaje, y un concurso (Orlando, 2025).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 59–60, tabla 2, fila «Illustrative»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:richman-abdou-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Illustrative tattoo artist Sollefe…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 18, «Illustrative»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y definición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Illustrative», viernes 12-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El uso fechado más antiguo leído por el canon es del 10 de febrero de 2016: Inked llama «illustrative blackwork» a los tatuajes de Sean from Texas. No es el origen del nombre.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inked-2016-sean",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «some of the most basic illustrative blackwork»; leída para la ficha Fine Line",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Fuera del sector, el uso fechado más antiguo leído con la palabra a la vista es del 23 de agosto de 2017: My Modern Met presenta a Sollefe, de Ciudad de México, como «illustrative tattoo artist».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:richman-abdou-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Illustrative tattoo artist Sollefe…» y fecha de publicación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El FAQ de tatuaje de rec.arts.bodyart no incluye el ilustrativo entre los siete estilos de su glosario (versión de 2002), pero la reseña de un cliente, de mayo de 2003, describe un tatuaje «in pen and ink style».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:teshima-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "parte 2/9, definiciones de estilos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:schwarz-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "parte 5/9, entrada de Bar Harbor (Maine), reseña de 05/2003",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El ilustrativo es una etiqueta paraguas: McDade la llama «blanket term» y la descartó para su propia obra por demasiado amplia; Tattoodo dice que reúne muchos estilos, historias y culturas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 59–60, tabla 2, fila «Illustrative»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 190, nombre de su propio estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "conclusión",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/006",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El 17 de junio de 1899 el Lima Daily News (Ohio) cuenta que el profesor Riley perfila en el pecho de un cliente una estampa, «Mrs. Pelham», según Reynolds, y llama «etching» a tatuar en la espalda de otro un cuadro de Landseer.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lima-daily-news-1899",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre Riley, Landseer y «Mrs. Pelham» (transcripción de BME)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/007",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En Japón, los héroes del Suikoden, que Utagawa Kuniyoshi llevó a la estampa hacia 1827–1830, fueron modelo del tatuaje pictórico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:yamamoto-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el Suikoden",
+     "interesada": false
+    },
+    {
+     "fuente": "src:leavitt-2011",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre el Suikoden",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aic-1980-345",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto: autor y fecha",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/008",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En otoño de 2026 la Casa Museo de Rembrandt, en Ámsterdam, acogió durante dos semanas a Henk Schiffmacher y su estudio, que tatuaron dibujos y aguafuertes de Rembrandt.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hunt-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación y declaraciones de Schiffmacher",
+     "interesada": false
+    },
+    {
+     "fuente": "src:siegal-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre el proyecto «The Poor Man’s Rembrandt Project»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En ese proyecto, Schiffmacher y su equipo llevaron a la espalda de un hombre un aguafuerte entero de Rembrandt, «The Descent from the Cross» (1633).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:siegal-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la pieza de espalda: título y fecha",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hunt-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «He even copied a full Rembrandt etching…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/010",
+   "seccion": "historia",
+   "tipo": "leyenda",
+   "texto": "Dos guías del sector dan orígenes remotos sin aportar pruebas: Tattoodo arranca el ilustrativo en las pinturas rupestres e iNKPPL sitúa el estilo boceto a principios del siglo XX.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado «The History of Illustrative Tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:shcherbak-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…emerged in the early 20th century»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ilustrativo/af/011",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Otto D’Ambra, italiano afincado en Londres, es ilustrador y tatuador, y hace también aguafuertes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stewart-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre su origen y su oficio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steyels-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «works in pen on paper and various types of etchings…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/012",
+   "seccion": "maestros",
+   "tipo": "valoracion",
+   "texto": "My Modern Met ve en la trama de los tatuajes de D’Ambra la misma construcción de profundidad y forma que en sus aguafuertes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stewart-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre «the detailed hatch work of his tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/013",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Peter Aurisch figura como tatuador ilustrativo en la tesis de McDade y en la guía de Tattoodo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 59–60, tabla 2, fila «Illustrative», lista de tatuadores",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pie de foto del apartado de historia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/014",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Carlo Amen figura como tatuador ilustrativo en la tesis de McDade y en la guía de Tattoodo, que una de las veces lo escribe «Armen».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 59–60, tabla 2, fila «Illustrative», lista de tatuadores",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pie de foto del apartado de historia y apartado «The Styles and Artists of Illustrative Tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/015",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Dos medios del sector presentan a Marco C. Matarese como tatuador de grabado; CO:CREATE lo sitúa en Milán.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cocreate-2024-grabado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "puesto 1 de la lista",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tikhoretsky-2021-grabado",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "recuadro de artista",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ilustrativo/af/016",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "My Modern Met llama «blackwork sketch tattoos» a los de Inez Janiak, que tatuaba en Łódź (Polonia).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:my-modern-met-sf-janiak",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "primera frase y párrafo sobre su estudio",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/017",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El tatuaje ilustrativo quiere parecer un dibujo hecho a mano.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:richman-abdou-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Much like the original drawings themselves…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stewart-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular: «look like quirky sketchbook drawings»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Illustrative», viernes 12-09-2025: «drawing based technique»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/018",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Un concurso y una revista del sector lo definen por la técnica, no por el aspecto: Orlando (2025) enumera boceto, trama, punteado, aguafuerte y tinta; Inked (2019), trama, empaste y contorno.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Illustrative», viernes 12-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada 18, «Illustrative», segunda frase",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ilustrativo/af/019",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La sombra se construye con trama, de líneas paralelas o cruzadas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stewart-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre «the detailed hatch work of his tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Illustrative», viernes 12-09-2025: «hatching»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Engraving-style tattoos» y entrada «Sketch-style tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado «The Styles and Artists of Illustrative Tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cocreate-2024-grabado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…hatching, cross-hatching, and stippling»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/020",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El punteado es otro recurso de sombra: lo citan Orlando y dos guías del sector, y McDade lo describe en el blackwork con aire de grabado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 59, tabla 2, fila «Blackwork»: «stipple effect»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Illustrative», viernes 12-09-2025: «stippling»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cocreate-2024-grabado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…hatching, cross-hatching, and stippling»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado de historia, párrafo sobre técnicas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/021",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El dotwork o punteado se define por cómo entra la tinta y sirve a varios estilos: por la regla del canon es técnica, no estilo.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ilustrativo/af/022",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Por la regla del canon, el ilustrativo es familia: exige medios de dibujo, pero no fija línea, paleta, forma ni composición. Grabado y boceto sí fijan tres variables cada uno.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ilustrativo/af/023",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La etiqueta admite línea de varios grosores: lo dice McDade; Otto D’Ambra habla de mezclar estilos de línea en su oficio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 59–60, tabla 2, fila «Illustrative»: grosores, texturas y espacio negativo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steyels-2016",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "frase «…to mix up the styles of lining», sobre su oficio en general",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/024",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La piel libre o espacio negativo forma parte del dibujo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 59–60, tabla 2, fila «Illustrative»: grosores, texturas y espacio negativo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cocreate-2024-grabado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "puesto 8 de la lista: «negative space»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/025",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La etiqueta no fija paleta: McDade incluye desde sombra suave de aire acuarelado hasta trabajo de línea, y el reglamento de Orlando no menciona el color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 59–60, tabla 2, fila «Illustrative»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Illustrative», viernes 12-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/026",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el dibujo a tinta, el tatuaje traslada la ilustración de su autor: en Sollefe, tinta negra, sombra moteada, contraste y figura estilizada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:richman-abdou-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frases sobre técnica, tinta y temas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/027",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El estilo grabado imita la ilustración impresa antigua.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stewart-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frases sobre el aire «vintage» y el parecido con sus aguafuertes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Engraving-style tattoos»: «borrow the look of printed illustrations»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:cocreate-2024-grabado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación: «…a classic engraving or etching plate»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado «The Styles and Artists of Illustrative Tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/028",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el estilo grabado la línea suele ser fina.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:steyels-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «…in thin, black line work»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada «Engraving-style tattoos»: marcas paralelas finas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado «The Styles and Artists of Illustrative Tattoos»: agujas de línea fina",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/029",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "CO:CREATE distingue dos aires dentro del estilo grabado: el de xilografía, de trazo grueso, y el de aguafuerte, de detalle fino.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:cocreate-2024-grabado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación: «From bold woodcut styles to intricate etching details»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El estilo grabado se trabaja en tinta negra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stewart-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «Sticking to black ink…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:steyels-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «he only works with black ink»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tikhoretsky-2021-grabado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición: «exclusively in black ink»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el estilo grabado no hay relleno denso, según iNKPPL: el volumen sale de la trama.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tikhoretsky-2021-grabado",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición: «without dense shading», y frase sobre la trama",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/032",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En Inez Janiak y según iNKPPL: en el estilo boceto quedan a la vista contornos repetidos, trazos rotos y líneas de construcción.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:my-modern-met-sf-janiak",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frases sobre «broken lines» y «raw sketches»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "entrada «Sketch-style tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En Inez Janiak y según iNKPPL: el estilo boceto conserva a propósito el aspecto de dibujo sin terminar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:my-modern-met-sf-janiak",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre «raw sketches»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "entrada «Sketch-style tattoos»: «…a drawing in progress»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:shcherbak-2022",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "lista de ventajas: «Unfinished work»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En Inez Janiak y según iNKPPL: la sombra del estilo boceto es suelta: trama rápida o aire de carboncillo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:my-modern-met-sf-janiak",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre «charcoal sketches»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "entrada «Sketch-style tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En Inez Janiak y según iNKPPL: el estilo boceto suele ir en negro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:my-modern-met-sf-janiak",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "primera frase: «blackwork sketch tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "matiza",
+     "lectura": "extracto",
+     "localizador": "entrada «Sketch-style tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El estilo boceto admite un acento de color suelto, según iNKPPL.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "entrada «Sketch-style tattoos»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:shcherbak-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "definición: «sometimes diluted with color»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/037",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Si la aguja trabaja demasiado hondo, el contorno queda borroso; si se queda corta, el color se pierde.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 34",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/038",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Los animales se repiten en los ejemplos leídos: híbridos en D’Ambra, fauna y flora en Sollefe, elefantes y leones de Rembrandt en Schiffmacher.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stewart-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre «hybrid animals»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:richman-abdou-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase sobre «flora and fauna»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:hunt-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaración sobre leones y elefantes",
+     "interesada": false
+    },
+    {
+     "fuente": "src:siegal-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la elefanta Hansken",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/039",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "El detalle pequeño se pierde antes que la línea gruesa: lo calcula un modelo matemático (Eames, 2011), y McDade aconseja menos detalle cuanto menor es la pieza. No hay seguimiento medido en personas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «the small details in a tattoo…»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 163–164",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/040",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Al diseñar para piel, McDade recoge como convención dejar 1,5 mm o más entre líneas. Es un consejo general, no se refiere a la trama de grabado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 163",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/041",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Negro estimado por criterio de taller, sin medir ninguna pieza: del 15 al 30 % de la superficie en grabado y del 5 al 15 % en boceto.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ilustrativo/af/042",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "El grabado tiene dos casas: Orlando lo pone en el ilustrativo, McDade lo describe dentro del blackwork y Tattoodo lo coloca en los dos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «Illustrative», viernes 12-09-2025: «etching»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 59, tabla 2, fila «Blackwork»: «the visual properties of engraving»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:inkppl-sf-estilos",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "grupo de estilos de tinta negra",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado «The Styles and Artists of Illustrative Tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/043",
+   "seccion": "relaciones",
+   "tipo": "atribucion",
+   "texto": "Tattoodo nombra a Durero, Doré y Goya al hablar de los tatuajes de grabado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-ilustrativo",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "apartado «The Styles and Artists of Illustrative Tattoos»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/044",
+   "seccion": "relaciones",
+   "tipo": "atribucion",
+   "texto": "iNKPPL (2024) cita la ilustración clásica entre las influencias del neotradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-neotradicional",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de influencias; leído para la ficha Neotradicional",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/045",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Un tatuador entrevistado por Force (2022) prefería llamar a lo suyo «illustrative traditional» antes que usar las viejas etiquetas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:force-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 6 de la versión en línea; leída para la ficha Neotradicional",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/046",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Dos medios de Richmond (Virginia) llaman ilustrativo al tatuaje new school de Jesse Smith.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fradkin-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la especialidad de Jesse Smith; leído para la ficha New School",
+     "interesada": false
+    },
+    {
+     "fuente": "src:style-weekly-sf-festival",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase «known for his new-school, illustrative style»; leída para la ficha New School",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/047",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Orlando 2025 separa los dos: al new school le pide proporciones exageradas y color saturado; al ilustrativo, técnica de dibujo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «New School/Cartoon» e «Illustrative»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/048",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Orlando 2025 juzga aparte la línea fina: trazo delicado y preciso, sombra mínima y microilustración admitida.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «Fineline», viernes 12 y domingo 14-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/049",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Orlando 2025 define el ilustrativo por técnicas de dibujo y la acuarela por imitar la pintura al agua.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías «Illustrative» y «Watercolor»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "pp. 59–60, tabla 2, fila «Illustrative»: incluye sombra suave de aire acuarelado",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/050",
+   "seccion": "tecnica",
+   "tipo": "catalogo",
+   "texto": "En el Hércules Farnesio de Goltzius (c. 1592; Met 17.37.59) la línea del buril engorda y adelgaza al rodear las formas y les da fuerza escultórica, según el museo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:met-17-37-59",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción del objeto: «the swelling and tapering line…»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/051",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "El Metropolitan conserva San Miguel y el dragón, xilografía de Durero (1498); De humani corporis fabrica, de Vesalio (1555), y La Sainte Bible ilustrada por Doré (1866). El Art Institute of Chicago, Melencolia I, buril de Durero (1514).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:met-40-139-6-12",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:met-53-682",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:met-1977-643-13",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    },
+    {
+     "fuente": "src:aic-1938-1452",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "ficha del objeto",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/052",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "La ley española protege el dibujo como obra y reserva a su autor reproducirlo y transformarlo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 10.1.e, 17, 18 y 21",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/053",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En España los derechos duran la vida del autor y 70 años más; 80 si murió antes del 7 de diciembre de 1987.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26 y disposición transitoria 4.ª, que remite a la Ley de 1879",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rodrigo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "conclusión (80 años)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/054",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Durero murió en 1528, Goltzius en 1617 y Doré en 1883: con cualquiera de los plazos españoles, su obra está en dominio público.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:met-17-37-59",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fechas de vida del autor",
+     "interesada": false
+    },
+    {
+     "fuente": "src:met-40-139-6-12",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "fechas de vida del autor",
+     "interesada": false
+    },
+    {
+     "fuente": "src:met-1977-643-13",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "fechas de vida del autor",
+     "interesada": false
+    },
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26 y disposición transitoria 4.ª",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/055",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En la UE, la reproducción fiel de una obra visual en dominio público no crea derechos nuevos, salvo que el resultado sea una creación original.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:directiva-2019-790",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 14",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/056",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "Un juzgado de Colonia condenó el 22 de diciembre de 2025 a un tatuador a pagar 1.500 euros, más los gastos del requerimiento, por tatuar el motivo de otra tatuadora y publicar la foto en Instagram. Su buena fe no lo libró.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:plutte-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "resumen del fallo y de la culpa; leído para la ficha Realismo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/057",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "El Acuerdo sobre los ADPIC (art. 9.2) limita el derecho de autor a las expresiones y deja fuera las ideas, los procedimientos y los métodos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adpic-1994",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 9.2",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "ilustrativo/af/058",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Masas negras sin trama apuntan a blackwork; contorno grueso con adorno, a neotradicional; figura deformada y color saturado, a new school; línea muy fina sin trama, a línea fina; mancha de color, a acuarela.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ilustrativo/af/059",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Si la trama está tan cerrada que no deja piel entre líneas, conviene agrandar la pieza o quitar líneas antes de tatuar.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ilustrativo/af/060",
+   "seccion": "normas",
+   "tipo": "valoracion",
+   "texto": "Si se reconoce una lámina, una ilustración o un personaje, hay que comprobar el autor y el plazo antes de dibujar.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ilustrativo/af/061",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Schiffmacher y la Casa Museo de Rembrandt ya habían hecho un proyecto parecido en 2023.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:siegal-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«having previously done so in 2023»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/062",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Antes de tatuar una lámina conviene resolver qué líneas se quitan al pasarla a calco, el tamaño mínimo para que la trama respire y qué aguja separa contorno y trama.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "ilustrativo/af/063",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La tabla de estilos de la tesis de Martin (2018) no recoge «illustrative»: sus seis filas son old school y neotradicional, new school, acuarela, retrato y fotorrealismo, neotribal y japonés.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 102–105, tabla 4.1, leída entera"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}

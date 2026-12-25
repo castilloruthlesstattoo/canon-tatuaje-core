@@ -1,0 +1,2593 @@
+{
+ "id": "new-school",
+ "nombre": "New School",
+ "alias": [
+  "new skool",
+  "newschool",
+  "new school tattoo"
+ ],
+ "clase": "estilo",
+ "familia": "tradicional",
+ "version_ficha": "v4",
+ "fecha": "2026-12-25",
+ "nivel_verificacion": {
+  "etiqueta": "Medio-bajo",
+  "historia": "Medio-bajo",
+  "maestros": "Medio",
+  "rasgos_visuales": "Medio",
+  "tecnica_y_numeros": "Bajo",
+  "propiedad_intelectual": "Alto en la ley; medio en su aplicación al tatuaje"
+ },
+ "en_10_segundos": {
+  "que_es": "Tatuaje de contorno grueso y color saturado que deforma y exagera la figura con el lenguaje del dibujo animado, el cómic y el grafiti. Se populariza en los años 90.",
+  "se_reconoce_por": [
+   "Proporciones exageradas: cabezas, ojos o manos enormes",
+   "Contorno grueso con varios grosores de línea",
+   "Color muy saturado, a menudo irreal",
+   "Aspecto de dibujo animado o de cómic",
+   "Personajes y mundos de fantasía, con humor"
+  ],
+  "no_confundir_con": [
+   {
+    "id": "neotradicional",
+    "diferencia": "También varía el grosor y amplía la paleta, pero adorna. El new school deforma."
+   },
+   {
+    "id": "tradicional-americano",
+    "diferencia": "Comparte el contorno grueso, con pocos colores planos y motivos clásicos sin deformar."
+   },
+   {
+    "id": "ilustrativo",
+    "diferencia": "Se apoya en trama, boceto o grabado; el new school, en caricatura y color."
+   }
+  ],
+  "ojo_con": [
+   "Personajes de series, juegos o marcas: tienen dueño. Dibuja uno propio.",
+   "Deformar a personas o grupos reales puede acabar en caricatura hiriente. Inventa el personaje.",
+   "Hay quien llama new school a todo lo que no es old school. Pregunta qué quiere.",
+   "Azules y verdes: en la UE, tinta conforme al Reglamento 2020/2081."
+  ]
+ },
+ "etiqueta": {
+  "texto": "Lo usan el oficio y, fuera de él, un museo (2016), prensa local y dos tesis. El uso fechado más antiguo leído es de agosto de 2006; un libro de 1997, sin leer, lo trataría antes. También circula en sentido amplio: todo lo que no es old school.",
+  "af": [
+   "new-school/af/001",
+   "new-school/af/002",
+   "new-school/af/003",
+   "new-school/af/005"
+  ]
+ },
+ "cronologia": [
+  {
+   "visible": "finales 70 – primeros 80",
+   "inicio": 1977,
+   "fin": 1983,
+   "hecho": "Primeros ensayos en California, según Inked. Fecha discutida.",
+   "af": [
+    "new-school/af/010"
+   ]
+  },
+  {
+   "visible": "finales de los 80",
+   "inicio": 1986,
+   "fin": 1989,
+   "hecho": "Nacimiento en Estados Unidos, según iNKPPL. Fecha discutida.",
+   "af": [
+    "new-school/af/011"
+   ]
+  },
+  {
+   "visible": "años 90",
+   "inicio": 1990,
+   "fin": 1999,
+   "hecho": "El estilo se populariza.",
+   "af": [
+    "new-school/af/009"
+   ]
+  },
+  {
+   "visible": "1992",
+   "inicio": 1992,
+   "fin": 1992,
+   "hecho": "Primal Urge, el estudio de Pacheco y Aaron Cain en San Francisco, ya abierto, se muda a Geary Street.",
+   "af": [
+    "new-school/af/065"
+   ]
+  },
+  {
+   "visible": "1997–2002",
+   "inicio": 1997,
+   "fin": 2002,
+   "hecho": "Un glosario de aficionados define siete estilos y no lo incluye.",
+   "af": [
+    "new-school/af/004"
+   ]
+  },
+  {
+   "visible": "agosto de 2006",
+   "inicio": 2006,
+   "fin": 2006,
+   "hecho": "Uso fechado más antiguo leído: la reseña de un cliente en un FAQ de aficionados.",
+   "af": [
+    "new-school/af/002"
+   ]
+  },
+  {
+   "visible": "2011",
+   "inicio": 2011,
+   "fin": 2011,
+   "hecho": "Fecha de dos tatuajes de Jesse Smith que documenta The Valentine (Richmond).",
+   "af": [
+    "new-school/af/016"
+   ]
+  },
+  {
+   "visible": "marzo de 2016",
+   "inicio": 2016,
+   "fin": 2016,
+   "hecho": "Ink Master dedica un duelo al new school.",
+   "af": [
+    "new-school/af/015"
+   ]
+  },
+  {
+   "visible": "2016",
+   "inicio": 2016,
+   "fin": 2016,
+   "hecho": "El Royal Ontario Museum lo incluye entre siete estilos comunes.",
+   "af": [
+    "new-school/af/001"
+   ]
+  },
+  {
+   "visible": "2018–2021",
+   "inicio": 2018,
+   "fin": 2021,
+   "hecho": "Dos tesis doctorales lo describen en sus tablas de estilos.",
+   "af": [
+    "new-school/af/012"
+   ]
+  },
+  {
+   "visible": "septiembre de 2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Categoría propia en el Orlando Tattoo Show.",
+   "af": [
+    "new-school/af/008"
+   ]
+  }
+ ],
+ "maestros": [
+  {
+   "nombre": "Marcus Pacheco",
+   "vida": "nacimiento no localizado",
+   "papel": "Bahía de San Francisco. La prensa del sector lo asocia al origen; no hay prueba de que fundara el estilo.",
+   "af": [
+    "new-school/af/017",
+    "new-school/af/018"
+   ]
+  },
+  {
+   "nombre": "Jesse Smith",
+   "vida": "nacimiento no localizado",
+   "papel": "Richmond (Virginia). Venía del grafiti. El mejor documentado en prensa ajena al sector.",
+   "af": [
+    "new-school/af/019",
+    "new-school/af/020"
+   ]
+  },
+  {
+   "nombre": "Jime Litwalk",
+   "vida": "nacimiento no localizado",
+   "papel": "Detroit, Las Vegas y Orlando. Venía de la aerografía.",
+   "af": [
+    "new-school/af/021",
+    "new-school/af/022"
+   ]
+  },
+  {
+   "nombre": "Joe Capobianco",
+   "vida": "nacimiento no localizado",
+   "papel": "New Haven (Connecticut). Conocido por sus pin-ups.",
+   "af": [
+    "new-school/af/023",
+    "new-school/af/024"
+   ]
+  },
+  {
+   "nombre": "Kelly Doty",
+   "vida": "nacimiento no localizado",
+   "papel": "Salem (Massachusetts). Finalista de Ink Master.",
+   "af": [
+    "new-school/af/025",
+    "new-school/af/026"
+   ]
+  },
+  {
+   "nombre": "Víctor Chil",
+   "vida": "nacimiento no localizado",
+   "papel": "Barcelona. El único referente en España con prensa generalista localizada; mezcla new school y realismo.",
+   "af": [
+    "new-school/af/027"
+   ]
+  }
+ ],
+ "principios": {
+  "linea": [
+   {
+    "texto": "Contorno grueso y marcado.",
+    "af": [
+     "new-school/af/028"
+    ]
+   },
+   {
+    "texto": "Varios grosores en la misma pieza. iNKPPL pide que cada línea mantenga su grosor.",
+    "af": [
+     "new-school/af/029"
+    ]
+   },
+   {
+    "texto": "Dibujo que se lee con facilidad.",
+    "af": [
+     "new-school/af/043"
+    ]
+   }
+  ],
+  "color": [
+   {
+    "texto": "Vivo y saturado.",
+    "af": [
+     "new-school/af/030"
+    ]
+   },
+   {
+    "texto": "Irreal: verdes ácidos, rosas neón, azules intensos.",
+    "af": [
+     "new-school/af/031"
+    ]
+   },
+   {
+    "texto": "Tinta conforme al Reglamento 2020/2081 en la UE.",
+    "af": [
+     "new-school/af/032"
+    ]
+   },
+   {
+    "texto": "Saturar con pasadas lentas en óvalo; fundir con la mano más rápida (técnica general).",
+    "af": [
+     "new-school/af/033"
+    ]
+   }
+  ],
+  "sombreado": [
+   {
+    "texto": "Volumen con transiciones suaves.",
+    "af": [
+     "new-school/af/035"
+    ]
+   },
+   {
+    "texto": "Sombra proyectada, tomada del grafiti.",
+    "af": [
+     "new-school/af/036"
+    ]
+   },
+   {
+    "texto": "Orden de trabajo general: línea, negro y sombra, color.",
+    "af": [
+     "new-school/af/034"
+    ]
+   }
+  ],
+  "composicion": [
+   {
+    "texto": "Proporciones exageradas y figura deformada.",
+    "af": [
+     "new-school/af/037"
+    ]
+   },
+   {
+    "texto": "Elementos que parecen salirse, o planos superpuestos.",
+    "af": [
+     "new-school/af/038"
+    ]
+   }
+  ],
+  "motivos": [
+   {
+    "texto": "Imagen con aspecto de dibujo animado o de cómic.",
+    "af": [
+     "new-school/af/039"
+    ]
+   },
+   {
+    "texto": "Mundos y criaturas de fantasía.",
+    "af": [
+     "new-school/af/040"
+    ]
+   },
+   {
+    "texto": "Iconos de la cultura popular.",
+    "af": [
+     "new-school/af/041"
+    ],
+    "politica_relacionada": "obra_protegida"
+   },
+   {
+    "texto": "Humor y parodia.",
+    "af": [
+     "new-school/af/042"
+    ]
+   }
+  ]
+ },
+ "rasgos_habituales": [
+  {
+   "texto": "Figura deformada o caricaturizada.",
+   "af": [
+    "new-school/af/037"
+   ]
+  },
+  {
+   "texto": "Contorno grueso.",
+   "af": [
+    "new-school/af/028"
+   ]
+  },
+  {
+   "texto": "Varios grosores de línea.",
+   "af": [
+    "new-school/af/029"
+   ]
+  },
+  {
+   "texto": "Color saturado y amplio.",
+   "af": [
+    "new-school/af/030"
+   ]
+  },
+  {
+   "texto": "Lenguaje de dibujo animado, cómic o grafiti.",
+   "af": [
+    "new-school/af/039",
+    "new-school/af/013"
+   ]
+  }
+ ],
+ "senales_para_revisar": [
+  {
+   "texto": "Manda el ornamento y no la deformación: puede ser neotradicional.",
+   "af": [
+    "new-school/af/057"
+   ]
+  },
+  {
+   "texto": "Color plano y motivo clásico sin deformar: puede ser tradicional americano.",
+   "af": [
+    "new-school/af/058"
+   ]
+  },
+  {
+   "texto": "Sin contorno y con degradado de foto: puede ser realismo a color.",
+   "af": [
+    "new-school/af/059"
+   ]
+  },
+  {
+   "texto": "Personaje, logotipo o mascota reconocible: revisar los derechos antes de dibujar.",
+   "af": [
+    "new-school/af/060"
+   ],
+   "politica_relacionada": "obra_protegida"
+  }
+ ],
+ "perfil_visual": {
+  "linea_peso": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "linea_modulacion": {
+   "valor": 3,
+   "base": "fuente"
+  },
+  "negro": {
+   "valor": 1,
+   "base": "taller"
+  },
+  "color": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "degradado": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "detalle": {
+   "valor": 3,
+   "base": "taller"
+  },
+  "figuracion": {
+   "valor": 2,
+   "base": "fuente"
+  },
+  "deformacion": {
+   "valor": 4,
+   "base": "fuente"
+  },
+  "simetria": {
+   "valor": 0,
+   "base": "taller"
+  },
+  "cobertura": {
+   "valor": 2,
+   "base": "taller"
+  }
+ },
+ "numeros": [
+  {
+   "parametro": "configuracion_aguja",
+   "valor": null,
+   "af": [],
+   "nota": "Sin cifra publicada para el estilo."
+  },
+  {
+   "parametro": "grosor_linea",
+   "valor": "varios grosores en la misma pieza",
+   "af": [
+    "new-school/af/029"
+   ],
+   "nota": "Sin milímetros publicados."
+  },
+  {
+   "parametro": "separacion_entre_lineas",
+   "valor": "1,5 mm o más",
+   "af": [
+    "new-school/af/055"
+   ],
+   "nota": "Convención general de diseño para piel; no es propia del estilo ni está medida."
+  },
+  {
+   "parametro": "porcentaje_negro",
+   "valor": "5–15 %",
+   "af": [
+    "new-school/af/056"
+   ],
+   "nota": "Estimación de taller sobre foto plana, sin medir."
+  },
+  {
+   "parametro": "paleta",
+   "valor": null,
+   "af": [],
+   "nota": "Ninguna fuente da un número de colores: solo dicen viva, saturada o amplia."
+  }
+ ],
+ "vocabulario": [
+  {
+   "en": "new school tattoo",
+   "es": "tatuaje new school"
+  },
+  {
+   "en": "bold black outline",
+   "es": "contorno negro marcado"
+  },
+  {
+   "en": "varied line weight",
+   "es": "grosor de línea variable"
+  },
+  {
+   "en": "exaggerated proportions",
+   "es": "proporciones exageradas"
+  },
+  {
+   "en": "cartoon style",
+   "es": "estilo de dibujo animado"
+  },
+  {
+   "en": "comic book style",
+   "es": "estilo de cómic"
+  },
+  {
+   "en": "saturated colors",
+   "es": "colores saturados"
+  },
+  {
+   "en": "neon accents",
+   "es": "acentos neón"
+  },
+  {
+   "en": "graffiti influence",
+   "es": "influencia del grafiti"
+  },
+  {
+   "en": "bubble lettering",
+   "es": "letra de burbuja"
+  },
+  {
+   "en": "drop shadow",
+   "es": "sombra proyectada"
+  },
+  {
+   "en": "smooth color blend",
+   "es": "transición suave de color"
+  },
+  {
+   "en": "forced perspective",
+   "es": "perspectiva forzada"
+  },
+  {
+   "en": "original character",
+   "es": "personaje original"
+  }
+ ],
+ "relaciones": [
+  {
+   "tipo": "deriva_de",
+   "con": "tradicional-americano",
+   "texto": "Conserva el contorno grueso y la lectura fácil; cambia los motivos clásicos por dibujo animado.",
+   "af": [
+    "new-school/af/043"
+   ]
+  },
+  {
+   "tipo": "se_confunde_con",
+   "con": "neotradicional",
+   "texto": "Los dos varían el grosor de línea. La deformación y la caricatura son del new school.",
+   "af": [
+    "new-school/af/044",
+    "new-school/af/029"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "ilustrativo",
+   "texto": "La prensa generalista lo describe como tatuaje basado en la ilustración.",
+   "af": [
+    "new-school/af/046"
+   ]
+  },
+  {
+   "tipo": "comparte_recursos_con",
+   "con": "biomecanico",
+   "texto": "Comparten generación, no lenguaje: Guy Aitchison cita a Marcus Pacheco entre sus coetáneos.",
+   "af": [
+    "new-school/af/063"
+   ]
+  }
+ ],
+ "piezas_de_referencia": [
+  {
+   "titulo": "Tatuaje con un niño y tres amigos animales",
+   "autor": "Jesse Smith (Loose Screw Tattoo)",
+   "fecha": "2011-08",
+   "institucion": "The Valentine, Richmond (Virginia)",
+   "inventario": "no consta en la ficha en línea",
+   "url": "https://artsandculture.google.com/exhibit/history-ink/wQx72HUG?hl=en",
+   "derechos": "Obra de artista vivo y foto con derechos: solo consulta. Título descriptivo; se enlaza la exposición porque la ficha del museo lleva el nombre de la persona tatuada.",
+   "af": [
+    "new-school/af/016"
+   ]
+  },
+  {
+   "titulo": "Tatuaje de espalda y costillas con escena familiar en versión de dibujo animado",
+   "autor": "Jesse Smith (Loose Screw Tattoo)",
+   "fecha": "2011-03",
+   "institucion": "The Valentine, Richmond (Virginia)",
+   "inventario": "no consta en la ficha en línea",
+   "url": "https://artsandculture.google.com/exhibit/history-ink/wQx72HUG?hl=en",
+   "derechos": "Obra de artista vivo y foto con derechos: solo consulta. Título descriptivo.",
+   "af": [
+    "new-school/af/016"
+   ]
+  }
+ ],
+ "propiedad_intelectual": [
+  "El riesgo propio del new school son los personajes: dibujos animados, cómics, videojuegos y mascotas suelen ser obra protegida.",
+  "Deformar un personaje ajeno no lo hace tuyo: sigue siendo una transformación de la obra original.",
+  "Parodia (TRLPI, art. 39) y pastiche (RDL 24/2021, art. 70) son excepciones con límites: ni confusión ni daño a la obra o a su autor. Para el TJUE (C-590/23, 2026), el pastiche tiene que distinguirse de la obra y dialogar con ella.",
+  "Que en Estados Unidos no se haya localizado una demanda de Disney por un tatuaje no equivale a una licencia, y menos para apps, láminas o venta de diseños.",
+  "Nombres, logotipos y mascotas pueden estar además registrados como marca: se comprueban antes.",
+  "Los derechos duran la vida del autor y 70 años más; 80 si murió antes del 7 de diciembre de 1987.",
+  "La obra de los tatuadores citados no se copia ni se calca. El estilo es libre; la pieza, no.",
+  "Es orientación, no asesoramiento legal.",
+  "Nombre: en TMview, «new school tattoo» solo da tres marcas de escuelas de tatuaje de Brasil (consulta propia, 25-12-2026)."
+ ],
+ "sensibilidad": {
+  "nivel": "baja",
+  "aviso": "Deformar rasgos funciona con personajes inventados. Con personas o grupos reales puede acabar en caricatura hiriente: se aplica la política de caricaturas raciales."
+ },
+ "vacios": [
+  "No se ha localizado ningún estudio académico dedicado al new school.",
+  "Primer uso de la etiqueta: sin leer Wilton (1991), Miller (1997), Reardon (2008), DeMello (2014) ni las revistas de los años 90.",
+  "No hay prueba independiente de quién puso el nombre ni de quién empezó. El papel de Pacheco se apoya en prensa del sector.",
+  "Hot rod, lowbrow y monopatín: ninguna fuente leída los da como origen del estilo.",
+  "Relación con el biomecánico: ninguna fuente leída la explica.",
+  "Subida, bajada o regreso del estilo: tres búsquedas sin una fuente que lo mida.",
+  "No se ha localizado ninguna exposición dedicada al new school.",
+  "Agujas, proporciones, número de colores y porcentaje de negro: sin cifras publicadas."
+ ],
+ "fuentes": [
+  {
+   "id": "src:martin-2018",
+   "apa": "Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].",
+   "anio": 2018,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral de sociología",
+   "grupo": "martin",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland]. SURE.",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis doctoral de un tatuador-investigador: práctica publicada, sin medición",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:perzanowski-2013",
+   "apa": "Perzanowski, A. (2013). Tattoos & IP norms. Minnesota Law Review, 98, 511–590.",
+   "anio": 2013,
+   "clase": "A",
+   "motivo_clase": "artículo en revista jurídica universitaria, con entrevistas a tatuadores",
+   "grupo": "perzanowski",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.minnesotalawreview.org/wp-content/uploads/2013/12/Perzanowski_MLR.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:jerrentrup-2025",
+   "apa": "Jerrentrup, M. (2025). Creativity between nihilism and the search for meaning: Zeitgeist and creative innovation in body art. Creativity Studies, 18(1), 301–318. https://doi.org/10.3846/cs.2025.17458",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "artículo con revisión académica",
+   "grupo": "jerrentrup",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://journals.vilniustech.lt/index.php/CS/article/download/17458/12794",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:valentine-sf-history-ink",
+   "apa": "The Valentine. (s. f.). History, Ink — The Tattoo Archive Project [Exposición digital]. Google Arts & Culture.",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "registro de un museo de historia sobre las piezas que documenta",
+   "grupo": "the-valentine",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://artsandculture.google.com/exhibit/history-ink/wQx72HUG?hl=en",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rom-2016",
+   "apa": "Royal Ontario Museum. (2016). Tattoos: 7 common styles [Página vinculada a la exposición Tattoos: Ritual. Identity. Obsession. Art.].",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "página divulgativa de un museo público, sin firma ni aparato crítico",
+   "grupo": "rom",
+   "tipo": "museo",
+   "idioma": "en",
+   "url": "https://rom.on.ca/en/node/15084",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, leída en copia oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tjue-2026-pelham",
+   "apa": "Tribunal de Justicia de la Unión Europea. (2026, 14 de abril). Judgment in Case C-590/23, Pelham (Concept of «pastiche») [Comunicado de prensa n.º 50/26].",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "comunicado oficial del propio tribunal sobre su sentencia",
+   "grupo": "tjue",
+   "tipo": "sentencia",
+   "idioma": "en",
+   "url": "https://curia.europa.eu/site/jcms/p1_1000082378",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2021",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2021, 3 de diciembre). Entrada en aplicación del Reglamento 2020/2081 que restringe el uso de determinadas sustancias en tintas para tatuaje o maquillaje permanente (COS 9/2021).",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "nota de la autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/entrada-en-aplicacion-del-reglamento-2020-2081-que-restringe-el-uso-de-determinadas-sustancias-en-tintas-para-tatuaje-o-maquillaje-permanente/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:serup-2015",
+   "apa": "Kristensen, L. (2015). The technique and craftsmanship of tattooing in the professional tattoo parlour. En J. Serup, N. Kluger y W. Bäumler (Eds.), Tattooed skin and health (pp. 31–36). Karger.",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "capítulo de un tatuador en un libro académico de acceso abierto: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:destefano-2015",
+   "apa": "Destefano, K. (2015, 24 de septiembre). Tattoo artist. Orlando Magazine.",
+   "anio": 2015,
+   "clase": "B",
+   "motivo_clase": "revista local generalista, con firma",
+   "grupo": "orlando-magazine",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.orlandomagazine.com/?p=2755",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:fradkin-2016",
+   "apa": "Fradkin, R. (2016, 18 de abril). «Ink Master» competitor ups his game. Richmond Magazine.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "revista local generalista, con firma",
+   "grupo": "richmond-magazine",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://richmondmagazine.com/arts-entertainment/stage-screen/ink-master/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:style-weekly-2012",
+   "apa": "Style Weekly. (2012, octubre). Richmond artist competes in TV tattoo fight.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "semanario local generalista; sin firma visible, fecha deducida del estreno que anuncia",
+   "grupo": "style-weekly",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.styleweekly.com/?p=46414",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:style-weekly-sf-festival",
+   "apa": "Style Weekly. (s. f.). Artist Jesse Smith aims to make Richmond Tattoo & Arts Festival the go-to show on the East Coast.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "semanario local generalista; sin firma ni fecha visibles",
+   "grupo": "style-weekly",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.styleweekly.com/?p=16935",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:harris-2010",
+   "apa": "Harris, R. A. (2010, 12 de mayo). Jesse Smith :: Warped perspective. RVA Magazine.",
+   "anio": 2010,
+   "clase": "B",
+   "motivo_clase": "revista cultural local, con firma; entrevista",
+   "grupo": "rva-mag",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://rvamag.com/art/jesse-smith-warped-perspective.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:detres-2024",
+   "apa": "Detres, C. (2024, 17 de octubre). New school legend Jesse Smith talks Richmond tattoo convention. RVA Mag.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "revista cultural local, con firma",
+   "grupo": "rva-mag",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://rvamag.com/?p=455471",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:time-out-barcelona-2017",
+   "apa": "Time Out Barcelona. (2017, 20 de octubre). Family Art.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "guía cultural generalista; sin firma visible",
+   "grupo": "time-out",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.timeout.com/barcelona/things-to-do/family-art",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:remling-2016",
+   "apa": "Remling, A. (2016, 29 de marzo). «Ink Master» season 7 spoilers: Who is eliminated in episode 5? Jime Litwalk returns for «revenge». International Business Times.",
+   "anio": 2016,
+   "clase": "B",
+   "motivo_clase": "prensa generalista, con firma",
+   "grupo": "ibtimes",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://ibtimes.com/ink-master-season-7-spoilers-who-eliminated-episode-5-jime-litwalk-returns-revenge-2345070",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:now-tv-sf",
+   "apa": "NOW. (s. f.). Ink Master, temporada 7, episodio 5: New School, Old Artist [Ficha de episodio].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "ficha del distribuidor del programa",
+   "grupo": "now-tv",
+   "tipo": "catalogo",
+   "idioma": "en",
+   "url": "https://www.nowtv.com/watch/ink-master/iYEQZ23RpTg1LEYFpLUahu/seasons/7/episodes/new-school-old-artist-episode-5/A5EK5Ggnnr8dTts2tqXto",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:fox-news-2017",
+   "apa": "Fox News. (2017, 17 de febrero). A guide to tattoo styles: Part 2.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "medio generalista; sin firma visible",
+   "grupo": "fox-news",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.foxnews.com/lifestyle/a-guide-to-tattoo-styles-part-2",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:knight-sf",
+   "apa": "Knight, M. (s. f.). Tattoo art: Old school & new school. The Flame Tree Blog.",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "blog de una editorial de arte, con firma y sin fecha",
+   "grupo": "flame-tree",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://blog.flametreepublishing.com/fantasy-art/bid/75218/Tattoo-Art-Old-School-New-School",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:westbrook-2017",
+   "apa": "Westbrook, S. (2017, 7 de abril). ’Too true. Daily Nutmeg.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "revista local generalista de New Haven, con firma",
+   "grupo": "daily-nutmeg",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://dailynutmeg.com/blogs/blog/hope-gallery-tattoo-too-true",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:metro-philadelphia-2017",
+   "apa": "Metro Philadelphia. (2017, 3 de febrero). Kelly Doty of «Ink Masters» to draw attention at Tattoo Arts Convention.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "diario generalista; sin firma personal",
+   "grupo": "metro-philadelphia",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://metrophiladelphia.com/kelly-doty-of-ink-masters-to-draw-attention-at-tattoo-arts-convention",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:neale-2017",
+   "apa": "Neale, A. (2017, 2 de octubre). Exclusive interview with Ink Master Angels star Kelly Doty: «Creepy cute» with a side of Helheim. Monsters and Critics.",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "medio de cultura popular ajeno al tatuaje, con firma",
+   "grupo": "monsters-and-critics",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://monstersandcritics.com/tv/ink-master-angel-kelly-doty-creepy-cute-with-a-side-of-helheim",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:orlando-2025",
+   "apa": "Orlando Tattoo Show. (2025). Reglamento y categorías de concurso, 12–14 de septiembre de 2025 [Documento público].",
+   "anio": 2025,
+   "clase": "C",
+   "motivo_clase": "convención del sector",
+   "grupo": "orlando-tattoo-show",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:preston-2018",
+   "apa": "Preston, D. (2018, 18 de octubre). 75 killer new school tattoos by some of the world’s best artists. Inked.",
+   "anio": 2018,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/art/new-school-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:preston-2019",
+   "apa": "Preston, D. (2019, 30 de abril). 20 most sought-after tattoo styles of all time. Inked.",
+   "anio": 2019,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inked",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://inkedmag.com/?p=9535",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:novikov-2024-new-school",
+   "apa": "Novikov, A. (2024, 12 de noviembre). New School Tattoo: Geschichte, Merkmale & Old-School-Vergleich. iNKPPL Tattoo Magazine.",
+   "anio": 2024,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "de",
+   "url": "https://inkppl.com/de/magazine/styles/new-school",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:zarvsky-2018",
+   "apa": "Zarvsky, O. (2018, 12 de diciembre). Tatuajes new school de colores brillantes por Victor Chil. iNKPPL Tattoo Magazine.",
+   "anio": 2018,
+   "clase": "C",
+   "motivo_clase": "revista del sector",
+   "grupo": "inkppl",
+   "tipo": "prensa_sector",
+   "idioma": "es",
+   "url": "https://inkppl.com/es/magazine/tattoos/tatuajes-new-school-brillantes-de-victor-chil",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoodo-sf-new-school",
+   "apa": "Tattoodo. (s. f.). New school tattoos: Origins, styles, and artists [Guía de estilos].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "guía de una plataforma comercial de reservas",
+   "grupo": "tattoodo",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://www.tattoodo.com/guides/styles/new-school",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bastian-2023",
+   "apa": "Bastiàn, S. (Prod.). (2023, 24 de agosto). Marcus Pacheco – Inventing newschool (n.º 48) [Descripción de episodio de pódcast]. En Tattoo Tales. Listen Notes.",
+   "anio": 2023,
+   "clase": "C",
+   "motivo_clase": "pódcast del sector; el invitado habla de su propia obra",
+   "grupo": "tattoo-tales",
+   "tipo": "entrevista",
+   "idioma": "en",
+   "url": "https://www.listennotes.com/podcasts/tattoo-tales/48-marcus-pacheco-inventing-wC04M6TOfg_/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:teshima-1997",
+   "apa": "Teshima-Miller, L. (1997; versión de 31-05-2002). rec.arts.bodyart: Tattoo FAQ 2/9 — Getting a tattoo (S. Schwarz, mant.). faqs.org.",
+   "anio": 1997,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "http://www.faqs.org/faqs/bodyart/tattoo-faq/part2/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:schwarz-2007",
+   "apa": "Schwarz, S. (Mant.). (2007, 20 de abril). rec.arts.bodyart: Tattoo FAQ 5/9 — Artist list. faqs.org.",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados, con reseñas fechadas",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "http://www.faqs.org/faqs/bodyart/tattoo-faq/part5/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:miller-1997",
+   "apa": "Miller, J.-C. (1997). The body art book: A complete, illustrated guide to tattoos, piercings, and other body modifications. Berkley Books. ISBN 0-425-15985-X.",
+   "anio": 1997,
+   "clase": "B",
+   "motivo_clase": "editorial generalista; no leído, solo ficha de Internet Archive",
+   "grupo": "miller",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://archive.org/details/isbn_9780425159859/page/61",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:wilton-1991",
+   "apa": "Wilton, J. (1991). Towards an understanding of skin art. En D. Blandy y K. G. Congdon (Eds.), Pluralistic approaches to art criticism. Bowling Green State University Popular Press. ISBN 0-87972-543-5.",
+   "anio": 1991,
+   "clase": "A",
+   "motivo_clase": "capítulo en editorial universitaria; no leído",
+   "grupo": "wilton",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://books.google.com/books?id=3tJyro55KKgC",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:demello-2014",
+   "apa": "DeMello, M. (2014). Inked: Tattoos and body art around the world (2 vols.). ABC-CLIO. ISBN 978-1-61069-075-1.",
+   "anio": 2014,
+   "clase": "A",
+   "motivo_clase": "obra de referencia de una antropóloga; no leída, salvo la frase que cita Martin (2018)",
+   "grupo": "demello",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://perlego.com/book/4199089/inked-tattoos-and-body-art-around-the-world-2-volumes-pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:reardon-2008",
+   "apa": "Reardon, J. (2008). The complete idiot’s guide to getting a tattoo. Alpha Books. ISBN 978-1-59257-725-5.",
+   "anio": 2008,
+   "clase": "C",
+   "motivo_clase": "guía divulgativa de un tatuador; no leída",
+   "grupo": "reardon",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://books.google.com/books?id=4kyvcwBK0aUC",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rdl-24-2021",
+   "apa": "Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la Unión Europea (libro cuarto, art. 70, Pastiche). BOE n.º 263, de 3 de noviembre de 2021.",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "ley; texto leído en una reproducción y en comentario académico",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-17910",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aitchison-sf-perfil",
+   "apa": "Hyperspace Studios. (s. f.). Guy Aitchison: Color tattoo artist.",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "Web del estudio del propio artista",
+   "grupo": "aitchison",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://hyperspacestudios.com/tattoo-artists/guy-aitchison~b62670c2-4b4d-4d69-ae4c-7df42b4b2883",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tmview-2026",
+   "apa": "TMview. (2026). Búsqueda «contiene» de «cybersigilism» y «cyber sigilism» [Consulta propia del 25 de diciembre de 2026].",
+   "anio": 2026,
+   "clase": "A",
+   "motivo_clase": "base de marcas de la red europea de oficinas; avisa de que no es registro oficial",
+   "grupo": "tmview",
+   "tipo": "registro",
+   "idioma": "es",
+   "url": "https://www.tmdn.org/tmview/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:engel-a-2007",
+   "apa": "Engel, A. (2007, 23 de abril). Laura Sadaati – Biography. YellowMan Blog.",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "blog de una marca del sector",
+   "grupo": "yellowman",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://yellowmanblog.wordpress.com/2007/04/23/laura-sadaati-biography/",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "new-school/af/001",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«New school» funciona como nombre de estilo de tatuaje fuera de las revistas del sector: lo usan un museo (ROM, 2016), una revista local (Orlando Magazine, 2015) y dos tesis doctorales (Martin, 2018; McDade, 2021).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rom-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 2, «New School»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:destefano-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase que define su estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103, tabla 4.1, fila «New School (Skool)»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/002",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En agosto de 2006, la reseña de un cliente en el FAQ de rec.arts.bodyart llama «new school» a un tatuaje hecho en Upland (California). Es el uso fechado más antiguo leído en esta investigación, no el origen.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:schwarz-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Upland, California; reseña de 08/2006",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/003",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "The Body Art Book, de Jean-Chris Miller (1997, pp. 61–62), sería el libro más antiguo localizado que explica la etiqueta. No se ha podido leer el pasaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:miller-1997",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "pp. 61–62, según referencias ajenas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "🔎"
+  },
+  {
+   "id": "new-school/af/004",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El glosario de estilos del FAQ de tatuaje de rec.arts.bodyart (1997; versión de 2002) define siete estilos y no incluye el new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:teshima-1997",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "parte 2/9, definiciones de estilos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/005",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Existe un sentido amplio de la etiqueta: algunos medios la aplican a cualquier trabajo libre y a medida que se aparte del old school, tenga o no aspecto de dibujo animado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fox-news-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:knight-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre New School",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/006",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Un tatuador entrevistado en 2012 se cuenta entre «the new school guys» y recuerda la extrañeza de los veteranos al verlo hacer un dibujo único para cada cliente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:perzanowski-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 523, n. 86",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/007",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La etiqueta sirve de especialidad profesional: hay tatuadores que se presentan al público como new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 304",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fradkin-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre la especialidad de Smith",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/008",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El Orlando Tattoo Show de 2025 lo juzgó en una categoría propia, «New School/Cartoon», distinta de las de anime y de cine o videojuego.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de categorías: «New School/Cartoon», «Color Anime», «Color Movie/Game»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/009",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El new school se populariza en los años 90.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103, tabla 4.1, fila «New School (Skool)»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/010",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Inked adelanta los primeros ensayos a la California de finales de los 70 y principios de los 80, con famosos, dibujos animados y ciencia ficción como motivos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:wilton-1991",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "p. 81, según referencias ajenas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "new-school/af/011",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "iNKPPL sitúa el nacimiento del estilo en Estados Unidos a finales de los años 80.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    },
+    {
+     "fuente": "src:miller-1997",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "pp. 61–62, según referencias ajenas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "new-school/af/012",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La academia lo trata de pasada: una fila de tabla en dos tesis (Martin, 2018; McDade, 2021) y una mención como especialidad comercial (Jerrentrup, 2025).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103, tabla 4.1, fila «New School (Skool)»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:jerrentrup-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 304",
+     "interesada": false
+    },
+    {
+     "fuente": "src:demello-2014",
+     "rol": "apoya",
+     "lectura": "catalogo",
+     "localizador": "pp. 475–476, según referencias ajenas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/013",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El cómic, el grafiti, el dibujo animado y el anime figuran entre sus influencias.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103, que cita a DeMello (2014, p. 476): anime, grafiti y cómic",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»: dibujo animado, grafiti y cómic",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de influencias: grafiti, cómic y dibujo animado",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de influencias: las cuatro",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/014",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Fox News e iNKPPL lo relacionan además con el hip-hop; un tatuador pone como ejemplo la letra de burbuja.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fox-news-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "declaración de John Rizzi",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de historia",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/015",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El quinto episodio de la séptima temporada de Ink Master (2016) enfrentó a los concursantes con un tatuaje new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:remling-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "crónica del episodio del 29-03-2016",
+     "interesada": false
+    },
+    {
+     "fuente": "src:now-tv-sf",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "T7 E5, título «New School, Old Artist» y sinopsis",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/016",
+   "seccion": "historia",
+   "tipo": "catalogo",
+   "texto": "The Valentine, museo de historia de Richmond (Virginia), documenta varios tatuajes de Jesse Smith, dos de ellos de 2011, en su proyecto History, Ink. No los etiqueta como new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:valentine-sf-history-ink",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fichas de las piezas acreditadas a Jesse Smith",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/017",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Marcus Pacheco, de la bahía de San Francisco, figura como tatuador new school en una tesis y en dos medios del sector.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/018",
+   "seccion": "maestros",
+   "tipo": "atribucion",
+   "texto": "La prensa del sector atribuye a Pacheco un papel de pionero; un pódcast con él se titula «Inventing Newschool».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    },
+    {
+     "fuente": "src:bastian-2023",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y descripción",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "new-school/af/019",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "La prensa de Richmond (Virginia) presenta a Jesse Smith como tatuador new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fradkin-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre su especialidad",
+     "interesada": false
+    },
+    {
+     "fuente": "src:style-weekly-sf-festival",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo que lo presenta",
+     "interesada": false
+    },
+    {
+     "fuente": "src:detres-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/020",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Jesse Smith llegó al tatuaje desde el grafiti, que practicó de joven en Alemania.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:style-weekly-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre su formación",
+     "interesada": false
+    },
+    {
+     "fuente": "src:harris-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "respuestas sobre sus inicios",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/021",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Jime Litwalk figura como tatuador new school en Orlando Magazine y en Inked.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:destefano-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase que define su estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería (escrito «Litwalker»)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/022",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Litwalk se formó en la aerografía en Detroit y quedó segundo en la tercera temporada de Ink Master (2013).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:destefano-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre su formación y el concurso",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/023",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Joe Capobianco figura como tatuador new school en una tesis y en Inked.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/024",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Capobianco es conocido por sus pin-ups; en 2017 dirigía un estudio en New Haven (Connecticut).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:westbrook-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "descripción de su obra y del estudio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería (pin-ups)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/025",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Kelly Doty figura como tatuadora new school en una tesis y en dos revistas del sector.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school» (escrito «Dotty»)",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de artistas",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/026",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Doty fue finalista de Ink Master (octava temporada, según Metro Philadelphia; Inked dice la séptima); en 2017 tenía estudio en Salem (Massachusetts).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:metro-philadelphia-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafos sobre el concurso y el estudio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:neale-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación de la entrevista (concurso)",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/027",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Time Out Barcelona e iNKPPL presentan a Víctor Chil, de Barcelona, como tatuador new school.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:time-out-barcelona-2017",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre los artistas del estudio",
+     "interesada": false
+    },
+    {
+     "fuente": "src:zarvsky-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/028",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El contorno es grueso y marcado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103, tabla 4.1, fila «New School (Skool)»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de rasgos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/029",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Conviven varios grosores de línea en la misma pieza. McDade ve más variación que en el tradicional occidental; iNKPPL pide que cada línea mantenga el suyo de punta a punta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «New School/Cartoon», sábado 13-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "apartado sobre líneas: cada línea, constante en todo su recorrido",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El color es vivo y saturado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rom-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 2, «New School»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:destefano-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase que define su estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «New School/Cartoon», sábado 13-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:knight-sf",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "habla de tonos más sutiles, en el sentido amplio de la etiqueta",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El color no imita el natural: verdes ácidos, rosas neón, azules intensos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de color",
+     "interesada": false
+    },
+    {
+     "fuente": "src:martin-2018",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 103, tabla 4.1, fila «New School (Skool)»: habla de colores primarios",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/032",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En la UE, el Reglamento 2020/2081 limita las sustancias de las tintas desde el 4 de enero de 2022; para los pigmentos azul 15:3 y verde 7, desde el 4 de enero de 2023.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de fechas de aplicación",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Para saturar, McDade describe pasadas lentas en óvalo; para fundir dos tonos, la mano va más rápida. Es técnica general, no exclusiva del estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 56–57 y 89",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/034",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El orden de trabajo publicado es línea, negro y sombra, y color al final. Es técnica general.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 54–57 y 80–89",
+     "interesada": false
+    },
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 33, fig. 3",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/035",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La sombra busca volumen, con transiciones suaves entre tonos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de color y sombra",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/036",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La sombra proyectada es un recurso heredado del grafiti.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre grafiti",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/037",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Las proporciones se exageran y la figura se deforma.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:destefano-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase que define su estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categoría «New School/Cartoon», sábado 13-09-2025",
+     "interesada": false
+    },
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «New School»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/038",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La profundidad se consigue con un elemento que parece salirse de la escena o con planos superpuestos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de composición",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/039",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El motivo principal es una imagen con aspecto de dibujo animado o de cómic.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103, tabla 4.1, fila «New School (Skool)»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:rom-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 2, «New School»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:destefano-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase que define su estilo",
+     "interesada": false
+    },
+    {
+     "fuente": "src:fradkin-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre su especialidad",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/040",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "Abundan los mundos y las criaturas de fantasía.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rom-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada 2, «New School»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de motivos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/041",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El repertorio incluye famosos, superhéroes y otros iconos de la cultura popular.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción de la galería",
+     "interesada": false
+    },
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de motivos",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de motivos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "new-school/af/042",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "El humor y la parodia forman parte del repertorio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:novikov-2024-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado de motivos",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/043",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Del tradicional conserva el contorno y la lectura fácil; cambia lo que se dibuja.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 103, tabla 4.1, fila «New School (Skool)»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartados sobre el origen y la legibilidad",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/044",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Una tesis (McDade, 2021) y un concurso (Orlando, 2025) tratan new school y neotradicional como estilos distintos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:martin-2018",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "p. 102, tabla 4.1: «Old School/Neo-Traditional» en una sola fila",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 60–62, tabla 2, filas separadas",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "categorías separadas del sábado 13-09-2025",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/045",
+   "seccion": "relaciones",
+   "tipo": "atribucion",
+   "texto": "Tattoodo ve en el new school una relación evidente con el neotradicional. McDade dice que se parecen en el contorno grueso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "pp. 61–62, tabla 2, fila «New school»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:tattoodo-sf-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/046",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "La prensa generalista lo describe como tatuaje basado en la ilustración.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fradkin-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre su especialidad",
+     "interesada": false
+    },
+    {
+     "fuente": "src:style-weekly-sf-festival",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo que lo presenta",
+     "interesada": false
+    },
+    {
+     "fuente": "src:destefano-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "frase que define su estilo",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/047",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Dos fuentes del sector separan el new school de copiar personajes: Inked llama «cartoon» a esa copia y Orlando reserva categorías aparte para anime y para cine o videojuego.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «Cartoon»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:orlando-2025",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de categorías",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "new-school/af/048",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "La ley española protege como obras el dibujo, la historieta gráfica, el tebeo y el cómic.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 10.1.e",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/049",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "Reproducir una obra por cualquier medio y transformarla son derechos exclusivos de su autor.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 17, 18 y 21",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/050",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "La parodia de una obra divulgada no exige consentimiento del autor, dentro de los límites que fija el propio artículo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 39",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/051",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "Para el TJUE (asunto C-590/23, 2026), un pastiche tiene que distinguirse de la obra que evoca y dialogar con ella de forma reconocible; la imitación encubierta y el plagio quedan fuera.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tjue-2026-pelham",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "comunicado n.º 50/26, definición y exclusiones",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/052",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "Los derechos duran la vida del autor y 70 años más; si murió antes del 7 de diciembre de 1987, rige el plazo de la ley de 1879.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 26 y disposición transitoria 4.ª",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/053",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "En Estados Unidos, Perzanowski encontró que los tatuadores ven normal copiar imágenes ajenas al oficio, Disney incluida, y no halló demandas de Disney en el caso más citado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:perzanowski-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 560–561 y 565",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/054",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "El mismo autor advierte de que el titular también podría reclamar por la marca.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:perzanowski-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 565, n. 472",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/055",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "McDade recoge la convención de separar las líneas del diseño 1,5 mm o más. Vale para cualquier estilo y no es una medición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 163",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/056",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "Negro orientativo: del 5 al 15 % de la superficie, estimado sobre foto plana.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "new-school/af/057",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Si lo primero que se ve es la deformación, apunta a new school; si es el ornamento, a neotradicional.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "new-school/af/058",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Color plano y motivo clásico sin deformar: puede ser tradicional americano.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "new-school/af/059",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Sin contorno y con degradado de foto: puede ser realismo a color.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "new-school/af/060",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Personaje, logotipo o mascota reconocible: parar y revisar los derechos antes de dibujar.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "new-school/af/061",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "La ley española admite sin permiso el pastiche: tomar rasgos de la obra de otro y combinarlos hasta que parezca una creación independiente, sin riesgo de confusión ni daño a la obra o a su autor. Vale también fuera de lo digital.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rdl-24-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 70"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/062",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Tattoodo recoge dos posturas sobre el arranque del new school: los años 70 y los años 90.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoodo-sf-new-school",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el origen"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/063",
+   "seccion": "relaciones",
+   "tipo": "hecho",
+   "texto": "Guy Aitchison, referente del biomecánico, cita a Marcus Pacheco entre los tatuadores jóvenes que innovaban a finales de los 80.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aitchison-sf-perfil",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre sus coetáneos",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/064",
+   "seccion": "propiedad_intelectual",
+   "tipo": "hecho",
+   "texto": "El 25 de diciembre de 2026 TMview mostraba tres marcas con «new school tattoo», las tres de escuelas de tatuaje de Brasil.",
+   "origen": "medicion_propia",
+   "citas": [
+    {
+     "fuente": "src:tmview-2026",
+     "rol": "apoya",
+     "lectura": "integra",
+     "localizador": "consulta por palabra, 25-12-2026"
+    }
+   ],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "new-school/af/065",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Marcus Pacheco y Aaron Cain montaron juntos el estudio Primal Urge, en San Francisco; en 1992 se mudó a Geary Street.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:engel-a-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "biografía de Laura Sadaati: «had teamed up to open Primal Urge»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  }
+ ]
+}
