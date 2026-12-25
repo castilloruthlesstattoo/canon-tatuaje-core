@@ -1,4 +1,4 @@
-/* CANON-TATUAJE-CORE · Medidor de láminas, versión 3 (25-12-2026). Funciona igual en Node y en la consola del navegador.
+/* CANON-TATUAJE-CORE · Medidor de láminas, versión 3.1 (25-12-2026). Funciona igual en Node y en la consola del navegador.
    Mide diseños sobre papel (flash, estampa, lámina). No sirve para fotos de piel. Definiciones en PROTOCOLO.md. */
 (function (raiz) {
   // ---------- piezas básicas ----------
@@ -60,8 +60,9 @@
     return mejor;
   }
   // ---------- las ocho métricas ----------
-  // rgba: píxeles; S: silueta del diseño; papel: anillo limpio (máscaras 0/1); f: ampliación para el grosor; masa: diámetro del disco (fracción de √A)
-  function medir(rgba, W, H, S, papel, { f = 3, masa = .030 } = {}) {
+  // rgba: píxeles; S: silueta del diseño; papel: anillo limpio (máscaras 0/1); f: ampliación para el grosor; masa: diámetro del disco (fracción de √A);
+  // mota: longitud mínima de un trazo para contarlo como línea (fracción de √A): deja fuera el grano del papel y el punteado de la sombra.
+  function medir(rgba, W, H, S, papel, { f = 3, masa = .030, mota = .05 } = {}) {
     const n = W * H, Y = new Float32Array(n), pr = [], pg = [], pb = [], yp = [], ys = []; let A = 0;
     for (let i = 0; i < n; i++) { const r = rgba[4 * i], g = rgba[4 * i + 1], b = rgba[4 * i + 2]; Y[i] = .2126 * r + .7152 * g + .0722 * b; if (papel[i]) { pr.push(r); pg.push(g); pb.push(b); yp.push(Y[i]); } if (S[i]) { A++; ys.push(Y[i]); } }
     const P = [cuantil(pr, .5), cuantil(pg, .5), cuantil(pb, .5)], Yp = cuantil(yp, .5), Yi = cuantil(ys, .02), u = Math.sqrt(A), T = new Uint8Array(n), tonos = []; let k3 = 0, k4 = 0, k5 = 0, R = 0, nt = 0;
@@ -69,6 +70,7 @@
       if (C < 20) { if (Y[i] < .3 * Yp) k3++; if (Y[i] < .4 * Yp) k4++; if (Y[i] < .5 * Yp) k5++; } if (dE < 10) R++; else { T[i] = 1; nt++; if (C >= 20) tonos.push(Math.atan2(L[2], L[1]) * 180 / Math.PI); } }
     const g = ampliar(Y, W, H, f), w = W * f, h = H * f, m = new Uint8Array(w * h), um = (Yp + Yi) / 2; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (S[Math.floor(y / f) * W + Math.floor(x / f)] && g[y * w + x] < um) m[y * w + x] = 1;
     const d = dt(m, w, h), k = esqueleto(m, w, h), M = abrir(m, w, h, masa * u * f / 2); let nm = 0, nM = 0; for (let i = 0; i < m.length; i++) { nm += m[i]; nM += M[i]; if (M[i]) k[i] = 0; }
+    if (mota) { const min = mota * u * f, vis = new Uint8Array(k.length); for (let s0 = 0; s0 < k.length; s0++) if (k[s0] && !vis[s0]) { const q = [s0], c = [s0]; vis[s0] = 1; while (q.length) { const i = q.pop(); for (const j of [i - 1, i + 1, i - w, i + w, i - w - 1, i - w + 1, i + w - 1, i + w + 1]) if (j >= 0 && j < k.length && k[j] && !vis[j]) { vis[j] = 1; q.push(j); c.push(j); } } if (c.length < min) for (const i of c) k[i] = 0; } }
     let lar = 0; const gr = []; for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = y * w + x; if (!k[i]) continue; gr.push((2 * d[i] - 1) / f); if (x + 1 < w && k[i + 1]) lar++; if (y + 1 < h) { if (k[i + w]) lar++; if (x + 1 < w && k[i + w + 1]) lar += Math.SQRT2; if (x > 0 && k[i + w - 1]) lar += Math.SQRT2; } } lar /= f;
     const ok = lar >= u, q = ok ? [.15, .5, .85].map(p => cuantil(gr, p)) : [NaN, NaN, NaN], r2 = (v, e = 1) => Number.isFinite(v) ? +v.toFixed(e) : null;
     return { lado_px: Math.round(u), K30: r2(100 * k3 / A), K40: r2(100 * k4 / A), K50: r2(100 * k5 / A), R: r2(100 * R / A), w_px: r2(q[1], 2), w: r2(1000 * q[1] / u, 1), V: r2(q[2] / q[0], 2), F: r2(100 * nM / nm), D: r2(lar / u), Cr: r2(nt ? 100 * tonos.length / nt : 0), N: r2(tintas(tonos, nt || 1), 2), phi: r2(simetria(T, S, W, H), 2) };
@@ -95,6 +97,6 @@
         if (q === 'C') { const s = Math.floor(a / 90), t = a % 90; if (t >= 2 && t <= 88) col = [ink, [176, 34, 36], [20, 84, 48], [225, 180, 40]][s]; } if (q === 'D') { for (let k = 0; k < 12; k++) { const g = k * 15 * Math.PI / 180; if (Math.abs(-Math.sin(g) * dx + Math.cos(g) * dy) <= 2) col = ink; } if (Math.abs(d - .6 * r) <= 2) col = ink; }
         if (q === 'E') for (let k = 1; k <= 4; k++) for (const s of [-1, 1]) if (Math.abs(dx - s * .18 * r * k) <= (k % 2 ? 1.5 : 4.5) && Math.abs(dy) <= .55 * r) col = ink; }
       pone(i, col); } return { rgba: o, W: N, H: N, S, papel: p }; }
-  const api = { medir, disenos, recortar, fantoma, dt, esqueleto, abrir, dilatar, erosionar, cuantil, version: '3.0' };
+  const api = { medir, disenos, recortar, fantoma, dt, esqueleto, abrir, dilatar, erosionar, cuantil, version: '3.1' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else raiz.Medidor = api;
 })(typeof window !== 'undefined' ? window : globalThis);
