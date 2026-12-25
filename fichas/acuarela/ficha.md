@@ -1,6 +1,6 @@
 # ACUARELA (Watercolor)
 
-**Estado:** aprobada por delegación. **Versión:** v4 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v5 · 2026-12-25
 **Nivel de verificación:** historia, medio; maestros, medio-bajo (salvo Wachob); técnica, medio-bajo; envejecimiento y piel, medio-bajo; legal, alto.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -16,13 +16,13 @@
 **El nombre**
 - Vino de fuera. El MCA Denver cuenta que el estilo de Amanda Wachob acabó llamándose así; para Ondrash es la palabra de los profanos ✅.
 - Uso más antiguo localizado de la palabra: 21-6-2010, un blog personal, sobre las «watercolor strokes» de Wachob ⚠️. Un mes antes, *TwistedSifter* describía una pieza como «waterpainting» ⚠️. En un centro de arte: Burchfield Penney, 3-5-2013, que ya duda de que encaje ⚠️.
-- En lo leído, la técnica precede a la etiqueta: en julio de 2009 la prensa de diseño hablaba de «abstract brush marks», sin «watercolor» ⚠️.
+- La técnica precede a la etiqueta: en julio de 2009 la prensa de diseño hablaba de «abstract brush marks», sin «watercolor» ⚠️.
 
 **El origen**
 - **c. 2008.** Arranca el giro pictórico de Wachob, según ella misma ⚠️. El MCA Denver, que la expuso, le atribuye la iniciativa del estilo ⚠️.
 - **c. 2009.** Ondrash sitúa entonces el nacimiento del suyo ⚠️ (testimonio propio).
 - Dos arranques casi simultáneos y sin contacto probado: el canon no nombra fundador.
-- **Auge:** 2010–2015, según Business Insider ⚠️. En 2025 es categoría de concurso en Orlando ⚠️.
+- **Auge:** 2010–2015 ✅; a finales de 2015 un tatuador ya la ve bajar ⚠️. En 2025, categoría en Orlando ⚠️.
 - **Museos:** docena de sesiones con el New Museum (2014) ✅; exposición «Tattoo This» en el MCA Denver (2019) ✅.
 
 **¿Hubo precedentes?**
@@ -181,3 +181,6 @@ Clase (A, B, C) y nivel de lectura entre corchetes: **P** = pasajes literales vi
 - Novikov, A. (2019, 16 de octubre). Watercolor. *iNKPPL*. https://inkppl.com/en/magazine/styles/watercolor [C · P]
 - Orlando Tattoo Show. (2025). *Reglamento de los concursos*. https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic [C · P]
 - Tattoodo. (s. f.). Watercolor. https://www.tattoodo.com/guides/styles/watercolor [C · P]
+
+**Revistas y libros añadidos en la 2.2.0**
+- Total Tattoo. (2015, diciembre). [Entrevista al tatuador Lehel]. Total Tattoo, 17. [Copia digital en Internet Archive]. https://archive.org/details/Total_Tattoo_December_2015_UK [P]

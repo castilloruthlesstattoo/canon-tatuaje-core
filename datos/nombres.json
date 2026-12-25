@@ -1,7 +1,7 @@
 {
- "version": "2.1.0",
+ "version": "2.2.0",
  "fecha": "2026-12-25",
- "nota": "Recuento propio 📏 de diez listas publicadas. Estar en una lista prueba que el nombre circula, no que sea un estilo coherente. A qué clase pertenece cada nombre es criterio del canon 🛠.",
+ "nota": "Recuento propio 📏 de once listas publicadas. Estar en una lista prueba que el nombre circula, no que sea un estilo coherente. A qué clase pertenece cada nombre es criterio del canon 🛠.",
  "listas": [
   {
    "id": "faq-1997",
@@ -19,6 +19,23 @@
     "Tribal"
    ],
    "url": "http://www.faqs.org/faqs/bodyart/tattoo-faq/part2/"
+  },
+  {
+   "id": "tattoo-bible-2011",
+   "referencia": "Skin Deep. (2011, agosto). The tattoo bible, pp. 21–51 [Copia digital en Internet Archive].",
+   "anio": "2011",
+   "clase": "C",
+   "de_quien": "guía del sector",
+   "nombres": [
+    "Biomechanical",
+    "Black and grey",
+    "Blackwork",
+    "Japanese",
+    "New school",
+    "Realism",
+    "Traditional"
+   ],
+   "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370"
   },
   {
    "id": "rom-2016",
@@ -235,9 +252,10 @@
   {
    "ficha": "japones",
    "nombre": "Japonés",
-   "listas": 10,
-   "de": 10,
+   "listas": 11,
+   "de": 11,
    "nombre_en_cada_lista": {
+    "tattoo-bible-2011": "Japanese",
     "faq-1997": "Oriental",
     "rom-2016": "Japanese",
     "martin-2018": "Japanese",
@@ -253,9 +271,10 @@
   {
    "ficha": "realismo",
    "nombre": "Realismo",
-   "listas": 10,
-   "de": 10,
+   "listas": 11,
+   "de": 11,
    "nombre_en_cada_lista": {
+    "tattoo-bible-2011": "Realism",
     "faq-1997": "Portrait",
     "rom-2016": "Portraits",
     "martin-2018": "Portraiture/Photo-Realism",
@@ -271,9 +290,10 @@
   {
    "ficha": "tradicional-americano",
    "nombre": "Tradicional americano",
-   "listas": 10,
-   "de": 10,
+   "listas": 11,
+   "de": 11,
    "nombre_en_cada_lista": {
+    "tattoo-bible-2011": "Traditional",
     "faq-1997": "Sailor Jerry",
     "rom-2016": "American Traditional",
     "martin-2018": "Old School/Neo-Traditional",
@@ -287,26 +307,12 @@
    }
   },
   {
-   "ficha": "neotradicional",
-   "nombre": "Neotradicional",
-   "listas": 7,
-   "de": 10,
-   "nombre_en_cada_lista": {
-    "martin-2018": "Old School/Neo-Traditional",
-    "inked-2019": "Neo-Traditional",
-    "mcdade-2021": "Neo-traditional",
-    "orlando-2025": "Neotraditional",
-    "tattoodo": "Neo-Traditional",
-    "inkppl": "Neo Traditional",
-    "phoenix": "Neo-Traditional"
-   }
-  },
-  {
    "ficha": "new-school",
    "nombre": "New School",
-   "listas": 7,
-   "de": 10,
+   "listas": 8,
+   "de": 11,
    "nombre_en_cada_lista": {
+    "tattoo-bible-2011": "New school",
     "rom-2016": "New School",
     "martin-2018": "New School (Skool)",
     "inked-2019": "New School",
@@ -319,9 +325,10 @@
   {
    "ficha": "blackwork",
    "nombre": "Blackwork",
-   "listas": 6,
-   "de": 10,
+   "listas": 7,
+   "de": 11,
    "nombre_en_cada_lista": {
+    "tattoo-bible-2011": "Blackwork",
     "inked-2019": "Blackwork",
     "mcdade-2021": "Blackwork",
     "orlando-2025": "Blackwork",
@@ -331,10 +338,25 @@
    }
   },
   {
+   "ficha": "neotradicional",
+   "nombre": "Neotradicional",
+   "listas": 7,
+   "de": 11,
+   "nombre_en_cada_lista": {
+    "martin-2018": "Old School/Neo-Traditional",
+    "inked-2019": "Neo-Traditional",
+    "mcdade-2021": "Neo-traditional",
+    "orlando-2025": "Neotraditional",
+    "tattoodo": "Neo-Traditional",
+    "inkppl": "Neo Traditional",
+    "phoenix": "Neo-Traditional"
+   }
+  },
+  {
    "ficha": "ornamental-mandala",
    "nombre": "Ornamental",
    "listas": 6,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "inked-2019": "Ornamental",
     "orlando-2025": "Ornamental/Geometric",
@@ -348,7 +370,7 @@
    "ficha": "acuarela",
    "nombre": "Acuarela",
    "listas": 5,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "martin-2018": "Watercolor",
     "orlando-2025": "Watercolor",
@@ -358,10 +380,23 @@
    }
   },
   {
+   "ficha": "biomecanico",
+   "nombre": "Biomecánico",
+   "listas": 5,
+   "de": 11,
+   "nombre_en_cada_lista": {
+    "tattoo-bible-2011": "Biomechanical",
+    "faq-1997": "Biomechanical",
+    "mcdade-2021": "Biomechanical",
+    "orlando-2025": "Bioorganic/Biomech/Biotech",
+    "tattoodo": "Biomechanical"
+   }
+  },
+  {
    "ficha": "ilustrativo",
    "nombre": "Ilustrativo",
    "listas": 5,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "inked-2019": "Illustrative",
     "mcdade-2021": "Illustrative",
@@ -371,22 +406,10 @@
    }
   },
   {
-   "ficha": "biomecanico",
-   "nombre": "Biomecánico",
-   "listas": 4,
-   "de": 10,
-   "nombre_en_cada_lista": {
-    "faq-1997": "Biomechanical",
-    "mcdade-2021": "Biomechanical",
-    "orlando-2025": "Bioorganic/Biomech/Biotech",
-    "tattoodo": "Biomechanical"
-   }
-  },
-  {
    "ficha": "fine-line",
    "nombre": "Fine Line",
    "listas": 4,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "inked-2019": "Fine-Line",
     "orlando-2025": "Fineline",
@@ -398,7 +421,7 @@
    "ficha": "gotico-blackletter",
    "nombre": "Gótico / Blackletter",
    "listas": 4,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "inked-2019": "Lettering",
     "orlando-2025": "Lettering",
@@ -410,7 +433,7 @@
    "ficha": "trash-polka",
    "nombre": "Trash Polka",
    "listas": 4,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "orlando-2025": "Trash Polka",
     "tattoodo": "Trash Polka",
@@ -422,7 +445,7 @@
    "ficha": "chicano",
    "nombre": "Chicano",
    "listas": 2,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "tattoodo": "Chicano",
     "inkppl": "Chicano"
@@ -432,7 +455,7 @@
    "ficha": "cyber-sigilism",
    "nombre": "Cyber sigilism",
    "listas": 2,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "orlando-2025": "Cybersigilism",
     "inkppl": "Cyber Sigilism"
@@ -442,7 +465,7 @@
    "ficha": "ignorant",
    "nombre": "Ignorant",
    "listas": 1,
-   "de": 10,
+   "de": 11,
    "nombre_en_cada_lista": {
     "tattoodo": "Ignorant Style"
    }
@@ -743,7 +766,7 @@
      "ficha": "chicano"
     }
    ],
-   "nota": "Es una forma de usar la tinta. En el chicano tiene historia propia."
+   "nota": "Es una forma de usar la tinta. En el chicano tiene historia propia. En revistas de los 80 se la llama también blackwork."
   },
   {
    "nombre": "Microrrealismo",
@@ -1273,6 +1296,263 @@
    "clase": "tradición con código",
    "va_a": [],
    "nota": "Entre presos, sus signos decían rango y delito. El canon no los explica ni los ofrece."
+  }
+ ],
+ "desde_cuando": [
+  {
+   "ficha": "fine-line",
+   "nombre": "Fine Line",
+   "visible": "1986",
+   "inicio": 1986,
+   "donde": "Anuncios en la revista Tattoo",
+   "sentido": "Aguja única, de cárcel. Para la pieza pequeña de hoy, febrero de 2014",
+   "af": [
+    "fine-line/af/079",
+    "fine-line/af/007"
+   ]
+  },
+  {
+   "ficha": "blackwork",
+   "nombre": "Blackwork",
+   "visible": "1986",
+   "inicio": 1986,
+   "donde": "Artículo en Tattoo",
+   "sentido": "Negro y gris de cárcel. En su sentido de hoy, va aparte desde 2002",
+   "af": [
+    "blackwork/af/066",
+    "blackwork/af/069"
+   ]
+  },
+  {
+   "ficha": "realismo",
+   "nombre": "Realismo",
+   "visible": "1986",
+   "inicio": 1986,
+   "donde": "Anuncios de «realistic portraits» en Tattoo",
+   "sentido": "Retrato. Como categoría de concurso, 1997",
+   "af": [
+    "realismo/af/069",
+    "realismo/af/071"
+   ]
+  },
+  {
+   "ficha": "chicano",
+   "nombre": "Chicano",
+   "visible": "1988",
+   "inicio": 1988,
+   "donde": "Título de un capítulo académico (Govenar)",
+   "sentido": "El de hoy",
+   "af": [
+    "chicano/af/001"
+   ]
+  },
+  {
+   "ficha": "tradicional-americano",
+   "nombre": "Tradicional americano",
+   "visible": "1989",
+   "inicio": 1989,
+   "donde": "«Old-school», en una entrevista a Ed Hardy",
+   "sentido": "El tatuador, no el estilo",
+   "af": [
+    "tradicional-americano/af/002"
+   ]
+  },
+  {
+   "ficha": "biomecanico",
+   "nombre": "Biomecánico",
+   "visible": "febrero de 1995",
+   "inicio": 1995,
+   "donde": "International Tattoo Art",
+   "sentido": "El de hoy, en boca de Giger",
+   "af": [
+    "biomecanico/af/001"
+   ]
+  },
+  {
+   "ficha": "new-school",
+   "nombre": "New School",
+   "visible": "1997",
+   "inicio": 1997,
+   "donde": "Glosario de The Body Art Book (Miller)",
+   "sentido": "Mezcla de estilos y color sin límite",
+   "af": [
+    "new-school/af/003"
+   ]
+  },
+  {
+   "ficha": "gotico-blackletter",
+   "nombre": "Gótico / Blackletter",
+   "visible": "julio de 1998",
+   "inicio": 1998,
+   "donde": "«Old English», en Skin & Ink",
+   "sentido": "El de hoy",
+   "af": [
+    "gotico-blackletter/af/063"
+   ]
+  },
+  {
+   "ficha": "ornamental-mandala",
+   "nombre": "Ornamental",
+   "visible": "julio de 1998",
+   "inicio": 1998,
+   "donde": "Concurso de Bruselas, en Skin & Ink",
+   "sentido": "Lo que otros llamaban «tribal»",
+   "af": [
+    "ornamental-mandala/af/002"
+   ]
+  },
+  {
+   "ficha": "ilustrativo",
+   "nombre": "Ilustrativo",
+   "visible": "diciembre de 2007",
+   "inicio": 2007,
+   "donde": "Prick",
+   "sentido": "El de hoy",
+   "af": [
+    "ilustrativo/af/002"
+   ]
+  },
+  {
+   "ficha": "neotradicional",
+   "nombre": "Neotradicional",
+   "visible": "diciembre de 2008",
+   "inicio": 2008,
+   "donde": "Un estudio de Nashville, en Prick",
+   "sentido": "El de hoy",
+   "af": [
+    "neotradicional/af/002"
+   ]
+  },
+  {
+   "ficha": "trash-polka",
+   "nombre": "Trash Polka",
+   "visible": "abril de 2010",
+   "inicio": 2010,
+   "donde": "Un foro alemán",
+   "sentido": "El de hoy, como «Realistic Trash Polka»",
+   "af": [
+    "trash-polka/af/065"
+   ]
+  },
+  {
+   "ficha": "acuarela",
+   "nombre": "Acuarela",
+   "visible": "junio de 2010",
+   "inicio": 2010,
+   "donde": "Un blog personal",
+   "sentido": "El de hoy",
+   "af": [
+    "acuarela/af/002"
+   ]
+  },
+  {
+   "ficha": "ignorant",
+   "nombre": "Ignorant",
+   "visible": "agosto de 2010",
+   "inicio": 2010,
+   "donde": "Un blog de grafiti de París",
+   "sentido": "Un grafiti; para el tatuaje, septiembre de 2010",
+   "af": [
+    "ignorant/af/002",
+    "ignorant/af/003"
+   ]
+  },
+  {
+   "ficha": "cyber-sigilism",
+   "nombre": "Cyber sigilism",
+   "visible": "noviembre de 2021",
+   "inicio": 2021,
+   "donde": "TikTok",
+   "sentido": "El de hoy",
+   "af": [
+    "cyber-sigilism/af/067"
+   ]
+  }
+ ],
+ "cambios_de_sentido": [
+  {
+   "nombre": "Blackwork",
+   "texto": "En 1986 y 1988, la revista Tattoo llama así al negro y gris de cárcel, con aguja única y aire realista. En 1998 vale para las dos cosas. En 2002, International Tattoo Art ya lo nombra aparte del black and gray. En 2012, Skin Deep explica que lo dice en lugar de «tribal».",
+   "af": [
+    "blackwork/af/066",
+    "blackwork/af/067",
+    "blackwork/af/068",
+    "blackwork/af/069",
+    "blackwork/af/070"
+   ]
+  },
+  {
+   "nombre": "Fine line",
+   "texto": "En los 80 es la aguja única que sale de la cárcel. Desde 2014, en lo leído, es la pieza pequeña y limpia que se ve en Instagram.",
+   "af": [
+    "fine-line/af/079",
+    "fine-line/af/007"
+   ]
+  },
+  {
+   "nombre": "Tribal",
+   "texto": "En los 90 nombra casi todo lo negro y grueso. Ya en 1998 un concurso de Bruselas prefiere decir «ornamental», y en 2012 Skin Deep prefiere «blackwork».",
+   "af": [
+    "blackwork/af/071",
+    "ornamental-mandala/af/002",
+    "blackwork/af/070"
+   ]
+  }
+ ],
+ "concursos": [
+  {
+   "anio": "1997",
+   "concurso": "Inkslinger's Ball, Los Ángeles",
+   "categorias_de_estilo": "Tribal, Black-and-Gray, Portrait",
+   "fuente": "Tattoo, suplemento de 1997"
+  },
+  {
+   "anio": "1997",
+   "concurso": "Frisco Ink, San Francisco",
+   "categorias_de_estilo": "Tribal, Black-and-Gray, Portrait, Realistic",
+   "fuente": "Tattoo, suplemento de 1997"
+  },
+  {
+   "anio": "1998",
+   "concurso": "National Tattoo Association, Los Ángeles",
+   "categorias_de_estilo": "Nostalgic, Realistic",
+   "fuente": "Tattoo, suplemento de 1998"
+  },
+  {
+   "anio": "1998",
+   "concurso": "Marked for Life",
+   "categorias_de_estilo": "Black and Grey, Portrait, Tribal, Realistic",
+   "fuente": "Skin & Ink, julio de 1998"
+  },
+  {
+   "anio": "2001",
+   "concurso": "Puerto Rico",
+   "categorias_de_estilo": "Black-and-Gray, Portrait, Realistic",
+   "fuente": "Tattoo, julio de 2001"
+  },
+  {
+   "anio": "2002",
+   "concurso": "The Round Up, Dallas",
+   "categorias_de_estilo": "Tribal, Black-and-Gray, Portrait",
+   "fuente": "Tattoo, mayo de 2003"
+  },
+  {
+   "anio": "2010",
+   "concurso": "San José, California",
+   "categorias_de_estilo": "New School, Japanese",
+   "fuente": "Skin Deep, julio de 2010 (solo los del domingo)"
+  },
+  {
+   "anio": "2011–2012",
+   "concurso": "Berlín",
+   "categorias_de_estilo": "Ornamental, Traditional, Colour, Black & White",
+   "fuente": "Skin Deep, marzo de 2012 (solo los del domingo)"
+  },
+  {
+   "anio": "2025",
+   "concurso": "Orlando",
+   "categorias_de_estilo": "Diecinueve categorías, casi todas de estilo",
+   "fuente": "Reglamento del concurso"
   }
  ]
 }

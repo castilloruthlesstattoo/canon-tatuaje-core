@@ -1,4 +1,4 @@
-# Auditoría de la versión 2.1.0
+# Auditoría de la versión 2.2.0
 
 **25-12-2026.** Cada estilo ha pasado dos auditorías a ciegas, y las dos fichas base, una. Las hizo el mismo tipo de inteligencia artificial que redacta el canon, en sesiones separadas que no vieron ni el dosier ni las auditorías anteriores. Cada una comprobó en la web una muestra de afirmaciones, parte por sorteo y parte elegidas por riesgo, y puntuó seis cosas: exactitud, fuentes, separación de hecho y atribución, respeto, utilidad para el tatuador y transparencia.
 
@@ -6,19 +6,21 @@
 
 La primera nota es de antes de corregir. La segunda, de después de corregir lo que pidió la primera. Lo que pidió la segunda también está aplicado en la versión publicada, y ninguna encontró errores graves.
 
+**Lo añadido en la 2.2.0 no ha pasado una auditoría a ciegas.** Son las fechas de los nombres, sacadas de revistas escaneadas. Quien dirige el canon las ha comprobado contra el texto de cada número. Las notas son las de la 2.0.0.
+
 | Ficha | 1.ª | 2.ª | La objeción que queda | Qué la resolvería |
 |---|---|---|---|---|
 | Japonés | 7,8 | 8,7 | Los orígenes se cuentan sin haber leído los libros de referencia | Leer a Van Gulik, Poysden y Bratt, y Thompson |
 | Tradicional americano | 7,6 | 8,3 | Las láminas medidas no son de los maestros que nombra; 44 de 101 diseños son daneses | Medir flash de Coleman, Dietzel, Grimm o Collins |
-| Fine Line | 7,8 | 8,3 | Separar los dos usos del nombre es criterio del canon; nadie ha medido cuánto dura la línea | Revistas de los 70 y 80; un seguimiento en piel |
+| Fine Line | 7,8 | 8,3 | Separar los dos usos del nombre es criterio del canon; nadie ha medido cuánto dura la línea | Revistas anteriores a 1986; un seguimiento en piel |
 | Blackwork | 7,3 | 8,3 | El blackwork de hoy se apoya en prensa y en un concurso | Un estudio sobre el blackwork posterior a 2000 |
-| New School | 7,6 | 8,2 | Se dice que se populariza en los 90 y no se enseña ninguna pieza de los 90 | Una revista o un catálogo de esa década con la etiqueta |
+| New School | 7,6 | 8,2 | Ya hay un libro de 1997 y testigos de los 90, pero ninguna pieza fechada a la vista | Revistas de 1990 a 1996 |
 | Cyber sigilism | 7,5 | 8,2 | Ninguna pieza fechada antes de abril de 2021; el nombre consta en noviembre de ese año | Publicaciones fechadas de 2016 a 2021 en Berlín, Los Ángeles, Nueva York y Rusia |
-| Realismo | 7,0 | 8,2 | El paso del negro y gris al fotorrealismo se apoya en una tesis | Revistas de 1980 a 2000 |
+| Realismo | 7,0 | 8,2 | El paso del negro y gris al fotorrealismo ya lo respalda una revista de 1986; el del color sigue con una sola fuente | Revistas de 1988 a 1996 |
 | Trash Polka | 6,8 | 8,1 | El origen lo cuentan sus dos creadores, titulares de la marca. Ya hay prensa que los nombra desde 2008 y clientes desde 2007 | Una pieza o un documento anterior a 2007 |
-| Gótico / Blackletter | 7,5 | 8,0 | Mucha prueba sobre la letra y poca sobre el tatuaje. Ya hay flash con letra gótica de hacia 1938 | Más láminas antiguas con letra gótica |
-| Neotradicional | 7,3 | 7,8 | Tres académicos usan la palabra y cada uno define otra cosa | Friedman (2015) y *TTT* (2018); revistas de 1990 a 2010 |
-| Ornamental | 7,6 | 7,8 | Sin historia propia: nadie la ha escrito. El precedente del *kolam* está documentado en 1937 y 1901 | Etnografía tamil y entrevistas a quien lo practica |
+| Gótico / Blackletter | 7,5 | 8,0 | Mucha prueba sobre la letra y poca sobre el tatuaje. Ya hay flash con letra gótica de hacia 1938 y menciones de 1974 y 1998 | Más láminas antiguas con letra gótica |
+| Neotradicional | 7,3 | 7,8 | Tres académicos usan la palabra y cada uno define otra cosa | Friedman (2015) y *TTT* (2018); revistas de 2003 a 2007 |
+| Ornamental | 7,6 | 7,8 | Sin historia propia: nadie la ha escrito. El nombre consta en 1998. El precedente del *kolam* está documentado en 1937 y 1901 | Etnografía tamil y entrevistas a quien lo practica |
 | Ilustrativo | 7,4 | 7,8 | Documenta una palabra, no una historia; un solo tatuador por rama | Más tatuadores por rama, con prensa ajena al sector |
 | Chicano | 7,3 | 7,8 | Cuenta East Los Angeles sin las memorias de quienes lo vivieron | Leer las memorias de Negrete y de Hardy |
 | Biomecánico | 7,2 | 7,8 | Mucho lo cuentan Giger y su museo. Ya hay piezas fechadas, de hacia 1991 a 1994 | Los tatuadores que llevaron el cuadro a la piel entre 1975 y 1988 |

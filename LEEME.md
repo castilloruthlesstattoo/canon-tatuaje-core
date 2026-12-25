@@ -1,4 +1,4 @@
-# Para las apps · versión 2.1.0 (25-12-2026)
+# Para las apps · versión 2.2.0 (25-12-2026)
 
 > **La versión 2.0.0 conserva las claves de la del 23-12-2026 y añade otras.** Dos avisos si ya leías la anterior: en Blackwork, `rasgos_habituales` pasa de objeto a lista, como en los demás; y en `numeros` la rama ya no va en el nombre del parámetro (`porcentaje_negro_blackout`), sino en `ambito`. El resto está en el campo `esquema` del JSON.
 
@@ -36,7 +36,7 @@ Respeta el `alcance` de cada política. El veto de tradiciones indígenas, por e
 
 **`indice_de_nombres`: qué hacer con lo que escribe la gente.** Busca ahí «tribal», «dotwork», «anime» o «manga» antes de elegir un estilo. `clase` dice qué es (rama, técnica, tema, formato, tradición viva…), `va_a` da las fichas y `politica`, la norma que hay que aplicar. Si `va_a` está vacío, no hay ficha que ofrecer: enseña la `nota`.
 
-**Por estilo, además:** `en_la_mesa` (qué se resuelve primero y qué vigilar) y `presencia_en_listas` (en cuántas de diez listas publicadas aparece).
+**Por estilo, además:** `en_la_mesa` (qué se resuelve primero y qué vigilar) y `presencia_en_listas` (en cuántas de once listas publicadas aparece). `desde_cuando` da lo más antiguo leído de cada nombre; no es el origen, y así hay que decirlo.
 
 **Lo nuevo en general:** `base_comun`, `base_proceso`, `indice_de_nombres`, `familias`, `clave_identificacion` (ocho preguntas para reconocer un estilo) y `regla_de_clasificacion`.
 

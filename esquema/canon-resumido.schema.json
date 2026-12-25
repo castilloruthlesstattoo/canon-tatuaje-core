@@ -430,6 +430,33 @@
               "$ref": "#/$defs/parte"
             }
           }
+        },
+        "desde_cuando": {
+          "type": "object",
+          "description": "Uso más antiguo leído del nombre. No es el origen. Falta en el japonés.",
+          "required": [
+            "visible",
+            "donde",
+            "sentido",
+            "af"
+          ],
+          "properties": {
+            "visible": {
+              "type": "string"
+            },
+            "donde": {
+              "type": "string"
+            },
+            "sentido": {
+              "type": "string"
+            },
+            "af": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     },

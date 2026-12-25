@@ -12,7 +12,7 @@
  ],
  "clase": "estilo",
  "familia": "letra",
- "version_ficha": "v6",
+ "version_ficha": "v7",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "global": "Medio",
@@ -184,6 +184,15 @@
    ]
   },
   {
+   "visible": "c. 1974",
+   "inicio": 1974,
+   "fin": 1974,
+   "hecho": "Chris Pfouts recuerda haber visto un «Venice» en arco sobre un vientre, en Los Ángeles.",
+   "af": [
+    "gotico-blackletter/af/064"
+   ]
+  },
+  {
    "visible": "1980",
    "inicio": 1980,
    "fin": 1980,
@@ -211,10 +220,19 @@
    ]
   },
   {
+   "visible": "julio de 1998",
+   "inicio": 1998,
+   "fin": 1998,
+   "hecho": "Un tatuador de Hawái habla en Skin & Ink de la demanda de Old English: la mención escrita más antigua leída.",
+   "af": [
+    "gotico-blackletter/af/063"
+   ]
+  },
+  {
    "visible": "2002",
    "inicio": 2002,
    "fin": 2002,
-   "hecho": "La NPR describe el Old English de Mister Cartoon: la mención fechada más antigua en tatuaje que hemos leído.",
+   "hecho": "La NPR describe el Old English de Mister Cartoon.",
    "af": [
     "gotico-blackletter/af/004",
     "gotico-blackletter/af/032"
@@ -895,7 +913,7 @@
   "Decreto de 1941: la circular de Bormann (3-1-1941) retiró la letra gótica con un argumento antisemita falso, «Schwabacher Judenlettern». Por eso no es cierto que la gótica sea «la letra de los nazis»."
  ],
  "vacios": [
-  "No se ha localizado cuándo entra la letra gótica en el tatuaje ni quién la introduce. Lo más antiguo visto es una tela de flash de Copenhague de c. 1938, con dos nombres; la mención escrita más antigua leída es de 2002.",
+  "No se ha localizado cuándo entra la letra gótica en el tatuaje ni quién la introduce. Lo más antiguo visto es una tela de flash de Copenhague de c. 1938, con dos nombres; la mención escrita más antigua leída es de 1998, y un testigo recuerda una pieza de hacia 1974.",
   "No se ha localizado ningún estudio académico ni ficha de museo sobre la letra gótica en el tatuaje. Sin leer: Landfester, Stichworte (2012), sobre tatuaje y cultura escrita, y el artículo sobre rotulación de Tattootime 5 (1991).",
   "Ninguna fuente no comercial leída da el ángulo de pluma en grados.",
   "No hay número con fuente para la piel: altura mínima, separación entre mínimos, relación con el trazo más fino y agujas.",
@@ -1602,6 +1620,30 @@
    "idioma": "no",
    "url": "https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-ink-1998",
+   "apa": "Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_1998.07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1667,7 +1709,7 @@
    "id": "gotico-blackletter/af/004",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En el tatuaje, «Old English» nombra un estilo de letra gótica: así lo usan la radio NPR (2002 y 2018) y la KQED (2022).",
+   "texto": "En el tatuaje, «Old English» nombra un estilo de letra gótica: así lo usan la revista Skin & Ink (1998), la radio NPR (2002 y 2018) y la KQED (2022).",
    "origen": "publicada",
    "citas": [
     {
@@ -1690,6 +1732,12 @@
      "lectura": "parcial",
      "localizador": "transcripción: P. Harshaw",
      "interesada": false
+    },
+    {
+     "fuente": "src:skin-ink-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista a Igor Mortis, tatuador en Hawái"
     }
    ],
    "marca_ficha": "✅"
@@ -2953,6 +3001,45 @@
     }
    ],
    "marca_ficha": "📏"
+  },
+  {
+   "id": "gotico-blackletter/af/063",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En julio de 1998 un tatuador de Hawái cuenta en Skin & Ink que la rotulación Old English en la espalda es de lo que más le piden, junto a los brazaletes hawaianos. Es la mención escrita más antigua leída en el tatuaje.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skin-ink-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista a Igor Mortis"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/064",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "La letra Old English en arco sobre el vientre se extiende desde California: Freddy Negrete la atribuye a los suyos, y Chris Pfouts, director de International Tattoo Art, a las cárceles; recuerda un «Venice» visto hacia 1974.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:npr-code-switch-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pódcast, sobre la rotulación",
+     "interesada": true
+    },
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial"
+    }
+   ],
+   "marca_ficha": "📰"
   }
  ]
 }

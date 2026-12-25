@@ -12,7 +12,7 @@
  ],
  "clase": "estilo",
  "familia": "realismo",
- "version_ficha": "v4",
+ "version_ficha": "v5",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio",
@@ -142,6 +142,15 @@
    ]
   },
   {
+   "visible": "1994",
+   "inicio": 1994,
+   "fin": 1994,
+   "hecho": "Es de lo más pedido en Estados Unidos, detrás del «tribal».",
+   "af": [
+    "biomecanico/af/070"
+   ]
+  },
+  {
    "visible": "febrero de 1995",
    "inicio": 1995,
    "fin": 1995,
@@ -157,6 +166,15 @@
    "hecho": "El FAQ de rec.arts.bodyart define lo biomecánico como estilo.",
    "af": [
     "biomecanico/af/003"
+   ]
+  },
+  {
+   "visible": "julio de 1998",
+   "inicio": 1998,
+   "fin": 1998,
+   "hecho": "Skin & Ink presenta a un especialista belga, en Lovaina.",
+   "af": [
+    "biomecanico/af/072"
    ]
   },
   {
@@ -1071,6 +1089,66 @@
    "idioma": "en",
    "url": "https://yellowmanblog.wordpress.com/2007/04/23/laura-sadaati-biography/",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:van-boeckel-1998",
+   "apa": "Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_1998.07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-2001-dave",
+   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "anio": 2001,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2001-07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:michaels-2003",
+   "apa": "Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive].",
+   "anio": 2003,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2003-05",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-bible-2011",
+   "apa": "Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1376,7 +1454,7 @@
    "id": "biomecanico/af/014",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "El relato habitual, leído aquí en la guía de Tattoodo, sitúa la moda del tatuaje biomecánico tras el éxito de Alien (1979).",
+   "texto": "El relato habitual, leído en la guía de Tattoodo y en The Tattoo Bible (2011), sitúa la moda del tatuaje biomecánico tras el éxito de Alien (1979).",
    "origen": "publicada",
    "citas": [
     {
@@ -1399,9 +1477,15 @@
      "lectura": "parcial",
      "localizador": "pp. 33–34 del escaneo",
      "interesada": true
+    },
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «Biomechanical»"
     }
    ],
-   "marca_ficha": "⚠️"
+   "marca_ficha": "📰"
   },
   {
    "id": "biomecanico/af/015",
@@ -2515,6 +2599,101 @@
     }
    ],
    "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/070",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 1994, lo biomecánico y el trabajo espacial a la manera de Guy Aitchison iban justo detrás del «tribal» entre lo más pedido en Estados Unidos, según Tattoo (2001).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-2001-dave",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 63"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/071",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En los 90, Guy Aitchison y Aaron Cain llevan el estilo hacia lo orgánico y el color: lo cuentan The Tattoo Bible (2011) y el director de International Tattoo Art, que recuerda la ola de Chicago y su mote, «space cheese».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «Biomechanical»"
+    },
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial"
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "biomecanico/af/072",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En julio de 1998, Skin & Ink presenta en Lovaina (Bélgica) a Tattoo Eddy como especialista en biomecánico, con Giger de fuente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:van-boeckel-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado «Biomechanics»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/073",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En mayo de 2003, Tattoo lista «Bio-mechanical» entre los estilos de una convención de Dallas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:michaels-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 51"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/074",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Al principio se hacía en negro y gris, para fundir mejor la máquina con la carne; el color llegó después, según The Tattoo Bible (2011).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «Biomechanical»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/075",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, «biomechanical» no sale en los 5 números leídos de 1986 a 1989; sí en 5 de 11 de 1997 a 2005 y en 36 de 128 de 2010 a 2012. «Bio-organic», en 3 de esos 128.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
   }
  ]
 }

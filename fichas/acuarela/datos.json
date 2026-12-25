@@ -8,7 +8,7 @@
  ],
  "clase": "estilo",
  "familia": "pictorica",
- "version_ficha": "v4",
+ "version_ficha": "v5",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio",
@@ -80,21 +80,21 @@
    ]
   },
   {
-   "visible": "julio de 2009",
-   "inicio": 2009,
-   "fin": 2009,
-   "hecho": "La prensa de diseño describe sus marcas de pincel abstractas, sin llamarlas acuarela.",
-   "af": [
-    "acuarela/af/003"
-   ]
-  },
-  {
    "visible": "c. 2009",
    "inicio": 2008,
    "fin": 2010,
    "hecho": "Ondrash sitúa aquí el nacimiento de su estilo propio.",
    "af": [
     "acuarela/af/007"
+   ]
+  },
+  {
+   "visible": "julio de 2009",
+   "inicio": 2009,
+   "fin": 2009,
+   "hecho": "La prensa de diseño describe sus marcas de pincel abstractas, sin llamarlas acuarela.",
+   "af": [
+    "acuarela/af/003"
    ]
   },
   {
@@ -140,6 +140,15 @@
    "hecho": "La prensa generalista recoge la polémica sobre la falta de línea oscura.",
    "af": [
     "acuarela/af/036"
+   ]
+  },
+  {
+   "visible": "diciembre de 2015",
+   "inicio": 2015,
+   "fin": 2015,
+   "hecho": "Un tatuador ve ya la bajada de la moda, en Total Tattoo.",
+   "af": [
+    "acuarela/af/068"
    ]
   },
   {
@@ -1175,6 +1184,18 @@
    "idioma": "en",
    "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:total-tattoo-2015",
+   "apa": "Total Tattoo. (2015, diciembre). [Entrevista al tatuador Lehel]. Total Tattoo, 17. [Copia digital en Internet Archive].",
+   "anio": 2015,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "total-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Total_Tattoo_December_2015_UK",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1359,7 +1380,7 @@
    "id": "acuarela/af/009",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "Business Insider situaba en 2015 el auge del tatuaje acuarela en los cinco años anteriores.",
+   "texto": "El auge del tatuaje acuarela va de 2010 a 2015: Business Insider lo situaba en 2015 en los cinco años anteriores, y un tatuador decía ese diciembre en Total Tattoo que todo el mundo lo hacía.",
    "origen": "publicada",
    "citas": [
     {
@@ -1368,9 +1389,15 @@
      "lectura": "parcial",
      "localizador": "introducción, frase «…in the last five years»",
      "interesada": false
+    },
+    {
+     "fuente": "src:total-tattoo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 17"
     }
    ],
-   "marca_ficha": "⚠️"
+   "marca_ficha": "✅"
   },
   {
    "id": "acuarela/af/010",
@@ -2546,6 +2573,22 @@
     }
    ],
    "marca_ficha": "✅"
+  },
+  {
+   "id": "acuarela/af/068",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "En diciembre de 2015, el tatuador Lehel decía en Total Tattoo que la moda de la acuarela ya bajaba y que en dos años podía desaparecer. En 2025 seguía siendo categoría de concurso en Orlando.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:total-tattoo-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 17"
+    }
+   ],
+   "marca_ficha": "⚠️"
   }
  ]
 }

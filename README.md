@@ -4,7 +4,7 @@ Obra de consulta en español sobre estilos de tatuaje: qué los define, de dónd
 
 *In English: a source-graded reference work on tattoo styles. Every claim has an ID, its sources, where to find them and a proof mark computed by a script. Text in Spanish; prompts vocabulary in English and Spanish.*
 
-**Estado:** versión 2.1.0, 25-12-2026. Aprobado internamente. **Todavía sin revisión externa por personas.**
+**Estado:** versión 2.2.0, 25-12-2026. Aprobado internamente. **Todavía sin revisión externa por personas.**
 
 ## Por dónde empezar
 
@@ -13,7 +13,7 @@ Obra de consulta en español sobre estilos de tatuaje: qué los define, de dónd
 | Leer las fichas | [`canon-completo.md`](canon-completo.md) |
 | Saber qué hace la piel con la tinta, cómo se cura y qué tintas son legales en España | [`fichas/piel-y-oficio/ficha.md`](fichas/piel-y-oficio/ficha.md) |
 | Trabajar una pieza, del primer mensaje al retoque | [`fichas/del-encargo-a-la-piel/ficha.md`](fichas/del-encargo-a-la-piel/ficha.md) |
-| Saber qué es un nombre (tribal, dotwork, anime…) y dónde mirarlo | [`NOMBRES.md`](NOMBRES.md) |
+| Saber qué es un nombre (tribal, dotwork, anime…), desde cuándo consta y dónde mirarlo | [`NOMBRES.md`](NOMBRES.md) |
 | Estudiar | [`canon-academia.md`](canon-academia.md) |
 | Conectar una app | [`LEEME.md`](LEEME.md) y [`canon-resumido.json`](canon-resumido.json) |
 | Comprobar una frase | [`datos/afirmaciones.json`](datos/afirmaciones.json) y [`datos/fuentes.json`](datos/fuentes.json) |
@@ -21,6 +21,7 @@ Obra de consulta en español sobre estilos de tatuaje: qué los define, de dónd
 | Repetir las mediciones | [`medicion/PROTOCOLO.md`](medicion/PROTOCOLO.md) |
 | Saber cómo se trabaja | [`POLITICA-EDITORIAL.md`](POLITICA-EDITORIAL.md) |
 | Ver sus puntos débiles | [`AUDITORIA.md`](AUDITORIA.md) |
+| Revisarlo desde fuera | [`REVISION-EXTERNA.md`](REVISION-EXTERNA.md) · [English](EXTERNAL-REVIEW.md) |
 
 ## Qué significa cada marca
 
@@ -49,6 +50,6 @@ Abre una incidencia con la plantilla **Propuesta de cambio**: qué frase, qué f
 
 ## Citar
 
-Ruthless Art Gallery. (2026). *CANON-TATUAJE-CORE: canon de estilos de tatuaje* (versión 2.1.0). https://github.com/castilloruthlesstattoo/canon-tatuaje-core
+Ruthless Art Gallery. (2026). *CANON-TATUAJE-CORE: canon de estilos de tatuaje* (versión 2.2.0). https://github.com/castilloruthlesstattoo/canon-tatuaje-core
 
 Se puede leer, enlazar y citar. La licencia para reutilizar los datos está por decidir; hasta entonces, pregunta antes.

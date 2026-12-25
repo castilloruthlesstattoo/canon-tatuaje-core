@@ -1,7 +1,7 @@
 # ILUSTRATIVO (Illustrative)
 
 **Estado:** aprobada por delegación
-**Versión:** v4 · 2026-12-25 · **Clase:** familia
+**Versión:** v5 · 2026-12-25 · **Clase:** familia
 **Nivel de verificación:** nombre, medio; historia, bajo; quién lo practica, medio-bajo; rasgos visuales, medio; técnica y números, bajo; ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -33,8 +33,8 @@
 
 **El nombre**
 - «Illustrative» lo usan una tesis (McDade, 2021), una revista de arte (*My Modern Met*), prensa y guías del sector y un concurso (Orlando, 2025) ✅.
-- Uso fechado más antiguo leído: 10-2-2016, «illustrative blackwork», en *Inked* ⚠️. Fuera del sector: 23-8-2017, en *My Modern Met* ⚠️. No es el origen. El FAQ de rec.arts.bodyart no lo define en 2002, pero en mayo de 2003 un cliente habla ya de «pen and ink style» ⚠️.
-- Es un paraguas ✅: McDade lo llama «blanket term» y lo descartó para su propia obra por amplio. Martin (2018) no lo recoge ⚠️.
+- Uso fechado más antiguo leído: diciembre de 2007, «bold and illustrative tattoo style», en *Prick* ⚠️. En 2011 varios tatuadores llaman así lo suyo 📰. Fuera del sector, *My Modern Met*, 2017 ⚠️. No es el origen. En 2003 un cliente habla ya de «pen and ink style» ⚠️.
+- Es un paraguas ✅: McDade lo llama «blanket term» y lo descartó para su obra por amplio. Martin (2018) no lo recoge ⚠️.
 - Orlando e *Inked* lo definen por la técnica, no por el aspecto 📰.
 
 **Las tres ramas**
@@ -198,3 +198,9 @@ Lectura: [P] pasajes literales · [E] solo resumen o nota del proyecto. Nada se 
 - Tattoodo. (s. f.). Style guide: Illustrative [Guía de estilos; sin firma ni fecha]. https://www.tattoodo.com/guides/styles/illustrative [P]
 - Teshima-Miller, L. (1997; versión de 31-05-2002). rec.arts.bodyart: Tattoo FAQ 2/9 — Getting a tattoo (S. Schwarz, mant.). faqs.org. http://www.faqs.org/faqs/bodyart/tattoo-faq/part2/ [E]
 - Tikhoretsky, A. (2021, 2 de junio; act. 19-09-2026). Engraving tattoo style: What it is, technique & artists. iNKPPL Tattoo Magazine. https://inkppl.com/en/magazine/styles/engraving [P]
+
+**Revistas y libros añadidos en la 2.2.0**
+- Prick. (2007, diciembre). [Entrevista a un tatuador de Denver y perfil del estudio Ink & Dagger]. Prick. [Copia digital en Internet Archive]. https://archive.org/details/Prick_Magazine_2007-12 [P]
+- Bound By Ink. (2011). [Entrevista a un tatuador]. Bound By Ink, (6). [Copia digital en Internet Archive]. https://archive.org/details/Bound_By_Ink_Issue_06_2011 [P]
+- International Tattoo Art. (2011, octubre). [Perfil de un tatuador]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-10 [P]
+- Skin Deep. (2011, diciembre). [Perfil de un tatuador]. Skin Deep. [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2011-12 [P]

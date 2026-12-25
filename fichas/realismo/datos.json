@@ -11,7 +11,7 @@
  ],
  "clase": "estilo",
  "familia": "realismo",
- "version_ficha": "v3",
+ "version_ficha": "v4",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio-alto",
@@ -55,9 +55,11 @@
   ]
  },
  "etiqueta": {
-  "texto": "«Realismo» y «realista» circulan en la academia y en la prensa general. El uso fechado más antiguo localizado es de 2003 (Metro Times, Detroit). No se ha localizado quién acuñó el nombre.",
+  "texto": "«Realismo» y «realista» circulan en la academia y en la prensa general. En el oficio constan antes: anuncios de «realistic portraits» en 1986 y categoría de concurso en 1997. «Black-and-gray realism», en prensa general, desde 2003 en lo leído. No se ha localizado quién acuñó el nombre.",
   "af": [
    "realismo/af/001",
+   "realismo/af/069",
+   "realismo/af/071",
    "realismo/af/002"
   ]
  },
@@ -124,6 +126,25 @@
    "hecho": "Brian Everett abre Route 66 Fine Line Tattoo en Albuquerque.",
    "af": [
     "realismo/af/013"
+   ]
+  },
+  {
+   "visible": "verano de 1986",
+   "inicio": 1986,
+   "fin": 1986,
+   "hecho": "Estudios de Estados Unidos anuncian «realistic portraits» en la revista Tattoo, que describe el negro y gris de cárcel con aguja única y medios tonos.",
+   "af": [
+    "realismo/af/069",
+    "realismo/af/070"
+   ]
+  },
+  {
+   "visible": "1997–2001",
+   "inicio": 1997,
+   "fin": 2001,
+   "hecho": "Los concursos premian aparte retrato y realismo.",
+   "af": [
+    "realismo/af/071"
    ]
   },
   {
@@ -1267,6 +1288,102 @@
    "tipo": "prensa",
    "idioma": "en",
    "url": "https://www.laweekly.com/long-beach-legend-kari-barba-broke-tattooings-glass-ceiling-without-even-realizing-it/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:power-1986",
+   "apa": "Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
+   "anio": 1986,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_05_1986",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1986-anuncios",
+   "apa": "Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive].",
+   "anio": 1986,
+   "clase": "C",
+   "motivo_clase": "anuncios de estudios en una revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_05_1986",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1997-inkslingers",
+   "apa": "Tattoo. (1997). Inkslinger’s Ball [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive].",
+   "anio": 1997,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/inkslingers-ball",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1997-frisco",
+   "apa": "Tattoo. (1997). Frisco Ink [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive].",
+   "anio": 1997,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/frisco-ink",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1998-la",
+   "apa": "Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/los-angeles-98",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-ink-1998",
+   "apa": "Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_1998.07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-bible-2011",
+   "apa": "Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
    "acceso": "2026-12-25"
   }
  ],
@@ -2685,6 +2802,163 @@
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "pasaje sobre 1984: su primer retrato realista en color y las advertencias de otros tatuadores"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/069",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En el verano de 1986, estudios de Estados Unidos anuncian en la revista Tattoo «realistic portraits» y «portrait work».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1986-anuncios",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "páginas de anuncios"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/070",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Del negro y gris carcelario de aguja única salen el retrato y el fotorrealismo: en 1986 Tattoo lo describe con medios tonos y sombra suave en busca de realismo, y la tesis de Martin (2018) hace el mismo recorrido.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:power-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 72–73"
+    },
+    {
+     "fuente": "src:martin-2018",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "capítulo sobre estilos, retrato y fotorrealismo"
+    },
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «Black and grey»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/071",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Entre 1997 y 2001, concursos de Estados Unidos premian aparte el mejor retrato y la mejor pieza realista: Frisco Ink (San Francisco, 1997), Marked for Life (1998) y los premios de 2001 que recibió Tom Renshaw.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1997-frisco",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de premios"
+    },
+    {
+     "fuente": "src:skin-ink-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "noticias de concursos"
+    },
+    {
+     "fuente": "src:klein-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "premios de 2001"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "realismo/af/072",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Tom Renshaw gana la categoría de retrato en el Inkslinger’s Ball de 1997 y está entre los premiados en la de realismo de la National Tattoo Association en 1998, con Brian Everett.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1997-inkslingers",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de premios"
+    },
+    {
+     "fuente": "src:tattoo-1998-la",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de premios"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/073",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda que ya había buen realismo y retrato en artistas de circo tatuados de principios del siglo XX.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/074",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La guía The Tattoo Bible (2011) dice que los grises se hacen con negro rebajado en agua destilada; mezclar blanco con negro no es, según ella, el método tradicional.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «Black and grey»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "realismo/af/075",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, el realismo se nombra en 1 de los 5 números leídos de 1986 a 1989, en 7 de 11 de 1997 a 2005 y en 92 de 128 de 2010 a 2012.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "realismo/af/076",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "En Frisco Ink (San Francisco, 1997), Dawei Zhang firma los tres premios de retrato y uno de los de realismo. En 1998, un suplemento de Tattoo le dedica páginas propias.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1997-frisco",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de premios"
+    },
+    {
+     "fuente": "src:tattoo-1998-la",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 16"
     }
    ],
    "marca_ficha": "⚠️"

@@ -1,6 +1,6 @@
 # Ruthless Academy · Fichas didácticas de estilos de tatuaje
 
-**Fuente:** CANON-TATUAJE-CORE 2.1.0 · 2026-12-25
+**Fuente:** CANON-TATUAJE-CORE 2.2.0 · 2026-12-25
 
 Todo sale del canon; aquí no se añade ningún dato. Cada marca dice cuánto está probado lo que lees: distinguir un hecho de una atribución o de una costumbre de taller forma parte de lo que se aprende.
 
@@ -105,7 +105,7 @@ Todo sale del canon; aquí no se añade ningún dato. Cada marca dice cuánto es
 
 ## Piel y oficio: base común a todos los estilos
 
-**Estado:** aprobada por delegación. **Versión:** v1 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v2 · 2026-12-25
 **Nivel de verificación:** salud, higiene, curación y ley en España, alto; la tinta en la piel, medio-alto; zonas y envejecimiento, medio-bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -128,6 +128,7 @@ Todo sale del canon; aquí no se añade ningún dato. Cada marca dice cuánto es
 ### 2. CÓMO ENVEJECE
 - El detalle pequeño se pierde antes que lo grande ✅: lo calcula un modelo matemático y lo asume en su práctica un tatuador-investigador.
 - No hemos localizado ningún estudio que mida en personas cuánto se ensancha o cuánto dura una línea 📏. Desconfía de quien dé una cifra en años.
+- **Un caso contado,** no una regla: en 1994, un tatuaje tradicional de hacia 1971 conservaba el contorno grueso y la sombra; de sus cuatro colores solo quedaba el verde ⚠️ (*Tattoo*, 2001).
 - **Sol.** Puede apagar algunas tintas ✅. En ratón, a los 42 días faltaba cerca del 32 % de un pigmento rojo; con 32 días de simulador solar, cerca del 60 % ⚠️.
 - **Ya curado:** protector de amplio espectro, SPF 30 o más, cada dos horas al aire libre ✅.
 
@@ -301,7 +302,7 @@ La marca es la de la prueba más floja. El detalle está en cada ficha.
 - **Martin Hildebrandt,** inmigrante alemán ✅, tenía negocio en Nueva York en 1859 ✅. Se le suele llamar primer tatuador profesional: de la ciudad, según la New-York Historical Society; de Occidente, según una reseña ✅. Aprendió en la Armada ⚠️.
 - **Industria.** O'Reilly patentó la máquina eléctrica en 1891, a partir de la pluma de Edison; siguieron Wagner (1904) y Waters (1929) ✅. El flash corría por puertos y ferias, se vendía por correo ✅ y se copiaba por rutina ✅.
 - **Tamaño.** Tras la Primera Guerra Mundial, con clientes más modestos, los diseños británicos encogen y se abaratan ⚠️.
-- **Prohibición y vuelta.** Nueva York, 1961–1997, por hepatitis B, según la ciudad ✅; Massachusetts, 1962–2000, y Milwaukee, 1967–1998 ✅. El estilo vuelve en los 90 y 2000 ⚠️; al menos desde 2013 lo exponen museos ✅.
+- **Prohibición y vuelta.** Nueva York, 1961–1997, por hepatitis B, según la ciudad ✅; Massachusetts, 1962–2000, y Milwaukee, 1967–1998 ✅. El estilo vuelve en los 90 ✅; al menos desde 2013 lo exponen museos ✅.
 
 **Maestros**
 - **Samuel O'Reilly** (m. 1908 o 1909) y **Charlie Wagner** (m. 1953): sucesivos en el 11 de Chatham Square, Nueva York ✅.
@@ -482,29 +483,29 @@ La marca es la de la prueba más floja. El detalle está en cada ficha.
 ### Historia y maestros
 
 ### El nombre
-- **«Blackwork»**: tatuaje solo en tinta negra ✅. Definición más antigua leída: Marisa Kakoulas (*Boing Boing*, 2009) ⚠️.
-- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman, que propone «neo-blackwork» ⚠️, y Aingelblood, que tatúa en Los Ángeles ✅.
+- **«Blackwork»**: tatuaje solo en tinta negra ✅. **Ha cambiado de sentido:** en 1986 era el negro y gris de cárcel, de aguja única y aire realista (*Tattoo*, n.º 5) ⚠️; en 2002 ya va aparte del *black and gray* ⚠️; en 2012, *Skin Deep* lo pone en lugar de «tribal» ⚠️.
+- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman y Aingelblood, de Los Ángeles ✅.
 
 ### A. Tradiciones vivas: no son subestilos
 Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no se ofrecen.
-- **Tatau samoano:** el maestro Su'a Tavui Pasina Iosefo Ah Ken lo practicaba en Auckland en 1982, el año de *Tattootime* (foto en Te Papa) ✅.
+- **Tatau samoano:** el maestro Su'a Tavui Pasina Iosefo Ah Ken lo practicaba en Auckland en 1982 ✅.
 - **Tā moko māori:** dos portadores entrevistados por un equipo māori (Rua, 1999) hablan de identidad y de llevar consigo a sus antepasados ⚠️.
 - **Tatuaje iban (Borneo):** el *bunga terung* acompaña la edad adulta o el viaje iniciático, según la región ✅.
 - **Batek ilubo y batok butbut (Kalinga, Filipinas):** valentía, estatus, protección, belleza, según Salvador-Amores (2002) y *Atlas Obscura* (2018) ✅. Whang-Od practica el segundo ✅.
 - Las normas cambian de un pueblo a otro y las fija cada comunidad: pregunta a un practicante.
 
 ### B. El movimiento de los 80: «New Tribalism»
-- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Don Ed Hardy ✅. Va entre comillas y con fecha.
+- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Don Ed Hardy ✅.
 - **Qué fue:** una reelaboración occidental, no tatuaje tradicional auténtico ✅. Según Matt Lodder, Hardy nombró en broma una mezcla de blackwork de inspiración antropológica y diseño gráfico ⚠️.
-- **Raíces:** EE. UU., finales de los 70 ⚠️. Rubin (1988), citado por Lodder, ve estilos «tribales» en la vanguardia estadounidense desde los 50 ⚠️.
-- **Leo Zulueta:** pionero y divulgador reconocido ✅, nacido en Hawái en una familia filipina ⚠️. Animado por Hardy, partió de diseños de Borneo, entre otros ✅. Creaba dibujos propios; ve una falta de respeto en copiar exactamente los tradicionales sin relación personal con esas culturas ⚠️.
-- ***Tattootime* n.º 1:** tatuaje de Borneo y Samoa ✅, y de Nueva Zelanda ⚠️; un texto de Cliff Raven sobre el negro geométrico ⚠️.
-- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, entre finales de los 80 y principios de los 90 ⚠️; moda y cine, 1994–1996; burla a principios de los 2000; regreso hacia 2023 ⚠️.
+- **Raíces:** EE. UU., finales de los 70 ⚠️; Rubin (1988), según Lodder, las ve desde los 50 ⚠️.
+- **Leo Zulueta:** pionero y divulgador reconocido ✅, nacido en Hawái en una familia filipina ⚠️. Animado por Hardy, partió de diseños de Borneo, entre otros ✅. Creaba dibujos propios: copiar los tradicionales sin relación con esas culturas le parece una falta de respeto ⚠️.
+- ***Tattootime* n.º 1:** Borneo y Samoa ✅, Nueva Zelanda ⚠️; Cliff Raven, sobre el negro geométrico ⚠️.
+- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, hacia 1990 ⚠️; gran moda en EE. UU. en los 90 📰 (Zulueta y el neoyorquino Jonathan Shaw, más afilado ⚠️); cine, 1994–1996; burla a principios de los 2000; regreso hacia 2023 ⚠️.
 
 ### C. Blackwork actual
-- **Paraguas** de frontera borrosa: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía incluye la geometría, el grabado y la letra; un concurso juzga aparte los dos primeros 📰.
-- **Alex Binnie:** Into You, Londres, desde 1993 ✅≠ (McDade dice 1990). El V&A conserva su portafolio de 2001, con elementos japoneses, «tribales» y occidentales ✅.
-- **Thomas Hooper:** ornamento, geometría e imaginería oriental, según sus entrevistas 📰.
+- **Paraguas** de frontera borrosa: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía, geometría, grabado y letra; un concurso juzga aparte los dos primeros 📰.
+- **Alex Binnie:** Into You, Londres, desde 1993 ✅≠ (McDade dice 1990). El V&A conserva su portafolio de 2001 ✅.
+- **Thomas Hooper:** ornamento, geometría e imaginería oriental 📰. **Yann Black:** negro gráfico y pesado, desde hacia 1997 según un colega ⚠️.
 - **Blackout (formato):** la prensa de 2016 lo presentó como alternativa al láser ✅ y asocia su popularización a Chester Lee, de Singapur ✅. Hay quien lo ve insensible con las personas negras ⚠️.
 
 ### Principios técnicos
@@ -513,8 +514,8 @@ Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no 
 - **Color:** solo negro ✅; la piel actúa de segundo color 🛠.
 - **Sombreado:** sin gris ni degradado suave 📰; relleno saturado y uniforme 🛠. El **dotwork (técnica)** construye la imagen con puntos ⚠️; el grabado, con trama de líneas 🛠.
 - **Composición:** en «New Tribalism», formas abstractas que acompañan y realzan el cuerpo ⚠️. En piel oscura, Christopher Mensah pide diseños mayores y cuidado con los queloides ⚠️.
-- **Negro sólido, antes de tatuar** 🛠: qué agrupación y cuántas pasadas; cuánto descanso entre sesiones; cómo curará. Tapar un tatuaje anterior es uno de sus usos más comunes 🛠.
-- **Motivos:** los significados documentados pertenecen a sus culturas (apartado A). A las formas abstractas el canon no les asigna ninguno 🛠. Mandalas: ver Ornamental/Mandala.
+- **Negro sólido, antes de tatuar** 🛠: qué agrupación y cuántas pasadas; cuánto descanso entre sesiones; cómo curará. Se usa mucho para tapar 🛠.
+- **Motivos:** los significados documentados pertenecen a sus culturas (apartado A). A las formas abstractas el canon no les asigna ninguno 🛠.
 
 ### Rasgos habituales y señales para revisar
 
@@ -586,8 +587,8 @@ Las señales 2 y 3 no se aplican a artistas de esas tradiciones: sus normas las 
 ### Historia y maestros
 
 **El nombre**
-- Uso fechado más antiguo localizado: el título de un capítulo de Alan Govenar (1988) ⚠️. No es el origen.
-- Antes se decía *penitentiary* (en tono despectivo), *joint* o *prison style* ✅ (Taylor, 2024; NPR, 2018).
+- Uso más antiguo localizado: un capítulo de Alan Govenar (1988) ⚠️.
+- Antes se decía *penitentiary* (en tono despectivo), *joint* o *prison style* ✅ (Taylor, 2024; NPR, 2018). En 1986, *Tattoo* lo llama *blackwork* sin nombrar a los chicanos ⚠️.
 - Hoy lo usan museos y prensa ✅ (NHMLA, 2017; KQED, 2022).
 - No equivale a negro y gris, que ya se hace en todo el mundo ✅ (Chesler, 2016).
 
@@ -597,7 +598,7 @@ Las señales 2 y 3 no se aplican a artistas de esas tradiciones: sus normas las 
 - **C. 1975.** Good Time Charlie's Tattooland, en East Los Angeles, lleva ese trabajo al estudio ✅ (Nichols, 2012; Taylor), para hombres y mujeres ⚠️ (NPR).
 - **1979–1981.** Nace la revista *Teen Angels*: dibujo, retrato y letra de barrio ✅ (USC; UCLA).
 
-**Sin inventor.** Según la fuente, el mérito es de Cartwright, de Negrete o, para Rudy, del estudio ✅ (Diaz, 2022; Sexton, 2017; Chesler, 2015). El historiador Matt Lodder habla de una mitología ⚠️ (Yeoh, 2026).
+**Sin inventor.** Según la fuente, el mérito es de Cartwright, de Negrete o, para Rudy, del estudio ✅ (Diaz, 2022; Sexton, 2017; Chesler, 2015). Lodder habla de mitología ⚠️ (Yeoh, 2026).
 
 |Quién|Consta|
 |---|---|
@@ -708,7 +709,7 @@ El paño, dibujo sobre pañuelo hecho sobre todo en prisión, no es un tatuaje �
 
 ### Historia y maestros
 
-**El nombre.** *Textura*, *fraktur* y *bastarda* ya tienen reglas propias en el manual del calígrafo neerlandés Jan van de Velde (1605) ✅. *Black letter* consta en inglés desde 1639 ⚠️ y *Old English* es su sinónimo (Southward, 1875; Merriam-Webster) ✅. En el tatuaje, *Old English* nombra un estilo de letra gótica (NPR, 2002, uso más antiguo leído, no el origen; KQED, 2022) ✅.
+**El nombre.** *Textura*, *fraktur* y *bastarda* ya tienen reglas propias en el manual del calígrafo neerlandés Jan van de Velde (1605) ✅. *Black letter* consta en inglés desde 1639 ⚠️ y *Old English* es su sinónimo (Southward, 1875; Merriam-Webster) ✅. En el tatuaje, *Old English* nombra un estilo de letra gótica (*Skin & Ink*, 1998, uso más antiguo leído; NPR, 2002) ✅.
 
 **La familia.** El gótico es una rama del *lettering* (rotulación), que tiene categoría de concurso 📰.
 
@@ -719,13 +720,13 @@ El paño, dibujo sobre pañuelo hecho sobre todo en prisión, no es un tatuaje �
 
 **El decreto de 1941** (*Normalschrifterlass*). Una circular de Martin Bormann llamó a la gótica «Schwabacher Judenlettern» («letras judías») e impuso la Antiqua (Beck, 2006; Reibold, 2010) ✅. Fecha: 3 de enero; Mackay da el 9 ✅≠. Ese origen judío es propaganda sin base (Mackay; Beck) ✅. Tras la guerra, los países germánicos la dejaron sobre todo para usos decorativos; fuera ya vivía así, en cabeceras y diplomas (Reynolds; Mackay; Guelph) ✅.
 
-**En el tatuaje.** No se ha localizado estudio académico ni ficha de museo sobre letra gótica tatuada 📏. Lo más antiguo visto aquí: los nombres «Erna» y «Eva», en gótica roja, en una tela de flash de Copenhague de c. 1938 (Norsk Maritimt Museum, NSM.K03283) 📏. Lo más cercano: Lodder (2015, p. 105) cita un texto de *Tattootime* 5 (1991) sobre la dificultad de rotular ⚠️. Usos paralelos, sin filiación demostrada: escritura callejera chicana, donde es letra de autoridad y prestigio (Davalos, 2013; Norris, 2002) ✅; metal, desde los setenta (Sehayek, 2016; Sowersby, 2017) ✅.
+**En el tatuaje.** No se ha localizado estudio académico ni ficha de museo sobre letra gótica tatuada 📏. Lo más antiguo visto aquí: los nombres «Erna» y «Eva», en gótica roja, en una tela de flash de Copenhague de c. 1938 (Norsk Maritimt Museum, NSM.K03283) 📏. *Tattootime* 5 (1991) trata la dificultad de rotular (Lodder, 2015) ⚠️. Usos paralelos, sin filiación demostrada: escritura callejera chicana, donde es letra de autoridad y prestigio (Davalos, 2013; Norris, 2002) ✅; metal, desde los setenta (Sehayek, 2016; Sowersby, 2017) ✅.
 
 **Referentes** (ninguno documentado como maestro del tatuaje gótico)
 - **Edward Johnston** (1872–1944): manual de 1906, referencia de la caligrafía moderna (Ditchling; DNB) ✅.
 - **Chaz Bojórquez** (n. 1949): llevó el grafiti cholo al museo (SAAM; Lopez Rivas, 2020) ✅.
 - **Mister Cartoon**, tatuador: rotula en *Old English* (Norris) ⚠️.
-- **Freddy Negrete**, al describir el estilo chicano, dice que ellos empezaron la rotulación, «like Old English on the stomach»; sin fecha ni lugar (NPR, pódcast, 2018) ⚠️.
+- **California.** La letra en el vientre sale de ahí 📰: Freddy Negrete dice que la empezaron ellos (NPR, 2018); Chris Pfouts la trae de las cárceles y recuerda un «Venice» de hacia 1974 (*International Tattoo Art*, 2011).
 
 ### Principios técnicos
 
@@ -829,9 +830,8 @@ Orientan; nunca sirven para rechazar un diseño.
 
 **El nombre**
 - Fuera de las revistas del sector lo usan un artículo revisado por pares (Force, 2022) y dos tesis (Martin, 2018; McDade, 2021) ✅, y cada uno define otra cosa. También tatuadores que se presentan así 📰 y concursos: Cracovia 2017 y Orlando 2025 📰; Villain Arts no lo tiene ⚠️.
-- Uso fechado más antiguo leído: abril de 2011, entrevista de un blog a Jim Sylvia ⚠️. No es el origen. Una lista de tatuadores de 2007 ya dice «new school» y no «neo-traditional» ⚠️. En 2015 está en el título de un libro ⚠️.
+- Uso fechado más antiguo leído: diciembre de 2008, un estudio de Nashville, en *Prick* ⚠️. No es el origen. En revistas en inglés casi no sale antes de 2010; está en 13 de 128 números de 2010 a 2012 y en 8 de 15 de 2013 a 2016 📏. En 2015 titula un libro ⚠️.
 - Tiene un sentido amplio: Martin llama así al *old school* de hoy, con menos *flash*, más trabajo a medida, línea más precisa y color más vivo ⚠️. Lo cree más académico que de taller ⚠️≠. Force vio a los tatuadores reacios a las viejas etiquetas ⚠️.
-- Lodder (2015), que estudia la vuelta del tradicional, no usa el nombre ⚠️.
 
 **De dónde sale**
 - Parte del tradicional americano y lo amplía ✅. Force distingue dos continuaciones: el *New American Traditional*, de línea gruesa, cientos de tonos y cualquier tema, y el neotradicional, de retratos vivos y realistas ⚠️. Este canon reúne bajo un nombre lo que él separa en dos.
@@ -945,12 +945,12 @@ Orientan; nunca sirven para rechazar un diseño.
 - **(b) Actual, el de esta ficha.** La pieza pequeña y limpia que se populariza en la década de 2010 ✅. Así la llama la prensa general ✅. «Fineline» es categoría en Orlando 2025; en Villain Arts, no 📰.
 
 **Fechas leídas.** Ninguna es el origen.
-- Hacia 1986: Brian Everett abre Route 66 Fine Line Tattoo en Albuquerque ⚠️.
-- 1997: Fineline Tattoo abre a la calle en Nueva York ⚠️; su fundador tatuaba a escondidas desde 1976 ✅.
-- 2002: NPR llama «fine-line» a la técnica carcelaria del negro rebajado ⚠️.
+- 1986: estudios que anuncian «fine line» en la revista *Tattoo* ⚠️. Sale en los cinco números leídos de 1986 a 1989 📏.
+- Hacia 1986: Brian Everett abre Route 66 Fine Line Tattoo (Albuquerque) ⚠️.
+- 1997: *The Body Art Book* (Miller) lo distingue por sus líneas más finas ⚠️.
 - Febrero de 2014 (según la dirección web): primer uso leído para (b), en *Into The Gloss*, que hace a Dr. Woo responsable de su popularidad entre clientela de moda ⚠️.
 
-**En la academia.** No hemos encontrado el nombre en lo leído de McDade (2021), Force (2022) y Jerrentrup (2025) 📏. Force asocia las líneas negras finas a la cárcel y al estudio chicano ⚠️.
+**En la academia.** Una tesis (Rees) lo define como estilo de cárcel, de aguja única ⚠️. No está en lo leído de McDade (2021), Force (2022) y Jerrentrup (2025) 📏.
 
 **De (a) a (b)**
 - La patente de O'Reilly (1891) ya admite una sola aguja ✅.
@@ -1055,21 +1055,21 @@ Orientan; nunca sirven para rechazar un diseño.
 
 ### El nombre
 - **«Ornamental»** es etiqueta del sector: *Inked*, *Skin Deep*, Tattoodo, concurso de Orlando 📰. Tres trabajos académicos sobre estilos no la recogen ✅.
-- **Uso fechado más antiguo leído** de «ornamental» como estilo: *Inked*, 30-4-2019 ⚠️. «Geometric» es anterior: la prensa general lo usa en 2015 y 2017 ✅, y Cliff Raven trataba el tatuaje negro geométrico en 1982 ⚠️.
+- **Uso fechado más antiguo leído** de «ornamental»: julio de 1998. En Bruselas se premiaba al mejor «ornamental» para no decir «tribal» (*Skin & Ink*) ⚠️. En 2012 es categoría en Berlín ⚠️. «Geometric», en prensa general: 2015 y 2017 ✅. Cliff Raven trataba lo geométrico en 1982 ⚠️.
 - **«Mandala»** en un tatuaje: 25-1-2011, artículo de *The Guardian* leído en el *Taipei Times* ⚠️.
 - Orlando juzga «Ornamental/Geometric»; Villain Arts, «Geometric/Tribal» 📰.
 
 ### Familia, no estilo
-Lo leído fija dos de cinco variables: forma (patrón) y composición (simetría o repetición). Línea, paleta y sombra quedan abiertas 🛠. Dentro caben:
+Lo leído fija dos de cinco variables: forma (patrón) y composición (simetría o repetición). El resto queda abierto 🛠. Dentro caben:
 - **Rama geométrica:** retículas con círculos, hexágonos y pentágonos ⚠️.
 - **Rama de encaje, joyería y filigrana** 📰, también en color ⚠️.
 
 El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotradicional ✅. El **dotwork**, técnica.
 
 ### Lo que consta
-- Sin fundador ni fecha de origen probados.
+- Sin fundador ni fecha probados.
 - **1993:** Alex Binnie abre Into You en Londres ✅≠; McDade dice 1990.
-- **1999–2000:** autorretrato de Lee Wagstaff, tatuado a partir de símbolos y patrones religiosos (V&A) ✅.
+- **1999–2000:** autorretrato de Lee Wagstaff, tatuado con patrones religiosos (V&A) ✅.
 - **c. 2002:** Xed LeHead tatúa en Into You, según una colega ⚠️.
 
 **Referentes**
@@ -1170,19 +1170,19 @@ El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotra
 
 **El nombre**
 - «Realismo» y «realista» circulan en la academia como estilo o especialidad (Lodder, 2015; Jerrentrup, 2025) ✅.
-- La prensa general escribe «black-and-gray realism» al menos desde 2003 (*Metro Times*, Detroit) ✅.
-- Quién acuñó el nombre: 🔎.
+- La prensa general escribe «black-and-gray realism» desde 2003 (*Metro Times*) ✅.
+- En el oficio, anuncios de 1986 ofrecen «realistic portraits» ⚠️. Quién acuñó el nombre: 🔎.
 
 **Antes del nombre**
-- **C. 1900.** Tatuadores británicos como Tom Riley copian en la piel cuadros conocidos ✅; un diario de Ohio (1899) habla de retratos de la reina ⚠️.
-- **1901.** Un tatuador copia en la piel la fotografía de un amigo del cliente por 3,50 dólares (*Washington Post*) ⚠️. Es la prueba más antigua localizada de una foto usada como modelo.
-- **1938.** Betty Broadbent, artista de circo, posa con retratos de famosos tatuados, entre ellos Lindbergh ✅.
+- **C. 1900.** Tatuadores británicos como Tom Riley copian en la piel cuadros conocidos ✅; en 1899 se habla de retratos de la reina ⚠️.
+- **1901.** Un tatuador copia en la piel la fotografía de un amigo del cliente por 3,50 dólares (*Washington Post*) ⚠️: lo más antiguo localizado con una foto de modelo.
+- **1938.** Betty Broadbent, artista de circo, posa con retratos tatuados de famosos, como Lindbergh ✅.
 
 **Del gris chicano al fotorrealismo**
-- **El negro y gris** viene de la aguja única de las cárceles de California, sin fecha probada. Hacia 1975, Good Time Charlie's Tattooland, de Charlie Cartwright, la lleva al estudio en East Los Angeles ✅ (ver Chicano). Las fuentes comparan su detalle con una fotografía ✅, y una tesis hace salir de ahí el retrato y el fotorrealismo ⚠️ (Martin, 2018).
+- **El negro y gris** viene de la aguja única de las cárceles de California, sin fecha probada. Hacia 1975, Good Time Charlie's Tattooland la lleva al estudio en East Los Angeles ✅ (ver Chicano). Las fuentes comparan su detalle con una fotografía ✅, y de ahí salen el retrato y el fotorrealismo ✅ (*Tattoo*, 1986; Martin, 2018).
 - **Sin inventor:** Sexton (2017) señala a Freddy Negrete ⚠️; Jack Rudy, al taller donde entró ⚠️.
-- **El color tiene otra raíz.** Kari Barba (California) hizo su primer retrato realista en color en 1984 ⚠️. En Nikko Hurtado, *LA Weekly* (2017) ve el color de europeos como Filip Leu y Tin-Tin, y el detalle de Tyrrell y Negrete ⚠️.
-- En 2001, unos premios ya separaban mejor retrato y mejor pieza realista ⚠️.
+- **El color tiene otra raíz.** Kari Barba hizo su primer retrato realista en color en 1984 ⚠️. En Nikko Hurtado, *LA Weekly* (2017) ve el color de Filip Leu y Tin-Tin y el detalle de Tyrrell y Negrete ⚠️.
+- **Concursos:** de 1997 a 2001, «Portrait» y «Realistic» se premian aparte ✅; entre los ganadores, Renshaw y **Dawei Zhang** ⚠️.
 
 **Maestros**
 - **Jack Rudy** (East Los Angeles): pionero del retrato de línea fina ✅.
@@ -1252,10 +1252,10 @@ El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotra
 2. Klein, S. (2003, 5 de febrero). Portrait of a tattoo artist. Metro Times (Detroit).
 3. United States Court of Appeals for the Ninth Circuit. (2026, 2 de enero). Sedlik v. Von Drachenberg, n.º 24-3367 [Opinión de la sala; anulada el 9-6-2026].
 4. Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University].
-5. Lopez, M. (2014). Fine lines and flesh: A brief history of tattooing in the Duke City. Weekly Alibi (Albuquerque). [Año deducido del calendario del evento que anuncia]
-6. Chesler, J. (2017, 28 de noviembre). Meet the local tattoo artist making headlines for Dwayne Johnson's new ink. LA Weekly.
-7. Meraji, S. M. (2018, 12 de abril). The roots of black and gray realism tattoos. NPR (leído en WUNC).
-8. Royalty and tattoo. (1899, 17 de junio). Lima Daily News (Ohio). Transcrito en BME News.
+5. Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland].
+6. Lopez, M. (2014). Fine lines and flesh: A brief history of tattooing in the Duke City. Weekly Alibi (Albuquerque). [Año deducido del calendario del evento que anuncia]
+7. Chesler, J. (2017, 28 de noviembre). Meet the local tattoo artist making headlines for Dwayne Johnson's new ink. LA Weekly.
+8. Meraji, S. M. (2018, 12 de abril). The roots of black and gray realism tattoos. NPR (leído en WUNC).
 
 ---
 
@@ -1287,14 +1287,15 @@ El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotra
 
 **El nombre**
 - Fuera de las revistas del sector lo usan un museo (Royal Ontario Museum, 2016), una revista local (*Orlando Magazine*, 2015) y dos tesis (Martin, 2018; McDade, 2021) ✅.
-- Uso fechado más antiguo leído: agosto de 2006, en la reseña de un cliente de California ⚠️. No es el origen. *The Body Art Book* (Miller, 1997) lo trataría antes; no se ha podido leer 🔎. Un glosario de aficionados (1997; versión de 2002) define siete estilos y no lo incluye ⚠️.
+- Lo más antiguo leído: *The Body Art Book* (Miller, 1997), que habla de mezcla de estilos, más color y una revolución «not only in style» ⚠️. Lo recogen dos libros académicos, de 2000 y 2004 ✅; *Tattoo* lo da como estilo en 2003 ⚠️. Un glosario de aficionados (versión de 2002) no lo incluye ⚠️.
 - Tiene un sentido amplio: trabajo libre y a medida que se aparta del old school, con o sin aspecto de dibujo animado ✅ (Fox News, 2017; Flame Tree).
-- Hoy es también una especialidad con la que el tatuador se presenta ✅ y una categoría de concurso, «New School/Cartoon», en Orlando 2025 ⚠️.
+- Hoy es especialidad del tatuador ✅ y categoría de concurso, «New School/Cartoon», en Orlando 2025 ⚠️.
 
 **Cuándo y dónde**
 - Se populariza en los años 90 ✅.
-- El arranque se discute, y nadie aporta documentos: California, entre finales de los 70 y primeros 80, según *Inked* ⚠️≠; Estados Unidos, a finales de los 80, según iNKPPL ⚠️≠. Tattoodo recoge dos posturas: años 70 y años 90 ⚠️.
-- No se ha localizado estudio académico propio 🔎; lo tratan de pasada dos tesis y un artículo ✅.
+- El arranque se discute, y nadie aporta documentos: California, entre finales de los 70 y primeros 80, según *Inked* ⚠️≠; Estados Unidos, a finales de los 80, según *The Tattoo Bible* (2011) e iNKPPL 📰≠. Tattoodo recoge dos posturas: años 70 y años 90 ⚠️.
+- Sin estudio académico propio 🔎.
+- **La ola de los 90,** según el director de *International Tattoo Art*: color, humor y exageración; tostadas y tazas de café, y el sagrado corazón vuelto chuleta (Pfouts, 2011) ⚠️.
 
 **De dónde bebe**
 - Cómic, grafiti, dibujo animado y anime ✅. Hip-hop, según Fox News e iNKPPL ✅.
@@ -1387,13 +1388,13 @@ El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotra
 **El nombre**
 - Vino de fuera. El MCA Denver cuenta que el estilo de Amanda Wachob acabó llamándose así; para Ondrash es la palabra de los profanos ✅.
 - Uso más antiguo localizado de la palabra: 21-6-2010, un blog personal, sobre las «watercolor strokes» de Wachob ⚠️. Un mes antes, *TwistedSifter* describía una pieza como «waterpainting» ⚠️. En un centro de arte: Burchfield Penney, 3-5-2013, que ya duda de que encaje ⚠️.
-- En lo leído, la técnica precede a la etiqueta: en julio de 2009 la prensa de diseño hablaba de «abstract brush marks», sin «watercolor» ⚠️.
+- La técnica precede a la etiqueta: en julio de 2009 la prensa de diseño hablaba de «abstract brush marks», sin «watercolor» ⚠️.
 
 **El origen**
 - **c. 2008.** Arranca el giro pictórico de Wachob, según ella misma ⚠️. El MCA Denver, que la expuso, le atribuye la iniciativa del estilo ⚠️.
 - **c. 2009.** Ondrash sitúa entonces el nacimiento del suyo ⚠️ (testimonio propio).
 - Dos arranques casi simultáneos y sin contacto probado: el canon no nombra fundador.
-- **Auge:** 2010–2015, según Business Insider ⚠️. En 2025 es categoría de concurso en Orlando ⚠️.
+- **Auge:** 2010–2015 ✅; a finales de 2015 un tatuador ya la ve bajar ⚠️. En 2025, categoría en Orlando ⚠️.
 - **Museos:** docena de sesiones con el New Museum (2014) ✅; exposición «Tattoo This» en el MCA Denver (2019) ✅.
 
 **¿Hubo precedentes?**
@@ -1501,7 +1502,7 @@ El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotra
 
 **El nombre**
 - Lo pusieron Simone Pfaff y Volker «Volko» Merschky. Dan dos versiones: en una entrevista, nació como «Realistic Trash Polka» y se acortó; en su web, al principio llamaban «Trash Polka» a toda su obra ⚠️≠.
-- Según ellos, «realistic» es lo realista; «trash», lo abstracto o gráfico; «polka», la música que los inspira ⚠️.
+- Ya en octubre de 2010 lo explican así en *Skin Deep*: «realistic», lo realista; «trash», lo abstracto o gráfico; «polka», su música ⚠️.
 - **1998 no está probado como fecha del nombre.** Ese año abre el Buena Vista Tattoo Club, en Wurzburgo, según su web; del nombre solo dice que lo usaron al principio, sin año ⚠️.
 - **Uso fechado más antiguo leído:** 11-4-2010, un hilo del foro alemán Tattooscout titulado «Realistic Trash Polka Tattoos» ⚠️; en agosto, una foto de Flickr ⚠️. En 2012 ya lo usa *Culture Tatouage*, en Francia ⚠️.
 
@@ -1628,8 +1629,8 @@ El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotra
 - Su obra es la fuente del tatuaje biomecánico; AP le atribuyó «an enduring fashion for “biomechanical” tattoos» ✅.
 
 **Del cuadro a la piel**
-- El relato habitual sitúa la moda tras *Alien* ⚠️. Giger añade un matiz: «The earliest tattoo we have so far was done in 1975» ⚠️: casos sueltos primero, moda después.
-- Gana presencia a finales de los 80 y primeros 90 📰. Guy Aitchison, aprendiz desde octubre de 1988, recuerda que al empezar «it was very far from being a well-known style» ⚠️.
+- El relato habitual sitúa la moda tras *Alien* 📰. Giger añade un matiz: «The earliest tattoo we have so far was done in 1975» ⚠️: casos sueltos primero, moda después.
+- Gana presencia a finales de los 80 y primeros 90 📰. En 1988, según Guy Aitchison, era poco conocido ⚠️; en 1994 iba justo detrás del «tribal» (*Tattoo*, 2001) ⚠️.
 - En 1993 la convención Ink-Credible premia a Giger 📰 como «Father of Biomechanica» ⚠️: la escena usaba ya la etiqueta.
 - **Primeras piezas con fecha:** fotos de un coleccionista de tatuajes de Aitchison de hacia 1991–1994, «Giger influenced biomech» ⚠️.
 
@@ -1984,8 +1985,8 @@ La técnica sale del sector, salvo la tesis de McDade, que también tatúa.
 
 **El nombre**
 - «Illustrative» lo usan una tesis (McDade, 2021), una revista de arte (*My Modern Met*), prensa y guías del sector y un concurso (Orlando, 2025) ✅.
-- Uso fechado más antiguo leído: 10-2-2016, «illustrative blackwork», en *Inked* ⚠️. Fuera del sector: 23-8-2017, en *My Modern Met* ⚠️. No es el origen. El FAQ de rec.arts.bodyart no lo define en 2002, pero en mayo de 2003 un cliente habla ya de «pen and ink style» ⚠️.
-- Es un paraguas ✅: McDade lo llama «blanket term» y lo descartó para su propia obra por amplio. Martin (2018) no lo recoge ⚠️.
+- Uso fechado más antiguo leído: diciembre de 2007, «bold and illustrative tattoo style», en *Prick* ⚠️. En 2011 varios tatuadores llaman así lo suyo 📰. Fuera del sector, *My Modern Met*, 2017 ⚠️. No es el origen. En 2003 un cliente habla ya de «pen and ink style» ⚠️.
+- Es un paraguas ✅: McDade lo llama «blanket term» y lo descartó para su obra por amplio. Martin (2018) no lo recoge ⚠️.
 - Orlando e *Inked* lo definen por la técnica, no por el aspecto 📰.
 
 **Las tres ramas**

@@ -1,39 +1,118 @@
 # Nombres de estilos: quién usa cuál y adónde va cada uno
 
-**Versión 2.1.0** · 2026-12-25
+**Versión 2.2.0** · 2026-12-25
 
-El mismo tatuaje se llama de varias maneras, y no todo lo que se pide como «estilo» lo es. Aquí está qué nombre usan 10 listas publicadas entre 1997 y 2026, y a qué ficha del canon va cada nombre.
+El mismo tatuaje se llama de varias maneras, y no todo lo que se pide como «estilo» lo es. Aquí está qué nombre usan 11 listas publicadas entre 1997 y 2026, y a qué ficha del canon va cada nombre.
 
 > Que un nombre salga en una lista prueba que circula, no que sea un estilo coherente. El recuento es propio 📏. A qué clase pertenece cada nombre es criterio del canon 🛠, con la regla de `canon-completo.md`.
 
-## Los dieciséis del canon, en 10 listas
+## Los dieciséis del canon, en 11 listas
 
 | Estilo | Listas | Cómo lo llaman |
 |---|---|---|
-| Japonés | 10 de 10 | Japanese, Japanese Traditional, Oriental |
-| Realismo | 10 de 10 | Realism, Color Realism, Portrait, Portraiture/Photo-Realism |
-| Tradicional americano | 10 de 10 | American Traditional, Old School, Old School/Neo-Traditional, Sailor Jerry, Traditional, Western traditional |
-| Neotradicional | 7 de 10 | Neo-Traditional, Old School/Neo-Traditional |
-| New School | 7 de 10 | New School, New School (Skool), New School/Cartoon |
-| Blackwork | 6 de 10 | Blackwork |
-| Ornamental | 6 de 10 | Ornamental, Geometric, Geometric / Tribal, Ornamental/Geometric |
-| Acuarela | 5 de 10 | Watercolor |
-| Ilustrativo | 5 de 10 | Illustrative, Engraving |
-| Biomecánico | 4 de 10 | Biomechanical, Bioorganic/Biomech/Biotech |
-| Fine Line | 4 de 10 | Fineline |
-| Gótico / Blackletter | 4 de 10 | Lettering |
-| Trash Polka | 4 de 10 | Trash Polka |
-| Chicano | 2 de 10 | Chicano |
-| Cyber sigilism | 2 de 10 | Cyber Sigilism |
-| Ignorant | 1 de 10 | Ignorant Style |
+| Japonés | 11 de 11 | Japanese, Japanese Traditional, Oriental |
+| Realismo | 11 de 11 | Realism, Color Realism, Portrait, Portraiture/Photo-Realism |
+| Tradicional americano | 11 de 11 | American Traditional, Traditional, Old School, Old School/Neo-Traditional, Sailor Jerry, Western traditional |
+| New School | 8 de 11 | New School, New School (Skool), New School/Cartoon |
+| Blackwork | 7 de 11 | Blackwork |
+| Neotradicional | 7 de 11 | Neo-Traditional, Old School/Neo-Traditional |
+| Ornamental | 6 de 11 | Ornamental, Geometric, Geometric / Tribal, Ornamental/Geometric |
+| Acuarela | 5 de 11 | Watercolor |
+| Biomecánico | 5 de 11 | Biomechanical, Bioorganic/Biomech/Biotech |
+| Ilustrativo | 5 de 11 | Illustrative, Engraving |
+| Fine Line | 4 de 11 | Fineline |
+| Gótico / Blackletter | 4 de 11 | Lettering |
+| Trash Polka | 4 de 11 | Trash Polka |
+| Chicano | 2 de 11 | Chicano |
+| Cyber sigilism | 2 de 11 | Cyber Sigilism |
+| Ignorant | 1 de 11 | Ignorant Style |
 
 - **Tres están en todas:** japonés, realismo y tradicional americano.
 - **El chicano sale con su nombre en dos.** Las demás listas hablan de negro y gris o de realismo, sin decir de dónde viene.
 - **Cyber sigilism e ignorant** apenas salen: en dos listas y en una.
 
+## Desde cuándo consta cada nombre
+
+Es lo más antiguo que se ha leído, no el origen. Cada fecha está en su ficha, con la fuente.
+
+| Estilo | Desde | Dónde | Qué quería decir |
+|---|---|---|---|
+| Fine Line | 1986 | Anuncios en la revista Tattoo | Aguja única, de cárcel. Para la pieza pequeña de hoy, febrero de 2014 |
+| Blackwork | 1986 | Artículo en Tattoo | Negro y gris de cárcel. En su sentido de hoy, va aparte desde 2002 |
+| Realismo | 1986 | Anuncios de «realistic portraits» en Tattoo | Retrato. Como categoría de concurso, 1997 |
+| Chicano | 1988 | Título de un capítulo académico (Govenar) | El de hoy |
+| Tradicional americano | 1989 | «Old-school», en una entrevista a Ed Hardy | El tatuador, no el estilo |
+| Biomecánico | febrero de 1995 | International Tattoo Art | El de hoy, en boca de Giger |
+| New School | 1997 | Glosario de The Body Art Book (Miller) | Mezcla de estilos y color sin límite |
+| Gótico / Blackletter | julio de 1998 | «Old English», en Skin & Ink | El de hoy |
+| Ornamental | julio de 1998 | Concurso de Bruselas, en Skin & Ink | Lo que otros llamaban «tribal» |
+| Ilustrativo | diciembre de 2007 | Prick | El de hoy |
+| Neotradicional | diciembre de 2008 | Un estudio de Nashville, en Prick | El de hoy |
+| Trash Polka | abril de 2010 | Un foro alemán | El de hoy, como «Realistic Trash Polka» |
+| Acuarela | junio de 2010 | Un blog personal | El de hoy |
+| Ignorant | agosto de 2010 | Un blog de grafiti de París | Un grafiti; para el tatuaje, septiembre de 2010 |
+| Cyber sigilism | noviembre de 2021 | TikTok | El de hoy |
+
+El japonés queda fuera: es un nombre de origen, no una etiqueta con fecha.
+
+## Nombres que han cambiado de sentido
+
+- **Blackwork.** En 1986 y 1988, la revista Tattoo llama así al negro y gris de cárcel, con aguja única y aire realista. En 1998 vale para las dos cosas. En 2002, International Tattoo Art ya lo nombra aparte del black and gray. En 2012, Skin Deep explica que lo dice en lugar de «tribal».
+- **Fine line.** En los 80 es la aguja única que sale de la cárcel. Desde 2014, en lo leído, es la pieza pequeña y limpia que se ve en Instagram.
+- **Tribal.** En los 90 nombra casi todo lo negro y grueso. Ya en 1998 un concurso de Bruselas prefiere decir «ornamental», y en 2012 Skin Deep prefiere «blackwork».
+
+## En las revistas, de 1986 a 2016
+
+Medición propia 📏: en cuántos números sale cada nombre, de 169 números de revistas de tatuaje en inglés leídos en el Internet Archive. No dice cuántos tatuajes hay de cada estilo. Cuenta también los anuncios de estudios, que se repiten, y algún uso corriente de la palabra. Antes de 2010 hay pocos números: orientan, no prueban. El método y las cuentas, en `datos/corpus-revistas.json`.
+
+| Nombre | 1986–1989 (5) | 1997–2005 (11) | 2007–2009 (10) | 2010–2012 (128) | 2013–2016 (15) |
+|---|---|---|---|---|---|
+| Tribal | 1 | 10 | 7 | 84 | 13 |
+| Black and gray | 5 | 10 | 8 | 106 | 14 |
+| Japanese | 5 | 8 | 7 | 88 | 14 |
+| Oriental | 5 | 4 | 1 | 48 | 7 |
+| Fine line | 5 | 4 | 2 | 38 | 8 |
+| Old school | 0 | 7 | 9 | 93 | 14 |
+| American traditional | 0 | 3 | 4 | 24 | 2 |
+| New school | 0 | 3 | 4 | 69 | 11 |
+| Neo-traditional | 0 | 1 | 1 | 13 | 8 |
+| Realism | 1 | 7 | 8 | 92 | 13 |
+| Biomechanical | 0 | 5 | 2 | 36 | 2 |
+| Blackwork | 4 | 7 | 0 | 16 | 5 |
+| Dotwork | 0 | 0 | 0 | 15 | 11 |
+| Geometric | 0 | 1 | 0 | 15 | 10 |
+| Illustrative | 0 | 0 | 2 | 19 | 8 |
+| Chicano | 0 | 1 | 0 | 19 | 1 |
+| Ornamental | 0 | 1 | 0 | 3 | 0 |
+| Trash polka | 0 | 0 | 0 | 4 | 1 |
+| Ignorant style | 0 | 0 | 0 | 0 | 0 |
+| Cyber sigilism | 0 | 0 | 0 | 0 | 0 |
+
+- **Black and gray** y **fine line** salen en los cinco números de los 80. El primero sigue en la mayoría; el segundo baja.
+- **Tribal** pasa de uno de cinco, en los 80, a diez de once entre 1997 y 2005.
+- **New school** no sale en los 80; **dotwork** no sale antes de 2010, y **neo-traditional** apenas.
+
+## Qué premiaban los concursos
+
+Categorías que nombran un aspecto. Se dejan fuera las de tamaño, zona, color o conjunto.
+
+| Año | Concurso | Categorías | Fuente |
+|---|---|---|---|
+| 1997 | Inkslinger's Ball, Los Ángeles | Tribal, Black-and-Gray, Portrait | Tattoo, suplemento de 1997 |
+| 1997 | Frisco Ink, San Francisco | Tribal, Black-and-Gray, Portrait, Realistic | Tattoo, suplemento de 1997 |
+| 1998 | National Tattoo Association, Los Ángeles | Nostalgic, Realistic | Tattoo, suplemento de 1998 |
+| 1998 | Marked for Life | Black and Grey, Portrait, Tribal, Realistic | Skin & Ink, julio de 1998 |
+| 2001 | Puerto Rico | Black-and-Gray, Portrait, Realistic | Tattoo, julio de 2001 |
+| 2002 | The Round Up, Dallas | Tribal, Black-and-Gray, Portrait | Tattoo, mayo de 2003 |
+| 2010 | San José, California | New School, Japanese | Skin Deep, julio de 2010 (solo los del domingo) |
+| 2011–2012 | Berlín | Ornamental, Traditional, Colour, Black & White | Skin Deep, marzo de 2012 (solo los del domingo) |
+| 2025 | Orlando | Diecinueve categorías, casi todas de estilo | Reglamento del concurso |
+
+En los seis concursos leídos de 1997 a 2002 no hay premio para japonés, new school, biomecánico ni neotradicional. Lo más cercano al tradicional es «Nostalgic», una vez.
+
 ## Por qué no hay ficha de «tribal»
 
-Es uno de los nombres más repetidos: está en 9 de las 10 listas. Pero junta dos cosas distintas:
+Es uno de los nombres más repetidos: está en 9 de las 11 listas. Pero junta dos cosas distintas:
 
 - **Tradiciones vivas** de pueblos concretos: maorí, samoana, kalinga, iban. No son un estilo que se elige. El canon las nombra y no las ofrece.
 - **Un movimiento occidental de los años 80**, el «New Tribalism», de negro grueso que sigue el cuerpo. Está en la ficha Blackwork.
@@ -76,7 +155,7 @@ Si alguien lo pide, pregunta cuál de las dos quiere.
 | Micropigmentación | maquillaje permanente, microblading | otro oficio | ninguna ficha | Cejas, labios, areola. Tiene su propia formación; el canon no la trata. |
 | Microrrealismo | micro, micro-realism | variante | Realismo; Fine Line | Realismo en pequeño: lo pequeño se pierde antes. |
 | Minimalista | minimalism, minimal | atributo | Fine Line | Pocas líneas y mucho aire. |
-| Negro y gris | black and grey, black and gray | paleta | Realismo; Chicano | Es una forma de usar la tinta. En el chicano tiene historia propia. |
+| Negro y gris | black and grey, black and gray | paleta | Realismo; Chicano | Es una forma de usar la tinta. En el chicano tiene historia propia. En revistas de los 80 se la llama también blackwork. |
 | Neo-trad | neo-traditional, neo tradicional | otro nombre de un estilo | Neotradicional |  |
 | Neojaponés | neo-japanese | variante | Japonés tradicional | Temas japoneses con otra línea u otro color. |
 | Neotribal | New Tribalism, neo-tribal | rama | Blackwork (New Tribalism) | Movimiento occidental de los 80. No es tatuaje tradicional de ningún pueblo. |
@@ -109,6 +188,7 @@ Si alguien lo pide, pregunta cuál de las dos quiere.
 | Año | De quién | Clase | Entradas | Referencia |
 |---|---|---|---|---|
 | 1997–2002 | aficionados | C | 7 | Teshima-Miller, L. (1997; versión de 31-05-2002). rec.arts.bodyart: Tattoo FAQ 2/9. http://www.faqs.org/faqs/bodyart/tattoo-faq/part2/ |
+| 2011 | guía del sector | C | 7 | Skin Deep. (2011, agosto). The tattoo bible, pp. 21–51 [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 |
 | 2016 | museo | B | 7 | Royal Ontario Museum. (2016, 21 de julio). Tattoos: 7 common styles [Blog; la página ya no está en la web del museo, se leyó una copia]. https://rom.on.ca/en/node/15084 |
 | 2018 | tesis | A | 6 | Martin, C. W. (2018). Tattooed lives [Tesis doctoral, Memorial University of Newfoundland], tabla 4.1. https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf |
 | 2019 | revista del sector | C | 20 | Preston, D. (2019, 30 de abril). 20 most sought-after tattoo styles of all time. Inked. https://inkedmag.com/original-news/tattoostyleguide |

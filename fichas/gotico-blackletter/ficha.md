@@ -1,6 +1,6 @@
 # GÓTICO / BLACKLETTER («Old English»)
 
-**Estado:** aprobada por delegación. **Versión:** v6 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v7 · 2026-12-25
 **Nivel de verificación:** historia de la letra, medio-alto; decreto de 1941, alto; extremismo, medio-alto (en tatuajes, bajo); uso en el tatuaje, medio-bajo; técnica en piel, baja; propiedad intelectual, media.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -20,7 +20,7 @@
 **Ojo con:** textos y números que son códigos de odio; blancos interiores pequeños; fuentes comerciales en apps.
 
 ## 1. HISTORIA Y MAESTROS
-**El nombre.** *Textura*, *fraktur* y *bastarda* ya tienen reglas propias en el manual del calígrafo neerlandés Jan van de Velde (1605) ✅. *Black letter* consta en inglés desde 1639 ⚠️ y *Old English* es su sinónimo (Southward, 1875; Merriam-Webster) ✅. En el tatuaje, *Old English* nombra un estilo de letra gótica (NPR, 2002, uso más antiguo leído, no el origen; KQED, 2022) ✅.
+**El nombre.** *Textura*, *fraktur* y *bastarda* ya tienen reglas propias en el manual del calígrafo neerlandés Jan van de Velde (1605) ✅. *Black letter* consta en inglés desde 1639 ⚠️ y *Old English* es su sinónimo (Southward, 1875; Merriam-Webster) ✅. En el tatuaje, *Old English* nombra un estilo de letra gótica (*Skin & Ink*, 1998, uso más antiguo leído; NPR, 2002) ✅.
 
 **La familia.** El gótico es una rama del *lettering* (rotulación), que tiene categoría de concurso 📰.
 
@@ -31,13 +31,13 @@
 
 **El decreto de 1941** (*Normalschrifterlass*). Una circular de Martin Bormann llamó a la gótica «Schwabacher Judenlettern» («letras judías») e impuso la Antiqua (Beck, 2006; Reibold, 2010) ✅. Fecha: 3 de enero; Mackay da el 9 ✅≠. Ese origen judío es propaganda sin base (Mackay; Beck) ✅. Tras la guerra, los países germánicos la dejaron sobre todo para usos decorativos; fuera ya vivía así, en cabeceras y diplomas (Reynolds; Mackay; Guelph) ✅.
 
-**En el tatuaje.** No se ha localizado estudio académico ni ficha de museo sobre letra gótica tatuada 📏. Lo más antiguo visto aquí: los nombres «Erna» y «Eva», en gótica roja, en una tela de flash de Copenhague de c. 1938 (Norsk Maritimt Museum, NSM.K03283) 📏. Lo más cercano: Lodder (2015, p. 105) cita un texto de *Tattootime* 5 (1991) sobre la dificultad de rotular ⚠️. Usos paralelos, sin filiación demostrada: escritura callejera chicana, donde es letra de autoridad y prestigio (Davalos, 2013; Norris, 2002) ✅; metal, desde los setenta (Sehayek, 2016; Sowersby, 2017) ✅.
+**En el tatuaje.** No se ha localizado estudio académico ni ficha de museo sobre letra gótica tatuada 📏. Lo más antiguo visto aquí: los nombres «Erna» y «Eva», en gótica roja, en una tela de flash de Copenhague de c. 1938 (Norsk Maritimt Museum, NSM.K03283) 📏. *Tattootime* 5 (1991) trata la dificultad de rotular (Lodder, 2015) ⚠️. Usos paralelos, sin filiación demostrada: escritura callejera chicana, donde es letra de autoridad y prestigio (Davalos, 2013; Norris, 2002) ✅; metal, desde los setenta (Sehayek, 2016; Sowersby, 2017) ✅.
 
 **Referentes** (ninguno documentado como maestro del tatuaje gótico)
 - **Edward Johnston** (1872–1944): manual de 1906, referencia de la caligrafía moderna (Ditchling; DNB) ✅.
 - **Chaz Bojórquez** (n. 1949): llevó el grafiti cholo al museo (SAAM; Lopez Rivas, 2020) ✅.
 - **Mister Cartoon**, tatuador: rotula en *Old English* (Norris) ⚠️.
-- **Freddy Negrete**, al describir el estilo chicano, dice que ellos empezaron la rotulación, «like Old English on the stomach»; sin fecha ni lugar (NPR, pódcast, 2018) ⚠️.
+- **California.** La letra en el vientre sale de ahí 📰: Freddy Negrete dice que la empezaron ellos (NPR, 2018); Chris Pfouts la trae de las cárceles y recuerda un «Venice» de hacia 1974 (*International Tattoo Art*, 2011).
 
 ## 2. PRINCIPIOS TÉCNICOS
 Las fuentes hablan de letra escrita o impresa; llevarla a la piel es convención de taller 🛠.
@@ -220,3 +220,7 @@ La muestra de Van de Velde da el 1/6 que él prefiere por escrito: coincide, per
 - Noordzij, G. (2005). *The stroke: Theory of writing*. Hyphen Press.
 - Romotsky, J. y Romotsky, S. R. (1976). *Los Angeles barrio calligraphy*. Dawson's Book Shop.
 - **Norsk Maritimt Museum** · Tatoveringsplakater, ca. 1938 [Láminas de flash de Holger Jürgens; tela NSM.K03283]. DigitaltMuseum. https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938 [P; objeto observado]
+
+**Revistas y libros añadidos en la 2.2.0**
+- Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]

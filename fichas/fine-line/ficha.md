@@ -1,6 +1,6 @@
 # FINE LINE (Línea fina · single needle)
 
-**Estado:** aprobada por delegación. **Versión:** v5 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v6 · 2026-12-25
 **Nivel de verificación:** nombre, historia y referentes, medio-alto; Corea y leyes, alto; rasgos, técnica y envejecimiento, medio; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -36,12 +36,12 @@
 - **(b) Actual, el de esta ficha.** La pieza pequeña y limpia que se populariza en la década de 2010 ✅. Así la llama la prensa general ✅. «Fineline» es categoría en Orlando 2025; en Villain Arts, no 📰.
 
 **Fechas leídas.** Ninguna es el origen.
-- Hacia 1986: Brian Everett abre Route 66 Fine Line Tattoo en Albuquerque ⚠️.
-- 1997: Fineline Tattoo abre a la calle en Nueva York ⚠️; su fundador tatuaba a escondidas desde 1976 ✅.
-- 2002: NPR llama «fine-line» a la técnica carcelaria del negro rebajado ⚠️.
+- 1986: estudios que anuncian «fine line» en la revista *Tattoo* ⚠️. Sale en los cinco números leídos de 1986 a 1989 📏.
+- Hacia 1986: Brian Everett abre Route 66 Fine Line Tattoo (Albuquerque) ⚠️.
+- 1997: *The Body Art Book* (Miller) lo distingue por sus líneas más finas ⚠️.
 - Febrero de 2014 (según la dirección web): primer uso leído para (b), en *Into The Gloss*, que hace a Dr. Woo responsable de su popularidad entre clientela de moda ⚠️.
 
-**En la academia.** No hemos encontrado el nombre en lo leído de McDade (2021), Force (2022) y Jerrentrup (2025) 📏. Force asocia las líneas negras finas a la cárcel y al estudio chicano ⚠️.
+**En la academia.** Una tesis (Rees) lo define como estilo de cárcel, de aguja única ⚠️. No está en lo leído de McDade (2021), Force (2022) y Jerrentrup (2025) 📏.
 
 **De (a) a (b)**
 - La patente de O'Reilly (1891) ya admite una sola aguja ✅.
@@ -216,3 +216,9 @@ Solo una. No se ha localizado ningún tatuaje de línea fina actual en un catál
 - Tattoo Life Crew. (2018, 20 de agosto). Mark Mahoney: From the Pike to Beverly Hills. Tattoo Life. https://tattoolife.com/mark-mahoney-from-the-pike-to-beverly-hills [P]
 - Tattoodo. (s. f.). Style guide: Realism [Guía de estilo; sin firma ni fecha]. https://www.tattoodo.com/guides/styles/realism [P]
 - Villain Arts. (2026). Tattoo contests [Lista de categorías; página modificada el 24-12-2026]. https://villainarts.com/tattoo-contests/ [E]
+
+**Revistas y libros añadidos en la 2.2.0**
+- Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
+- Rees, M. (s. f.). Identity and authenticity: A figurational exploration of tattooing practices in twenty-first century Britain [Tesis doctoral, University of Kent]. https://kar.kent.ac.uk/id/document/32014 [E]
+- Miller, J.-C. (1997). The body art book: A complete, illustrated guide to tattoos, piercings, and other body modifications. Berkley Books. ISBN 0-425-15985-X. https://archive.org/details/isbn_9780425159859/page/61 [E]

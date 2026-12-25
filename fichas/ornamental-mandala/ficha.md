@@ -1,6 +1,6 @@
 # ORNAMENTAL / MANDALA (Ornamental · Geometric · Mandala)
 
-**Estado:** aprobada por delegación · **Versión:** v5 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v6 · 2026-12-25
 **Nivel de verificación:** religión, henna y casos, medio-alto; derechos, medio-alto; técnica, medio-bajo; historia del tatuaje y números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -21,21 +21,21 @@
 ## 1. HISTORIA Y MAESTROS
 ### El nombre
 - **«Ornamental»** es etiqueta del sector: *Inked*, *Skin Deep*, Tattoodo, concurso de Orlando 📰. Tres trabajos académicos sobre estilos no la recogen ✅.
-- **Uso fechado más antiguo leído** de «ornamental» como estilo: *Inked*, 30-4-2019 ⚠️. «Geometric» es anterior: la prensa general lo usa en 2015 y 2017 ✅, y Cliff Raven trataba el tatuaje negro geométrico en 1982 ⚠️.
+- **Uso fechado más antiguo leído** de «ornamental»: julio de 1998. En Bruselas se premiaba al mejor «ornamental» para no decir «tribal» (*Skin & Ink*) ⚠️. En 2012 es categoría en Berlín ⚠️. «Geometric», en prensa general: 2015 y 2017 ✅. Cliff Raven trataba lo geométrico en 1982 ⚠️.
 - **«Mandala»** en un tatuaje: 25-1-2011, artículo de *The Guardian* leído en el *Taipei Times* ⚠️.
 - Orlando juzga «Ornamental/Geometric»; Villain Arts, «Geometric/Tribal» 📰.
 
 ### Familia, no estilo
-Lo leído fija dos de cinco variables: forma (patrón) y composición (simetría o repetición). Línea, paleta y sombra quedan abiertas 🛠. Dentro caben:
+Lo leído fija dos de cinco variables: forma (patrón) y composición (simetría o repetición). El resto queda abierto 🛠. Dentro caben:
 - **Rama geométrica:** retículas con círculos, hexágonos y pentágonos ⚠️.
 - **Rama de encaje, joyería y filigrana** 📰, también en color ⚠️.
 
 El **mandala** es un motivo: sale en blackwork, ornamental, tradicional y neotradicional ✅. El **dotwork**, técnica.
 
 ### Lo que consta
-- Sin fundador ni fecha de origen probados.
+- Sin fundador ni fecha probados.
 - **1993:** Alex Binnie abre Into You en Londres ✅≠; McDade dice 1990.
-- **1999–2000:** autorretrato de Lee Wagstaff, tatuado a partir de símbolos y patrones religiosos (V&A) ✅.
+- **1999–2000:** autorretrato de Lee Wagstaff, tatuado con patrones religiosos (V&A) ✅.
 - **c. 2002:** Xed LeHead tatúa en Into You, según una colega ⚠️.
 
 **Referentes**
@@ -233,3 +233,7 @@ Clase: **A** académica, oficial o ficha de museo; **B** autor o medio de calida
 - Yogo, R. (2001). Jung and Buddhism: A hermeneutical engagement with the Tibetan and Zen Buddhist traditions [Tesis doctoral, University of Kent]. [A · pasajes] [Enlace](https://kar.kent.ac.uk/86247/1/365210.pdf)
 - Yoo, A. (2015, 22 de abril). Geometric fine line tattoos by LA’s famous Dr. Woo. My Modern Met. [B · pasajes] [Enlace](https://mymodernmet.com/dr-woo-tattoo-artist-monochromatic-geometric)
 - Circle of Life Studio. (s. f.). Pacchai kuthu. En *Tattoo cultures of India*. [C · extracto] [Enlace](https://circleoflife-studio.com/traditions/pacchai-kuthu)
+
+**Revistas y libros añadidos en la 2.2.0**
+- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
+- Skin Deep. (2012, marzo). Berlin tattoo convention. Skin Deep, (208). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012-03 [P]

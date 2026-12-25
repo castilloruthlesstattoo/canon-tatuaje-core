@@ -1,7 +1,7 @@
 # TRASH POLKA (Realistic Trash Polka)
 
 **Estado:** aprobada por delegación
-**Versión:** v3 · 2026-12-25
+**Versión:** v4 · 2026-12-25
 **Nivel de verificación:** historia medio-bajo · maestros bajo · técnica medio · marca registrada alto · marco legal alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -18,7 +18,7 @@
 ## 1. HISTORIA Y MAESTROS
 **El nombre**
 - Lo pusieron Simone Pfaff y Volker «Volko» Merschky. Dan dos versiones: en una entrevista, nació como «Realistic Trash Polka» y se acortó; en su web, al principio llamaban «Trash Polka» a toda su obra ⚠️≠.
-- Según ellos, «realistic» es lo realista; «trash», lo abstracto o gráfico; «polka», la música que los inspira ⚠️.
+- Ya en octubre de 2010 lo explican así en *Skin Deep*: «realistic», lo realista; «trash», lo abstracto o gráfico; «polka», su música ⚠️.
 - **1998 no está probado como fecha del nombre.** Ese año abre el Buena Vista Tattoo Club, en Wurzburgo, según su web; del nombre solo dice que lo usaron al principio, sin año ⚠️.
 - **Uso fechado más antiguo leído:** 11-4-2010, un hilo del foro alemán Tattooscout titulado «Realistic Trash Polka Tattoos» ⚠️; en agosto, una foto de Flickr ⚠️. En 2012 ya lo usa *Culture Tatouage*, en Francia ⚠️.
 
@@ -167,3 +167,6 @@ Consulta: 25-12-2026. Lectura mediante herramienta: **[Í]** íntegra · **[P]**
 - The Vanishing Tattoo. (2026, 17 de mayo). *Trash Polka*. https://vanishingtattoo.com/styles/trash-polka/ [P y R]
 - Todd, A. (2010, 8 de agosto). *Simone from Buena Vista Tattoo Club working on a realistic trash polka piece* [Fotografía]. Flickr. https://www.flickr.com/photos/ds23pallas/4871362494 [P]
 - Würzburg erleben. (2014, 6 de junio). *„Trash Polka“: eine fotografische Werkschau*. http://wuerzburgerleben.de/2014/06/06/trash-polka-eine-fotografische-werkschau/ [R]
+
+**Revistas y libros añadidos en la 2.2.0**
+- Skin Deep. (2010, octubre). Buena Vista Tattoo Club [Entrevista a S. Pfaff y V. Merschky]. Skin Deep, 20. [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2010-10 [P]

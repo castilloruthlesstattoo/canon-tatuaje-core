@@ -29,6 +29,7 @@ for sid in V.BASES:
     B[sid] = d
 TODO = {**B, **D}
 NOM = carga('nombres.json'); FAM = carga('familias.json'); famde = {e: f for f in FAM for e in f['estilos']}
+REV = carga('corpus-revistas.json')
 MARCA = {a['id']: a['marca'] for d in TODO.values() for a in d['afirmaciones']}
 PRUEBA = {a['id']: a['prueba'] for d in TODO.values() for a in d['afirmaciones']}
 
@@ -64,6 +65,8 @@ def estilo(d):
     o = {k: d[k] for k in ('id', 'nombre', 'alias', 'clase')}
     o['familia'] = famde[d['id']]['id']; o['version_ficha'] = d['version_ficha']; o['actualizado'] = d['fecha']
     o['nivel_verificacion'] = d['nivel_verificacion']; o['presencia_en_listas'] = next({'listas': e['listas'], 'de': e['de']} for e in NOM['estilos'] if e['ficha'] == d['id'])
+    for e in NOM['desde_cuando']:
+        if e['ficha'] == d['id']: o['desde_cuando'] = {k: e[k] for k in ('visible', 'donde', 'sentido', 'af')}
     c = {}
     for a in d['afirmaciones']: c[a['marca'].replace('≠', '')] = c.get(a['marca'].replace('≠', ''), 0) + 1
     o['recuento_de_pruebas'] = {m: c.get(m, 0) for m in ORDEN}
@@ -102,7 +105,7 @@ LEYENDA = {'✅': 'dos o más fuentes independientes, una al menos de clase A o 
 RES = {'version': VER, 'fecha': FECHA, 'fuente': 'CANON-TATUAJE-CORE',
  'esquema': {'cambia_respecto_a': '2026-12-23', 'compatibilidad': 'Se conservan las claves que ya existían; las nuevas se añaden. En Blackwork, rasgos_habituales pasa de objeto a lista, y en numeros la rama va en ambito y no en el nombre del parámetro.',
   'cambios': ['version pasa a ser semántica (2.0.0) y la fecha va en fecha', 'cada dato remite a sus afirmaciones con af', 'nuevo por estilo: clase, familia, en_10_segundos, etiqueta, cronologia, maestros, perfil_visual, relaciones, vecinos, piezas_de_referencia, sensibilidad, recuento_de_pruebas, vacios',
-   'nuevo global: base_comun (piel, curación, tintas y avisos para apps, comunes a todos los estilos), familias, mapa_relaciones, clave_identificacion, regla_de_clasificacion, escalas_perfil_visual', '2.1.0: base_proceso (del encargo al retoque) e indice_de_nombres (adónde va cada nombre); por estilo, en_la_mesa y presencia_en_listas', 'estilos nuevos', 'las marcas las calcula un programa a partir de las fuentes']},
+   'nuevo global: base_comun (piel, curación, tintas y avisos para apps, comunes a todos los estilos), familias, mapa_relaciones, clave_identificacion, regla_de_clasificacion, escalas_perfil_visual', '2.1.0: base_proceso (del encargo al retoque) e indice_de_nombres (adónde va cada nombre); por estilo, en_la_mesa y presencia_en_listas', '2.2.0: por estilo, desde_cuando (uso más antiguo leído del nombre)', 'estilos nuevos', 'las marcas las calcula un programa a partir de las fuentes']},
  'estado': 'Aprobado internamente, con nivel de verificación declarado. Sin revisión externa por personas todavía.', **CAB,
  'leyenda_verificacion': LEYENDA,
  'regla_de_clasificacion': carga('regla.json'), 'escalas_perfil_visual': carga('escalas.json'),
@@ -171,6 +174,16 @@ def academia():
               '### Vocabulario técnico (inglés — español)', '', secc(t, 5), '', '### Para ampliar', ''] + [f"{i}. {f['apa']}" for i, f in enumerate(top, 1)] + ['']
     return '\n'.join(o) + '\n'
 TF = {**{s: d['nombre'] for s, d in D.items()}, **{s: d['nombre'] for s, d in B.items()}}
+def fechas():
+    T = REV['tabla']; tr = T['tramos']; n = T['nombres']; tot = sum(x['numeros'] for x in tr)
+    V = [('Tribal', 'tribal'), ('Black and gray', 'black_and_gray'), ('Japanese', 'japanese'), ('Oriental', 'oriental'), ('Fine line', 'fine_line'), ('Old school', 'old_school'), ('American traditional', 'american_traditional'), ('New school', 'new_school'), ('Neo-traditional', 'neo_traditional'), ('Realism', 'realism'), ('Biomechanical', 'biomechanical'), ('Blackwork', 'blackwork'), ('Dotwork', 'dotwork'), ('Geometric', 'geometric'), ('Illustrative', 'illustrative'), ('Chicano', 'chicano'), ('Ornamental', 'ornamental'), ('Trash polka', 'trash_polka'), ('Ignorant style', 'ignorant'), ('Cyber sigilism', 'cyber_sigilism')]
+    return ['## Desde cuándo consta cada nombre', '', 'Es lo más antiguo que se ha leído, no el origen. Cada fecha está en su ficha, con la fuente.', '', '| Estilo | Desde | Dónde | Qué quería decir |', '|---|---|---|---|'] + [f"| {x['nombre']} | {x['visible']} | {x['donde']} | {x['sentido']} |" for x in NOM['desde_cuando']] + ['',
+            'El japonés queda fuera: es un nombre de origen, no una etiqueta con fecha.', '', '## Nombres que han cambiado de sentido', ''] + [f"- **{x['nombre']}.** {x['texto']}" for x in NOM['cambios_de_sentido']] + ['',
+            f'## En las revistas, de {tr[0]["tramo"][:4]} a {tr[-1]["tramo"][-4:]}', '', f'Medición propia 📏: en cuántos números sale cada nombre, de {tot} números de revistas de tatuaje en inglés leídos en el Internet Archive. No dice cuántos tatuajes hay de cada estilo. Cuenta también los anuncios de estudios, que se repiten, y algún uso corriente de la palabra. Antes de 2010 hay pocos números: orientan, no prueban. El método y las cuentas, en `datos/corpus-revistas.json`.', '',
+            '| Nombre | ' + ' | '.join(f"{x['tramo']} ({x['numeros']})" for x in tr) + ' |', '|---|' + '---|' * len(tr)] + [f"| {a} | " + ' | '.join(str(y) for y in n[k]) + ' |' for a, k in V] + ['',
+            '- **Black and gray** y **fine line** salen en los cinco números de los 80. El primero sigue en la mayoría; el segundo baja.', '- **Tribal** pasa de uno de cinco, en los 80, a diez de once entre 1997 y 2005.', '- **New school** no sale en los 80; **dotwork** no sale antes de 2010, y **neo-traditional** apenas.', '',
+            '## Qué premiaban los concursos', '', 'Categorías que nombran un aspecto. Se dejan fuera las de tamaño, zona, color o conjunto.', '', '| Año | Concurso | Categorías | Fuente |', '|---|---|---|---|'] + [f"| {x['anio']} | {x['concurso']} | {x['categorias_de_estilo']} | {x['fuente']} |" for x in NOM['concursos']] + ['',
+            'En los seis concursos leídos de 1997 a 2002 no hay premio para japonés, new school, biomecánico ni neotradicional. Lo más cercano al tradicional es «Nostalgic», una vez.', '']
 def nombres():
     e = NOM['estilos']; L_ = NOM['listas']; n = {l['id']: l for l in L_}
     va = lambda x: '; '.join(TF[v['ficha']] + (f" ({v['rama']})" if v.get('rama') else '') for v in x['va_a']) or 'ninguna ficha'
@@ -183,11 +196,12 @@ def nombres():
          '> Que un nombre salga en una lista prueba que circula, no que sea un estilo coherente. El recuento es propio 📏. A qué clase pertenece cada nombre es criterio del canon 🛠, con la regla de `canon-completo.md`.', '',
          '## Los dieciséis del canon, en ' + str(len(L_)) + ' listas', '', '| Estilo | Listas | Cómo lo llaman |', '|---|---|---|'] + [f"| {x['nombre']} | {x['listas']} de {x['de']} | {como(x)} |" for x in e] + ['',
          '- **Tres están en todas:** japonés, realismo y tradicional americano.', '- **El chicano sale con su nombre en dos.** Las demás listas hablan de negro y gris o de realismo, sin decir de dónde viene.', '- **Cyber sigilism e ignorant** apenas salen: en dos listas y en una.', '',
+         *fechas(),
          '## Por qué no hay ficha de «tribal»', '', f'Es uno de los nombres más repetidos: está en {trib} de las {len(L_)} listas. Pero junta dos cosas distintas:', '', '- **Tradiciones vivas** de pueblos concretos: maorí, samoana, kalinga, iban. No son un estilo que se elige. El canon las nombra y no las ofrece.', '- **Un movimiento occidental de los años 80**, el «New Tribalism», de negro grueso que sigue el cuerpo. Está en la ficha Blackwork.', '', 'Si alguien lo pide, pregunta cuál de las dos quiere.', '',
          '## Adónde va cada nombre', '', '| Nombre | También | Qué es | Ficha | Nota |', '|---|---|---|---|---|'] + [f"| {x['nombre']} | {', '.join(x['otros_nombres']) or '—'} | {x['clase']} | {va(x)} | {x.get('nota', '')} |" for x in sorted(NOM['nombres'], key=lambda x: x['nombre'].lower().replace('á','a').replace('é','e'))] + ['',
          '## Las listas', '', '| Año | De quién | Clase | Entradas | Referencia |', '|---|---|---|---|---|'] + [f"| {l['anio']} | {l['de_quien']} | {l['clase']} | {len(l['nombres'])} | {l['referencia']} {l['url']} |" for l in L_] + ['', 'Clase: A, academia; B, autor o medio ajeno al sector, o tesis de quien también tatúa; C, sector. Los nombres de cada lista, sin sus subtítulos, están en `datos/nombres.json`.']
     return '\n'.join(o) + '\n'
-escribe('datos/nombres.json', {'version': VER, 'fecha': FECHA, **{k: v for k, v in NOM.items() if k != 'version_datos'}}); open(f'{OUT}/NOMBRES.md', 'w', encoding='utf-8').write(nombres())
+escribe('datos/corpus-revistas.json', REV); escribe('datos/nombres.json', {'version': VER, 'fecha': FECHA, **{k: v for k, v in NOM.items() if k != 'version_datos'}}); open(f'{OUT}/NOMBRES.md', 'w', encoding='utf-8').write(nombres())
 open(f'{OUT}/canon-completo.md', 'w', encoding='utf-8').write(completo()); open(f'{OUT}/canon-academia.md', 'w', encoding='utf-8').write(academia())
 print(f'{len(D)} estilos y {len(B)} fichas base · {total} afirmaciones · {len(FU)} fuentes · {RECU}')
 for a in avisos: print('  aviso', a)

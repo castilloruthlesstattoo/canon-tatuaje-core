@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "pictorica",
- "version_ficha": "v3",
+ "version_ficha": "v4",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio-bajo",
@@ -63,21 +63,21 @@
    ]
   },
   {
-   "visible": "hacia 2000 o después",
-   "inicio": 2000,
-   "fin": 2003,
-   "hecho": "Comienzo según Merschky, que hablaba de quince años en un texto de 2015 o posterior.",
-   "af": [
-    "trash-polka/af/011"
-   ]
-  },
-  {
    "visible": "1998",
    "inicio": 1998,
    "fin": 1998,
    "hecho": "Abre el Buena Vista Tattoo Club en Wurzburgo, según su propia web.",
    "af": [
     "trash-polka/af/005"
+   ]
+  },
+  {
+   "visible": "hacia 2000 o después",
+   "inicio": 2000,
+   "fin": 2003,
+   "hecho": "Comienzo según Merschky, que hablaba de quince años en un texto de 2015 o posterior.",
+   "af": [
+    "trash-polka/af/011"
    ]
   },
   {
@@ -123,6 +123,15 @@
    "hecho": "Die Welt kompakt publica «Trash und Polka»; sin leer.",
    "af": [
     "trash-polka/af/006"
+   ]
+  },
+  {
+   "visible": "octubre de 2010",
+   "inicio": 2010,
+   "fin": 2010,
+   "hecho": "Los autores explican el nombre en la revista británica Skin Deep.",
+   "af": [
+    "trash-polka/af/068"
    ]
   },
   {
@@ -1041,6 +1050,18 @@
    "idioma": "en",
    "url": "https://www.ebay.co.uk/itm/273794919791",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-deep-2010-10",
+   "apa": "Skin Deep. (2010, octubre). Buena Vista Tattoo Club [Entrevista a S. Pfaff y V. Merschky]. Skin Deep, 20. [Copia digital en Internet Archive].",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "revista del sector; hablan los propios autores",
+   "grupo": "buena-vista",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2010-10",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1123,6 +1144,13 @@
    "texto": "Según sus autores, «realistic» son los elementos realistas, «trash» las partes abstractas o gráficas y «polka», la música que los inspira.",
    "origen": "publicada",
    "citas": [
+    {
+     "fuente": "src:skin-deep-2010-10",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista, primera respuesta",
+     "interesada": true
+    },
     {
      "fuente": "src:big-tattoo-planet-sf",
      "rol": "apoya",
@@ -2508,6 +2536,23 @@
     }
    ],
    "marca_ficha": "📰"
+  },
+  {
+   "id": "trash-polka/af/068",
+   "seccion": "etiqueta",
+   "tipo": "atribucion",
+   "texto": "En octubre de 2010, Pfaff y Merschky cuentan en Skin Deep que ningún término conocido les valía y que pensaron uno propio, «Realistic Trash Polka»; en la misma entrevista dicen también «Trash Polka».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skin-deep-2010-10",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista, primera respuesta",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
   }
  ]
 }

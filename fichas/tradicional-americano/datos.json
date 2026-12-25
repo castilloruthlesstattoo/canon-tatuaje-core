@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "tradicional",
- "version_ficha": "v8",
+ "version_ficha": "v9",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio",
@@ -165,13 +165,22 @@
    ]
   },
   {
-   "visible": "Años 90 y 2000",
+   "visible": "años 90",
    "inicio": 1990,
    "fin": 2009,
    "hecho": "El estilo vuelve como «traditional» u «old school».",
    "af": [
-    "tradicional-americano/af/002",
+    "tradicional-americano/af/081",
     "tradicional-americano/af/001"
+   ]
+  },
+  {
+   "visible": "1998",
+   "inicio": 1998,
+   "fin": 1998,
+   "hecho": "La National Tattoo Association tiene una categoría de concurso llamada «Nostalgic Tattoo».",
+   "af": [
+    "tradicional-americano/af/082"
    ]
   },
   {
@@ -1831,6 +1840,42 @@
    "idioma": "no",
    "url": "https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1998-la",
+   "apa": "Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/los-angeles-98",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-2001-dave",
+   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "anio": 2001,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2001-07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1854,6 +1899,12 @@
      "lectura": "parcial",
      "localizador": "respuesta que empieza «Sure, so what we now call old school»",
      "interesada": false
+    },
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial: entonces se llamaba solo tatuar"
     }
    ],
    "marca_ficha": "✅"
@@ -1862,7 +1913,7 @@
    "id": "tradicional-americano/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "Ed Hardy se llama «old-school tattooer» en una entrevista de 1989 y anuncia el «new old style» en una carta de 1990; el estilo vuelve en los años 90 y 2000, según Lodder.",
+   "texto": "Ed Hardy se llama «old-school tattooer» en una entrevista de 1989 y anuncia el «new old style» en una carta de 1990.",
    "origen": "publicada",
    "citas": [
     {
@@ -3881,6 +3932,60 @@
     }
    ],
    "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/081",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El tradicional americano vuelve en los años 90: Lodder (2015) estudia esa vuelta, y Tattoo (2001) recuerda que en 1994 empezaba a recuperar su sitio, después de años fuera de moda.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo sobre la vuelta del estilo"
+    },
+    {
+     "fuente": "src:tattoo-2001-dave",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 63"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "tradicional-americano/af/082",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1998, el concurso de la National Tattoo Association tiene una categoría llamada «Nostalgic Tattoo»; los premiados los habían tatuado veteranos como Colonel Todd.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1998-la",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de premios"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/083",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Un caso contado: en 1994, una sirena que Tennessee Dave había tatuado hacia 1971 conservaba el contorno grueso y la sombra densa. De sus cuatro colores se habían perdido el marrón, el amarillo y el rojo; quedaba el verde.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-2001-dave",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61"
+    }
+   ],
+   "marca_ficha": "⚠️"
   }
  ]
 }

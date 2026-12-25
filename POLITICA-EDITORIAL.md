@@ -1,6 +1,6 @@
 # Política editorial del CANON-TATUAJE-CORE
 
-**Versión 2.1.0 · 25-12-2026**
+**Versión 2.2.0 · 25-12-2026**
 
 ## Qué es
 Una obra de consulta en español sobre estilos de tatuaje: qué los define, de dónde vienen, cómo se hacen y qué parte de lo que se cuenta está probada. La leen las apps, el atlas y la academia de Ruthless. Ninguna escribe en ella.
@@ -30,7 +30,7 @@ No se ha localizado una clasificación académica consensuada. El canon aplica s
 Lo que no cambia de un estilo a otro va en dos fichas: «Piel y oficio» (piel, salud, curación, tintas y ley) y «Del encargo a la piel» (cómo se trabaja una pieza). Las de estilo remiten a ellas y solo añaden lo suyo. Se revisan cada seis meses y cada vez que cambia la ley.
 
 ## Los nombres
-El nombre de un estilo lo ponen el oficio, sus revistas y su mercado. `NOMBRES.md` cuenta qué nombre usan diez listas publicadas y dice a qué ficha va cada uno. Que un nombre circule no lo convierte en estilo: para eso está la regla de arriba.
+El nombre de un estilo lo ponen el oficio, sus revistas y su mercado. `NOMBRES.md` cuenta qué nombre usan once listas publicadas, desde cuándo consta cada uno y a qué ficha va. Que un nombre circule no lo convierte en estilo: para eso está la regla de arriba.
 
 ## Cómo se prueba cada dato
 Cada frase comprobable es una **afirmación** con identificador, fuentes, localizador y nivel de lectura. La marca no la pone quien escribe: la calcula `validar.py`.

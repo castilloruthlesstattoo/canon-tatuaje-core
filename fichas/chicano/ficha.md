@@ -1,6 +1,6 @@
 # CHICANO (Chicano tattooing)
 
-**Estado:** aprobada por delegación. **Versión:** v7 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v8 · 2026-12-25
 **Nivel de verificación:** historia, maestros y motivos, medio; mujeres y técnica, medio-bajo; números, bajo; leyes y museos, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -24,8 +24,8 @@
 ## 1. HISTORIA Y MAESTROS
 
 **El nombre**
-- Uso fechado más antiguo localizado: el título de un capítulo de Alan Govenar (1988) ⚠️. No es el origen.
-- Antes se decía *penitentiary* (en tono despectivo), *joint* o *prison style* ✅ (Taylor, 2024; NPR, 2018).
+- Uso más antiguo localizado: un capítulo de Alan Govenar (1988) ⚠️.
+- Antes se decía *penitentiary* (en tono despectivo), *joint* o *prison style* ✅ (Taylor, 2024; NPR, 2018). En 1986, *Tattoo* lo llama *blackwork* sin nombrar a los chicanos ⚠️.
 - Hoy lo usan museos y prensa ✅ (NHMLA, 2017; KQED, 2022).
 - No equivale a negro y gris, que ya se hace en todo el mundo ✅ (Chesler, 2016).
 
@@ -35,7 +35,7 @@
 - **C. 1975.** Good Time Charlie's Tattooland, en East Los Angeles, lleva ese trabajo al estudio ✅ (Nichols, 2012; Taylor), para hombres y mujeres ⚠️ (NPR).
 - **1979–1981.** Nace la revista *Teen Angels*: dibujo, retrato y letra de barrio ✅ (USC; UCLA).
 
-**Sin inventor.** Según la fuente, el mérito es de Cartwright, de Negrete o, para Rudy, del estudio ✅ (Diaz, 2022; Sexton, 2017; Chesler, 2015). El historiador Matt Lodder habla de una mitología ⚠️ (Yeoh, 2026).
+**Sin inventor.** Según la fuente, el mérito es de Cartwright, de Negrete o, para Rudy, del estudio ✅ (Diaz, 2022; Sexton, 2017; Chesler, 2015). Lodder habla de mitología ⚠️ (Yeoh, 2026).
 
 |Quién|Consta|
 |---|---|
@@ -204,3 +204,9 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 - Inked Magazine Staff. (2022, 5 de mayo). Cinco de Mayo: Chicano tattoos. Inked. https://inkedmag.com/original-news/cincodemayo-chicanotattoos [P]
 - Oslo Tattoo Convention. (s. f.). Archive. https://www.oslotattooconvention.no/c%C3%B3pia-archive [P]
 - World Wide Tattoo Museum. (s. f.). Jack Rudy. https://worldwidetattoomuseum.com/jackrudy/ [P]
+
+**Revistas y libros añadidos en la 2.2.0**
+- Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
+- International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/international-tattoo-art-2002-05-may [P]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
+- NPR Code Switch. (2018, 16 de mayo). What’s black and gray and inked all over? [Pódcast, transcripción; S. M. Meraji y G. Demby]. NPR. https://www.npr.org/transcripts/611306395 [P]

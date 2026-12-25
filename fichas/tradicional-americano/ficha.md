@@ -1,6 +1,6 @@
 # TRADICIONAL AMERICANO (American Traditional / Old School)
 
-**Estado:** aprobada por delegación · **Versión:** v8 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v9 · 2026-12-25
 **Nivel de verificación:** historia, medio; maestros, medio (Collins, bajo); técnica, medio; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -20,7 +20,7 @@
 - **Martin Hildebrandt,** inmigrante alemán ✅, tenía negocio en Nueva York en 1859 ✅. Se le suele llamar primer tatuador profesional: de la ciudad, según la New-York Historical Society; de Occidente, según una reseña ✅. Aprendió en la Armada ⚠️.
 - **Industria.** O'Reilly patentó la máquina eléctrica en 1891, a partir de la pluma de Edison; siguieron Wagner (1904) y Waters (1929) ✅. El flash corría por puertos y ferias, se vendía por correo ✅ y se copiaba por rutina ✅.
 - **Tamaño.** Tras la Primera Guerra Mundial, con clientes más modestos, los diseños británicos encogen y se abaratan ⚠️.
-- **Prohibición y vuelta.** Nueva York, 1961–1997, por hepatitis B, según la ciudad ✅; Massachusetts, 1962–2000, y Milwaukee, 1967–1998 ✅. El estilo vuelve en los 90 y 2000 ⚠️; al menos desde 2013 lo exponen museos ✅.
+- **Prohibición y vuelta.** Nueva York, 1961–1997, por hepatitis B, según la ciudad ✅; Massachusetts, 1962–2000, y Milwaukee, 1967–1998 ✅. El estilo vuelve en los 90 ✅; al menos desde 2013 lo exponen museos ✅.
 
 **Maestros**
 - **Samuel O'Reilly** (m. 1908 o 1909) y **Charlie Wagner** (m. 1953): sucesivos en el 11 de Chatham Square, Nueva York ✅.
@@ -243,3 +243,8 @@ Tras el enlace: clase (A documento, academia o museo; B medio de calidad ajeno a
 - Brittain, B. (2020, 24 de septiembre). Sailor Jerry’s heirs settle claims against same-named rum maker. Bloomberg Law. [enlace](https://news.bloomberglaw.com/ip-law/sailor-jerrys-heirs-settle-claims-against-same-named-rum-maker) · B · extracto
 - Iconix Brand Group. (2012). Form 10-K, ejercicio 2011. U.S. Securities and Exchange Commission. [enlace](https://www.sec.gov/Archives/edgar/data/0000857737/000114420412011985/v245291_10k.htm) · A · parcial
 - Belgum, D. (2011, 27 de abril). Iconix acquires majority of Ed Hardy license. California Apparel News. [enlace](https://www.apparelnews.net/news/2011/apr/27/iconix-acquires-majority-of-ed-hardy-license/) · B · extracto
+
+**Revistas y libros añadidos en la 2.2.0**
+- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [P]
+- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [P]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]

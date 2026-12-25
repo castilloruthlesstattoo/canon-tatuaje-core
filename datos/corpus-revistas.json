@@ -1,0 +1,4317 @@
+{
+ "fecha": "2026-12-25",
+ "origen": "https://archive.org/details/tattoomagazines",
+ "que_mide": "En cuántos números de revista aparece cada nombre, no cuántos tatuajes hay de cada estilo. Cuenta también los anuncios, que se repiten de un número a otro, y algún uso corriente de la palabra («fine lines», «black work»).",
+ "nombres": {
+  "american_traditional": {
+   "cuenta": "American traditional",
+   "expresion": "\\b(?:american[\\s\\-\\u00ac\\u2010-\\u2014]+tra[\\s\\-\\u00ac\\u2010-\\u2014]*di[\\s\\-\\u00ac\\u2010-\\u2014]*tion[\\s\\-\\u00ac\\u2010-\\u2014]*al|tra[\\s\\-\\u00ac\\u2010-\\u2014]*di[\\s\\-\\u00ac\\u2010-\\u2014]*tion[\\s\\-\\u00ac\\u2010-\\u2014]*al[\\s\\-\\u00ac\\u2010-\\u2014]+american)\\b"
+  },
+  "old_school": {
+   "cuenta": "old school / old skool",
+   "expresion": "\\bold[\\s\\-\\u00ac\\u2010-\\u2014]+(?:school|skool)\\b(?![\\s\\-\\u00ac\\u2010-\\u2014]+(?:year|building))"
+  },
+  "new_school": {
+   "cuenta": "new school / new skool",
+   "expresion": "\\bnew[\\s\\-\\u00ac\\u2010-\\u2014]+(?:school|skool)\\b(?![\\s\\-\\u00ac\\u2010-\\u2014]+(?:year|for|of|building|university|district))"
+  },
+  "neo_traditional": {
+   "cuenta": "neo-traditional",
+   "expresion": "\\bneo[\\s\\-\\u00ac\\u2010-\\u2014]*tra[\\s\\-\\u00ac\\u2010-\\u2014]*di[\\s\\-\\u00ac\\u2010-\\u2014]*tion[\\s\\-\\u00ac\\u2010-\\u2014]*al"
+  },
+  "japanese": {
+   "cuenta": "Japanese",
+   "expresion": "\\bjapanese\\b"
+  },
+  "oriental": {
+   "cuenta": "Oriental",
+   "expresion": "\\boriental\\b"
+  },
+  "irezumi_horimono": {
+   "cuenta": "irezumi, horimono, wabori, tebori",
+   "expresion": "\\b(?:irezumi|horimono|wabori|tebori)\\b"
+  },
+  "chicano": {
+   "cuenta": "Chicano",
+   "expresion": "\\bchican[oa]s?\\b"
+  },
+  "black_and_gray": {
+   "cuenta": "black and gray",
+   "expresion": "\\b(?:black[\\s\\-\\u00ac\\u2010-\\u2014]*(?:and|&|n|'n')[\\s\\-\\u00ac\\u2010-\\u2014]*gr[ae]y|b\\s?&\\s?g)\\b"
+  },
+  "fine_line": {
+   "cuenta": "fine line (sin el giro \"a fine line between\")",
+   "expresion": "\\bfine[\\s\\-\\u00ac\\u2010-\\u2014]+line(?:s|work)?\\b(?![\\s\\-\\u00ac\\u2010-\\u2014]+between)|\\bfineline\\b"
+  },
+  "single_needle": {
+   "cuenta": "single needle",
+   "expresion": "\\bsingle[\\s\\-\\u00ac\\u2010-\\u2014]+needle\\b"
+  },
+  "realism": {
+   "cuenta": "realism, photo-realistic, realistic tattoo",
+   "expresion": "\\b(?:photo|hyper)[\\s\\-\\u00ac\\u2010-\\u2014]*realis(?:m|tic)\\b|\\brealism\\b|\\brealistic[\\s\\-\\u00ac\\u2010-\\u2014]+(?:tattoos?|portraits?|styles?|work|pieces?)\\b|\\b(?:best|most)[\\s\\-\\u00ac\\u2010-\\u2014]+realistic\\b"
+  },
+  "portrait": {
+   "cuenta": "portrait",
+   "expresion": "\\bportrait(?:s|ure)?\\b"
+  },
+  "biomechanical": {
+   "cuenta": "biomechanical",
+   "expresion": "\\bbio[\\s\\-\\u00ac\\u2010-\\u2014]*mech\\w*"
+  },
+  "bio_organic": {
+   "cuenta": "bio-organic",
+   "expresion": "\\bbio[\\s\\-\\u00ac\\u2010-\\u2014]*organic"
+  },
+  "tribal": {
+   "cuenta": "tribal",
+   "expresion": "\\btribal\\b"
+  },
+  "neo_tribal": {
+   "cuenta": "neo-tribal, new tribalism",
+   "expresion": "\\b(?:neo[\\s\\-\\u00ac\\u2010-\\u2014]*tribal\\w*|new[\\s\\-\\u00ac\\u2010-\\u2014]+tribalis\\w*)\\b"
+  },
+  "blackwork": {
+   "cuenta": "blackwork / black work",
+   "expresion": "\\bblack[\\s\\-\\u00ac\\u2010-\\u2014]*work(?!\\w)"
+  },
+  "dotwork": {
+   "cuenta": "dotwork",
+   "expresion": "\\bdot[\\s\\-\\u00ac\\u2010-\\u2014]*work(?!\\w)"
+  },
+  "stippling": {
+   "cuenta": "stippling, pointillism",
+   "expresion": "\\bstippl\\w*|\\bpointillis\\w*"
+  },
+  "geometric": {
+   "cuenta": "geometric",
+   "expresion": "\\bgeometric\\w*"
+  },
+  "ornamental": {
+   "cuenta": "ornamental",
+   "expresion": "\\bornamental\\b"
+  },
+  "mandala": {
+   "cuenta": "mandala",
+   "expresion": "\\bmandalas?\\b"
+  },
+  "celtic": {
+   "cuenta": "Celtic",
+   "expresion": "\\bceltic\\b"
+  },
+  "lettering": {
+   "cuenta": "lettering",
+   "expresion": "\\blettering\\b"
+  },
+  "old_english": {
+   "cuenta": "Old English",
+   "expresion": "\\bold[\\s\\-\\u00ac\\u2010-\\u2014]+english\\b"
+  },
+  "illustrative": {
+   "cuenta": "illustrative",
+   "expresion": "\\billustrative\\b"
+  },
+  "watercolor_style": {
+   "cuenta": "watercolor style / tattoo / effect",
+   "expresion": "\\bwater[\\s\\-\\u00ac\\u2010-\\u2014]*colou?r[\\s\\-\\u00ac\\u2010-\\u2014]+(?:style|tattoos?|effect|look|technique)\\b"
+  },
+  "trash_polka": {
+   "cuenta": "trash polka",
+   "expresion": "\\btrash[\\s\\-\\u00ac\\u2010-\\u2014]*polka"
+  },
+  "ignorant": {
+   "cuenta": "ignorant style",
+   "expresion": "\\bignorant[\\s\\-\\u00ac\\u2010-\\u2014]+(?:style|tattoo)\\w*"
+  },
+  "cyber_sigilism": {
+   "cuenta": "cyber sigilism",
+   "expresion": "\\bcyber[\\s\\-\\u00ac\\u2010-\\u2014]*sigil\\w*"
+  }
+ },
+ "tabla": {
+  "tramos": [
+   {
+    "tramo": "1986–1989",
+    "numeros": 5
+   },
+   {
+    "tramo": "1997–2005",
+    "numeros": 11
+   },
+   {
+    "tramo": "2007–2009",
+    "numeros": 10
+   },
+   {
+    "tramo": "2010–2012",
+    "numeros": 128
+   },
+   {
+    "tramo": "2013–2016",
+    "numeros": 15
+   }
+  ],
+  "nombres": {
+   "american_traditional": [
+    0,
+    3,
+    4,
+    24,
+    2
+   ],
+   "old_school": [
+    0,
+    7,
+    9,
+    93,
+    14
+   ],
+   "new_school": [
+    0,
+    3,
+    4,
+    69,
+    11
+   ],
+   "neo_traditional": [
+    0,
+    1,
+    1,
+    13,
+    8
+   ],
+   "japanese": [
+    5,
+    8,
+    7,
+    88,
+    14
+   ],
+   "oriental": [
+    5,
+    4,
+    1,
+    48,
+    7
+   ],
+   "irezumi_horimono": [
+    2,
+    1,
+    3,
+    27,
+    6
+   ],
+   "chicano": [
+    0,
+    1,
+    0,
+    19,
+    1
+   ],
+   "black_and_gray": [
+    5,
+    10,
+    8,
+    106,
+    14
+   ],
+   "fine_line": [
+    5,
+    4,
+    2,
+    38,
+    8
+   ],
+   "single_needle": [
+    5,
+    2,
+    1,
+    14,
+    1
+   ],
+   "realism": [
+    1,
+    7,
+    8,
+    92,
+    13
+   ],
+   "portrait": [
+    5,
+    10,
+    10,
+    116,
+    15
+   ],
+   "biomechanical": [
+    0,
+    5,
+    2,
+    36,
+    2
+   ],
+   "bio_organic": [
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "tribal": [
+    1,
+    10,
+    7,
+    84,
+    13
+   ],
+   "neo_tribal": [
+    0,
+    4,
+    0,
+    5,
+    1
+   ],
+   "blackwork": [
+    4,
+    7,
+    0,
+    16,
+    5
+   ],
+   "dotwork": [
+    0,
+    0,
+    0,
+    15,
+    11
+   ],
+   "stippling": [
+    0,
+    0,
+    1,
+    2,
+    1
+   ],
+   "geometric": [
+    0,
+    1,
+    0,
+    15,
+    10
+   ],
+   "ornamental": [
+    0,
+    1,
+    0,
+    3,
+    0
+   ],
+   "mandala": [
+    0,
+    1,
+    0,
+    2,
+    4
+   ],
+   "celtic": [
+    0,
+    5,
+    1,
+    47,
+    5
+   ],
+   "lettering": [
+    2,
+    4,
+    2,
+    41,
+    5
+   ],
+   "old_english": [
+    0,
+    1,
+    0,
+    7,
+    0
+   ],
+   "illustrative": [
+    0,
+    0,
+    2,
+    19,
+    8
+   ],
+   "watercolor_style": [
+    0,
+    0,
+    0,
+    1,
+    3
+   ],
+   "trash_polka": [
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "ignorant": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "cyber_sigilism": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "numeros": [
+  {
+   "id": "Dot_35",
+   "titulo": "Dot 35",
+   "anio": null,
+   "idioma": "pt",
+   "caracteres": 16780,
+   "cuenta": {
+    "oriental": 3
+   },
+   "uso": "sin fecha"
+  },
+  {
+   "id": "Got_Ink_Tattoo",
+   "titulo": "Got Ink Tattoo",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 92085,
+   "cuenta": {
+    "japanese": 19,
+    "oriental": 3,
+    "black_and_gray": 3,
+    "portrait": 2,
+    "biomechanical": 3,
+    "tribal": 16,
+    "ornamental": 1,
+    "celtic": 3
+   },
+   "uso": "sin fecha"
+  },
+  {
+   "id": "Inked_Girls_-_Vol.1_No.1",
+   "titulo": "Inked Girls - Vol.1 No.1",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 12020,
+   "cuenta": {
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_-_Vol.1_No.2",
+   "titulo": "Inked Girls - Vol.1 No.2",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 17518,
+   "cuenta": {
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_-_Vol.1_No.3",
+   "titulo": "Inked Girls - Vol.1 No.3",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 14764,
+   "cuenta": {
+    "portrait": 2
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_-_Vol.1_No.4",
+   "titulo": "Inked Girls - Vol.1 No.4",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 16248,
+   "cuenta": {
+    "old_school": 1,
+    "portrait": 4
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Jatatu_30",
+   "titulo": "Jatatu 30",
+   "anio": null,
+   "idioma": "pt",
+   "caracteres": 11290,
+   "cuenta": {
+    "old_school": 2,
+    "oriental": 1,
+    "trash_polka": 1
+   },
+   "uso": "sin fecha"
+  },
+  {
+   "id": "MOVE_Magazine_24",
+   "titulo": "MOVE Magazine 24",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 319620,
+   "cuenta": {
+    "old_school": 4,
+    "portrait": 4,
+    "lettering": 2
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Setatu_38",
+   "titulo": "Setatu 38",
+   "anio": null,
+   "idioma": "pt",
+   "caracteres": 25113,
+   "cuenta": {},
+   "uso": "sin fecha"
+  },
+  {
+   "id": "Tattoo_Energy_53",
+   "titulo": "Tattoo Energy 53",
+   "anio": null,
+   "idioma": "de",
+   "caracteres": 68608,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 1,
+    "oriental": 1,
+    "chicano": 1,
+    "black_and_gray": 5,
+    "portrait": 4,
+    "tribal": 1
+   },
+   "uso": "sin fecha"
+  },
+  {
+   "id": "Tatuagem_37",
+   "titulo": "Tatuagem 37",
+   "anio": null,
+   "idioma": "pt",
+   "caracteres": 17581,
+   "cuenta": {},
+   "uso": "sin fecha"
+  },
+  {
+   "id": "Teen_Spirit_001",
+   "titulo": "Teen Spirit 001",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 35890,
+   "cuenta": {},
+   "uso": "sin fecha"
+  },
+  {
+   "id": "Teen_Spirit_003",
+   "titulo": "Teen Spirit 003",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 30595,
+   "cuenta": {},
+   "uso": "sin fecha"
+  },
+  {
+   "id": "Teen_Spirit_004",
+   "titulo": "Teen Spirit 004",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 27285,
+   "cuenta": {
+    "old_school": 3,
+    "japanese": 1,
+    "portrait": 1
+   },
+   "uso": "sin fecha"
+  },
+  {
+   "id": "Teen_Spirit_006",
+   "titulo": "Teen Spirit 006",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 39333,
+   "cuenta": {
+    "old_school": 1,
+    "japanese": 1,
+    "dotwork": 1
+   },
+   "uso": "sin fecha"
+  },
+  {
+   "id": "The_Japanese_Tattoo",
+   "titulo": "The Japanese Tattoo",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 68154,
+   "cuenta": {
+    "japanese": 47,
+    "oriental": 2,
+    "irezumi_horimono": 41,
+    "portrait": 5
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Urban_Ink",
+   "titulo": "Urban Ink",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 130645,
+   "cuenta": {
+    "old_school": 1,
+    "neo_traditional": 1,
+    "japanese": 17,
+    "black_and_gray": 5,
+    "realism": 3,
+    "portrait": 16,
+    "tribal": 2,
+    "lettering": 2
+   },
+   "uso": "sin fecha"
+  },
+  {
+   "id": "urban-warriors",
+   "titulo": "Urban Warriors",
+   "anio": null,
+   "idioma": "en",
+   "caracteres": 27964,
+   "cuenta": {
+    "tribal": 1
+   },
+   "uso": "sin fecha"
+  },
+  {
+   "id": "tattoo_05_1986",
+   "titulo": "Tattoo 05 (1986 Summer)",
+   "anio": 1986,
+   "idioma": "en",
+   "caracteres": 91097,
+   "cuenta": {
+    "japanese": 9,
+    "oriental": 4,
+    "irezumi_horimono": 9,
+    "black_and_gray": 1,
+    "fine_line": 8,
+    "single_needle": 5,
+    "realism": 2,
+    "portrait": 2,
+    "blackwork": 24,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo_08_1987",
+   "titulo": "Tattoo 08 (1987)",
+   "anio": 1987,
+   "idioma": "en",
+   "caracteres": 80780,
+   "cuenta": {
+    "japanese": 11,
+    "oriental": 4,
+    "irezumi_horimono": 1,
+    "black_and_gray": 3,
+    "fine_line": 9,
+    "single_needle": 4,
+    "portrait": 2,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo_10_1988",
+   "titulo": "Tattoo 10 (1988 Winter)",
+   "anio": 1988,
+   "idioma": "en",
+   "caracteres": 64494,
+   "cuenta": {
+    "japanese": 1,
+    "oriental": 2,
+    "black_and_gray": 1,
+    "fine_line": 8,
+    "single_needle": 3,
+    "portrait": 1,
+    "blackwork": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo_11_1988",
+   "titulo": "Tattoo 11 (1988 Spring)",
+   "anio": 1988,
+   "idioma": "en",
+   "caracteres": 113829,
+   "cuenta": {
+    "japanese": 2,
+    "oriental": 2,
+    "black_and_gray": 1,
+    "fine_line": 6,
+    "single_needle": 1,
+    "portrait": 1,
+    "tribal": 1,
+    "blackwork": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo_014_1989",
+   "titulo": "Tattoo 14 (1989 Summer)",
+   "anio": 1989,
+   "idioma": "en",
+   "caracteres": 74697,
+   "cuenta": {
+    "japanese": 1,
+    "oriental": 2,
+    "black_and_gray": 1,
+    "fine_line": 7,
+    "single_needle": 3,
+    "portrait": 1,
+    "blackwork": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "frisco-ink",
+   "titulo": "Frisco Ink",
+   "anio": 1997,
+   "idioma": "en",
+   "caracteres": 6801,
+   "cuenta": {
+    "black_and_gray": 1,
+    "portrait": 1,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "inkslingers-ball",
+   "titulo": "Inkslinger's Ball",
+   "anio": 1997,
+   "idioma": "en",
+   "caracteres": 5940,
+   "cuenta": {
+    "black_and_gray": 1,
+    "portrait": 1,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "los-angeles-98",
+   "titulo": "Los Angeles '98",
+   "anio": 1998,
+   "idioma": "en",
+   "caracteres": 7509,
+   "cuenta": {
+    "realism": 1,
+    "blackwork": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "skin_and_ink_1998.07",
+   "titulo": "Skin & Ink (1998.07)",
+   "anio": 1998,
+   "idioma": "en",
+   "caracteres": 215060,
+   "cuenta": {
+    "american_traditional": 2,
+    "old_school": 6,
+    "japanese": 12,
+    "black_and_gray": 1,
+    "fine_line": 6,
+    "realism": 2,
+    "portrait": 4,
+    "biomechanical": 2,
+    "tribal": 9,
+    "blackwork": 1,
+    "ornamental": 1,
+    "celtic": 6,
+    "lettering": 2,
+    "old_english": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "skin_and_ink_2001.11",
+   "titulo": "Skin & Ink (2001.11)",
+   "anio": 2001,
+   "idioma": "en",
+   "caracteres": 154286,
+   "cuenta": {
+    "old_school": 4,
+    "japanese": 12,
+    "black_and_gray": 4,
+    "fine_line": 2,
+    "realism": 1,
+    "portrait": 10,
+    "tribal": 10,
+    "neo_tribal": 2,
+    "celtic": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo-2001-07",
+   "titulo": "Tattoo (July, 2001)",
+   "anio": 2001,
+   "idioma": "en",
+   "caracteres": 127264,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 2,
+    "japanese": 6,
+    "oriental": 2,
+    "irezumi_horimono": 2,
+    "black_and_gray": 5,
+    "single_needle": 1,
+    "realism": 3,
+    "portrait": 9,
+    "biomechanical": 1,
+    "tribal": 8,
+    "neo_tribal": 1,
+    "blackwork": 1,
+    "celtic": 4,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "international-tattoo-art-2002-05-may",
+   "titulo": "International Tattoo Art magazine 2002_05MAY May 2002",
+   "anio": 2002,
+   "idioma": "en",
+   "caracteres": 84645,
+   "cuenta": {
+    "old_school": 3,
+    "neo_traditional": 1,
+    "japanese": 3,
+    "chicano": 1,
+    "black_and_gray": 3,
+    "single_needle": 1,
+    "realism": 1,
+    "portrait": 6,
+    "tribal": 3,
+    "blackwork": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo-2003-05",
+   "titulo": "Tattoo (May, 2003)",
+   "anio": 2003,
+   "idioma": "en",
+   "caracteres": 116015,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 23,
+    "oriental": 5,
+    "black_and_gray": 2,
+    "realism": 1,
+    "portrait": 6,
+    "biomechanical": 2,
+    "tribal": 10,
+    "neo_tribal": 1,
+    "blackwork": 1,
+    "geometric": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo-2003-11",
+   "titulo": "Tattoo (November, 2003)",
+   "anio": 2003,
+   "idioma": "en",
+   "caracteres": 118322,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 5,
+    "japanese": 5,
+    "oriental": 1,
+    "black_and_gray": 8,
+    "portrait": 16,
+    "biomechanical": 1,
+    "tribal": 6,
+    "neo_tribal": 1,
+    "blackwork": 1,
+    "celtic": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "skin_and_ink_2004.05",
+   "titulo": "Skin & Ink (2004.05)",
+   "anio": 2004,
+   "idioma": "en",
+   "caracteres": 184329,
+   "cuenta": {
+    "american_traditional": 1,
+    "japanese": 7,
+    "oriental": 5,
+    "black_and_gray": 2,
+    "fine_line": 3,
+    "portrait": 1,
+    "biomechanical": 1,
+    "tribal": 6,
+    "lettering": 12
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tburst0904",
+   "titulo": "Tattoo Burst September 2004",
+   "anio": 2004,
+   "idioma": null,
+   "caracteres": 0,
+   "cuenta": {},
+   "uso": "sin texto"
+  },
+  {
+   "id": "skin_and_ink_2005.08",
+   "titulo": "Skin & Ink (2005.08)",
+   "anio": 2005,
+   "idioma": "en",
+   "caracteres": 147364,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 2,
+    "japanese": 7,
+    "black_and_gray": 3,
+    "fine_line": 1,
+    "realism": 5,
+    "portrait": 1,
+    "tribal": 3,
+    "blackwork": 1,
+    "mandala": 1,
+    "celtic": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2007-07",
+   "titulo": "Prick Magazine 2007-07",
+   "anio": 2007,
+   "idioma": "en",
+   "caracteres": 77366,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 2,
+    "fine_line": 1,
+    "portrait": 2,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2007-10",
+   "titulo": "Prick Magazine 2007-10",
+   "anio": 2007,
+   "idioma": "en",
+   "caracteres": 88158,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 1,
+    "black_and_gray": 8,
+    "fine_line": 2,
+    "realism": 2,
+    "portrait": 4,
+    "tribal": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2007-12",
+   "titulo": "Prick Magazine 2007-12",
+   "anio": 2007,
+   "idioma": "en",
+   "caracteres": 69096,
+   "cuenta": {
+    "american_traditional": 3,
+    "old_school": 1,
+    "new_school": 2,
+    "japanese": 3,
+    "black_and_gray": 2,
+    "realism": 2,
+    "portrait": 1,
+    "biomechanical": 1,
+    "tribal": 2,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_Magazine_-_April_2008",
+   "titulo": "Inked Magazine - April 2008",
+   "anio": 2008,
+   "idioma": "en",
+   "caracteres": 130634,
+   "cuenta": {
+    "american_traditional": 4,
+    "old_school": 3,
+    "japanese": 11,
+    "irezumi_horimono": 1,
+    "single_needle": 1,
+    "portrait": 10,
+    "tribal": 2,
+    "celtic": 1,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2008-12",
+   "titulo": "Prick Magazine 2008-12",
+   "anio": 2008,
+   "idioma": "en",
+   "caracteres": 74493,
+   "cuenta": {
+    "old_school": 2,
+    "neo_traditional": 1,
+    "black_and_gray": 4,
+    "realism": 1,
+    "portrait": 5,
+    "tribal": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2009-02",
+   "titulo": "Prick Magazine 2009-02",
+   "anio": 2009,
+   "idioma": "en",
+   "caracteres": 61029,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 4,
+    "oriental": 1,
+    "irezumi_horimono": 2,
+    "black_and_gray": 9,
+    "realism": 4,
+    "portrait": 2,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2009-03",
+   "titulo": "Prick Magazine 2009-03",
+   "anio": 2009,
+   "idioma": "en",
+   "caracteres": 65322,
+   "cuenta": {
+    "old_school": 2,
+    "japanese": 3,
+    "irezumi_horimono": 1,
+    "black_and_gray": 7,
+    "realism": 4,
+    "portrait": 4,
+    "tribal": 2,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2009-09",
+   "titulo": "Prick Magazine 2009-09",
+   "anio": 2009,
+   "idioma": "en",
+   "caracteres": 84126,
+   "cuenta": {
+    "old_school": 1,
+    "black_and_gray": 5,
+    "realism": 2,
+    "portrait": 2,
+    "stippling": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_9_Issue_11",
+   "titulo": "Volume 9 Issue 11",
+   "anio": 2009,
+   "idioma": "en",
+   "caracteres": 94746,
+   "cuenta": {
+    "american_traditional": 1,
+    "japanese": 6,
+    "black_and_gray": 2,
+    "realism": 1,
+    "portrait": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "prick_april2009",
+   "titulo": "Prick Magazine (April 2009)",
+   "anio": 2009,
+   "idioma": "en",
+   "caracteres": 82470,
+   "cuenta": {
+    "old_school": 3,
+    "black_and_gray": 3,
+    "realism": 1,
+    "portrait": 5,
+    "biomechanical": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2010-04",
+   "titulo": "Inked 2010-04",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 115358,
+   "cuenta": {
+    "old_school": 2,
+    "japanese": 7,
+    "black_and_gray": 2,
+    "portrait": 1,
+    "tribal": 1,
+    "celtic": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2010-05",
+   "titulo": "Inked 2010-05",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 117321,
+   "cuenta": {
+    "old_school": 2,
+    "japanese": 5,
+    "black_and_gray": 1,
+    "realism": 1,
+    "portrait": 3,
+    "tribal": 4,
+    "celtic": 1,
+    "lettering": 3,
+    "old_english": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2010-06",
+   "titulo": "Inked 2010-06",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 118305,
+   "cuenta": {
+    "old_school": 1,
+    "japanese": 9,
+    "black_and_gray": 2,
+    "realism": 2,
+    "portrait": 5,
+    "biomechanical": 1,
+    "tribal": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2010-08",
+   "titulo": "Inked 2010-08",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 135588,
+   "cuenta": {
+    "old_school": 4,
+    "black_and_gray": 9,
+    "fine_line": 5,
+    "single_needle": 10,
+    "realism": 4,
+    "portrait": 2,
+    "tribal": 3,
+    "celtic": 1,
+    "lettering": 4
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2010-10",
+   "titulo": "Inked 2010-10",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 141402,
+   "cuenta": {
+    "old_school": 6,
+    "new_school": 1,
+    "japanese": 3,
+    "black_and_gray": 4,
+    "realism": 1,
+    "portrait": 3,
+    "tribal": 1,
+    "geometric": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2010-11",
+   "titulo": "Inked 2010-11",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 137963,
+   "cuenta": {
+    "old_school": 5,
+    "new_school": 2,
+    "japanese": 12,
+    "oriental": 1,
+    "black_and_gray": 4,
+    "realism": 3,
+    "portrait": 5,
+    "tribal": 8
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2010-12_2010-01",
+   "titulo": "Inked 2010-12 2010-01",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 127441,
+   "cuenta": {
+    "old_school": 6,
+    "japanese": 5,
+    "oriental": 3,
+    "black_and_gray": 3,
+    "realism": 2,
+    "portrait": 2,
+    "biomechanical": 1,
+    "tribal": 2,
+    "celtic": 3,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "MOVE_Magazine_16_2010",
+   "titulo": "MOVE Magazine 16 2010",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 62417,
+   "cuenta": {
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Skin_Deep_2010-06",
+   "titulo": "Skin Deep 2010-06",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 134228,
+   "cuenta": {
+    "old_school": 7,
+    "new_school": 1,
+    "japanese": 19,
+    "oriental": 1,
+    "irezumi_horimono": 1,
+    "black_and_gray": 9,
+    "fine_line": 1,
+    "realism": 7,
+    "portrait": 6,
+    "tribal": 6,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2010-07",
+   "titulo": "Skin Deep 2010-07",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 144989,
+   "cuenta": {
+    "american_traditional": 2,
+    "old_school": 4,
+    "new_school": 1,
+    "japanese": 6,
+    "oriental": 4,
+    "black_and_gray": 6,
+    "realism": 12,
+    "portrait": 7,
+    "tribal": 3,
+    "blackwork": 1,
+    "dotwork": 1,
+    "geometric": 2,
+    "celtic": 1,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2010-08",
+   "titulo": "Skin Deep 2010-08",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 186765,
+   "cuenta": {
+    "old_school": 11,
+    "new_school": 1,
+    "neo_traditional": 1,
+    "japanese": 4,
+    "oriental": 1,
+    "irezumi_horimono": 1,
+    "black_and_gray": 14,
+    "realism": 8,
+    "portrait": 5,
+    "tribal": 7,
+    "neo_tribal": 1,
+    "dotwork": 1,
+    "geometric": 1,
+    "celtic": 4,
+    "watercolor_style": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2010-09",
+   "titulo": "Skin Deep 2010-09",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 152872,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 6,
+    "new_school": 3,
+    "japanese": 10,
+    "oriental": 1,
+    "black_and_gray": 6,
+    "realism": 12,
+    "portrait": 7,
+    "biomechanical": 2,
+    "tribal": 5,
+    "dotwork": 1,
+    "celtic": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2010-10",
+   "titulo": "Skin Deep 2010-10",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 159711,
+   "cuenta": {
+    "old_school": 7,
+    "new_school": 1,
+    "japanese": 3,
+    "oriental": 1,
+    "black_and_gray": 3,
+    "realism": 4,
+    "portrait": 5,
+    "biomechanical": 2,
+    "tribal": 3,
+    "blackwork": 1,
+    "celtic": 1,
+    "lettering": 1,
+    "trash_polka": 6
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2010_Tattoo_Vixens_",
+   "titulo": "Skin Deep 2010 Tattoo Vixens #1",
+   "anio": 2010,
+   "idioma": null,
+   "caracteres": 0,
+   "cuenta": {},
+   "uso": "sin texto"
+  },
+  {
+   "id": "Skin_Shots_International_2010-02_03",
+   "titulo": "Skin Shots International 2010-02 03",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 87388,
+   "cuenta": {
+    "old_school": 5,
+    "new_school": 1,
+    "black_and_gray": 1,
+    "fine_line": 1,
+    "portrait": 2,
+    "biomechanical": 1,
+    "tribal": 8,
+    "celtic": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2010-04_05",
+   "titulo": "Skin Shots International 2010-04 05",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 86331,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 1,
+    "japanese": 2,
+    "oriental": 1,
+    "black_and_gray": 2,
+    "fine_line": 1,
+    "realism": 2,
+    "portrait": 1,
+    "tribal": 6
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2010-06_07",
+   "titulo": "Skin Shots International 2010-06 07",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 79804,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 1,
+    "oriental": 1,
+    "irezumi_horimono": 1,
+    "black_and_gray": 1,
+    "fine_line": 1,
+    "realism": 1,
+    "portrait": 2,
+    "tribal": 4
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2010-08_09",
+   "titulo": "Skin Shots International 2010-08 09",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 82638,
+   "cuenta": {
+    "old_school": 1,
+    "oriental": 2,
+    "black_and_gray": 1,
+    "portrait": 2,
+    "tribal": 3,
+    "blackwork": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2010-10_11",
+   "titulo": "Skin Shots International 2010-10 11",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 87499,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 1,
+    "oriental": 2,
+    "black_and_gray": 1,
+    "fine_line": 1,
+    "portrait": 2,
+    "tribal": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2010-12_2011-01",
+   "titulo": "Skin Shots International 2010-12 2011-01",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 88964,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 1,
+    "japanese": 2,
+    "oriental": 1,
+    "black_and_gray": 2,
+    "fine_line": 1,
+    "realism": 1,
+    "portrait": 2,
+    "tribal": 5
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_1",
+   "titulo": "Volume 10 Issue 1",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 74236,
+   "cuenta": {
+    "old_school": 3,
+    "japanese": 2,
+    "black_and_gray": 4,
+    "portrait": 4
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_10",
+   "titulo": "Volume 10 Issue 10",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 36991,
+   "cuenta": {
+    "japanese": 4,
+    "portrait": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_11",
+   "titulo": "Volume 10 Issue 11",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 45739,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 1,
+    "black_and_gray": 1,
+    "realism": 5,
+    "portrait": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_12",
+   "titulo": "Volume 10 Issue 12",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 47275,
+   "cuenta": {
+    "realism": 1,
+    "portrait": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_2",
+   "titulo": "Volume 10 Issue 2",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 70102,
+   "cuenta": {
+    "old_school": 2,
+    "tribal": 1,
+    "neo_tribal": 1,
+    "dotwork": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_3",
+   "titulo": "Volume 10 Issue 3",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 61019,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 1,
+    "japanese": 1,
+    "black_and_gray": 2,
+    "realism": 1,
+    "portrait": 1,
+    "tribal": 1,
+    "lettering": 2,
+    "illustrative": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_4",
+   "titulo": "Volume 10 Issue 4",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 66359,
+   "cuenta": {
+    "old_school": 1,
+    "portrait": 2,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_5.6",
+   "titulo": "Volume 10 Issue 5.6",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 49125,
+   "cuenta": {
+    "old_school": 1,
+    "black_and_gray": 1,
+    "portrait": 5
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_7",
+   "titulo": "Volume 10 Issue 7",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 32099,
+   "cuenta": {
+    "portrait": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_8",
+   "titulo": "Volume 10 Issue 8",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 39221,
+   "cuenta": {
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_10_Issue_9",
+   "titulo": "Volume 10 Issue 9",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 36346,
+   "cuenta": {
+    "old_school": 1,
+    "black_and_gray": 1,
+    "biomechanical": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo-issue-256-dec-2010",
+   "titulo": "Tattoo - Dec 2010 - Issue 256",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 93462,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 5,
+    "japanese": 4,
+    "black_and_gray": 3,
+    "realism": 1,
+    "portrait": 5,
+    "biomechanical": 7
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "tattoo-issue-256-dec-2010_202011",
+   "titulo": "Tattoo - Dec 2010 - Issue 256",
+   "anio": 2010,
+   "idioma": "en",
+   "caracteres": 93462,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 5,
+    "japanese": 4,
+    "black_and_gray": 3,
+    "realism": 1,
+    "portrait": 5,
+    "biomechanical": 7
+   },
+   "uso": "duplicado"
+  },
+  {
+   "id": "Bound_By_Ink_Issue_06_2011",
+   "titulo": "Bound By Ink Issue 06 2011",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 87703,
+   "cuenta": {
+    "new_school": 2,
+    "black_and_gray": 3,
+    "realism": 3,
+    "portrait": 14,
+    "biomechanical": 2,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Ink_Atlanta_2011-12_2012-01",
+   "titulo": "Ink Atlanta 2011-12 2012-01",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 46047,
+   "cuenta": {
+    "black_and_gray": 1,
+    "realism": 1,
+    "portrait": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-02",
+   "titulo": "Inked 2011-02",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 122456,
+   "cuenta": {
+    "old_school": 3,
+    "japanese": 3,
+    "chicano": 1,
+    "black_and_gray": 3,
+    "fine_line": 2,
+    "realism": 1,
+    "portrait": 5,
+    "biomechanical": 1,
+    "tribal": 2,
+    "neo_tribal": 1,
+    "lettering": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-03",
+   "titulo": "Inked 2011-03",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 138440,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 3,
+    "black_and_gray": 3,
+    "fine_line": 1,
+    "realism": 4,
+    "portrait": 2,
+    "biomechanical": 1,
+    "tribal": 7,
+    "celtic": 2,
+    "lettering": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-04",
+   "titulo": "Inked 2011-04",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 112950,
+   "cuenta": {
+    "japanese": 15,
+    "irezumi_horimono": 5,
+    "black_and_gray": 1,
+    "realism": 1,
+    "portrait": 2,
+    "tribal": 1,
+    "lettering": 5
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-05",
+   "titulo": "Inked 2011-05",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 97798,
+   "cuenta": {
+    "old_school": 2,
+    "japanese": 21,
+    "irezumi_horimono": 7,
+    "realism": 1,
+    "portrait": 7,
+    "tribal": 1,
+    "geometric": 1,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-06_07",
+   "titulo": "Inked 2011-06 07",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 122708,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 2,
+    "new_school": 1,
+    "japanese": 2,
+    "black_and_gray": 3,
+    "fine_line": 1,
+    "realism": 3,
+    "portrait": 5,
+    "tribal": 1,
+    "lettering": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-08",
+   "titulo": "Inked 2011-08",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 112184,
+   "cuenta": {
+    "old_school": 2,
+    "japanese": 3,
+    "chicano": 6,
+    "black_and_gray": 7,
+    "fine_line": 4,
+    "single_needle": 2,
+    "portrait": 4,
+    "lettering": 1,
+    "old_english": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-09",
+   "titulo": "Inked 2011-09",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 114182,
+   "cuenta": {
+    "old_school": 6,
+    "new_school": 2,
+    "japanese": 5,
+    "black_and_gray": 1,
+    "portrait": 10,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-10",
+   "titulo": "Inked 2011-10",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 120053,
+   "cuenta": {
+    "old_school": 1,
+    "japanese": 11,
+    "portrait": 3,
+    "biomechanical": 1,
+    "tribal": 1,
+    "celtic": 2,
+    "lettering": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-11",
+   "titulo": "Inked 2011-11",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 128403,
+   "cuenta": {
+    "old_school": 4,
+    "japanese": 5,
+    "black_and_gray": 5,
+    "portrait": 12,
+    "tribal": 2,
+    "geometric": 1,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2011-12_duplicate",
+   "titulo": "Inked 2011-12 duplicate",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 121318,
+   "cuenta": {
+    "old_school": 4,
+    "japanese": 8,
+    "portrait": 4,
+    "tribal": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_Girls_2011-05_06",
+   "titulo": "Inked Girls 2011-05 06",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 8632,
+   "cuenta": {
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_2011-07_08",
+   "titulo": "Inked Girls 2011-07 08",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 10334,
+   "cuenta": {},
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_2011-09_10",
+   "titulo": "Inked Girls 2011-09 10",
+   "anio": 2011,
+   "idioma": null,
+   "caracteres": 0,
+   "cuenta": {},
+   "uso": "sin texto"
+  },
+  {
+   "id": "Inked_Girls_2011-11_12",
+   "titulo": "Inked Girls 2011-11 12",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 7065,
+   "cuenta": {},
+   "uso": "fuera"
+  },
+  {
+   "id": "International_Tattoo_Art_2011-02",
+   "titulo": "International Tattoo Art 2011-02",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 64458,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 1,
+    "new_school": 2,
+    "japanese": 2,
+    "black_and_gray": 4,
+    "fine_line": 3,
+    "single_needle": 1,
+    "realism": 8,
+    "portrait": 2,
+    "biomechanical": 1,
+    "tribal": 9,
+    "blackwork": 1,
+    "lettering": 2,
+    "old_english": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "International_Tattoo_Art_2011-03",
+   "titulo": "International Tattoo Art 2011-03",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 61539,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 1,
+    "realism": 5,
+    "portrait": 2,
+    "tribal": 1,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "International_Tattoo_Art_2011-04",
+   "titulo": "International Tattoo Art 2011-04",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 61746,
+   "cuenta": {
+    "old_school": 1,
+    "japanese": 1,
+    "irezumi_horimono": 1,
+    "realism": 2,
+    "portrait": 2,
+    "biomechanical": 1,
+    "bio_organic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "International_Tattoo_Art_2011-08",
+   "titulo": "International Tattoo Art 2011-08",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 62808,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 4,
+    "realism": 2,
+    "portrait": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "International_Tattoo_Art_2011-09",
+   "titulo": "International Tattoo Art 2011-09",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 64831,
+   "cuenta": {
+    "new_school": 1,
+    "black_and_gray": 2,
+    "realism": 3,
+    "portrait": 2,
+    "tribal": 2,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "International_Tattoo_Art_2011-10",
+   "titulo": "International Tattoo Art 2011-10",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 61329,
+   "cuenta": {
+    "american_traditional": 1,
+    "black_and_gray": 3,
+    "realism": 5,
+    "portrait": 2,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "International_Tattoo_Art_2011-11",
+   "titulo": "International Tattoo Art 2011-11",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 61089,
+   "cuenta": {
+    "american_traditional": 2,
+    "new_school": 1,
+    "japanese": 2,
+    "realism": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "MOVE_Magazine_18_2011",
+   "titulo": "MOVE Magazine 18 2011",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 117078,
+   "cuenta": {
+    "old_school": 2,
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Prick_Magazine_02",
+   "titulo": "Prick Magazine 02",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 56865,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 3,
+    "irezumi_horimono": 1,
+    "black_and_gray": 5,
+    "portrait": 3,
+    "biomechanical": 2,
+    "tribal": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_03",
+   "titulo": "Prick Magazine 03",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 56463,
+   "cuenta": {
+    "old_school": 2,
+    "black_and_gray": 3,
+    "portrait": 3,
+    "biomechanical": 1,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2011-08",
+   "titulo": "Prick Magazine 2011-08",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 43072,
+   "cuenta": {
+    "japanese": 1,
+    "black_and_gray": 3,
+    "realism": 3,
+    "portrait": 7
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2011-10_11",
+   "titulo": "Prick Magazine 2011-10 11",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 46149,
+   "cuenta": {
+    "new_school": 1,
+    "japanese": 1,
+    "black_and_gray": 2,
+    "realism": 1,
+    "portrait": 1,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Rebel_Ink_2011-05_06",
+   "titulo": "Rebel Ink 2011-05 06",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 72301,
+   "cuenta": {
+    "old_school": 6,
+    "new_school": 1,
+    "japanese": 7,
+    "black_and_gray": 5,
+    "realism": 1,
+    "portrait": 12,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-01",
+   "titulo": "Skin Deep 2011-01",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 151926,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 2,
+    "neo_traditional": 1,
+    "japanese": 5,
+    "irezumi_horimono": 1,
+    "black_and_gray": 13,
+    "fine_line": 1,
+    "single_needle": 2,
+    "realism": 9,
+    "portrait": 13,
+    "tribal": 1,
+    "ornamental": 1,
+    "celtic": 1,
+    "lettering": 1,
+    "old_english": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-02",
+   "titulo": "Skin Deep 2011-02",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 153716,
+   "cuenta": {
+    "old_school": 12,
+    "new_school": 6,
+    "neo_traditional": 2,
+    "japanese": 4,
+    "oriental": 2,
+    "black_and_gray": 4,
+    "realism": 9,
+    "portrait": 8,
+    "biomechanical": 1,
+    "bio_organic": 1,
+    "tribal": 4,
+    "dotwork": 1,
+    "celtic": 2,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-03",
+   "titulo": "Skin Deep 2011-03",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 175285,
+   "cuenta": {
+    "old_school": 9,
+    "new_school": 2,
+    "japanese": 20,
+    "oriental": 16,
+    "irezumi_horimono": 4,
+    "black_and_gray": 8,
+    "realism": 10,
+    "portrait": 18,
+    "biomechanical": 9,
+    "dotwork": 1,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-06",
+   "titulo": "Skin Deep 2011-06",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 168976,
+   "cuenta": {
+    "old_school": 6,
+    "new_school": 2,
+    "japanese": 3,
+    "oriental": 1,
+    "irezumi_horimono": 1,
+    "chicano": 1,
+    "black_and_gray": 5,
+    "fine_line": 1,
+    "realism": 5,
+    "portrait": 6,
+    "tribal": 1,
+    "blackwork": 1,
+    "dotwork": 1,
+    "celtic": 1,
+    "lettering": 6
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-07",
+   "titulo": "Skin Deep 2011-07",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 163578,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 12,
+    "new_school": 2,
+    "neo_traditional": 1,
+    "japanese": 7,
+    "oriental": 1,
+    "black_and_gray": 6,
+    "realism": 4,
+    "portrait": 11,
+    "tribal": 3,
+    "celtic": 3,
+    "lettering": 2,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-08",
+   "titulo": "Skin Deep 2011-08",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 192416,
+   "cuenta": {
+    "american_traditional": 2,
+    "old_school": 17,
+    "new_school": 2,
+    "japanese": 8,
+    "oriental": 1,
+    "black_and_gray": 9,
+    "realism": 8,
+    "portrait": 9,
+    "tribal": 5,
+    "blackwork": 1,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-09",
+   "titulo": "Skin Deep 2011-09",
+   "anio": 2011,
+   "idioma": null,
+   "caracteres": 0,
+   "cuenta": {},
+   "uso": "sin texto"
+  },
+  {
+   "id": "Skin_Deep_2011-10",
+   "titulo": "Skin Deep 2011-10",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 202651,
+   "cuenta": {
+    "old_school": 4,
+    "new_school": 2,
+    "japanese": 10,
+    "oriental": 1,
+    "black_and_gray": 6,
+    "realism": 3,
+    "portrait": 7,
+    "tribal": 4,
+    "ornamental": 1,
+    "celtic": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-11",
+   "titulo": "Skin Deep 2011-11",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 197485,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 11,
+    "new_school": 2,
+    "japanese": 14,
+    "irezumi_horimono": 2,
+    "black_and_gray": 1,
+    "realism": 3,
+    "portrait": 2,
+    "biomechanical": 1,
+    "tribal": 6,
+    "blackwork": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2011-12",
+   "titulo": "Skin Deep 2011-12",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 159909,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 2,
+    "japanese": 5,
+    "oriental": 1,
+    "black_and_gray": 1,
+    "realism": 1,
+    "tribal": 8,
+    "neo_tribal": 2,
+    "geometric": 1,
+    "celtic": 1,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2011-02_03",
+   "titulo": "Skin Shots International 2011-02 03",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 88825,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 1,
+    "japanese": 2,
+    "oriental": 1,
+    "black_and_gray": 1,
+    "fine_line": 2,
+    "realism": 1,
+    "portrait": 4,
+    "tribal": 4
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2011-04_05",
+   "titulo": "Skin Shots International 2011-04 05",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 115996,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 1,
+    "japanese": 2,
+    "oriental": 1,
+    "black_and_gray": 2,
+    "fine_line": 1,
+    "realism": 1,
+    "portrait": 3,
+    "tribal": 6
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2011-06_07",
+   "titulo": "Skin Shots International 2011-06 07",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 100124,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 1,
+    "japanese": 2,
+    "black_and_gray": 1,
+    "fine_line": 2,
+    "realism": 1,
+    "portrait": 3,
+    "biomechanical": 1,
+    "tribal": 7
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2011-08_09",
+   "titulo": "Skin Shots International 2011-08 09",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 109259,
+   "cuenta": {
+    "old_school": 6,
+    "new_school": 1,
+    "oriental": 1,
+    "black_and_gray": 1,
+    "fine_line": 1,
+    "realism": 1,
+    "portrait": 3,
+    "tribal": 7,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2011-10_11",
+   "titulo": "Skin Shots International 2011-10 11",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 103155,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 1,
+    "japanese": 1,
+    "oriental": 1,
+    "black_and_gray": 2,
+    "fine_line": 1,
+    "realism": 1,
+    "portrait": 2,
+    "tribal": 9,
+    "blackwork": 1,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2011-12_2012-01",
+   "titulo": "Skin Shots International 2011-12 2012-01",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 107527,
+   "cuenta": {
+    "old_school": 4,
+    "new_school": 1,
+    "oriental": 1,
+    "black_and_gray": 2,
+    "fine_line": 1,
+    "realism": 1,
+    "portrait": 3,
+    "tribal": 8,
+    "blackwork": 1,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Collection_46_2011-09",
+   "titulo": "Tattoo Collection 46 2011-09",
+   "anio": 2011,
+   "idioma": null,
+   "caracteres": 0,
+   "cuenta": {},
+   "uso": "sin texto"
+  },
+  {
+   "id": "Tattoo_Collection_47_2011-11",
+   "titulo": "Tattoo Collection 47 2011-11",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 7068,
+   "cuenta": {
+    "biomechanical": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Energy_52_2011-08",
+   "titulo": "Tattoo Energy 52 2011-08",
+   "anio": 2011,
+   "idioma": "es",
+   "caracteres": 90625,
+   "cuenta": {
+    "neo_traditional": 1,
+    "oriental": 1,
+    "irezumi_horimono": 2,
+    "chicano": 3,
+    "black_and_gray": 1,
+    "fine_line": 1,
+    "portrait": 1,
+    "tribal": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Energy_70_2011-05_06S",
+   "titulo": "Tattoo Energy 70 2011-05 06S",
+   "anio": 2011,
+   "idioma": "it",
+   "caracteres": 97716,
+   "cuenta": {
+    "chicano": 3,
+    "black_and_gray": 3,
+    "fine_line": 1,
+    "portrait": 1,
+    "tribal": 1,
+    "lettering": 2
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Energy_71_UK_2011-06-07_2",
+   "titulo": "Tattoo Energy 71 UK 2011-06-07 2",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 91072,
+   "cuenta": {
+    "japanese": 15,
+    "oriental": 2,
+    "irezumi_horimono": 1,
+    "chicano": 4,
+    "black_and_gray": 3,
+    "fine_line": 1,
+    "realism": 1,
+    "portrait": 5,
+    "biomechanical": 1,
+    "celtic": 5,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Energy_73_2011-10S370",
+   "titulo": "Tattoo Energy 73 2011-10S370",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 85519,
+   "cuenta": {
+    "old_school": 2,
+    "neo_traditional": 5,
+    "japanese": 6,
+    "oriental": 1,
+    "irezumi_horimono": 2,
+    "chicano": 3,
+    "black_and_gray": 5,
+    "fine_line": 1,
+    "realism": 2,
+    "portrait": 4,
+    "celtic": 1,
+    "lettering": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Life_54_2011-11-12",
+   "titulo": "Tattoo Life 54 2011-11-12",
+   "anio": 2011,
+   "idioma": "es",
+   "caracteres": 144629,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 3,
+    "oriental": 3,
+    "chicano": 7,
+    "black_and_gray": 6,
+    "fine_line": 4,
+    "tribal": 10,
+    "geometric": 5,
+    "mandala": 2,
+    "lettering": 1,
+    "trash_polka": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Life_71_2011-07_08_UK",
+   "titulo": "Tattoo Life 71 2011-07 08 UK",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 155980,
+   "cuenta": {
+    "american_traditional": 2,
+    "old_school": 1,
+    "new_school": 2,
+    "japanese": 30,
+    "oriental": 5,
+    "irezumi_horimono": 10,
+    "chicano": 4,
+    "black_and_gray": 3,
+    "fine_line": 1,
+    "realism": 7,
+    "portrait": 1,
+    "biomechanical": 4,
+    "tribal": 9,
+    "blackwork": 2,
+    "mandala": 1,
+    "celtic": 1,
+    "trash_polka": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Life_72_2011-09_UK",
+   "titulo": "Tattoo Life 72 2011-09 UK",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 112814,
+   "cuenta": {
+    "american_traditional": 5,
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 14,
+    "oriental": 10,
+    "irezumi_horimono": 2,
+    "chicano": 16,
+    "black_and_gray": 7,
+    "fine_line": 4,
+    "single_needle": 2,
+    "realism": 4,
+    "portrait": 5,
+    "tribal": 3,
+    "geometric": 1,
+    "celtic": 1,
+    "lettering": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Style_2011-11",
+   "titulo": "Tattoo Style 2011-11",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 93683,
+   "cuenta": {
+    "old_school": 6,
+    "new_school": 2,
+    "japanese": 10,
+    "oriental": 5,
+    "black_and_gray": 7,
+    "single_needle": 1,
+    "realism": 2,
+    "portrait": 11,
+    "biomechanical": 5,
+    "tribal": 5,
+    "dotwork": 3,
+    "geometric": 4,
+    "mandala": 1,
+    "celtic": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "The_Tattoo_Bible_2011-08S370",
+   "titulo": "The Tattoo Bible 2011-08S370",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 260673,
+   "cuenta": {
+    "old_school": 5,
+    "new_school": 7,
+    "neo_traditional": 1,
+    "japanese": 23,
+    "irezumi_horimono": 4,
+    "chicano": 1,
+    "black_and_gray": 13,
+    "fine_line": 1,
+    "single_needle": 1,
+    "realism": 6,
+    "portrait": 14,
+    "biomechanical": 3,
+    "tribal": 15,
+    "blackwork": 5,
+    "dotwork": 1,
+    "celtic": 1,
+    "lettering": 4,
+    "old_english": 1,
+    "trash_polka": 6
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_11_Issue_1",
+   "titulo": "Volume 11 Issue 1",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 58111,
+   "cuenta": {
+    "old_school": 4,
+    "black_and_gray": 8,
+    "realism": 1,
+    "portrait": 4
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_11_Issue_2",
+   "titulo": "Volume 11 Issue 2",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 55878,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 1,
+    "japanese": 6,
+    "irezumi_horimono": 2,
+    "black_and_gray": 2,
+    "portrait": 6,
+    "biomechanical": 1,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Volume_11_Issue_3",
+   "titulo": "Volume 11 Issue 3",
+   "anio": 2011,
+   "idioma": "en",
+   "caracteres": 48062,
+   "cuenta": {
+    "old_school": 1,
+    "black_and_gray": 5,
+    "portrait": 5,
+    "bio_organic": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Bound_By_Ink_Issue_09_2012",
+   "titulo": "Bound By Ink Issue 09 2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 100090,
+   "cuenta": {
+    "american_traditional": 1,
+    "new_school": 2,
+    "japanese": 1,
+    "black_and_gray": 3,
+    "realism": 1,
+    "portrait": 1,
+    "tribal": 1,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Bound_By_Ink_Issue_10_2012",
+   "titulo": "Bound By Ink Issue 10 2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 128584,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 2,
+    "japanese": 11,
+    "chicano": 3,
+    "black_and_gray": 7,
+    "portrait": 1,
+    "lettering": 12
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2012-01",
+   "titulo": "Inked 2012-01",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 107368,
+   "cuenta": {
+    "old_school": 4,
+    "japanese": 8,
+    "portrait": 4,
+    "tribal": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2012-02",
+   "titulo": "Inked 2012-02",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 139217,
+   "cuenta": {
+    "american_traditional": 2,
+    "old_school": 2,
+    "japanese": 7,
+    "oriental": 1,
+    "portrait": 4,
+    "tribal": 7
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2012-03",
+   "titulo": "Inked 2012-03",
+   "anio": 2012,
+   "idioma": null,
+   "caracteres": 0,
+   "cuenta": {},
+   "uso": "sin texto"
+  },
+  {
+   "id": "Inked_2012-04",
+   "titulo": "Inked 2012-04",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 119063,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 1,
+    "japanese": 1,
+    "irezumi_horimono": 1,
+    "chicano": 1,
+    "black_and_gray": 9,
+    "fine_line": 2,
+    "single_needle": 1,
+    "realism": 3,
+    "portrait": 3,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2012-05",
+   "titulo": "Inked 2012-05",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 126089,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 2,
+    "japanese": 9,
+    "chicano": 2,
+    "black_and_gray": 1,
+    "portrait": 4,
+    "celtic": 1,
+    "lettering": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2012-06_07",
+   "titulo": "Inked 2012-06 07",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 128081,
+   "cuenta": {
+    "american_traditional": 4,
+    "old_school": 4,
+    "japanese": 3,
+    "black_and_gray": 1,
+    "single_needle": 2,
+    "portrait": 5,
+    "biomechanical": 1,
+    "geometric": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2012-08",
+   "titulo": "Inked 2012-08",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 128427,
+   "cuenta": {
+    "old_school": 2,
+    "japanese": 2,
+    "black_and_gray": 5,
+    "fine_line": 4,
+    "single_needle": 1,
+    "portrait": 10,
+    "tribal": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2012-09",
+   "titulo": "Inked 2012-09",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 137648,
+   "cuenta": {
+    "old_school": 1,
+    "neo_traditional": 2,
+    "japanese": 4,
+    "black_and_gray": 2,
+    "realism": 2,
+    "portrait": 9
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_2012-10",
+   "titulo": "Inked 2012-10",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 138236,
+   "cuenta": {
+    "american_traditional": 2,
+    "old_school": 1,
+    "new_school": 1,
+    "neo_traditional": 1,
+    "japanese": 12,
+    "black_and_gray": 4,
+    "fine_line": 1,
+    "realism": 2,
+    "portrait": 8,
+    "tribal": 16,
+    "lettering": 1,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_9_2012_Mai-Juin",
+   "titulo": "Inked 9 2012 Mai-Juin",
+   "anio": 2012,
+   "idioma": "fr",
+   "caracteres": 163840,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 1,
+    "realism": 1,
+    "portrait": 12,
+    "tribal": 2
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Inked_Girls_2012-01_02",
+   "titulo": "Inked Girls 2012-01 02",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 8877,
+   "cuenta": {
+    "portrait": 3
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_2012-03_04",
+   "titulo": "Inked Girls 2012-03 04",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 8291,
+   "cuenta": {
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_2012-05_06",
+   "titulo": "Inked Girls 2012-05 06",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 10207,
+   "cuenta": {
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_2012-07_08",
+   "titulo": "Inked Girls 2012-07 08",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 11706,
+   "cuenta": {
+    "portrait": 2
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_2012-09_10",
+   "titulo": "Inked Girls 2012-09 10",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 10193,
+   "cuenta": {
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "International_Tattoo_Art_2012-03",
+   "titulo": "International Tattoo Art 2012-03",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 58795,
+   "cuenta": {
+    "american_traditional": 1,
+    "new_school": 1,
+    "japanese": 1,
+    "black_and_gray": 2,
+    "realism": 2,
+    "portrait": 3,
+    "biomechanical": 1,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "MOVE_Magazine_22_2012",
+   "titulo": "MOVE Magazine 22 2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 197488,
+   "cuenta": {
+    "old_school": 4,
+    "japanese": 3
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "MOVE_Magazine_23_2012-02",
+   "titulo": "MOVE Magazine 23 2012-02",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 286586,
+   "cuenta": {
+    "old_school": 2,
+    "new_school": 2,
+    "japanese": 5,
+    "portrait": 2,
+    "tribal": 2
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Prick-Fall-2012",
+   "titulo": "Prick-Fall-2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 26299,
+   "cuenta": {
+    "american_traditional": 1,
+    "old_school": 1,
+    "black_and_gray": 1,
+    "realism": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_06",
+   "titulo": "Prick Magazine 06",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 44102,
+   "cuenta": {
+    "black_and_gray": 3,
+    "portrait": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2012-02",
+   "titulo": "Prick Magazine 2012-02",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 57340,
+   "cuenta": {
+    "neo_traditional": 1,
+    "black_and_gray": 6,
+    "portrait": 3,
+    "biomechanical": 2,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2012-04_05",
+   "titulo": "Prick Magazine 2012-04 05",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 53883,
+   "cuenta": {
+    "black_and_gray": 2,
+    "realism": 4,
+    "portrait": 7
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Prick_Magazine_2012-06_07",
+   "titulo": "Prick Magazine 2012-06 07",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 36393,
+   "cuenta": {
+    "black_and_gray": 5,
+    "realism": 1,
+    "portrait": 7
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Rebel_Ink_2012-07_08",
+   "titulo": "Rebel Ink 2012-07 08",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 60522,
+   "cuenta": {
+    "old_school": 1,
+    "black_and_gray": 4,
+    "portrait": 5,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Rebel_Ink_2012-09_10",
+   "titulo": "Rebel Ink 2012-09 10",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 60627,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "japanese": 7,
+    "black_and_gray": 4,
+    "realism": 1,
+    "portrait": 5,
+    "tribal": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-01",
+   "titulo": "Skin Deep 2012-01",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 142885,
+   "cuenta": {
+    "old_school": 6,
+    "new_school": 2,
+    "japanese": 6,
+    "oriental": 1,
+    "chicano": 3,
+    "black_and_gray": 4,
+    "realism": 6,
+    "portrait": 5,
+    "biomechanical": 2,
+    "tribal": 6,
+    "celtic": 1,
+    "lettering": 3,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-02",
+   "titulo": "Skin Deep 2012-02",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 132966,
+   "cuenta": {
+    "old_school": 6,
+    "new_school": 1,
+    "japanese": 2,
+    "black_and_gray": 7,
+    "realism": 3,
+    "portrait": 10,
+    "tribal": 6,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-03",
+   "titulo": "Skin Deep 2012-03",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 146132,
+   "cuenta": {
+    "old_school": 7,
+    "new_school": 4,
+    "japanese": 4,
+    "black_and_gray": 2,
+    "realism": 1,
+    "portrait": 10,
+    "biomechanical": 1,
+    "tribal": 4,
+    "ornamental": 1,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-04",
+   "titulo": "Skin Deep 2012-04",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 172510,
+   "cuenta": {
+    "old_school": 13,
+    "japanese": 7,
+    "oriental": 2,
+    "black_and_gray": 5,
+    "fine_line": 1,
+    "single_needle": 1,
+    "realism": 3,
+    "portrait": 10,
+    "tribal": 6,
+    "blackwork": 1,
+    "dotwork": 2,
+    "geometric": 1,
+    "celtic": 2,
+    "lettering": 2,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-05",
+   "titulo": "Skin Deep 2012-05",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 180401,
+   "cuenta": {
+    "old_school": 9,
+    "new_school": 3,
+    "neo_traditional": 1,
+    "japanese": 5,
+    "irezumi_horimono": 3,
+    "black_and_gray": 4,
+    "realism": 5,
+    "portrait": 6,
+    "tribal": 6,
+    "blackwork": 1,
+    "dotwork": 9,
+    "stippling": 1,
+    "geometric": 3,
+    "celtic": 1,
+    "old_english": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-06",
+   "titulo": "Skin Deep 2012-06",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 147470,
+   "cuenta": {
+    "old_school": 7,
+    "new_school": 1,
+    "japanese": 5,
+    "black_and_gray": 2,
+    "realism": 5,
+    "portrait": 13,
+    "biomechanical": 1,
+    "tribal": 7,
+    "celtic": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-07",
+   "titulo": "Skin Deep 2012-07",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 174495,
+   "cuenta": {
+    "old_school": 4,
+    "new_school": 4,
+    "japanese": 2,
+    "oriental": 1,
+    "black_and_gray": 10,
+    "fine_line": 1,
+    "realism": 7,
+    "portrait": 5,
+    "tribal": 3,
+    "celtic": 3,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-08",
+   "titulo": "Skin Deep 2012-08",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 170297,
+   "cuenta": {
+    "old_school": 7,
+    "new_school": 1,
+    "neo_traditional": 1,
+    "japanese": 3,
+    "chicano": 1,
+    "black_and_gray": 1,
+    "single_needle": 1,
+    "realism": 2,
+    "portrait": 6,
+    "tribal": 3,
+    "dotwork": 2,
+    "stippling": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-09",
+   "titulo": "Skin Deep 2012-09",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 115943,
+   "cuenta": {
+    "american_traditional": 1,
+    "new_school": 4,
+    "japanese": 5,
+    "oriental": 1,
+    "black_and_gray": 2,
+    "realism": 7,
+    "portrait": 3,
+    "blackwork": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012-10",
+   "titulo": "Skin Deep 2012-10",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 125563,
+   "cuenta": {
+    "new_school": 3,
+    "japanese": 10,
+    "oriental": 1,
+    "irezumi_horimono": 6,
+    "black_and_gray": 3,
+    "fine_line": 1,
+    "realism": 2,
+    "portrait": 6,
+    "tribal": 5,
+    "dotwork": 1,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012_Summer",
+   "titulo": "Skin Deep 2012 Summer",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 148908,
+   "cuenta": {
+    "old_school": 5,
+    "new_school": 2,
+    "japanese": 9,
+    "irezumi_horimono": 5,
+    "black_and_gray": 9,
+    "realism": 5,
+    "portrait": 10,
+    "biomechanical": 2,
+    "blackwork": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_2012_Tattoo_Vixens_",
+   "titulo": "Skin Deep 2012 Tattoo Vixens #2",
+   "anio": 2012,
+   "idioma": null,
+   "caracteres": 0,
+   "cuenta": {},
+   "uso": "sin texto"
+  },
+  {
+   "id": "Skin_Ink_2012-06_07",
+   "titulo": "Skin Ink 2012-06 07",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 234169,
+   "cuenta": {
+    "american_traditional": 3,
+    "old_school": 7,
+    "new_school": 3,
+    "neo_traditional": 1,
+    "japanese": 11,
+    "oriental": 1,
+    "black_and_gray": 5,
+    "realism": 8,
+    "portrait": 12,
+    "tribal": 16,
+    "neo_tribal": 1,
+    "blackwork": 1,
+    "geometric": 1,
+    "celtic": 15,
+    "lettering": 1,
+    "illustrative": 4
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2012-02_03",
+   "titulo": "Skin Shots International 2012-02 03",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 113009,
+   "cuenta": {
+    "old_school": 3,
+    "oriental": 1,
+    "black_and_gray": 2,
+    "realism": 1,
+    "portrait": 3,
+    "tribal": 8,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2012-04_05",
+   "titulo": "Skin Shots International 2012-04 05",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 100784,
+   "cuenta": {
+    "old_school": 2,
+    "oriental": 1,
+    "black_and_gray": 1,
+    "fine_line": 1,
+    "realism": 3,
+    "portrait": 5,
+    "tribal": 9,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2012-06_07",
+   "titulo": "Skin Shots International 2012-06 07",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 115778,
+   "cuenta": {
+    "oriental": 1,
+    "fine_line": 1,
+    "realism": 3,
+    "portrait": 4,
+    "tribal": 10,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2012-08_09",
+   "titulo": "Skin Shots International 2012-08 09",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 93110,
+   "cuenta": {
+    "oriental": 1,
+    "black_and_gray": 1,
+    "fine_line": 1,
+    "realism": 3,
+    "portrait": 4,
+    "tribal": 10,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_International_2012-10-11",
+   "titulo": "Skin Shots International 2012-10-11",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 96999,
+   "cuenta": {
+    "oriental": 1,
+    "black_and_gray": 2,
+    "realism": 3,
+    "portrait": 3,
+    "tribal": 10,
+    "celtic": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Subculture-02-03-2012",
+   "titulo": "Subculture-02-03-2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 33067,
+   "cuenta": {
+    "japanese": 1,
+    "black_and_gray": 1,
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Subculture-04-05-2012",
+   "titulo": "Subculture-04-05-2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 35392,
+   "cuenta": {
+    "realism": 3,
+    "portrait": 7,
+    "tribal": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Subculture-06-07-2012",
+   "titulo": "Subculture-06-07-2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 45561,
+   "cuenta": {
+    "old_school": 1,
+    "portrait": 2
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Subculture-08-09-2012",
+   "titulo": "Subculture-08-09-2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 34128,
+   "cuenta": {
+    "japanese": 1,
+    "black_and_gray": 1,
+    "realism": 1,
+    "portrait": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Tattoo_Collection_48_2012_Italy",
+   "titulo": "Tattoo Collection 48 2012 Italy",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 5824,
+   "cuenta": {
+    "lettering": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Collection_51_2012",
+   "titulo": "Tattoo Collection 51 2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 4485,
+   "cuenta": {
+    "tribal": 2,
+    "geometric": 3,
+    "lettering": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Energy_75_2012-02_03_UK",
+   "titulo": "Tattoo Energy 75 2012-02 03 UK",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 81467,
+   "cuenta": {
+    "new_school": 4,
+    "japanese": 2,
+    "oriental": 4,
+    "irezumi_horimono": 1,
+    "chicano": 4,
+    "black_and_gray": 2,
+    "fine_line": 1,
+    "realism": 1,
+    "portrait": 6,
+    "tribal": 2,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Energy_77_2012-06-07_UK",
+   "titulo": "Tattoo Energy 77 2012-06-07 UK",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 74943,
+   "cuenta": {
+    "oriental": 7,
+    "black_and_gray": 1,
+    "realism": 3,
+    "portrait": 3,
+    "celtic": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Energy_78_2012-08_09",
+   "titulo": "Tattoo Energy 78 2012-08 09",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 77171,
+   "cuenta": {
+    "japanese": 13,
+    "oriental": 3,
+    "irezumi_horimono": 2,
+    "chicano": 3,
+    "black_and_gray": 7,
+    "single_needle": 1,
+    "realism": 7,
+    "portrait": 7,
+    "tribal": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Energy_78_Italy_2012-10-11",
+   "titulo": "Tattoo Energy 78 Italy 2012-10-11",
+   "anio": 2012,
+   "idioma": "it",
+   "caracteres": 83934,
+   "cuenta": {
+    "new_school": 1,
+    "oriental": 2,
+    "chicano": 5,
+    "black_and_gray": 3,
+    "portrait": 2,
+    "geometric": 1,
+    "lettering": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Energy_Germany_2012-08.epidemz.net",
+   "titulo": "Tattoo Energy Germany 2012-08.epidemz.net",
+   "anio": 2012,
+   "idioma": "de",
+   "caracteres": 72330,
+   "cuenta": {
+    "japanese": 1,
+    "oriental": 2,
+    "irezumi_horimono": 2,
+    "chicano": 5,
+    "black_and_gray": 8,
+    "single_needle": 1,
+    "portrait": 6,
+    "tribal": 1,
+    "geometric": 1,
+    "lettering": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Extreme_Magazine_2012-03",
+   "titulo": "Tattoo Extreme Magazine 2012-03",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 56563,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 2,
+    "japanese": 8,
+    "black_and_gray": 4,
+    "realism": 3,
+    "portrait": 2,
+    "biomechanical": 2,
+    "tribal": 7,
+    "dotwork": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Italia_2012-03_04",
+   "titulo": "Tattoo Italia 2012-03 04",
+   "anio": 2012,
+   "idioma": "it",
+   "caracteres": 93690,
+   "cuenta": {
+    "oriental": 1,
+    "irezumi_horimono": 1,
+    "chicano": 4,
+    "black_and_gray": 3,
+    "geometric": 1,
+    "lettering": 6,
+    "trash_polka": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Italia_2012-05_06",
+   "titulo": "Tattoo Italia 2012-05 06",
+   "anio": 2012,
+   "idioma": "it",
+   "caracteres": 86038,
+   "cuenta": {
+    "oriental": 2,
+    "black_and_gray": 1,
+    "portrait": 1,
+    "tribal": 3,
+    "dotwork": 3,
+    "geometric": 1,
+    "lettering": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Italia_2012-07_08",
+   "titulo": "Tattoo Italia 2012-07 08",
+   "anio": 2012,
+   "idioma": "it",
+   "caracteres": 62489,
+   "cuenta": {
+    "chicano": 1,
+    "black_and_gray": 1,
+    "portrait": 1,
+    "tribal": 2,
+    "dotwork": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Italia_2012-09_10",
+   "titulo": "Tattoo Italia 2012-09 10",
+   "anio": 2012,
+   "idioma": "it",
+   "caracteres": 74101,
+   "cuenta": {
+    "oriental": 2,
+    "chicano": 2,
+    "black_and_gray": 2,
+    "dotwork": 1,
+    "lettering": 2
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Life_74_2012-_Gennaio_Febbraio",
+   "titulo": "Tattoo Life 74 2012- Gennaio Febbraio",
+   "anio": 2012,
+   "idioma": "it",
+   "caracteres": 117049,
+   "cuenta": {
+    "neo_traditional": 1,
+    "japanese": 2,
+    "oriental": 2,
+    "chicano": 13,
+    "black_and_gray": 11,
+    "fine_line": 2,
+    "realism": 1,
+    "portrait": 1,
+    "lettering": 2
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_Life_75_2012-03-04_UK",
+   "titulo": "Tattoo Life 75 2012-03-04 UK",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 140166,
+   "cuenta": {
+    "american_traditional": 5,
+    "old_school": 2,
+    "new_school": 1,
+    "japanese": 25,
+    "oriental": 3,
+    "irezumi_horimono": 9,
+    "chicano": 1,
+    "black_and_gray": 6,
+    "fine_line": 1,
+    "realism": 3,
+    "portrait": 9,
+    "biomechanical": 2,
+    "tribal": 5,
+    "lettering": 3
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Life_76_2012-05_06_UK",
+   "titulo": "Tattoo Life 76 2012-05 06 UK",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 115249,
+   "cuenta": {
+    "new_school": 1,
+    "japanese": 22,
+    "oriental": 3,
+    "irezumi_horimono": 7,
+    "chicano": 3,
+    "black_and_gray": 5,
+    "fine_line": 2,
+    "single_needle": 2,
+    "realism": 6,
+    "portrait": 8,
+    "tribal": 2,
+    "geometric": 1,
+    "lettering": 4,
+    "trash_polka": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Life_77_2012-07-08_UK",
+   "titulo": "Tattoo Life 77 2012-07-08 UK",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 112989,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "neo_traditional": 1,
+    "japanese": 18,
+    "oriental": 1,
+    "irezumi_horimono": 8,
+    "chicano": 6,
+    "black_and_gray": 13,
+    "fine_line": 1,
+    "realism": 3,
+    "portrait": 5,
+    "biomechanical": 2,
+    "tribal": 1,
+    "geometric": 1,
+    "lettering": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Life_77_2012-09_10_France",
+   "titulo": "Tattoo Life 77 2012-09 10 France",
+   "anio": 2012,
+   "idioma": "fr",
+   "caracteres": 134571,
+   "cuenta": {
+    "old_school": 5,
+    "japanese": 1,
+    "irezumi_horimono": 6,
+    "chicano": 7,
+    "black_and_gray": 2,
+    "portrait": 13,
+    "tribal": 3,
+    "celtic": 1,
+    "lettering": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_is_Pain._2012-01_Spain",
+   "titulo": "Tattoo is Pain. 2012-01 Spain",
+   "anio": 2012,
+   "idioma": "es",
+   "caracteres": 75141,
+   "cuenta": {
+    "new_school": 2,
+    "oriental": 3
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_is_Pain_Abril_2012",
+   "titulo": "Tattoo is Pain Abril 2012",
+   "anio": 2012,
+   "idioma": "es",
+   "caracteres": 70953,
+   "cuenta": {
+    "new_school": 1,
+    "oriental": 2,
+    "black_and_gray": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_is_Pain_Julio_2012",
+   "titulo": "Tattoo is Pain Julio 2012",
+   "anio": 2012,
+   "idioma": "es",
+   "caracteres": 30324,
+   "cuenta": {
+    "old_school": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattoo_is_Pain_Octubre_2012",
+   "titulo": "Tattoo is Pain Octubre 2012",
+   "anio": 2012,
+   "idioma": "es",
+   "caracteres": 62819,
+   "cuenta": {
+    "tribal": 1
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Tattood_Lifestyle_V1_3_2012",
+   "titulo": "Tattood Lifestyle V1 3 2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 12137,
+   "cuenta": {
+    "black_and_gray": 1,
+    "realism": 1,
+    "portrait": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tatuagem_Magazine_36_2012",
+   "titulo": "Tatuagem Magazine 36 2012",
+   "anio": 2012,
+   "idioma": "pt",
+   "caracteres": 12606,
+   "cuenta": {
+    "oriental": 3
+   },
+   "uso": "otro idioma"
+  },
+  {
+   "id": "Teen_Spirit_002",
+   "titulo": "Teen Spirit 002",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 26391,
+   "cuenta": {
+    "new_school": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Teen_Spirit_005",
+   "titulo": "Teen Spirit 005",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 50893,
+   "cuenta": {
+    "japanese": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Total_Tattoo_2012-07",
+   "titulo": "Total Tattoo 2012-07",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 97449,
+   "cuenta": {
+    "old_school": 4,
+    "new_school": 4,
+    "japanese": 16,
+    "oriental": 1,
+    "irezumi_horimono": 3,
+    "chicano": 1,
+    "black_and_gray": 2,
+    "realism": 1,
+    "portrait": 4,
+    "biomechanical": 2,
+    "tribal": 1,
+    "dotwork": 1,
+    "old_english": 1,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "kwm-01-2012",
+   "titulo": "kwm-01-2012",
+   "anio": 2012,
+   "idioma": "en",
+   "caracteres": 1912,
+   "cuenta": {},
+   "uso": "tabla"
+  },
+  {
+   "id": "Bizarre_Magazine_UK_June_2013",
+   "titulo": " Bizarre Magazine UK June 2013",
+   "anio": 2013,
+   "idioma": "en",
+   "caracteres": 193338,
+   "cuenta": {
+    "old_school": 3,
+    "neo_traditional": 1,
+    "japanese": 2,
+    "oriental": 2,
+    "realism": 2,
+    "portrait": 13,
+    "biomechanical": 3,
+    "geometric": 1,
+    "ornamental": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Freshly_INKED_Magazine_July_2013",
+   "titulo": " Freshly INKED Magazine July 2013",
+   "anio": 2013,
+   "idioma": "en",
+   "caracteres": 77417,
+   "cuenta": {
+    "american_traditional": 3,
+    "old_school": 1,
+    "new_school": 1,
+    "neo_traditional": 1,
+    "japanese": 12,
+    "irezumi_horimono": 1,
+    "black_and_gray": 9,
+    "fine_line": 1,
+    "realism": 3,
+    "portrait": 2,
+    "biomechanical": 3,
+    "tribal": 3,
+    "dotwork": 2,
+    "geometric": 1,
+    "mandala": 1,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Total_Tattoo_Magazine_June_2013",
+   "titulo": " Total Tattoo Magazine June 2013",
+   "anio": 2013,
+   "idioma": "en",
+   "caracteres": 116751,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 1,
+    "neo_traditional": 1,
+    "japanese": 3,
+    "black_and_gray": 3,
+    "fine_line": 1,
+    "realism": 18,
+    "portrait": 5,
+    "tribal": 3,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Inked_Girls_April_2015_USA",
+   "titulo": " Inked Girls   April 2015 USA",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 8021,
+   "cuenta": {
+    "american_traditional": 1,
+    "new_school": 1,
+    "japanese": 1,
+    "black_and_gray": 1,
+    "realism": 1
+   },
+   "uso": "fuera"
+  },
+  {
+   "id": "Inked_Girls_October_2015_USA",
+   "titulo": " Inked Girls   October 2015 USA",
+   "anio": 2015,
+   "idioma": null,
+   "caracteres": 0,
+   "cuenta": {},
+   "uso": "sin texto"
+  },
+  {
+   "id": "Inked_November_2015",
+   "titulo": " Inked   November 2015",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 105779,
+   "cuenta": {
+    "new_school": 1,
+    "japanese": 2,
+    "oriental": 1,
+    "black_and_gray": 12,
+    "realism": 10,
+    "portrait": 4,
+    "lettering": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_September_2015_UK",
+   "titulo": " Skin Deep   September 2015 UK",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 129536,
+   "cuenta": {
+    "old_school": 4,
+    "new_school": 4,
+    "neo_traditional": 1,
+    "japanese": 20,
+    "oriental": 2,
+    "irezumi_horimono": 6,
+    "black_and_gray": 8,
+    "fine_line": 1,
+    "realism": 16,
+    "portrait": 7,
+    "tribal": 2,
+    "dotwork": 2,
+    "geometric": 2,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_Tattoo_August_2015_UK",
+   "titulo": " Skin Deep Tattoo   August 2015 UK",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 153043,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 16,
+    "japanese": 11,
+    "oriental": 2,
+    "irezumi_horimono": 16,
+    "black_and_gray": 3,
+    "fine_line": 2,
+    "realism": 7,
+    "portrait": 11,
+    "tribal": 3,
+    "blackwork": 2,
+    "dotwork": 4,
+    "geometric": 5,
+    "mandala": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_Tattoo_Magazine_April_2015_UK",
+   "titulo": " Skin Deep Tattoo Magazine   April 2015 UK",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 166586,
+   "cuenta": {
+    "old_school": 4,
+    "new_school": 2,
+    "neo_traditional": 1,
+    "japanese": 11,
+    "oriental": 1,
+    "irezumi_horimono": 1,
+    "black_and_gray": 3,
+    "realism": 12,
+    "portrait": 7,
+    "dotwork": 3,
+    "geometric": 1,
+    "watercolor_style": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_Tattoo_September_2015_UK",
+   "titulo": " Skin Deep Tattoo   September 2015 UK",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 128085,
+   "cuenta": {
+    "old_school": 4,
+    "new_school": 4,
+    "neo_traditional": 1,
+    "japanese": 20,
+    "oriental": 2,
+    "irezumi_horimono": 4,
+    "black_and_gray": 8,
+    "fine_line": 1,
+    "realism": 16,
+    "portrait": 7,
+    "tribal": 2,
+    "dotwork": 2,
+    "geometric": 2,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Shots_March_2015",
+   "titulo": " Skin Shots   March 2015",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 148027,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 1,
+    "irezumi_horimono": 1,
+    "black_and_gray": 6,
+    "fine_line": 1,
+    "realism": 6,
+    "portrait": 3,
+    "tribal": 12,
+    "blackwork": 1,
+    "dotwork": 1,
+    "celtic": 3,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Total_Tattoo_August_2015_UK",
+   "titulo": " Total Tattoo   August 2015 UK",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 113227,
+   "cuenta": {
+    "old_school": 7,
+    "japanese": 3,
+    "chicano": 1,
+    "black_and_gray": 4,
+    "single_needle": 1,
+    "realism": 7,
+    "portrait": 3,
+    "tribal": 3,
+    "neo_tribal": 1,
+    "blackwork": 8,
+    "dotwork": 2,
+    "celtic": 1,
+    "lettering": 5
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Total_Tattoo_December_2015_UK",
+   "titulo": " Total Tattoo   December 2015 UK",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 114994,
+   "cuenta": {
+    "old_school": 1,
+    "new_school": 2,
+    "japanese": 14,
+    "black_and_gray": 4,
+    "realism": 4,
+    "portrait": 2,
+    "tribal": 2,
+    "blackwork": 1,
+    "dotwork": 1,
+    "lettering": 1,
+    "watercolor_style": 2
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Total_Tattoo_November_2015",
+   "titulo": " Total Tattoo   November 2015",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 137534,
+   "cuenta": {
+    "old_school": 5,
+    "neo_traditional": 1,
+    "japanese": 4,
+    "oriental": 1,
+    "black_and_gray": 5,
+    "portrait": 5,
+    "tribal": 5,
+    "dotwork": 3,
+    "geometric": 2,
+    "celtic": 1,
+    "lettering": 1,
+    "illustrative": 1,
+    "watercolor_style": 1,
+    "trash_polka": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Total_Tattoo_September_2015_UK",
+   "titulo": " Total Tattoo   September 2015 UK",
+   "anio": 2015,
+   "idioma": "en",
+   "caracteres": 137447,
+   "cuenta": {
+    "old_school": 3,
+    "new_school": 1,
+    "neo_traditional": 4,
+    "japanese": 18,
+    "black_and_gray": 2,
+    "realism": 8,
+    "portrait": 7,
+    "tribal": 2,
+    "dotwork": 1,
+    "geometric": 2,
+    "celtic": 1,
+    "lettering": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Skin_Deep_March_2016_UK",
+   "titulo": " Skin Deep   March 2016 UK",
+   "anio": 2016,
+   "idioma": "en",
+   "caracteres": 129633,
+   "cuenta": {
+    "american_traditional": 5,
+    "old_school": 3,
+    "new_school": 6,
+    "neo_traditional": 1,
+    "japanese": 3,
+    "oriental": 2,
+    "black_and_gray": 2,
+    "fine_line": 2,
+    "realism": 8,
+    "portrait": 7,
+    "tribal": 1,
+    "blackwork": 1,
+    "stippling": 13,
+    "geometric": 1,
+    "mandala": 2,
+    "celtic": 26
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Tattoo_Inferno_Erotic_Calendar_2016",
+   "titulo": " Tattoo Inferno   Erotic Calendar 2016",
+   "anio": 2016,
+   "idioma": "en",
+   "caracteres": 1436,
+   "cuenta": {},
+   "uso": "fuera"
+  },
+  {
+   "id": "Total_Tattoo_April_2016",
+   "titulo": " Total Tattoo   April 2016",
+   "anio": 2016,
+   "idioma": "en",
+   "caracteres": 130787,
+   "cuenta": {
+    "old_school": 3,
+    "japanese": 14,
+    "black_and_gray": 1,
+    "realism": 5,
+    "portrait": 7,
+    "tribal": 1,
+    "geometric": 2,
+    "illustrative": 1
+   },
+   "uso": "tabla"
+  },
+  {
+   "id": "Total_Tattoo_Magazine_January_2016",
+   "titulo": " Total Tattoo Magazine January 2016",
+   "anio": 2016,
+   "idioma": "en",
+   "caracteres": 115428,
+   "cuenta": {
+    "old_school": 1,
+    "japanese": 8,
+    "fine_line": 3,
+    "portrait": 3,
+    "biomechanical": 2,
+    "tribal": 2,
+    "dotwork": 4,
+    "geometric": 1,
+    "mandala": 1,
+    "illustrative": 2
+   },
+   "uso": "tabla"
+  }
+ ],
+ "sin_leer": []
+}

@@ -13,7 +13,7 @@
  ],
  "clase": "familia",
  "familia": "ornamento",
- "version_ficha": "v5",
+ "version_ficha": "v6",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "significado_religioso_mehndi_y_casos_de_conflicto": "Alto ✅",
@@ -52,7 +52,7 @@
   ]
  },
  "etiqueta": {
-  "texto": "«Ornamental» es etiqueta del sector: Inked, Skin Deep, Tattoodo, concurso de Orlando. «Geometric» la usa también la prensa general, desde 2015 en lo leído. Como estilos de una lista, las dos salen en 2019. «Mandala», en un tatuaje, 2011: es un motivo, no un estilo.",
+  "texto": "«Ornamental» consta en julio de 1998: el concurso de Bruselas lo usaba para no decir «tribal». Hoy es etiqueta del sector: Inked, Skin Deep, Tattoodo, concurso de Orlando. «Geometric» la usa también la prensa general, desde 2015 en lo leído. «Mandala», en un tatuaje, 2011: es un motivo, no un estilo.",
   "af": [
    "ornamental-mandala/af/001",
    "ornamental-mandala/af/009",
@@ -63,7 +63,9 @@
    "ornamental-mandala/af/006",
    "ornamental-mandala/af/007",
    "ornamental-mandala/af/012",
-   "ornamental-mandala/af/008"
+   "ornamental-mandala/af/008",
+   "ornamental-mandala/af/085",
+   "ornamental-mandala/af/086"
   ]
  },
  "cronologia": [
@@ -123,6 +125,15 @@
    ]
   },
   {
+   "visible": "julio de 1998",
+   "inicio": 1998,
+   "fin": 1998,
+   "hecho": "Skin & Ink cuenta que el concurso de Bruselas premia al mejor «ornamental», no al mejor «tribal»: uso fechado más antiguo que hemos leído.",
+   "af": [
+    "ornamental-mandala/af/002"
+   ]
+  },
+  {
    "visible": "1999–2000",
    "inicio": 1999,
    "fin": 2000,
@@ -151,6 +162,15 @@
    ]
   },
   {
+   "visible": "marzo de 2012",
+   "inicio": 2012,
+   "fin": 2012,
+   "hecho": "Skin Deep recoge la categoría «Best Ornamental» en la convención de Berlín.",
+   "af": [
+    "ornamental-mandala/af/085"
+   ]
+  },
+  {
    "visible": "22-4-2015",
    "inicio": 2015,
    "fin": 2015,
@@ -164,9 +184,9 @@
    "visible": "30-4-2019",
    "inicio": 2019,
    "fin": 2019,
-   "hecho": "Inked lista «Ornamental» entre los estilos: uso fechado más antiguo que hemos leído.",
+   "hecho": "Inked lista «Ornamental» entre los estilos.",
    "af": [
-    "ornamental-mandala/af/002"
+    "ornamental-mandala/af/086"
    ]
   },
   {
@@ -1758,6 +1778,30 @@
    "idioma": "en",
    "url": "https://circleoflife-studio.com/traditions/pacchai-kuthu",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:van-boeckel-1998",
+   "apa": "Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_1998.07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-deep-2012-03",
+   "apa": "Skin Deep. (2012, marzo). Berlin tattoo convention. Skin Deep, (208). [Copia digital en Internet Archive].",
+   "anio": 2012,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2012-03",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1803,22 +1847,14 @@
    "id": "ornamental-mandala/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo de «ornamental» como nombre de estilo de tatuaje que hemos leído es del 30 de abril de 2019, en Inked. No es el origen: Skin Deep n.º 274, sin fecha visible, también lo usa.",
+   "texto": "El uso fechado más antiguo de «ornamental» que hemos leído es de julio de 1998, en Skin & Ink: el organizador de la Brussels Expo no premiaba al mejor «tribal», sino al mejor «ornamental», para evitar confusiones con las tradiciones vivas.",
    "origen": "publicada",
    "citas": [
     {
-     "fuente": "src:preston-2019",
+     "fuente": "src:van-boeckel-1998",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "entradas «Geometric» y «Ornamental»; fecha de la página",
-     "interesada": false
-    },
-    {
-     "fuente": "src:rimmer-sf",
-     "rol": "matiza",
-     "lectura": "parcial",
-     "localizador": "n.º 274, sin mes ni año en la página",
-     "interesada": false
+     "localizador": "párrafo sobre el concurso de la Brussels Expo"
     }
    ],
    "marca_ficha": "⚠️"
@@ -3471,6 +3507,47 @@
     }
    ],
    "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/085",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La convención de Berlín que Skin Deep cuenta en marzo de 2012 tenía la categoría «Best Ornamental», aparte de color, tradicional y blanco y negro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skin-deep-2012-03",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo de los premios del domingo"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/086",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Inked incluye «Ornamental» en su lista de veinte estilos del 30 de abril de 2019.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:preston-2019",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de estilos"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ornamental-mandala/af/087",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, «ornamental» sale en 3 de los 128 números leídos de 2010 a 2012, casi siempre como adjetivo, y «mandala», en 2; de 2013 a 2016, «mandala» sale en 4 de 15 y «dotwork», en 11.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
   }
  ]
 }

@@ -9,7 +9,7 @@
  ],
  "clase": "familia",
  "familia": "dibujo",
- "version_ficha": "v4",
+ "version_ficha": "v5",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio (uso probado dentro y fuera del sector; origen, sin documentar)",
@@ -56,12 +56,13 @@
   ]
  },
  "etiqueta": {
-  "texto": "Lo usan una tesis (2021), una revista de arte (2017), prensa y guías del sector y un concurso (2025). El uso fechado más antiguo leído es del 10 de febrero de 2016, en Inked. Es una etiqueta paraguas y su origen no está documentado.",
+  "texto": "Lo usan una tesis (2021), una revista de arte (2017), prensa y guías del sector y un concurso (2025). El uso fechado más antiguo leído es de diciembre de 2007, en Prick; en 2011 ya lo usan varios tatuadores para lo suyo. Es una etiqueta paraguas y su origen no está documentado.",
   "af": [
    "ilustrativo/af/001",
    "ilustrativo/af/002",
    "ilustrativo/af/003",
-   "ilustrativo/af/005"
+   "ilustrativo/af/005",
+   "ilustrativo/af/064"
   ]
  },
  "cronologia": [
@@ -120,12 +121,30 @@
    ]
   },
   {
+   "visible": "diciembre de 2007",
+   "inicio": 2007,
+   "fin": 2007,
+   "hecho": "Prick habla de un «bold and illustrative tattoo style»: uso fechado más antiguo leído.",
+   "af": [
+    "ilustrativo/af/002"
+   ]
+  },
+  {
+   "visible": "2011",
+   "inicio": 2011,
+   "fin": 2011,
+   "hecho": "Varios tatuadores llaman «illustrative» a su estilo en tres revistas.",
+   "af": [
+    "ilustrativo/af/064"
+   ]
+  },
+  {
    "visible": "10 de febrero de 2016",
    "inicio": 2016,
    "fin": 2016,
-   "hecho": "Inked habla de «illustrative blackwork»: uso fechado más antiguo leído.",
+   "hecho": "Inked habla de «illustrative blackwork».",
    "af": [
-    "ilustrativo/af/002"
+    "ilustrativo/af/065"
    ]
   },
   {
@@ -156,21 +175,21 @@
    ]
   },
   {
-   "visible": "12 de septiembre de 2025",
-   "inicio": 2025,
-   "fin": 2025,
-   "hecho": "Categoría propia en el Orlando Tattoo Show.",
-   "af": [
-    "ilustrativo/af/001"
-   ]
-  },
-  {
    "visible": "2023",
    "inicio": 2023,
    "fin": 2023,
    "hecho": "Primera colaboración de Schiffmacher con la Casa Museo de Rembrandt.",
    "af": [
     "ilustrativo/af/061"
+   ]
+  },
+  {
+   "visible": "12 de septiembre de 2025",
+   "inicio": 2025,
+   "fin": 2025,
+   "hecho": "Categoría propia en el Orlando Tattoo Show.",
+   "af": [
+    "ilustrativo/af/001"
    ]
   },
   {
@@ -904,7 +923,7 @@
   "aviso": "Una lámina libre de derechos puede ser ofensiva o sagrada: las estampas coloniales, etnográficas y religiosas se miran con contexto antes de tatuarlas. Se aplican las políticas de caricaturas raciales, motivos religiosos y tradiciones indígenas."
  },
  "vacios": [
-  "Quién llamó primero «illustrative» a un tatuaje: sin localizar. Los usos de 2016 y 2017 son los más antiguos leídos, no el origen.",
+  "Quién llamó primero «illustrative» a un tatuaje: sin localizar. El uso de 2007 es el más antiguo leído, no el origen.",
   "No se ha localizado ningún estudio académico dedicado al tatuaje ilustrativo, al de grabado ni al de boceto.",
   "Sin abrir: Stoll (2012), Colossal, It’s Nice That, Juxtapoz y Hi-Fructose.",
   "Ninguna fuente leída describe en tatuaje la línea modulada del buril ni dice cómo se hace.",
@@ -1392,6 +1411,54 @@
    "idioma": "en",
    "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:prick-2007",
+   "apa": "Prick. (2007, diciembre). [Entrevista a un tatuador de Denver y perfil del estudio Ink & Dagger]. Prick. [Copia digital en Internet Archive].",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-prick",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Prick_Magazine_2007-12",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:bound-2011",
+   "apa": "Bound By Ink. (2011). [Entrevista a un tatuador]. Bound By Ink, (6). [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-bound",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Bound_By_Ink_Issue_06_2011",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ita-2011-10",
+   "apa": "International Tattoo Art. (2011, octubre). [Perfil de un tatuador]. International Tattoo Art. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-10",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-deep-2011-12",
+   "apa": "Skin Deep. (2011, diciembre). [Perfil de un tatuador]. Skin Deep. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2011-12",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1444,15 +1511,14 @@
    "id": "ilustrativo/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo leído por el canon es del 10 de febrero de 2016: Inked llama «illustrative blackwork» a los tatuajes de Sean from Texas. No es el origen del nombre.",
+   "texto": "El uso fechado más antiguo leído por el canon es de diciembre de 2007: Prick habla del «bold and illustrative tattoo style» de un tatuador de Decatur (Georgia). No es el origen del nombre.",
    "origen": "publicada",
    "citas": [
     {
-     "fuente": "src:inked-2016-sean",
+     "fuente": "src:prick-2007",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "frase «some of the most basic illustrative blackwork»; leída para la ficha Fine Line",
-     "interesada": false
+     "localizador": "perfil del estudio Ink & Dagger"
     }
    ],
    "marca_ficha": "⚠️"
@@ -2820,6 +2886,59 @@
     }
    ],
    "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/064",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 2011 varios tatuadores llaman «illustrative» a su propio estilo en tres revistas distintas: Bound By Ink, International Tattoo Art y Skin Deep.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:bound-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista, pregunta por el estilo"
+    },
+    {
+     "fuente": "src:ita-2011-10",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil, párrafo sobre su estilo"
+    },
+    {
+     "fuente": "src:skin-deep-2011-12",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil, párrafo sobre su estilo"
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "ilustrativo/af/065",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El 10 de febrero de 2016, Inked llama «illustrative blackwork» a los tatuajes de Sean from Texas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:inked-2016-sean",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "titular y texto"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ilustrativo/af/066",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, «illustrative» no sale en ninguno de los 16 números leídos de 1986 a 2005; sí en 19 de 128 de 2010 a 2012 y en 8 de 15 de 2013 a 2016.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
   }
  ]
 }

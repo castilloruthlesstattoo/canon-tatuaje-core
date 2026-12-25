@@ -1,7 +1,7 @@
 # NEW SCHOOL (New school / New skool)
 
 **Estado:** aprobada por delegación
-**Versión:** v4 · 2026-12-25
+**Versión:** v5 · 2026-12-25
 **Nivel de verificación:** nombre e historia, medio-bajo · referentes y rasgos visuales, medio · técnica y números, bajo · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -33,14 +33,15 @@
 
 **El nombre**
 - Fuera de las revistas del sector lo usan un museo (Royal Ontario Museum, 2016), una revista local (*Orlando Magazine*, 2015) y dos tesis (Martin, 2018; McDade, 2021) ✅.
-- Uso fechado más antiguo leído: agosto de 2006, en la reseña de un cliente de California ⚠️. No es el origen. *The Body Art Book* (Miller, 1997) lo trataría antes; no se ha podido leer 🔎. Un glosario de aficionados (1997; versión de 2002) define siete estilos y no lo incluye ⚠️.
+- Lo más antiguo leído: *The Body Art Book* (Miller, 1997), que habla de mezcla de estilos, más color y una revolución «not only in style» ⚠️. Lo recogen dos libros académicos, de 2000 y 2004 ✅; *Tattoo* lo da como estilo en 2003 ⚠️. Un glosario de aficionados (versión de 2002) no lo incluye ⚠️.
 - Tiene un sentido amplio: trabajo libre y a medida que se aparta del old school, con o sin aspecto de dibujo animado ✅ (Fox News, 2017; Flame Tree).
-- Hoy es también una especialidad con la que el tatuador se presenta ✅ y una categoría de concurso, «New School/Cartoon», en Orlando 2025 ⚠️.
+- Hoy es especialidad del tatuador ✅ y categoría de concurso, «New School/Cartoon», en Orlando 2025 ⚠️.
 
 **Cuándo y dónde**
 - Se populariza en los años 90 ✅.
-- El arranque se discute, y nadie aporta documentos: California, entre finales de los 70 y primeros 80, según *Inked* ⚠️≠; Estados Unidos, a finales de los 80, según iNKPPL ⚠️≠. Tattoodo recoge dos posturas: años 70 y años 90 ⚠️.
-- No se ha localizado estudio académico propio 🔎; lo tratan de pasada dos tesis y un artículo ✅.
+- El arranque se discute, y nadie aporta documentos: California, entre finales de los 70 y primeros 80, según *Inked* ⚠️≠; Estados Unidos, a finales de los 80, según *The Tattoo Bible* (2011) e iNKPPL 📰≠. Tattoodo recoge dos posturas: años 70 y años 90 ⚠️.
+- Sin estudio académico propio 🔎.
+- **La ola de los 90,** según el director de *International Tattoo Art*: color, humor y exageración; tostadas y tazas de café, y el sagrado corazón vuelto chuleta (Pfouts, 2011) ⚠️.
 
 **De dónde bebe**
 - Cómic, grafiti, dibujo animado y anime ✅. Hip-hop, según Fox News e iNKPPL ✅.
@@ -128,7 +129,7 @@ El riesgo propio de este estilo son los **personajes ajenos**.
 ## 7. VACÍOS DE INVESTIGACIÓN
 
 - Quién puso el nombre y quién empezó: sin prueba independiente.
-- Sin leer: Wilton (1991), Miller (1997), Reardon (2008), DeMello (2014) y las revistas de los años 90.
+- Sin leer: Wilton (1991), Reardon (2008), DeMello (2014) y las revistas de 1990 a 1996.
 - Subida, bajada o regreso del estilo: ninguna fuente lo mide.
 
 ---
@@ -182,3 +183,13 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 - Teshima-Miller, L. (1997; versión de 31-05-2002). rec.arts.bodyart: Tattoo FAQ 2/9 — Getting a tattoo (S. Schwarz, mant.). faqs.org. http://www.faqs.org/faqs/bodyart/tattoo-faq/part2/ [P]
 - Zarvsky, O. (2018, 12 de diciembre). Tatuajes new school de colores brillantes por Victor Chil. iNKPPL Tattoo Magazine. https://inkppl.com/es/magazine/tattoos/tatuajes-new-school-brillantes-de-victor-chil [P]
 - Hyperspace Studios. (s. f.). Guy Aitchison: Color tattoo artist. https://hyperspacestudios.com/tattoo-artists/guy-aitchison~b62670c2-4b4d-4d69-ae4c-7df42b4b2883 [C · P · interesada]
+
+**Revistas y libros añadidos en la 2.2.0**
+- Adler, P. A., y Adler, P. (Eds.). (2000). Constructions of deviance: Social power, context, and interaction (3.ª ed.). Wadsworth. [Capítulo sobre tatuadores; autor sin confirmar]. https://archive.org/details/constructionsofd0003unse [E]
+- MacKendrick, K. (2004). Word made skin: Figuring language at the surface of flesh. Fordham University Press. https://archive.org/details/wordmadeskinfigu0000mack [E]
+- Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2003-05 [P]
+- Oberosler, D. (2005, agosto). [Perfil de un tatuador]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_2005.08 [P]
+- Prick. (2007, diciembre). [Entrevista a un tatuador de Denver y perfil del estudio Ink & Dagger]. Prick. [Copia digital en Internet Archive]. https://archive.org/details/Prick_Magazine_2007-12 [P]
+- Skin Deep. (2010, julio). [Crónica de la convención de San José, California]. Skin Deep, (186). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2010-07 [P]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
+- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]

@@ -1,6 +1,6 @@
 # NEOTRADICIONAL (Neo-traditional / Neo-trad)
 
-**Estado:** aprobada por delegación. **Versión:** v6, 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v7, 2026-12-25
 **Nivel de verificación:** nombre y procedencia, medio; quién y cuándo, bajo; rasgos visuales, medio; referentes, medio-bajo; números, bajo; ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -33,9 +33,8 @@
 
 **El nombre**
 - Fuera de las revistas del sector lo usan un artículo revisado por pares (Force, 2022) y dos tesis (Martin, 2018; McDade, 2021) ✅, y cada uno define otra cosa. También tatuadores que se presentan así 📰 y concursos: Cracovia 2017 y Orlando 2025 📰; Villain Arts no lo tiene ⚠️.
-- Uso fechado más antiguo leído: abril de 2011, entrevista de un blog a Jim Sylvia ⚠️. No es el origen. Una lista de tatuadores de 2007 ya dice «new school» y no «neo-traditional» ⚠️. En 2015 está en el título de un libro ⚠️.
+- Uso fechado más antiguo leído: diciembre de 2008, un estudio de Nashville, en *Prick* ⚠️. No es el origen. En revistas en inglés casi no sale antes de 2010; está en 13 de 128 números de 2010 a 2012 y en 8 de 15 de 2013 a 2016 📏. En 2015 titula un libro ⚠️.
 - Tiene un sentido amplio: Martin llama así al *old school* de hoy, con menos *flash*, más trabajo a medida, línea más precisa y color más vivo ⚠️. Lo cree más académico que de taller ⚠️≠. Force vio a los tatuadores reacios a las viejas etiquetas ⚠️.
-- Lodder (2015), que estudia la vuelta del tradicional, no usa el nombre ⚠️.
 
 **De dónde sale**
 - Parte del tradicional americano y lo amplía ✅. Force distingue dos continuaciones: el *New American Traditional*, de línea gruesa, cientos de tonos y cualquier tema, y el neotradicional, de retratos vivos y realistas ⚠️. Este canon reúne bajo un nombre lo que él separa en dos.
@@ -216,3 +215,7 @@ Las cabezas de mujer con tocado pueden caer en el tópico de un pueblo real (git
 - Tattoo Life Crew. (2022, 26 de abril). The riveting imagery of the neo traditional tattoo style. Tattoo Life. https://www.tattoolife.com/the-riveting-imagery-of-the-neo-traditional-tattoo-style/ [P]
 - Tattoodo. (s. f.). Neo-traditional [Guía de estilos]. https://www.tattoodo.com/guides/styles/neo-traditional [P]
 - Things&Ink. (2017, 6 de abril). #100hands NMMC. https://www.th-ink.co.uk/?p=15383 [P] · *interesada*
+
+**Revistas y libros añadidos en la 2.2.0**
+- Prick. (2008, diciembre). [Entrevista al estudio Kustom Thrills, de Nashville]. Prick, 24. [Copia digital en Internet Archive]. https://archive.org/details/Prick_Magazine_2008-12 [P]
+- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]

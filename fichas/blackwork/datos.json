@@ -12,7 +12,7 @@
  ],
  "clase": "familia",
  "familia": "negro",
- "version_ficha": "v6",
+ "version_ficha": "v7",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio (movimiento de los 80, medio-alto; tradiciones vivas, medio; blackwork actual, bajo)",
@@ -50,9 +50,12 @@
   ]
  },
  "etiqueta": {
-  "texto": "«Blackwork»: tatuaje solo en negro; la definición fechada más antigua que hemos leído es de 2009 (Marisa Kakoulas). «New Tribalism»: título del n.º 1 de Tattootime (Don Ed Hardy, 1982). «Neotribal» es solo alias de búsqueda; «tribal» no se usa como nombre de estilo.",
+  "texto": "«Blackwork»: tatuaje solo en negro. La palabra ha cambiado de sentido: en 1986 nombraba el negro y gris de cárcel, de aguja única; en 2002 ya va aparte del black and gray. «New Tribalism»: título del n.º 1 de Tattootime (Don Ed Hardy, 1982). «Neotribal» es solo alias de búsqueda; «tribal» no se usa como nombre de estilo.",
   "af": [
    "blackwork/af/001",
+   "blackwork/af/066",
+   "blackwork/af/069",
+   "blackwork/af/070",
    "blackwork/af/002",
    "blackwork/af/003",
    "blackwork/af/005",
@@ -102,6 +105,15 @@
    ]
   },
   {
+   "visible": "verano de 1986",
+   "inicio": 1986,
+   "fin": 1986,
+   "hecho": "Tattoo llama «blackwork» al negro y gris de cárcel, con aguja única.",
+   "af": [
+    "blackwork/af/066"
+   ]
+  },
+  {
    "visible": "finales de los 80 a principios de los 90",
    "inicio": 1987,
    "fin": 1993,
@@ -142,6 +154,15 @@
    ]
   },
   {
+   "visible": "1994",
+   "inicio": 1994,
+   "fin": 1994,
+   "hecho": "El «tribal» es lo más pedido en Estados Unidos, según recordaba Tattoo.",
+   "af": [
+    "blackwork/af/071"
+   ]
+  },
+  {
    "visible": "principios de los 2000",
    "inicio": 2000,
    "fin": 2004,
@@ -152,6 +173,15 @@
    ]
   },
   {
+   "visible": "mayo de 2002",
+   "inicio": 2002,
+   "fin": 2002,
+   "hecho": "International Tattoo Art ya separa «black and gray» y «blackwork».",
+   "af": [
+    "blackwork/af/069"
+   ]
+  },
+  {
    "visible": "2009",
    "inicio": 2009,
    "fin": 2009,
@@ -159,6 +189,15 @@
    "ambito": "general",
    "af": [
     "blackwork/af/002"
+   ]
+  },
+  {
+   "visible": "mayo de 2012",
+   "inicio": 2012,
+   "fin": 2012,
+   "hecho": "Skin Deep explica por qué dice «blackwork» en lugar de «tribal».",
+   "af": [
+    "blackwork/af/070"
    ]
   },
   {
@@ -941,7 +980,7 @@
   ]
  },
  "vacios": [
-  "Origen del término «blackwork» en el tatuaje: la definición fechada más antigua que hemos leído es de 2009.",
+  "Cuándo pasa «blackwork» a su sentido actual: en lo leído, 1986 y 1988 son el negro y gris de cárcel, 1998 vale para las dos cosas y 2002 ya las separa.",
   "Origen del blackout: las fuentes discrepan y ninguna es académica.",
   "Tatuaje occidental en negro anterior a 1977: hay una cita académica (Rubin, 1988, por Lodder) y un pie de foto de hacia 1964, pero ninguna pieza descrita.",
   "Tattootime n.º 1, Modern Primitives, Rubin (1988), Thomas, Cole y Douglas (2005) y Lodder (2024) no se han leído; ningún ✅ depende de ellos.",
@@ -1557,6 +1596,126 @@
    "idioma": "en",
    "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:power-1986",
+   "apa": "Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
+   "anio": 1986,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_05_1986",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1988",
+   "apa": "Tattoo. (1988, primavera). [Cartas de lectores y pies de foto]. Tattoo, (11). [Copia digital en Internet Archive].",
+   "anio": 1988,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_11_1988",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1998-la",
+   "apa": "Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/los-angeles-98",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-ink-1998",
+   "apa": "Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_1998.07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-2001-dave",
+   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "anio": 2001,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2001-07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ita-2002",
+   "apa": "International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive].",
+   "anio": 2002,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/international-tattoo-art-2002-05-may",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:prick-2010",
+   "apa": "Prick. (2010, febrero). [Reseña de Black Tattoo Art, de M. Kakoulas]. Prick, 10(2). [Copia digital en Internet Archive].",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-prick",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Volume_10_Issue_2",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-deep-2012-05",
+   "apa": "Skin Deep. (2012, mayo). Style counsel. Skin Deep, (210). [Copia digital en Internet Archive].",
+   "anio": 2012,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2012-05",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-deep-2012-verano",
+   "apa": "Skin Deep. (2012, verano). [Entrevista a un tatuador de The Circle, Londres]. Skin Deep. [Copia digital en Internet Archive].",
+   "anio": 2012,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2012_Summer",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1595,7 +1754,7 @@
    "id": "blackwork/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "La definición fechada más antigua de «blackwork» que hemos leído es de Marisa Kakoulas, en Boing Boing, el 18 de diciembre de 2009.",
+   "texto": "La definición fechada más antigua de «blackwork» en su sentido actual que hemos leído es de Marisa Kakoulas, en Boing Boing, el 18 de diciembre de 2009.",
    "origen": "publicada",
    "citas": [
     {
@@ -2839,6 +2998,171 @@
     }
    ],
    "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/066",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En el verano de 1986, la revista Tattoo llama «blackwork» a un estilo nuevo, nacido en las subculturas «outlaw» del oeste de Estados Unidos y en la cárcel: sin color, con aguja única y medios tonos, en busca de realismo. No es el blackwork de hoy.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:power-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 70–73, artículo completo"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/067",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En la primavera de 1988, un lector escribe a Tattoo que el blackwork ha superado su mala fama de tatuaje de cárcel y que vuelve a su origen «primitivo».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1988",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cartas, «Blackwork»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/068",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1998 la palabra vale para dos cosas: un suplemento de Tattoo habla de una espalda de «blackwork done in photo-realistic style», y Skin & Ink pregunta en Hawái por un «black work» de aire polinesio.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1998-la",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "texto sobre Dawei Zhang"
+    },
+    {
+     "fuente": "src:skin-ink-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista a Igor Mortis"
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "blackwork/af/069",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En mayo de 2002, International Tattoo Art nombra por separado «black and gray» y «blackwork» entre los estilos de una convención en Auckland.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ita-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "crónica de Auckland"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/070",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En mayo de 2012, un ensayo de Skin Deep explica que se dice «blackwork» en lugar de «tribal» para reconocer que el patrón y la línea los llevan ya personas sin tribu.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skin-deep-2012-05",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«Style counsel»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/071",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En los años 90 el «tribal» fue la gran moda del tatuaje en Estados Unidos: Tattoo lo pone en cabeza en 1994, y el director de International Tattoo Art lo recuerda como la primera de las olas de la década.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-2001-dave",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 63"
+    },
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial"
+    }
+   ],
+   "marca_ficha": "📰"
+  },
+  {
+   "id": "blackwork/af/072",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda dos «reyes» del «tribal»: Leo Zulueta, más cerca del Pacífico Sur, y Jonathan Shaw, de Nueva York, más agresivo y afilado. Antes, Cliff Raven ya hacía piezas negras grandes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/073",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Un tatuador entrevistado en 2012 por Skin Deep atribuye a Yann Black el arranque, unos quince años antes, del blackwork gráfico y pesado.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skin-deep-2012-verano",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista a un tatuador de The Circle"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/074",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Black Tattoo Art, de Marisa Kakoulas (2009), se reparte en cinco capítulos: neotribal, dotwork, art brut, vuelta de lo tradicional y tailandés o budista.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:prick-2010",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reseña del libro"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/075",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, «blackwork» sale en 4 de los 5 números leídos de 1986 a 1989, en 7 de 11 de 1997 a 2005 y en 16 de 128 de 2010 a 2012.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
   }
  ]
 }

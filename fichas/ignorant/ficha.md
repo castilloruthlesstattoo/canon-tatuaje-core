@@ -1,7 +1,7 @@
 # IGNORANT (Ignorant style)
 
 **Estado:** aprobada por delegación
-**Versión:** v3 · 2026-12-25
+**Versión:** v4 · 2026-12-25
 **Nivel de verificación:** nombre, medio · historia, medio-bajo · referentes, bajo · rasgos visuales, medio · técnica y números, bajo · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.

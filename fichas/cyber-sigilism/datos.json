@@ -14,7 +14,7 @@
  ],
  "clase": "estilo",
  "familia": "negro",
- "version_ficha": "v4",
+ "version_ficha": "v5",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio",
@@ -64,7 +64,8 @@
    "cyber-sigilism/af/067",
    "cyber-sigilism/af/002",
    "cyber-sigilism/af/005",
-   "cyber-sigilism/af/006"
+   "cyber-sigilism/af/006",
+   "cyber-sigilism/af/069"
   ]
  },
  "cronologia": [
@@ -2554,6 +2555,15 @@
     }
    ],
    "marca_ficha": "⚠️≠"
+  },
+  {
+   "id": "cyber-sigilism/af/069",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El nombre «cyber sigilism» no aparece en ninguno de los 169 números de revistas de tatuaje en inglés, de 1986 a 2016, que ha contado el canon.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
   }
  ]
 }

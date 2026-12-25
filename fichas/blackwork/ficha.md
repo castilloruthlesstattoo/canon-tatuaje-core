@@ -1,6 +1,6 @@
 # BLACKWORK (Blackwork)
 
-**Estado:** aprobada por delegación · **Versión:** v6 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v7 · 2026-12-25
 **Nivel de verificación:** movimiento de los 80, medio-alto; tradiciones vivas, medio; blackwork actual, bajo; técnica, medio-bajo; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -20,29 +20,29 @@
 
 ## 1. HISTORIA Y MAESTROS
 ### El nombre
-- **«Blackwork»**: tatuaje solo en tinta negra ✅. Definición más antigua leída: Marisa Kakoulas (*Boing Boing*, 2009) ⚠️.
-- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman, que propone «neo-blackwork» ⚠️, y Aingelblood, que tatúa en Los Ángeles ✅.
+- **«Blackwork»**: tatuaje solo en tinta negra ✅. **Ha cambiado de sentido:** en 1986 era el negro y gris de cárcel, de aguja única y aire realista (*Tattoo*, n.º 5) ⚠️; en 2002 ya va aparte del *black and gray* ⚠️; en 2012, *Skin Deep* lo pone en lugar de «tribal» ⚠️.
+- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman y Aingelblood, de Los Ángeles ✅.
 
 ### A. Tradiciones vivas: no son subestilos
 Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no se ofrecen.
-- **Tatau samoano:** el maestro Su'a Tavui Pasina Iosefo Ah Ken lo practicaba en Auckland en 1982, el año de *Tattootime* (foto en Te Papa) ✅.
+- **Tatau samoano:** el maestro Su'a Tavui Pasina Iosefo Ah Ken lo practicaba en Auckland en 1982 ✅.
 - **Tā moko māori:** dos portadores entrevistados por un equipo māori (Rua, 1999) hablan de identidad y de llevar consigo a sus antepasados ⚠️.
 - **Tatuaje iban (Borneo):** el *bunga terung* acompaña la edad adulta o el viaje iniciático, según la región ✅.
 - **Batek ilubo y batok butbut (Kalinga, Filipinas):** valentía, estatus, protección, belleza, según Salvador-Amores (2002) y *Atlas Obscura* (2018) ✅. Whang-Od practica el segundo ✅.
 - Las normas cambian de un pueblo a otro y las fija cada comunidad: pregunta a un practicante.
 
 ### B. El movimiento de los 80: «New Tribalism»
-- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Don Ed Hardy ✅. Va entre comillas y con fecha.
+- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Don Ed Hardy ✅.
 - **Qué fue:** una reelaboración occidental, no tatuaje tradicional auténtico ✅. Según Matt Lodder, Hardy nombró en broma una mezcla de blackwork de inspiración antropológica y diseño gráfico ⚠️.
-- **Raíces:** EE. UU., finales de los 70 ⚠️. Rubin (1988), citado por Lodder, ve estilos «tribales» en la vanguardia estadounidense desde los 50 ⚠️.
-- **Leo Zulueta:** pionero y divulgador reconocido ✅, nacido en Hawái en una familia filipina ⚠️. Animado por Hardy, partió de diseños de Borneo, entre otros ✅. Creaba dibujos propios; ve una falta de respeto en copiar exactamente los tradicionales sin relación personal con esas culturas ⚠️.
-- ***Tattootime* n.º 1:** tatuaje de Borneo y Samoa ✅, y de Nueva Zelanda ⚠️; un texto de Cliff Raven sobre el negro geométrico ⚠️.
-- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, entre finales de los 80 y principios de los 90 ⚠️; moda y cine, 1994–1996; burla a principios de los 2000; regreso hacia 2023 ⚠️.
+- **Raíces:** EE. UU., finales de los 70 ⚠️; Rubin (1988), según Lodder, las ve desde los 50 ⚠️.
+- **Leo Zulueta:** pionero y divulgador reconocido ✅, nacido en Hawái en una familia filipina ⚠️. Animado por Hardy, partió de diseños de Borneo, entre otros ✅. Creaba dibujos propios: copiar los tradicionales sin relación con esas culturas le parece una falta de respeto ⚠️.
+- ***Tattootime* n.º 1:** Borneo y Samoa ✅, Nueva Zelanda ⚠️; Cliff Raven, sobre el negro geométrico ⚠️.
+- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, hacia 1990 ⚠️; gran moda en EE. UU. en los 90 📰 (Zulueta y el neoyorquino Jonathan Shaw, más afilado ⚠️); cine, 1994–1996; burla a principios de los 2000; regreso hacia 2023 ⚠️.
 
 ### C. Blackwork actual
-- **Paraguas** de frontera borrosa: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía incluye la geometría, el grabado y la letra; un concurso juzga aparte los dos primeros 📰.
-- **Alex Binnie:** Into You, Londres, desde 1993 ✅≠ (McDade dice 1990). El V&A conserva su portafolio de 2001, con elementos japoneses, «tribales» y occidentales ✅.
-- **Thomas Hooper:** ornamento, geometría e imaginería oriental, según sus entrevistas 📰.
+- **Paraguas** de frontera borrosa: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía, geometría, grabado y letra; un concurso juzga aparte los dos primeros 📰.
+- **Alex Binnie:** Into You, Londres, desde 1993 ✅≠ (McDade dice 1990). El V&A conserva su portafolio de 2001 ✅.
+- **Thomas Hooper:** ornamento, geometría e imaginería oriental 📰. **Yann Black:** negro gráfico y pesado, desde hacia 1997 según un colega ⚠️.
 - **Blackout (formato):** la prensa de 2016 lo presentó como alternativa al láser ✅ y asocia su popularización a Chester Lee, de Singapur ✅. Hay quien lo ve insensible con las personas negras ⚠️.
 
 ## 2. PRINCIPIOS TÉCNICOS
@@ -50,8 +50,8 @@ Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no 
 - **Color:** solo negro ✅; la piel actúa de segundo color 🛠.
 - **Sombreado:** sin gris ni degradado suave 📰; relleno saturado y uniforme 🛠. El **dotwork (técnica)** construye la imagen con puntos ⚠️; el grabado, con trama de líneas 🛠.
 - **Composición:** en «New Tribalism», formas abstractas que acompañan y realzan el cuerpo ⚠️. En piel oscura, Christopher Mensah pide diseños mayores y cuidado con los queloides ⚠️.
-- **Negro sólido, antes de tatuar** 🛠: qué agrupación y cuántas pasadas; cuánto descanso entre sesiones; cómo curará. Tapar un tatuaje anterior es uno de sus usos más comunes 🛠.
-- **Motivos:** los significados documentados pertenecen a sus culturas (apartado A). A las formas abstractas el canon no les asigna ninguno 🛠. Mandalas: ver Ornamental/Mandala.
+- **Negro sólido, antes de tatuar** 🛠: qué agrupación y cuántas pasadas; cuánto descanso entre sesiones; cómo curará. Se usa mucho para tapar 🛠.
+- **Motivos:** los significados documentados pertenecen a sus culturas (apartado A). A las formas abstractas el canon no les asigna ninguno 🛠.
 
 ## 3. NORMAS
 > Orientan; nunca sirven para rechazar un diseño.
@@ -104,7 +104,7 @@ Ninguna fuente localizada da cifras de estilo.
 - No es asesoramiento legal.
 
 ## 7. VACÍOS DE INVESTIGACIÓN
-- Origen del término «blackwork» y del blackout.
+- Cuándo pasa «blackwork» a su sentido actual, y origen del blackout.
 - Tatuaje occidental en negro anterior a 1977: indicios, ninguna pieza descrita.
 - Sin leer: *Tattootime* n.º 1, *Modern Primitives*, Rubin (1988), Thomas et al. (2005), Lodder (2024). Ningún ✅ depende de ellos.
 - Blackwork actual: solo una fila en la tesis de McDade.
@@ -180,3 +180,15 @@ Clase: **A** académica, oficial o de museo; **B** autor identificado en medio a
 - Waitangi Tribunal. (2011, 2 de julio). Ko Aotearoa Tēnei: Report on the Wai 262 claim released [Comunicado]. [A · pasajes] [Enlace](https://waitangitribunal.govt.nz/news/ko-aotearoa-tenei-report-on-the-wai-262-claim-released/)
 - Weiss, D. C. (2011, 22 de junio). Copyright dispute over tattoo in Hangover II is settled. ABA Journal. [B · pasajes] [Enlace](https://www.abajournal.com/news/article/copyright_dispute_over_tattoo_in_hangover_ii_is_settled)
 - Whitmill v. Warner Bros. Entertainment Inc., n.º 4:11-cv-00752 (E. D. Mo., 2011) [Registro del caso en Justia Dockets]. [A · pasajes] [Enlace](https://dockets.justia.com/docket/missouri/moedce/4:2011cv00752/113287)
+
+**Revistas y libros añadidos en la 2.2.0**
+- Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
+- Tattoo. (1988, primavera). [Cartas de lectores y pies de foto]. Tattoo, (11). [Copia digital en Internet Archive]. https://archive.org/details/tattoo_11_1988 [P]
+- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [P]
+- Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
+- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [P]
+- International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/international-tattoo-art-2002-05-may [P]
+- Prick. (2010, febrero). [Reseña de Black Tattoo Art, de M. Kakoulas]. Prick, 10(2). [Copia digital en Internet Archive]. https://archive.org/details/Volume_10_Issue_2 [P]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
+- Skin Deep. (2012, mayo). Style counsel. Skin Deep, (210). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012-05 [P]
+- Skin Deep. (2012, verano). [Entrevista a un tatuador de The Circle, Londres]. Skin Deep. [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012_Summer [P]

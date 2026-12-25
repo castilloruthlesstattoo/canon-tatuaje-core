@@ -1,5 +1,5 @@
 {
- "version": "2.1.0",
+ "version": "2.2.0",
  "fecha": "2026-12-25",
  "clases": {
   "A": "documento u objeto de época, ley, patente, registro, academia, catálogo de museo o archivo",
@@ -156,6 +156,22 @@
    "lectura": "parcial",
    "estilos": [
     "gotico-blackletter"
+   ]
+  },
+  {
+   "id": "src:adler-2000",
+   "apa": "Adler, P. A., y Adler, P. (Eds.). (2000). Constructions of deviance: Social power, context, and interaction (3.ª ed.). Wadsworth. [Capítulo sobre tatuadores; autor sin confirmar].",
+   "anio": 2000,
+   "clase": "A",
+   "motivo_clase": "manual universitario de sociología; solo extracto del buscador",
+   "grupo": "adler",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://archive.org/details/constructionsofd0003unse",
+   "acceso": "2026-12-25",
+   "lectura": "extracto",
+   "estilos": [
+    "new-school"
    ]
   },
   {
@@ -1066,6 +1082,22 @@
    "lectura": "extracto",
    "estilos": [
     "japones"
+   ]
+  },
+  {
+   "id": "src:bound-2011",
+   "apa": "Bound By Ink. (2011). [Entrevista a un tatuador]. Bound By Ink, (6). [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-bound",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Bound_By_Ink_Issue_06_2011",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "ilustrativo"
    ]
   },
   {
@@ -3818,6 +3850,39 @@
    ]
   },
   {
+   "id": "src:ita-2002",
+   "apa": "International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive].",
+   "anio": 2002,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/international-tattoo-art-2002-05-may",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork",
+    "chicano"
+   ]
+  },
+  {
+   "id": "src:ita-2011-10",
+   "apa": "International Tattoo Art. (2011, octubre). [Perfil de un tatuador]. International Tattoo Art. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-10",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "ilustrativo"
+   ]
+  },
+  {
    "id": "src:iyengar-2015",
    "apa": "Iyengar, R. (2015, 20 de octubre). [Un australiano, increpado en Bangalore por un tatuaje de una diosa hindú]. TIME.",
    "anio": 2015,
@@ -4921,6 +4986,22 @@
    ]
   },
   {
+   "id": "src:mackendrick-2004",
+   "apa": "MacKendrick, K. (2004). Word made skin: Figuring language at the surface of flesh. Fordham University Press.",
+   "anio": 2004,
+   "clase": "A",
+   "motivo_clase": "editorial universitaria; solo extracto del buscador",
+   "grupo": "mackendrick",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://archive.org/details/wordmadeskinfigu0000mack",
+   "acceso": "2026-12-25",
+   "lectura": "extracto",
+   "estilos": [
+    "new-school"
+   ]
+  },
+  {
    "id": "src:mad-2014",
    "apa": "Museum of Arts and Design. (2014, 18 de septiembre). Innovation in tattoo with Amanda Wachob [Demostración].",
    "anio": 2014,
@@ -5569,6 +5650,23 @@
    ]
   },
   {
+   "id": "src:michaels-2003",
+   "apa": "Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive].",
+   "anio": 2003,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2003-05",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "new-school",
+    "biomecanico"
+   ]
+  },
+  {
    "id": "src:microsoft-sf-old-english",
    "apa": "Microsoft. (s. f.). Old English Text MT font family. Microsoft Learn.",
    "anio": null,
@@ -5624,14 +5722,15 @@
    "apa": "Miller, J.-C. (1997). The body art book: A complete, illustrated guide to tattoos, piercings, and other body modifications. Berkley Books. ISBN 0-425-15985-X.",
    "anio": 1997,
    "clase": "B",
-   "motivo_clase": "editorial generalista; no leído, solo ficha de Internet Archive",
+   "motivo_clase": "editorial generalista; leído en extractos del buscador de Internet Archive, en la tirada de octubre de 1999",
    "grupo": "miller",
    "tipo": "libro",
    "idioma": "en",
    "url": "https://archive.org/details/isbn_9780425159859/page/61",
    "acceso": "2026-12-25",
-   "lectura": "catalogo",
+   "lectura": "extracto",
    "estilos": [
+    "fine-line",
     "new-school"
    ]
   },
@@ -6332,6 +6431,7 @@
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
+    "chicano",
     "gotico-blackletter"
    ]
   },
@@ -6752,6 +6852,29 @@
    ]
   },
   {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "tradicional-americano",
+    "blackwork",
+    "chicano",
+    "gotico-blackletter",
+    "fine-line",
+    "realismo",
+    "new-school",
+    "biomecanico"
+   ]
+  },
+  {
    "id": "src:phillips-1999",
    "apa": "Phillips, S. A. (1999). Wallbangin’: Graffiti and gangs in L.A. University of Chicago Press. (Extracto de las pp. 95–99 y 117–119).",
    "anio": 1999,
@@ -6851,6 +6974,24 @@
    ]
   },
   {
+   "id": "src:power-1986",
+   "apa": "Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
+   "anio": 1986,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_05_1986",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork",
+    "chicano",
+    "realismo"
+   ]
+  },
+  {
    "id": "src:preston-2018",
    "apa": "Preston, D. (2018, 18 de octubre). 75 killer new school tattoos by some of the world’s best artists. Inked.",
    "anio": 2018,
@@ -6884,6 +7025,55 @@
     "realismo",
     "new-school",
     "ilustrativo"
+   ]
+  },
+  {
+   "id": "src:prick-2007",
+   "apa": "Prick. (2007, diciembre). [Entrevista a un tatuador de Denver y perfil del estudio Ink & Dagger]. Prick. [Copia digital en Internet Archive].",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-prick",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Prick_Magazine_2007-12",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "new-school",
+    "ilustrativo"
+   ]
+  },
+  {
+   "id": "src:prick-2008",
+   "apa": "Prick. (2008, diciembre). [Entrevista al estudio Kustom Thrills, de Nashville]. Prick, 24. [Copia digital en Internet Archive].",
+   "anio": 2008,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-prick",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Prick_Magazine_2008-12",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "neotradicional"
+   ]
+  },
+  {
+   "id": "src:prick-2010",
+   "apa": "Prick. (2010, febrero). [Reseña de Black Tattoo Art, de M. Kakoulas]. Prick, 10(2). [Copia digital en Internet Archive].",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-prick",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Volume_10_Issue_2",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
    ]
   },
   {
@@ -7015,6 +7205,22 @@
    "lectura": "catalogo",
    "estilos": [
     "new-school"
+   ]
+  },
+  {
+   "id": "src:rees-sf",
+   "apa": "Rees, M. (s. f.). Identity and authenticity: A figurational exploration of tattooing practices in twenty-first century Britain [Tesis doctoral, University of Kent].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral de sociología",
+   "grupo": "rees",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://kar.kent.ac.uk/id/document/32014",
+   "acceso": "2026-12-25",
+   "lectura": "extracto",
+   "estilos": [
+    "fine-line"
    ]
   },
   {
@@ -7872,6 +8078,136 @@
    ]
   },
   {
+   "id": "src:skin-deep-2010-07",
+   "apa": "Skin Deep. (2010, julio). [Crónica de la convención de San José, California]. Skin Deep, (186). [Copia digital en Internet Archive].",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2010-07",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "new-school"
+   ]
+  },
+  {
+   "id": "src:skin-deep-2010-10",
+   "apa": "Skin Deep. (2010, octubre). Buena Vista Tattoo Club [Entrevista a S. Pfaff y V. Merschky]. Skin Deep, 20. [Copia digital en Internet Archive].",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "revista del sector; hablan los propios autores",
+   "grupo": "buena-vista",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2010-10",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "trash-polka"
+   ]
+  },
+  {
+   "id": "src:skin-deep-2011-12",
+   "apa": "Skin Deep. (2011, diciembre). [Perfil de un tatuador]. Skin Deep. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2011-12",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "ilustrativo"
+   ]
+  },
+  {
+   "id": "src:skin-deep-2012-03",
+   "apa": "Skin Deep. (2012, marzo). Berlin tattoo convention. Skin Deep, (208). [Copia digital en Internet Archive].",
+   "anio": 2012,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2012-03",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "ornamental-mandala"
+   ]
+  },
+  {
+   "id": "src:skin-deep-2012-05",
+   "apa": "Skin Deep. (2012, mayo). Style counsel. Skin Deep, (210). [Copia digital en Internet Archive].",
+   "anio": 2012,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2012-05",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
+   ]
+  },
+  {
+   "id": "src:skin-deep-2012-verano",
+   "apa": "Skin Deep. (2012, verano). [Entrevista a un tatuador de The Circle, Londres]. Skin Deep. [Copia digital en Internet Archive].",
+   "anio": 2012,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2012_Summer",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
+   ]
+  },
+  {
+   "id": "src:skin-ink-1998",
+   "apa": "Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_1998.07",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork",
+    "gotico-blackletter",
+    "realismo"
+   ]
+  },
+  {
+   "id": "src:skin-ink-2005",
+   "apa": "Oberosler, D. (2005, agosto). [Perfil de un tatuador]. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 2005,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_2005.08",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "new-school"
+   ]
+  },
+  {
    "id": "src:skutlin-2019",
    "apa": "Skutlin, J. M. (2019). Fashioning tattooed bodies: An exploration of Japan's tattoo stigma. Asia Pacific Perspectives, 16(1), 4–33.",
    "anio": 2019,
@@ -8319,6 +8655,127 @@
    "lectura": "parcial",
    "estilos": [
     "cyber-sigilism"
+   ]
+  },
+  {
+   "id": "src:tattoo-1986-anuncios",
+   "apa": "Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive].",
+   "anio": 1986,
+   "clase": "C",
+   "motivo_clase": "anuncios de estudios en una revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_05_1986",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "fine-line",
+    "realismo"
+   ]
+  },
+  {
+   "id": "src:tattoo-1988",
+   "apa": "Tattoo. (1988, primavera). [Cartas de lectores y pies de foto]. Tattoo, (11). [Copia digital en Internet Archive].",
+   "anio": 1988,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_11_1988",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
+   ]
+  },
+  {
+   "id": "src:tattoo-1997-frisco",
+   "apa": "Tattoo. (1997). Frisco Ink [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive].",
+   "anio": 1997,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/frisco-ink",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "realismo"
+   ]
+  },
+  {
+   "id": "src:tattoo-1997-inkslingers",
+   "apa": "Tattoo. (1997). Inkslinger’s Ball [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive].",
+   "anio": 1997,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/inkslingers-ball",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "realismo"
+   ]
+  },
+  {
+   "id": "src:tattoo-1998-la",
+   "apa": "Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/los-angeles-98",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "tradicional-americano",
+    "blackwork",
+    "realismo"
+   ]
+  },
+  {
+   "id": "src:tattoo-2001-dave",
+   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "anio": 2001,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2001-07",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "piel-y-oficio",
+    "tradicional-americano",
+    "blackwork",
+    "biomecanico"
+   ]
+  },
+  {
+   "id": "src:tattoo-bible-2011",
+   "apa": "Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "neotradicional",
+    "realismo",
+    "new-school",
+    "biomecanico"
    ]
   },
   {
@@ -9230,6 +9687,22 @@
    ]
   },
   {
+   "id": "src:total-tattoo-2015",
+   "apa": "Total Tattoo. (2015, diciembre). [Entrevista al tatuador Lehel]. Total Tattoo, 17. [Copia digital en Internet Archive].",
+   "anio": 2015,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "total-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Total_Tattoo_December_2015_UK",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "acuarela"
+   ]
+  },
+  {
    "id": "src:trapova-2026",
    "apa": "Trapova, A. (2026, 17 de marzo). Author's own personality reflected in works of applied art? CJEU rules on subsistence and infringement in Mio/konektra. Kluwer Copyright Blog.",
    "anio": 2026,
@@ -9567,6 +10040,23 @@
    "lectura": "parcial",
    "estilos": [
     "ornamental-mandala"
+   ]
+  },
+  {
+   "id": "src:van-boeckel-1998",
+   "apa": "Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 1998,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_1998.07",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "ornamental-mandala",
+    "biomecanico"
    ]
   },
   {

@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "dibujo",
- "version_ficha": "v3",
+ "version_ficha": "v4",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio",
@@ -55,7 +55,8 @@
    "ignorant/af/001",
    "ignorant/af/002",
    "ignorant/af/003",
-   "ignorant/af/004"
+   "ignorant/af/004",
+   "ignorant/af/069"
   ]
  },
  "cronologia": [
@@ -2564,6 +2565,15 @@
     }
    ],
    "marca_ficha": "⚠️"
+  },
+  {
+   "id": "ignorant/af/069",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Ignorant style» no aparece en ninguno de los 169 números de revistas de tatuaje en inglés, de 1986 a 2016, que ha contado el canon, aunque el nombre circulaba en blogs desde 2010.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
   }
  ]
 }

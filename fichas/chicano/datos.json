@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "chicano",
- "version_ficha": "v7",
+ "version_ficha": "v8",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio",
@@ -128,6 +128,15 @@
    "hecho": "Manuel Moya dibuja el paño La Tierra Nueva en Aztlán.",
    "af": [
     "chicano/af/069"
+   ]
+  },
+  {
+   "visible": "verano de 1986",
+   "inicio": 1986,
+   "fin": 1986,
+   "hecho": "Tattoo describe el negro y gris de cárcel como «blackwork», sin nombrar a los chicanos.",
+   "af": [
+    "chicano/af/082"
    ]
   },
   {
@@ -1454,6 +1463,54 @@
    "tipo": "prensa",
    "idioma": "es",
    "url": "https://www.legaltoday.com/practica-juridica/derecho-civil/nuevas-tecnologias-civil/la-proteccion-en-espana-de-las-obras-de-autores-europeos-fallecidos-antes-de-1987-2015-07-13/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:power-1986",
+   "apa": "Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
+   "anio": 1986,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_05_1986",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ita-2002",
+   "apa": "International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive].",
+   "anio": 2002,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/international-tattoo-art-2002-05-may",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:npr-code-switch-2018",
+   "apa": "NPR Code Switch. (2018, 16 de mayo). What’s black and gray and inked all over? [Pódcast, transcripción; S. M. Meraji y G. Demby]. NPR.",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "periodistas identificados, radio pública",
+   "grupo": "npr",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.npr.org/transcripts/611306395",
    "acceso": "2026-12-25"
   }
  ],
@@ -3394,6 +3451,70 @@
     }
    ],
    "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/082",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1986, un artículo de la revista Tattoo llama «blackwork» al negro y gris de cárcel, lo hace nacer en las subculturas «outlaw» del oeste y nombra a Jack Rudy y Ed Hardy, pero en ningún momento a los chicanos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:power-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 70–73, artículo completo"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/083",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "En 2002, un tatuador de San José (California) cuenta en International Tattoo Art que cholos y clientela mexicana le piden sobre todo black and gray.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ita-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil de Adam Barton"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/084",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, «Chicano» no sale en los 5 números leídos de 1986 a 1989, y sí «black and gray», en los 5. En los de 2010 a 2012, «Chicano» sale en 19 de 128 y «black and gray», en 106.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "chicano/af/085",
+   "seccion": "motivos",
+   "tipo": "hecho",
+   "texto": "La letra Old English en arco sobre el vientre se extiende desde California: Freddy Negrete la atribuye a los suyos, y Chris Pfouts, director de International Tattoo Art, a las cárceles; recuerda un «Venice» visto hacia 1974.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:npr-code-switch-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pódcast, sobre la rotulación",
+     "interesada": true
+    },
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial"
+    }
+   ],
+   "marca_ficha": "📰"
   }
  ]
 }

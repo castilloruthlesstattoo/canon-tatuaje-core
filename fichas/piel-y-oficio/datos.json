@@ -2,7 +2,7 @@
  "id": "piel-y-oficio",
  "nombre": "Piel y oficio",
  "clase": "base",
- "version_ficha": "v1",
+ "version_ficha": "v2",
  "fecha": "2026-12-25",
  "ambito": "Común a los dieciséis estilos",
  "nivel_verificacion": {
@@ -56,6 +56,12 @@
     "texto": "No hay ningún estudio localizado que mida en personas cuánto dura o engorda una línea.",
     "af": [
      "piel-y-oficio/af/008"
+    ]
+   },
+   {
+    "texto": "Un caso contado, no una regla: más de veinte años después aguantaban el contorno grueso y la sombra; de cuatro colores solo quedaba el verde.",
+    "af": [
+     "piel-y-oficio/af/057"
     ]
    },
    {
@@ -447,6 +453,18 @@
    "tipo": "articulo",
    "idioma": "en",
    "url": "https://pred.uni-regensburg.de/id/eprint/25451/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-2001-dave",
+   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "anio": 2001,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2001-07",
    "acceso": "2026-12-25"
   },
   {
@@ -1055,6 +1073,22 @@
    "origen": "medicion_propia",
    "citas": [],
    "marca_ficha": "📏"
+  },
+  {
+   "id": "piel-y-oficio/af/057",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Un caso contado, no una regla: en 1994, un tatuaje tradicional de hacia 1971 conservaba el contorno grueso y la sombra densa; de sus cuatro colores se habían perdido el marrón, el amarillo y el rojo, y quedaba el verde.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-2001-dave",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61"
+    }
+   ],
+   "marca_ficha": "⚠️"
   },
   {
    "id": "piel-y-oficio/af/009",

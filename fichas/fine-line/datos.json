@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "fine-line",
- "version_ficha": "v5",
+ "version_ficha": "v6",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio-alto",
@@ -60,14 +60,16 @@
   ]
  },
  "etiqueta": {
-  "texto": "Dos usos. De origen: la aguja única chicana y carcelaria de los 70. Actual: la pieza pequeña y limpia de la década de 2010; uso fechado más antiguo leído, febrero de 2014. Un estudio de Albuquerque ya llevaba «Fine Line» en el nombre hacia 1986.",
+  "texto": "Dos usos. De origen: la aguja única chicana y carcelaria de los 70; en 1986 ya se anuncia así en revistas de tatuaje. Actual: la pieza pequeña y limpia de la década de 2010; uso fechado más antiguo leído, febrero de 2014.",
   "af": [
    "fine-line/af/001",
    "fine-line/af/005",
    "fine-line/af/003",
    "fine-line/af/006",
    "fine-line/af/007",
-   "fine-line/af/008"
+   "fine-line/af/008",
+   "fine-line/af/079",
+   "fine-line/af/081"
   ]
  },
  "cronologia": [
@@ -103,9 +105,19 @@
    "visible": "c. 1986",
    "inicio": 1985,
    "fin": 1987,
-   "hecho": "Brian Everett abre Route 66 Fine Line Tattoo en Albuquerque.",
+   "hecho": "Varios estudios anuncian «fine line» en la revista Tattoo y Brian Everett abre Route 66 Fine Line Tattoo en Albuquerque.",
    "af": [
+    "fine-line/af/079",
     "fine-line/af/005"
+   ]
+  },
+  {
+   "visible": "años 90",
+   "inicio": 1990,
+   "fin": 1999,
+   "hecho": "Tatuajes diminutos de Anil Gupta en Nueva York, según el recuerdo de otro tatuador.",
+   "af": [
+    "fine-line/af/027"
    ]
   },
   {
@@ -118,12 +130,12 @@
    ]
   },
   {
-   "visible": "años 90",
-   "inicio": 1990,
-   "fin": 1999,
-   "hecho": "Tatuajes diminutos de Anil Gupta en Nueva York, según el recuerdo de otro tatuador.",
+   "visible": "1997",
+   "inicio": 1997,
+   "fin": 1997,
+   "hecho": "El glosario de The Body Art Book lo separa del contorno negro con color en bloque.",
    "af": [
-    "fine-line/af/027"
+    "fine-line/af/083"
    ]
   },
   {
@@ -1417,6 +1429,54 @@
    "idioma": "en",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:62017CJ0683",
    "acceso": "2026-12-23"
+  },
+  {
+   "id": "src:tattoo-1986-anuncios",
+   "apa": "Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive].",
+   "anio": 1986,
+   "clase": "C",
+   "motivo_clase": "anuncios de estudios en una revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_05_1986",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rees-sf",
+   "apa": "Rees, M. (s. f.). Identity and authenticity: A figurational exploration of tattooing practices in twenty-first century Britain [Tesis doctoral, University of Kent].",
+   "anio": null,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral de sociología",
+   "grupo": "rees",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://kar.kent.ac.uk/id/document/32014",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:miller-1997",
+   "apa": "Miller, J.-C. (1997). The body art book: A complete, illustrated guide to tattoos, piercings, and other body modifications. Berkley Books. ISBN 0-425-15985-X.",
+   "anio": 1997,
+   "clase": "B",
+   "motivo_clase": "editorial generalista; leído en extractos del buscador de Internet Archive, en la tirada de octubre de 1999",
+   "grupo": "miller",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://archive.org/details/isbn_9780425159859/page/61",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1558,7 +1618,7 @@
    "id": "fine-line/af/006",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En diciembre de 2002 la radio pública NPR llama «fine-line» a la técnica carcelaria de sombrear con negro rebajado. Es el texto fechado más antiguo leído con esa expresión, no el origen.",
+   "texto": "En diciembre de 2002 la radio pública NPR llama «fine-line» a la técnica carcelaria de sombrear con negro rebajado.",
    "origen": "publicada",
    "citas": [
     {
@@ -3187,6 +3247,79 @@
    "origen": "convencion_taller",
    "citas": [],
    "marca_ficha": "🛠"
+  },
+  {
+   "id": "fine-line/af/079",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En el verano de 1986, estudios de varios estados anuncian «fine line work» en la revista Tattoo; uno de Texas ofrece «West Coast fine line».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1986-anuncios",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "páginas de anuncios"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/080",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, «fine line» sale en los 5 números leídos de 1986 a 1989, en 4 de 11 de 1997 a 2005, en 38 de 128 de 2010 a 2012 y en 8 de 15 de 2013 a 2016.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "fine-line/af/081",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La tesis de Michael Rees (Universidad de Kent) define «fine line» como un estilo de cárcel, negro o azul, de aguja única, que sale a la calle con los presos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rees-sf",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 31–32"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/082",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Chris Pfouts, director de International Tattoo Art, dice que al empezar los 90 había dos estilos, fine line y el luego llamado American Traditional, y que la línea fina moderna salió de las cárceles de California con Jack Rudy y Brian Everett, entre otros.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/083",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1997, el glosario de The Body Art Book (Miller) separa el tatuaje de contorno negro y bloques de color del «Fine Line», de líneas más estrechas y finas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:miller-1997",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "glosario, en la tirada de octubre de 1999"
+    }
+   ],
+   "marca_ficha": "⚠️"
   }
  ]
 }

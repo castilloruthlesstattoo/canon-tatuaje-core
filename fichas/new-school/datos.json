@@ -8,7 +8,7 @@
  ],
  "clase": "estilo",
  "familia": "tradicional",
- "version_ficha": "v4",
+ "version_ficha": "v5",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "etiqueta": "Medio-bajo",
@@ -49,11 +49,11 @@
   ]
  },
  "etiqueta": {
-  "texto": "Lo usan el oficio y, fuera de él, un museo (2016), prensa local y dos tesis. El uso fechado más antiguo leído es de agosto de 2006; un libro de 1997, sin leer, lo trataría antes. También circula en sentido amplio: todo lo que no es old school.",
+  "texto": "Lo usan el oficio y, fuera de él, un museo (2016), prensa local, dos tesis y dos libros académicos (2000 y 2004). Lo más antiguo leído es el glosario de un libro de 1997. También circula en sentido amplio: todo lo que no es old school.",
   "af": [
    "new-school/af/001",
-   "new-school/af/002",
    "new-school/af/003",
+   "new-school/af/066",
    "new-school/af/005"
   ]
  },
@@ -104,10 +104,37 @@
    ]
   },
   {
+   "visible": "1997",
+   "inicio": 1997,
+   "fin": 1997,
+   "hecho": "The Body Art Book, de Jean-Chris Miller, lo explica en su glosario: lo más antiguo leído.",
+   "af": [
+    "new-school/af/003"
+   ]
+  },
+  {
+   "visible": "2000 y 2004",
+   "inicio": 2000,
+   "fin": 2004,
+   "hecho": "Dos libros académicos usan el nombre.",
+   "af": [
+    "new-school/af/066"
+   ]
+  },
+  {
+   "visible": "mayo de 2003",
+   "inicio": 2003,
+   "fin": 2003,
+   "hecho": "Tattoo lo lista entre los estilos de una convención de Dallas.",
+   "af": [
+    "new-school/af/067"
+   ]
+  },
+  {
    "visible": "agosto de 2006",
    "inicio": 2006,
    "fin": 2006,
-   "hecho": "Uso fechado más antiguo leído: la reseña de un cliente en un FAQ de aficionados.",
+   "hecho": "La reseña de un cliente lo usa en un FAQ de aficionados.",
    "af": [
     "new-school/af/002"
    ]
@@ -598,7 +625,7 @@
  },
  "vacios": [
   "No se ha localizado ningún estudio académico dedicado al new school.",
-  "Primer uso de la etiqueta: sin leer Wilton (1991), Miller (1997), Reardon (2008), DeMello (2014) ni las revistas de los años 90.",
+  "Primer uso de la etiqueta: sin leer Wilton (1991), Reardon (2008), DeMello (2014) ni las revistas de 1990 a 1996.",
   "No hay prueba independiente de quién puso el nombre ni de quién empezó. El papel de Pacheco se apoya en prensa del sector.",
   "Hot rod, lowbrow y monopatín: ninguna fuente leída los da como origen del estilo.",
   "Relación con el biomecánico: ninguna fuente leída la explica.",
@@ -1008,7 +1035,7 @@
    "apa": "Miller, J.-C. (1997). The body art book: A complete, illustrated guide to tattoos, piercings, and other body modifications. Berkley Books. ISBN 0-425-15985-X.",
    "anio": 1997,
    "clase": "B",
-   "motivo_clase": "editorial generalista; no leído, solo ficha de Internet Archive",
+   "motivo_clase": "editorial generalista; leído en extractos del buscador de Internet Archive, en la tirada de octubre de 1999",
    "grupo": "miller",
    "tipo": "libro",
    "idioma": "en",
@@ -1098,6 +1125,102 @@
    "idioma": "en",
    "url": "https://yellowmanblog.wordpress.com/2007/04/23/laura-sadaati-biography/",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:adler-2000",
+   "apa": "Adler, P. A., y Adler, P. (Eds.). (2000). Constructions of deviance: Social power, context, and interaction (3.ª ed.). Wadsworth. [Capítulo sobre tatuadores; autor sin confirmar].",
+   "anio": 2000,
+   "clase": "A",
+   "motivo_clase": "manual universitario de sociología; solo extracto del buscador",
+   "grupo": "adler",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://archive.org/details/constructionsofd0003unse",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mackendrick-2004",
+   "apa": "MacKendrick, K. (2004). Word made skin: Figuring language at the surface of flesh. Fordham University Press.",
+   "anio": 2004,
+   "clase": "A",
+   "motivo_clase": "editorial universitaria; solo extracto del buscador",
+   "grupo": "mackendrick",
+   "tipo": "libro",
+   "idioma": "en",
+   "url": "https://archive.org/details/wordmadeskinfigu0000mack",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:michaels-2003",
+   "apa": "Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive].",
+   "anio": 2003,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2003-05",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-ink-2005",
+   "apa": "Oberosler, D. (2005, agosto). [Perfil de un tatuador]. Skin & Ink. [Copia digital en Internet Archive].",
+   "anio": 2005,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-skin-ink",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/skin_and_ink_2005.08",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:prick-2007",
+   "apa": "Prick. (2007, diciembre). [Entrevista a un tatuador de Denver y perfil del estudio Ink & Dagger]. Prick. [Copia digital en Internet Archive].",
+   "anio": 2007,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-prick",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Prick_Magazine_2007-12",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:skin-deep-2010-07",
+   "apa": "Skin Deep. (2010, julio). [Crónica de la convención de San José, California]. Skin Deep, (186). [Copia digital en Internet Archive].",
+   "anio": 2010,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Skin_Deep_2010-07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:pfouts-2011",
+   "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-bible-2011",
+   "apa": "Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1143,7 +1266,7 @@
    "id": "new-school/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En agosto de 2006, la reseña de un cliente en el FAQ de rec.arts.bodyart llama «new school» a un tatuaje hecho en Upland (California). Es el uso fechado más antiguo leído en esta investigación, no el origen.",
+   "texto": "En agosto de 2006, la reseña de un cliente en el FAQ de rec.arts.bodyart llama «new school» a un tatuaje hecho en Upland (California).",
    "origen": "publicada",
    "citas": [
     {
@@ -1160,18 +1283,17 @@
    "id": "new-school/af/003",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "The Body Art Book, de Jean-Chris Miller (1997, pp. 61–62), sería el libro más antiguo localizado que explica la etiqueta. No se ha podido leer el pasaje.",
+   "texto": "The Body Art Book, de Jean-Chris Miller (1997), es el libro más antiguo leído que explica la etiqueta: el new school junta otros estilos, estira las posibilidades del pigmento y supone una revolución «not only in style».",
    "origen": "publicada",
    "citas": [
     {
      "fuente": "src:miller-1997",
      "rol": "apoya",
-     "lectura": "catalogo",
-     "localizador": "pp. 61–62, según referencias ajenas",
-     "interesada": false
+     "lectura": "extracto",
+     "localizador": "glosario «Learning the Language», p. 60 de la tirada de octubre de 1999"
     }
    ],
-   "marca_ficha": "🔎"
+   "marca_ficha": "⚠️"
   },
   {
    "id": "new-school/af/004",
@@ -1361,9 +1483,15 @@
      "lectura": "parcial",
      "localizador": "introducción de la galería",
      "interesada": false
+    },
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «New school»"
     }
    ],
-   "marca_ficha": "⚠️≠"
+   "marca_ficha": "📰≠"
   },
   {
    "id": "new-school/af/012",
@@ -2588,6 +2716,134 @@
     }
    ],
    "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/066",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Dos libros académicos usan ya el nombre: un manual de sociología habla en 2000 de «the new school tattoo tradition», y la filósofa Karmen MacKendrick (2004) lo compara con el old school por su color vivo y su contorno negro grueso.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:adler-2000",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "capítulo sobre tatuadores"
+    },
+    {
+     "fuente": "src:mackendrick-2004",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre «new school» y «old school»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "new-school/af/067",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En mayo de 2003, Tattoo lista «Traditional, Japanese, New Skool, Portraiture, Bio-mechanical» entre los estilos de una convención de Dallas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:michaels-2003",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 51"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/068",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda el new school como una de las grandes olas de los 90: color, humor, exageración y temas disparatados, como tostadas, tazas de café o el sagrado corazón convertido en chuleta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:pfouts-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "editorial"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/069",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Un tatuador de Denver sitúa su influencia en el grafiti y en el new school de los 90, que describe como línea gruesa y color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:prick-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrevista, pregunta sobre influencias",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/070",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En 2005, Skin & Ink une la etiqueta a un trabajo de color con la línea gruesa del dibujo animado; el tatuador prefiere no clasificarse así.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skin-ink-2005",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil, párrafo sobre su obra"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/071",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La convención de San José (California) de 2010 tenía un concurso de «best new school».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skin-deep-2010-07",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "crónica del domingo"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/072",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "La guía The Tattoo Bible (2011) sitúa el desarrollo del new school a finales de los 80 y principios de los 90, y pone a Adrian Lee, de San José (California), como su mejor exponente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «New school»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/073",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, «new school» o «new skool» no sale en los 5 números leídos de 1986 a 1989; sí en 3 de 11 de 1997 a 2005, en 69 de 128 de 2010 a 2012 y en 11 de 15 de 2013 a 2016.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
   }
  ]
 }

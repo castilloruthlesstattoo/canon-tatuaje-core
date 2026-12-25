@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "tradicional",
- "version_ficha": "v6",
+ "version_ficha": "v7",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "etiqueta": "Medio",
@@ -55,7 +55,7 @@
   ]
  },
  "etiqueta": {
-  "texto": "Lo usan tatuadores, revistas y concursos y, fuera del sector, un artículo académico y dos tesis. El uso fechado más antiguo leído es una entrevista de abril de 2011; no es el origen. También circula un sentido amplio: el old school renovado.",
+  "texto": "Lo usan tatuadores, revistas y concursos y, fuera del sector, un artículo académico y dos tesis. El uso fechado más antiguo leído es de diciembre de 2008, en la revista Prick; no es el origen. También circula un sentido amplio: el old school renovado.",
   "af": [
    "neotradicional/af/001",
    "neotradicional/af/002",
@@ -104,12 +104,30 @@
    ]
   },
   {
+   "visible": "diciembre de 2008",
+   "inicio": 2008,
+   "fin": 2008,
+   "hecho": "Un estudio de Nashville usa el nombre en Prick: uso fechado más antiguo leído.",
+   "af": [
+    "neotradicional/af/002"
+   ]
+  },
+  {
    "visible": "abril de 2011",
    "inicio": 2011,
    "fin": 2011,
-   "hecho": "Uso fechado más antiguo leído: entrevista de Jinxi Boo a Jim Sylvia.",
+   "hecho": "Un blog entrevista a Jim Sylvia como tatuador neotradicional.",
    "af": [
-    "neotradicional/af/002"
+    "neotradicional/af/074"
+   ]
+  },
+  {
+   "visible": "agosto de 2011",
+   "inicio": 2011,
+   "fin": 2011,
+   "hecho": "The Tattoo Bible lo describe como tradicional con más color y más sombra negra.",
+   "af": [
+    "neotradicional/af/076"
    ]
   },
   {
@@ -752,7 +770,7 @@
  },
  "vacios": [
   "Quién puso el nombre y quién empezó: sin prueba independiente.",
-  "Primer uso del nombre anterior a 2011: cuatro búsquedas y dos lecturas, sin resultado.",
+  "Primer uso del nombre anterior a diciembre de 2008: en 26 números de revista leídos hasta 2009 no aparece otro con este sentido.",
   "Localizados y sin poder abrir: un artículo de Juxtapoz sobre Emily Rose Murray y un hilo del foro alemán Tattooscout sobre Lars Uwe.",
   "Sin leer: DeMello (2014), Schultz (2015), Rubin (1988) y las revistas de 1990 a 2010.",
   "La influencia del art nouveau y de Mucha: solo la afirma el sector; ningún estudio localizado compara obras.",
@@ -1332,6 +1350,30 @@
    "url": "https://villainarts.com/tattoo-contests/",
    "acceso": "2026-12-25",
    "nota": "Tomada de las notas del proyecto; no se reabrió para esta ficha."
+  },
+  {
+   "id": "src:prick-2008",
+   "apa": "Prick. (2008, diciembre). [Entrevista al estudio Kustom Thrills, de Nashville]. Prick, 24. [Copia digital en Internet Archive].",
+   "anio": 2008,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-prick",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/Prick_Magazine_2008-12",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-bible-2011",
+   "apa": "Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1377,15 +1419,14 @@
    "id": "neotradicional/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo leído es la entrevista del blog de Jinxi Boo al «Neo-Traditional Tattoo Artist» Jim Sylvia. La fecha, 15 de abril de 2011, sale de la dirección web y el texto encaja. No es el origen del nombre.",
+   "texto": "El uso fechado más antiguo leído es de diciembre de 2008: un estudio de Nashville se presenta en Prick como bueno en «traditional, neo-traditional, and black and gray realism». No es el origen del nombre.",
    "origen": "publicada",
    "citas": [
     {
-     "fuente": "src:jinxi-boo-2011",
+     "fuente": "src:prick-2008",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "título; dirección web /2011/4/15/; frase «I have a couple planned for 2011»",
-     "interesada": false
+     "localizador": "p. 24, respuesta de Katherine Gray"
     }
    ],
    "marca_ficha": "⚠️"
@@ -3031,6 +3072,47 @@
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "pp. 54–55, tatuaje 62"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/074",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El 15 de abril de 2011, fecha que sale de la dirección web, el blog de Jinxi Boo entrevista al «Neo-Traditional Tattoo Artist» Jim Sylvia.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:jinxi-boo-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título y texto de la entrevista"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/075",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En revistas de tatuaje en inglés, «neo-traditional» sale en 2 de los 26 números leídos hasta 2009, y uno de los dos habla de tatuaje de Nueva Zelanda; en 13 de 128 de 2010 a 2012, y en 8 de 15 de 2013 a 2016.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "neotradicional/af/076",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La guía The Tattoo Bible (Skin Deep, 2011) describe un «newer (or neo-) traditional approach»: parte del tradicional y le suma toda la gama de color disponible y mucha sombra negra, para que la imagen salte.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «Traditional»"
     }
    ],
    "marca_ficha": "⚠️"
