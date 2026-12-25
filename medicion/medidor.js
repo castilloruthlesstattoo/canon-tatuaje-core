@@ -1,4 +1,4 @@
-/* CANON-TATUAJE-CORE · Medidor de láminas, versión 3.1 (25-12-2026). Funciona igual en Node y en la consola del navegador.
+/* CANON-TATUAJE-CORE · Medidor de láminas, versión 3.2 (25-12-2026). Funciona igual en Node y en la consola del navegador.
    Mide diseños sobre papel (flash, estampa, lámina). No sirve para fotos de piel. Definiciones en PROTOCOLO.md. */
 (function (raiz) {
   // ---------- piezas básicas ----------
@@ -75,6 +75,18 @@
     const ok = lar >= u, q = ok ? [.15, .5, .85].map(p => cuantil(gr, p)) : [NaN, NaN, NaN], r2 = (v, e = 1) => Number.isFinite(v) ? +v.toFixed(e) : null;
     return { lado_px: Math.round(u), K30: r2(100 * k3 / A), K40: r2(100 * k4 / A), K50: r2(100 * k5 / A), R: r2(100 * R / A), w_px: r2(q[1], 2), w: r2(1000 * q[1] / u, 1), V: r2(q[2] / q[0], 2), F: r2(100 * nM / nm), D: r2(lar / u), Cr: r2(nt ? 100 * tonos.length / nt : 0), N: r2(tintas(tonos, nt || 1), 2), phi: r2(simetria(T, S, W, H), 2) };
   }
+  // ---------- grosor del contorno exterior ----------
+  // Desde cada píxel del borde de la silueta avanza hacia dentro por la normal y mide cuánto dura la tinta (umbral a medio camino entre papel y tinta).
+  // Descarta los tramos más anchos que la masa (contorno pegado a una sombra) y los huecos sin tinta. Es la medida de línea que se usa en flash pintado,
+  // donde el esqueleto se confunde con las pinceladas de la sombra.
+  function contorno(rgba, W, H, S, papel, { masa = .030, paso = .25 } = {}) {
+    const n = W * H, Y = new Float32Array(n), yp = [], ys = []; let A = 0; for (let i = 0; i < n; i++) { Y[i] = .2126 * rgba[4 * i] + .7152 * rgba[4 * i + 1] + .0722 * rgba[4 * i + 2]; if (papel[i]) yp.push(Y[i]); if (S[i]) { A++; ys.push(Y[i]); } }
+    const um = (cuantil(yp, .5) + cuantil(ys, .02)) / 2, u = Math.sqrt(A), tope = masa * u, ds = dt(S, W, H), de = dt(no(S), W, H), s = new Float32Array(n); for (let i = 0; i < n; i++) s[i] = S[i] ? ds[i] : -de[i];
+    const L = (x, y) => { const i = Math.floor(x), j = Math.floor(y), a = x - i, b = y - j; if (i < 0 || j < 0 || i > W - 2 || j > H - 2) return 255; const k = j * W + i; return (1 - b) * ((1 - a) * Y[k] + a * Y[k + 1]) + b * ((1 - a) * Y[k + W] + a * Y[k + W + 1]); };
+    const g = []; let borde = 0; for (let y = 3; y < H - 3; y++) for (let x = 3; x < W - 3; x++) { const i = y * W + x; if (!S[i] || (S[i - 1] && S[i + 1] && S[i - W] && S[i + W])) continue; borde++; let gx = 0, gy = 0; for (let k = -2; k < 3; k++) { gx += s[i + k * W + 2] - s[i + k * W - 2]; gy += s[i + 2 * W + k] - s[i - 2 * W + k]; } const m = Math.hypot(gx, gy); if (m < 1e-3) continue; gx /= m; gy /= m;
+      let t = -3, t0 = null; for (; t < .012 * u + 3; t += paso) if (L(x + gx * t, y + gy * t) < um) { t0 = t; break; } if (t0 === null) continue; let t1 = null; for (t = t0; t <= t0 + tope + 1; t += paso) if (L(x + gx * t, y + gy * t) >= um) { t1 = t; break; } if (t1 !== null && t1 - t0 <= tope) g.push(t1 - t0); }
+    const q = [.15, .25, .5, .75, .85].map(p => +cuantil(g, p).toFixed(2)); return { px: q[2], px_q1: q[1], px_q3: q[3], mil: +(1000 * q[2] / u).toFixed(1), variacion: +(q[4] / Math.max(q[0], paso)).toFixed(2), tramos: g.length, valido_pct: +(100 * g.length / borde).toFixed(0), lado_px: Math.round(u) };
+  }
   // ---------- silueta y papel automáticos en láminas de fondo limpio ----------
   // Devuelve los diseños de la lámina: componentes de tinta cerrados al «cierre» (fracción del lado) y rellenos hasta el borde exterior.
   function disenos(rgba, W, H, { cierre = .02, minimo = .01, dEmin = 10, margen = 0 } = {}) {
@@ -96,7 +108,7 @@
       if (d <= r) { if (q === 'A') { for (let k = -5; k <= 5; k++) { const bx = k * .16 * r; if (Math.abs(dx - bx) <= 3 && Math.abs(dy) <= Math.sqrt(Math.max(0, (.9 * r) ** 2 - bx * bx))) col = ink; } } if (q === 'B' && dx < 0) col = ink;
         if (q === 'C') { const s = Math.floor(a / 90), t = a % 90; if (t >= 2 && t <= 88) col = [ink, [176, 34, 36], [20, 84, 48], [225, 180, 40]][s]; } if (q === 'D') { for (let k = 0; k < 12; k++) { const g = k * 15 * Math.PI / 180; if (Math.abs(-Math.sin(g) * dx + Math.cos(g) * dy) <= 2) col = ink; } if (Math.abs(d - .6 * r) <= 2) col = ink; }
         if (q === 'E') for (let k = 1; k <= 4; k++) for (const s of [-1, 1]) if (Math.abs(dx - s * .18 * r * k) <= (k % 2 ? 1.5 : 4.5) && Math.abs(dy) <= .55 * r) col = ink; }
-      pone(i, col); } return { rgba: o, W: N, H: N, S, papel: p }; }
-  const api = { medir, disenos, recortar, fantoma, dt, esqueleto, abrir, dilatar, erosionar, cuantil, version: '3.1' };
+      if (q === 'F' && d <= r && (d >= r - 8 || (dx > 0 && dy > 0 && d > .5 * r))) col = ink; pone(i, col); } return { rgba: o, W: N, H: N, S, papel: p }; }
+  const api = { medir, contorno, disenos, recortar, fantoma, dt, esqueleto, abrir, dilatar, erosionar, cuantil, version: '3.2' };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else raiz.Medidor = api;
 })(typeof window !== 'undefined' ? window : globalThis);
