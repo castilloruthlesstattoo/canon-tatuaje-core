@@ -5,7 +5,7 @@
 **Nivel de verificación:** nombre, medio-alto; historia, medio; maestros, medio; España, bajo; técnica, medio-bajo; variantes, bajo; leyes y sentencias, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
-> Piel, tamaño, curación, tintas y ley: ficha base *Piel y oficio*.
+> Fichas base: *Piel y oficio* y *Del encargo a la piel*.
 
 ## 0. EN 10 SEGUNDOS
 - **Qué es:** tatuaje que busca el aspecto de una fotografía. El volumen lo dan la sombra y el color, no el contorno. En negro y gris o a color.

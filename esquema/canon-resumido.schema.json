@@ -11,7 +11,9 @@
     "familias",
     "clave_identificacion",
     "leyenda_verificacion",
-    "base_comun"
+    "base_comun",
+    "base_proceso",
+    "indice_de_nombres"
   ],
   "properties": {
     "version": {
@@ -86,6 +88,84 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/aviso"
+          }
+        }
+      }
+    },
+    "base_proceso": {
+      "type": "object",
+      "description": "Del primer mensaje al retoque: encargo, diseño, calco, orden, sesiones, foto y tapados. Común a todos los estilos.",
+      "required": [
+        "id",
+        "version_ficha",
+        "en_10_segundos",
+        "apartados",
+        "avisos_para_apps"
+      ],
+      "properties": {
+        "apartados": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/parte"
+            }
+          }
+        },
+        "avisos_para_apps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/aviso"
+          }
+        }
+      }
+    },
+    "indice_de_nombres": {
+      "type": "array",
+      "description": "Adónde va cada nombre que la gente usa: estilo, rama, técnica, tema, formato o tradición viva.",
+      "items": {
+        "type": "object",
+        "required": [
+          "nombre",
+          "otros_nombres",
+          "clase",
+          "va_a"
+        ],
+        "properties": {
+          "nombre": {
+            "type": "string"
+          },
+          "otros_nombres": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "clase": {
+            "type": "string"
+          },
+          "va_a": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "ficha"
+              ],
+              "properties": {
+                "ficha": {
+                  "type": "string"
+                },
+                "rama": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "nota": {
+            "type": "string"
+          },
+          "politica": {
+            "type": "string"
           }
         }
       }
@@ -317,6 +397,37 @@
                 "media",
                 "alta"
               ]
+            }
+          }
+        },
+        "presencia_en_listas": {
+          "type": "object",
+          "required": [
+            "listas",
+            "de"
+          ],
+          "properties": {
+            "listas": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "de": {
+              "type": "integer"
+            }
+          }
+        },
+        "en_la_mesa": {
+          "type": "object",
+          "required": [
+            "primero",
+            "vigila"
+          ],
+          "properties": {
+            "primero": {
+              "$ref": "#/$defs/parte"
+            },
+            "vigila": {
+              "$ref": "#/$defs/parte"
             }
           }
         }

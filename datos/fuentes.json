@@ -1,5 +1,5 @@
 {
- "version": "2.0.0",
+ "version": "2.1.0",
  "fecha": "2026-12-25",
  "clases": {
   "A": "documento u objeto de época, ley, patente, registro, academia, catálogo de museo o archivo",
@@ -195,6 +195,22 @@
    ]
   },
   {
+   "id": "src:aemps-2012-emla",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2012, 15 de junio). Posibles efectos adversos del uso de Emla crema aplicada sobre superficies extensas de piel (MUH FV 09/2012).",
+   "anio": 2012,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/posibles-efectos-adversos-del-uso-de-emla-crema-lidocaina-y-prilocaina-aplicada-sobre-superficies-extensas-de-piel/",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
+   ]
+  },
+  {
    "id": "src:aemps-2015-henna",
    "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2015, 10 de junio). [Tatuajes de henna], COS 2/2015 [Nota informativa].",
    "anio": 2015,
@@ -260,6 +276,22 @@
    "lectura": "parcial",
    "estilos": [
     "piel-y-oficio"
+   ]
+  },
+  {
+   "id": "src:aemps-2025-cremas",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2025, 24 de septiembre). La AEMPS retira las cremas Lemon, Proaegis y Dermasa (ICM MI 05/2025).",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-retira-las-cremas-lemon-proaegis-y-dermasa/",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
    ]
   },
   {
@@ -538,6 +570,22 @@
    ]
   },
   {
+   "id": "src:allen-sf-cuerpo",
+   "apa": "Allen, D. (s. f.). Designing tattoos for the body [Web del tatuador].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "tatuador que explica su propio método",
+   "grupo": "allen",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://www.allentattoo.com/designing-tattoos-for-the-body/",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
+   ]
+  },
+  {
    "id": "src:allure-2023",
    "apa": "Dall'Asen, N., y Glynn, T. (2023, 6 de septiembre). How to heal your hand and finger tattoos correctly. Allure [en Yahoo Life].",
    "anio": 2023,
@@ -664,6 +712,22 @@
    "lectura": "parcial",
    "estilos": [
     "piel-y-oficio"
+   ]
+  },
+  {
+   "id": "src:austria-2021",
+   "apa": "Bundesinnung der Fußpfleger, Kosmetiker und Masseure. (2021). Tätowieren-Befähigungsprüfungsordnung [Reglamento del examen oficial para tatuar en Austria; en vigor desde el 1 de enero de 2022]. Rechtsinformationssystem des Bundes.",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "norma oficial de un examen profesional",
+   "grupo": "austria-ris",
+   "tipo": "ley",
+   "idioma": "de",
+   "url": "https://www.ris.bka.gv.at/Dokumente/PruefGewO/PRUEF_20210412_2021_0_257_737__BMDW_Gewerberecht_/PRUEF_20210412_2021_0_257_737__BMDW_Gewerberecht_.html",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
    ]
   },
   {
@@ -1604,6 +1668,22 @@
    ]
   },
   {
+   "id": "src:consumo-2007",
+   "apa": "España. Real Decreto Legislativo 1/2007, de 16 de noviembre, texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios. BOE-A-2007-20555 [Texto consolidado a 25 de noviembre de 2026].",
+   "anio": 2007,
+   "clase": "A",
+   "motivo_clase": "ley, leída en el BOE",
+   "grupo": "boe-consumo",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
+   ]
+  },
+  {
    "id": "src:cookson-sf",
    "apa": "Cookson, R., y Danischewski, M. (s. f.). FUZI UV TPK [Vídeo]. Vimeo.",
    "anio": null,
@@ -2199,6 +2279,7 @@
    "lectura": "parcial",
    "estilos": [
     "piel-y-oficio",
+    "del-encargo-a-la-piel",
     "chicano",
     "gotico-blackletter",
     "fine-line",
@@ -2484,6 +2565,22 @@
    "lectura": "parcial",
    "estilos": [
     "ornamental-mandala"
+   ]
+  },
+  {
+   "id": "src:fda-2024-anestesicos",
+   "apa": "U.S. Food and Drug Administration. (2024, 26 de marzo). FDA warns consumers to avoid certain topical pain relief products due to potential for dangerous health effects.",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria",
+   "grupo": "fda",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-warns-consumers-avoid-certain-topical-pain-relief-products-due-potential-dangerous-health",
+   "acceso": "2026-12-25",
+   "lectura": "extracto",
+   "estilos": [
+    "del-encargo-a-la-piel"
    ]
   },
   {
@@ -3058,6 +3155,22 @@
    ]
   },
   {
+   "id": "src:healthywa-2026",
+   "apa": "HealthyWA, Government of Western Australia, Department of Health. (2026, 13 de marzo). Preparing yourself for body art.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "divulgación de una autoridad sanitaria",
+   "grupo": "healthywa",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://healthywa.wa.gov.au/Articles/N_R/Preparing-yourself-for-body-art",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
+   ]
+  },
+  {
    "id": "src:henryford-80-63-2",
    "apa": "The Henry Ford. (s. f.). Tattoo flash portfolio, circa 1925 [80.63.2].",
    "anio": 1925,
@@ -3299,6 +3412,22 @@
    ]
   },
   {
+   "id": "src:hsl-2008",
+   "apa": "Health and Safety Laboratory. (2008). Permanent tattooing: Guidance for operators [Guía oficial británica, publicada por el Ayuntamiento de Bradford].",
+   "anio": 2008,
+   "clase": "A",
+   "motivo_clase": "guía de un organismo público de salud laboral para quien tatúa",
+   "grupo": "hsl",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://bradford.gov.uk/media/4880/adviceandsafepracticeforpermanenttattooing.pdf",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
+   ]
+  },
+  {
    "id": "src:hudnall-2022",
    "apa": "Hudnall, D. (2022, 7 de julio). In midtown Kansas City, a legend of the tattoo trade finds a permanent home. The Kansas City Star.",
    "anio": 2022,
@@ -3425,6 +3554,22 @@
    "lectura": "parcial",
    "estilos": [
     "japones"
+   ]
+  },
+  {
+   "id": "src:imagen-1982",
+   "apa": "España. Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. BOE-A-1982-11196 [Texto consolidado].",
+   "anio": 1982,
+   "clase": "A",
+   "motivo_clase": "ley, leída en el BOE",
+   "grupo": "boe-imagen",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
    ]
   },
   {
@@ -4479,6 +4624,22 @@
    ]
   },
   {
+   "id": "src:ledovskih-2026-tapados",
+   "apa": "Ledovskih, A. (2026, 19 de diciembre). Cover-up tattoos. iNKPPL.",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "guía de una revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/knowledge/cover-up-tattoos",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
+   ]
+  },
+  {
    "id": "src:ledovskikh-2016",
    "apa": "Ledovskikh, V. (2016, 2 de marzo). Neotraditional tattoos from Australia: Emily Rose Murray. iNKPPL Tattoo Magazine.",
    "anio": 2016,
@@ -4986,6 +5147,7 @@
    "lectura": "parcial",
    "estilos": [
     "piel-y-oficio",
+    "del-encargo-a-la-piel",
     "tradicional-americano",
     "blackwork",
     "chicano",
@@ -5873,6 +6035,7 @@
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
+    "del-encargo-a-la-piel",
     "chicano",
     "fine-line",
     "realismo"
@@ -6583,6 +6746,7 @@
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
+    "del-encargo-a-la-piel",
     "fine-line",
     "new-school"
    ]
@@ -7548,6 +7712,7 @@
    "lectura": "parcial",
    "estilos": [
     "piel-y-oficio",
+    "del-encargo-a-la-piel",
     "tradicional-americano",
     "blackwork",
     "chicano",
@@ -7867,6 +8032,22 @@
    ]
   },
   {
+   "id": "src:st1360-2024",
+   "apa": "Skills England. (2024, 14 de febrero). ST1360 Tattoo artist, level 3 [Propuesta de aprendizaje oficial, sin aprobar].",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "propuesta no aprobada, publicada en una web oficial",
+   "grupo": "skills-england",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://skillsengland.education.gov.uk/media/qm0bjfei/st1360-tattoo-artist-l3-proposal.pdf",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
+   ]
+  },
+  {
    "id": "src:stadtbibliothek-ulm-2019",
    "apa": "Stadtbibliothek Ulm. (2019, febrero). Theuerdank [Buch des Monats].",
    "anio": 2019,
@@ -8106,6 +8287,22 @@
    "estilos": [
     "new-school",
     "ilustrativo"
+   ]
+  },
+  {
+   "id": "src:swantkoski-2022",
+   "apa": "Swantkoski, A. T. (2022, 14 de septiembre). Tattoo artists share 7 mistakes people make when getting word or number tattoos. Business Insider [en Yahoo].",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "medio generalista; hablan tatuadores de su práctica",
+   "grupo": "business-insider",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.yahoo.com/news/tattoo-artists-share-7-mistakes-123600192.html",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "del-encargo-a-la-piel"
    ]
   },
   {
@@ -9083,17 +9280,18 @@
   },
   {
    "id": "src:trlpi-1996",
-   "apa": "Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual.",
+   "apa": "España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).",
    "anio": 1996,
    "clase": "A",
-   "motivo_clase": "ley",
+   "motivo_clase": "ley, leída en copia oficial",
    "grupo": "ley-es",
    "tipo": "ley",
    "idioma": "es",
-   "url": "https://www.juntadeandalucia.es/cultura/archivos_html/sites/default/contenidos/archivos/ahpmalaga/documentos/19960412-1-RDL_LPI",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
+    "del-encargo-a-la-piel",
     "tradicional-americano",
     "japones",
     "blackwork",

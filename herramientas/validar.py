@@ -6,7 +6,7 @@ import json, os, re, sys
 RAIZ = os.environ.get('CANON_RAIZ') or ('/mnt/user-data/outputs/canon' if os.path.isdir('/mnt/user-data/outputs/canon') else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fichas'))
 IDS = ['tradicional-americano','japones','blackwork','chicano','gotico-blackletter','neotradicional','fine-line','ornamental-mandala',
        'realismo','new-school','acuarela','trash-polka','biomecanico','cyber-sigilism','ignorant','ilustrativo']
-BASES = ['piel-y-oficio']   # fichas comunes a todos los estilos
+BASES = ['piel-y-oficio', 'del-encargo-a-la-piel']   # fichas comunes a todos los estilos
 ENUM = dict(
  clase={'estilo','subestilo','familia'}, tipo_af={'hecho','atribucion','leyenda','tecnica','oficial','catalogo','valoracion'},
  seccion={'etiqueta','historia','maestros','tecnica','motivos','normas','numeros','propiedad_intelectual','legal','salud','relaciones'},
@@ -95,10 +95,18 @@ def validar(sid, raiz=RAIZ, detalle=False):
             for i in (r or []):
                 if i not in AF: E.append(f'{donde}: remite a {i}, que no existe')
     if base:
+        def ajena(i):   # una ficha base puede apoyarse en afirmaciones de otra ficha
+            s = i.split('/')[0]; q = f'{raiz}/{s}/datos.json'
+            return s != sid and os.path.exists(q) and any(a['id'] == i for a in json.load(open(q, encoding='utf-8'))['afirmaciones'])
+        AF.update({i: None for l in d['apartados'].values() for x in l for i in x['af'] if ajena(i)})
+        AF.update({i: None for e in d.get('por_estilo', {}).values() for x in e.values() for i in x['af'] if ajena(i)})
         for k, l in d['apartados'].items(): refs(l, f'apartados.{k}')
+        for k, e in d.get('por_estilo', {}).items():
+            if k not in IDS: E.append(f'por_estilo: estilo desconocido {k}')
+            refs(list(e.values()), f'por_estilo.{k}')
         refs(d['avisos_para_apps'], 'avisos')
         citadas = {i for l in d['apartados'].values() for x in l for i in x['af']}
-        for i in AF:
+        for i in marcas:
             if i not in citadas: A.append(f'{i}: no la usa ningún apartado')
         return texto(sid, raiz, d, E, A, marcas, AF)
     refs([d['etiqueta']], 'etiqueta'); refs(d['cronologia'], 'cronologia'); refs(d['maestros'], 'maestros')

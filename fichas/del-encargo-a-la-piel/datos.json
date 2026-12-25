@@ -1,0 +1,1735 @@
+{
+ "id": "del-encargo-a-la-piel",
+ "nombre": "Del encargo a la piel",
+ "clase": "base",
+ "version_ficha": "v1",
+ "fecha": "2026-12-25",
+ "ambito": "Común a los dieciséis estilos",
+ "nivel_verificacion": {
+  "encargo, permisos y ley en España": "alto",
+  "calco y orden de trabajo": "medio-alto",
+  "sesiones, tapados y fallos": "medio-bajo"
+ },
+ "en_10_segundos": {
+  "que_es": "Cómo se trabaja una pieza, del primer mensaje al retoque, y qué cambia en la mesa según el estilo.",
+  "reglas": [
+   "Decir que no también es oficio.",
+   "El texto lo lee y lo firma el cliente, letra por letra.",
+   "Con el calco puesto, visto bueno a sitio, tamaño y dibujo.",
+   "Línea, negro y sombra, color; de oscuro a claro.",
+   "La foto para tus redes pide permiso expreso."
+  ]
+ },
+ "apartados": {
+  "patron": [
+   {
+    "texto": "Austria tiene un examen oficial para tatuar que detalla qué hay que saber hacer; en España no se ha localizado uno igual.",
+    "af": [
+     "del-encargo-a-la-piel/af/001",
+     "del-encargo-a-la-piel/af/002"
+    ]
+   }
+  ],
+  "el_encargo": [
+   {
+    "texto": "Lo primero: edad, salud, capacidad para decidir y consentimiento.",
+    "af": [
+     "del-encargo-a-la-piel/af/045"
+    ]
+   },
+   {
+    "texto": "Se acuerdan motivo, tamaño y zona.",
+    "af": [
+     "del-encargo-a-la-piel/af/003"
+    ]
+   },
+   {
+    "texto": "Se explican riesgos, cambios con el tiempo, cómo se quita y cómo puede sentar en el trabajo.",
+    "af": [
+     "del-encargo-a-la-piel/af/004"
+    ]
+   },
+   {
+    "texto": "Decir que no a lo que no puede quedar bien es parte del oficio.",
+    "af": [
+     "del-encargo-a-la-piel/af/005"
+    ]
+   },
+   {
+    "texto": "Si trae el tatuaje de otra persona, se pregunta qué le gusta y se dibuja otro.",
+    "af": [
+     "del-encargo-a-la-piel/af/006"
+    ]
+   },
+   {
+    "texto": "Copiar o transformar un dibujo ajeno pide permiso de su autor.",
+    "af": [
+     "del-encargo-a-la-piel/af/007"
+    ]
+   },
+   {
+    "texto": "Antes de contratar: qué incluye y precio total con impuestos, o cómo se calculará.",
+    "af": [
+     "del-encargo-a-la-piel/af/008"
+    ]
+   },
+   {
+    "texto": "Se entrega un recibo o documento con las condiciones.",
+    "af": [
+     "del-encargo-a-la-piel/af/009"
+    ]
+   },
+   {
+    "texto": "Señal, cancelación y retoque, por escrito.",
+    "af": [
+     "del-encargo-a-la-piel/af/010"
+    ]
+   }
+  ],
+  "el_diseno": [
+   {
+    "texto": "La plantilla se adapta a la parte del cuerpo.",
+    "af": [
+     "del-encargo-a-la-piel/af/011"
+    ]
+   },
+   {
+    "texto": "Se comprueba con la zona en movimiento.",
+    "af": [
+     "del-encargo-a-la-piel/af/012"
+    ]
+   },
+   {
+    "texto": "Más pequeño, menos detalle.",
+    "af": [
+     "del-encargo-a-la-piel/af/013"
+    ]
+   },
+   {
+    "texto": "Convención publicada: 1,5 mm o más entre líneas.",
+    "af": [
+     "del-encargo-a-la-piel/af/014"
+    ]
+   },
+   {
+    "texto": "Se pueden imprimir varios tamaños para elegir.",
+    "af": [
+     "del-encargo-a-la-piel/af/015"
+    ]
+   },
+   {
+    "texto": "En textos: erratas, traducciones y fechas equivocadas son fallos reales.",
+    "af": [
+     "del-encargo-a-la-piel/af/016"
+    ]
+   },
+   {
+    "texto": "La letra pequeña o apretada se cierra.",
+    "af": [
+     "del-encargo-a-la-piel/af/017"
+    ]
+   },
+   {
+    "texto": "El cliente lee el texto letra por letra y firma la versión final.",
+    "af": [
+     "del-encargo-a-la-piel/af/018"
+    ]
+   }
+  ],
+  "el_calco": [
+   {
+    "texto": "Calco, mano alzada con rotulador o las dos cosas.",
+    "af": [
+     "del-encargo-a-la-piel/af/019"
+    ]
+   },
+   {
+    "texto": "Lleva solo las líneas que se van a seguir.",
+    "af": [
+     "del-encargo-a-la-piel/af/020"
+    ]
+   },
+   {
+    "texto": "En realismo, es un mapa de tonos.",
+    "af": [
+     "realismo/af/026"
+    ]
+   },
+   {
+    "texto": "Zona limpia, desinfectada y afeitada.",
+    "af": [
+     "del-encargo-a-la-piel/af/021"
+    ]
+   },
+   {
+    "texto": "Con el cliente de pie.",
+    "af": [
+     "del-encargo-a-la-piel/af/022"
+    ]
+   },
+   {
+    "texto": "Con el calco puesto, visto bueno a sitio, tamaño y motivo.",
+    "af": [
+     "del-encargo-a-la-piel/af/023"
+    ]
+   },
+   {
+    "texto": "Se deja secar y se avanza sin pasar la mano por encima.",
+    "af": [
+     "del-encargo-a-la-piel/af/024"
+    ]
+   },
+   {
+    "texto": "Se mira en la piel y en el espejo; torcido, se repite.",
+    "af": [
+     "del-encargo-a-la-piel/af/025"
+    ]
+   }
+  ],
+  "mesa_y_orden": [
+   {
+    "texto": "Línea, una sola aguja o redondas; sombra y relleno, redondas, planas y magnum.",
+    "af": [
+     "del-encargo-a-la-piel/af/026"
+    ]
+   },
+   {
+    "texto": "Profundidad, aguja, color y máquina, según la piel de la zona.",
+    "af": [
+     "del-encargo-a-la-piel/af/027"
+    ]
+   },
+   {
+    "texto": "Piel estirada: postura y mano libre.",
+    "af": [
+     "del-encargo-a-la-piel/af/028"
+    ]
+   },
+   {
+    "texto": "Línea, negro y sombra, color.",
+    "af": [
+     "del-encargo-a-la-piel/af/029"
+    ]
+   },
+   {
+    "texto": "Color de oscuro a claro; el blanco, al final.",
+    "af": [
+     "del-encargo-a-la-piel/af/030"
+    ]
+   },
+   {
+    "texto": "Relleno en óvalos pequeños, lentos y solapados.",
+    "af": [
+     "del-encargo-a-la-piel/af/031"
+    ]
+   }
+  ],
+  "sesiones_y_cierre": [
+   {
+    "texto": "Un tatuador-investigador deja unas cuatro semanas entre sesiones en la misma zona; no es un plazo médico.",
+    "af": [
+     "del-encargo-a-la-piel/af/032"
+    ]
+   },
+   {
+    "texto": "Con dolor hay más movimiento y línea temblona.",
+    "af": [
+     "del-encargo-a-la-piel/af/033"
+    ]
+   },
+   {
+    "texto": "Se vigila al cliente y se protege la herida en las pausas.",
+    "af": [
+     "del-encargo-a-la-piel/af/034"
+    ]
+   },
+   {
+    "texto": "Piel muy irritada o cliente agotado: otro día.",
+    "af": [
+     "del-encargo-a-la-piel/af/044"
+    ]
+   },
+   {
+    "texto": "Al acabar: cuidados por escrito, nota de lo hecho y teléfono de urgencias.",
+    "af": [
+     "del-encargo-a-la-piel/af/035"
+    ]
+   },
+   {
+    "texto": "Se ofrece una revisión.",
+    "af": [
+     "del-encargo-a-la-piel/af/036"
+    ]
+   }
+  ],
+  "el_dia_de_la_cita": [
+   {
+    "texto": "Sin alcohol desde el día anterior; bajo sus efectos no se tatúa.",
+    "af": [
+     "del-encargo-a-la-piel/af/047"
+    ]
+   },
+   {
+    "texto": "Que llegue comido e hidratado; hay quien se marea.",
+    "af": [
+     "del-encargo-a-la-piel/af/048"
+    ]
+   },
+   {
+    "texto": "Las cremas anestésicas con lidocaína, prilocaína o tetracaína son medicamentos; la AEMPS avisa de cremas ilegales para tatuar.",
+    "af": [
+     "del-encargo-a-la-piel/af/049"
+    ]
+   },
+   {
+    "texto": "No se cubren, ni se ponen en mucha piel, ni sobre piel dañada.",
+    "af": [
+     "del-encargo-a-la-piel/af/050"
+    ]
+   },
+   {
+    "texto": "Cliente en postura segura y pieza cubierta al acabar.",
+    "af": [
+     "del-encargo-a-la-piel/af/051"
+    ]
+   }
+  ],
+  "la_foto": [
+   {
+    "texto": "Usar la imagen de una persona para publicidad pide su consentimiento expreso, que puede retirar.",
+    "af": [
+     "del-encargo-a-la-piel/af/037"
+    ]
+   },
+   {
+    "texto": "Con menores hay reglas propias.",
+    "af": [
+     "del-encargo-a-la-piel/af/046"
+    ]
+   },
+   {
+    "texto": "Por escrito, y diciendo dónde saldrá.",
+    "af": [
+     "del-encargo-a-la-piel/af/038"
+    ]
+   }
+  ],
+  "tapados": [
+   {
+    "texto": "Antes: valorar el viejo y el nuevo, la piel y la cicatriz, y documentarlo.",
+    "af": [
+     "del-encargo-a-la-piel/af/039"
+    ]
+   },
+   {
+    "texto": "Explicar tamaño, color, reacciones y que puede curar distinto.",
+    "af": [
+     "del-encargo-a-la-piel/af/040"
+    ]
+   },
+   {
+    "texto": "Suele ser mayor y más oscuro.",
+    "af": [
+     "del-encargo-a-la-piel/af/041"
+    ]
+   },
+   {
+    "texto": "Regla de un tatuador: al menos el triple; lo claro no tapa lo oscuro.",
+    "af": [
+     "del-encargo-a-la-piel/af/042"
+    ]
+   },
+   {
+    "texto": "Aclarar antes con láser puede abrir opciones.",
+    "af": [
+     "del-encargo-a-la-piel/af/043"
+    ]
+   }
+  ]
+ },
+ "por_estilo": {
+  "tradicional-americano": {
+   "primero": {
+    "texto": "Contorno cerrado y negro; el color, a capa completa.",
+    "af": [
+     "tradicional-americano/af/063"
+    ]
+   },
+   "vigila": {
+    "texto": "El detalle que quita lectura.",
+    "af": [
+     "tradicional-americano/af/065"
+    ]
+   }
+  },
+  "japones": {
+   "primero": {
+    "texto": "Cómo encaja en un posible traje; después, contorno, sombra y color.",
+    "af": [
+     "japones/af/038",
+     "japones/af/033"
+    ]
+   },
+   "vigila": {
+    "texto": "Las sesiones: meses o años.",
+    "af": [
+     "japones/af/039"
+    ]
+   }
+  },
+  "blackwork": {
+   "primero": {
+    "texto": "Pasadas, descansos y piel que se reserva.",
+    "af": [
+     "blackwork/af/064",
+     "blackwork/af/044"
+    ]
+   },
+   "vigila": {
+    "texto": "El negro irregular y los lunares.",
+    "af": [
+     "blackwork/af/064",
+     "piel-y-oficio/af/017"
+    ]
+   }
+  },
+  "chicano": {
+   "primero": {
+    "texto": "Tamaño de cara y de letra, y diluciones.",
+    "af": [
+     "chicano/af/079"
+    ]
+   },
+   "vigila": {
+    "texto": "Cómo se verá el gris en esa piel.",
+    "af": [
+     "chicano/af/079"
+    ]
+   }
+  },
+  "gotico-blackletter": {
+   "primero": {
+    "texto": "El texto, aprobado; luego contorno y negro.",
+    "af": [
+     "del-encargo-a-la-piel/af/018",
+     "gotico-blackletter/af/041"
+    ]
+   },
+   "vigila": {
+    "texto": "Los blancos de dentro, que se cierran.",
+    "af": [
+     "gotico-blackletter/af/043"
+    ]
+   }
+  },
+  "neotradicional": {
+   "primero": {
+    "texto": "Línea de varios grosores, negro y sombra, color.",
+    "af": [
+     "neotradicional/af/036",
+     "neotradicional/af/046"
+    ]
+   },
+   "vigila": {
+    "texto": "Las luces en blanco, al final.",
+    "af": [
+     "neotradicional/af/049",
+     "del-encargo-a-la-piel/af/030"
+    ]
+   }
+  },
+  "fine-line": {
+   "primero": {
+    "texto": "Aire entre líneas y la profundidad justa.",
+    "af": [
+     "fine-line/af/049",
+     "fine-line/af/060"
+    ]
+   },
+   "vigila": {
+    "texto": "El halo. Se juzga curada, no el primer día.",
+    "af": [
+     "fine-line/af/050",
+     "fine-line/af/063"
+    ]
+   }
+  },
+  "ornamental-mandala": {
+   "primero": {
+    "texto": "El centro, y la simetría con el cliente de pie.",
+    "af": [
+     "ornamental-mandala/af/082"
+    ]
+   },
+   "vigila": {
+    "texto": "El calco, que se deforma en la curva.",
+    "af": [
+     "ornamental-mandala/af/059"
+    ]
+   }
+  },
+  "realismo": {
+   "primero": {
+    "texto": "Una foto que se lea en grises y el tamaño de la cara; el calco es un mapa de tonos.",
+    "af": [
+     "realismo/af/065",
+     "realismo/af/026"
+    ]
+   },
+   "vigila": {
+    "texto": "Cómo se verán las luces en esa piel.",
+    "af": [
+     "realismo/af/065"
+    ]
+   }
+  },
+  "new-school": {
+   "primero": {
+    "texto": "Línea, negro y sombra, color.",
+    "af": [
+     "new-school/af/034"
+    ]
+   },
+   "vigila": {
+    "texto": "Saturar despacio, en óvalos.",
+    "af": [
+     "new-school/af/033"
+    ]
+   }
+  },
+  "acuarela": {
+   "primero": {
+    "texto": "El contraste entre tonos: sin línea, sostiene la lectura.",
+    "af": [
+     "acuarela/af/035"
+    ]
+   },
+   "vigila": {
+    "texto": "La profundidad: corta, se pierde; honda, emborrona.",
+    "af": [
+     "acuarela/af/030"
+    ]
+   }
+  },
+  "trash-polka": {
+   "primero": {
+    "texto": "Negro antes que rojo, para no ensuciarlo.",
+    "af": [
+     "trash-polka/af/064",
+     "del-encargo-a-la-piel/af/029"
+    ]
+   },
+   "vigila": {
+    "texto": "El tamaño mínimo de la letra.",
+    "af": [
+     "trash-polka/af/064"
+    ]
+   }
+  },
+  "biomecanico": {
+   "primero": {
+    "texto": "Cómo se mueve el músculo; negros y fondo.",
+    "af": [
+     "biomecanico/af/067"
+    ]
+   },
+   "vigila": {
+    "texto": "En pequeño pierde la relación con el cuerpo.",
+    "af": [
+     "biomecanico/af/046"
+    ]
+   }
+  },
+  "cyber-sigilism": {
+   "primero": {
+    "texto": "El calco de pie y la salida de la aguja en cada punta.",
+    "af": [
+     "cyber-sigilism/af/066"
+    ]
+   },
+   "vigila": {
+    "texto": "Los huecos estrechos, que se cierran.",
+    "af": [
+     "cyber-sigilism/af/037"
+    ]
+   }
+  },
+  "ignorant": {
+   "primero": {
+    "texto": "El temblor, decidido en el calco y no con la aguja.",
+    "af": [
+     "ignorant/af/065"
+    ]
+   },
+   "vigila": {
+    "texto": "Que el cliente quiera esa torpeza.",
+    "af": [
+     "ignorant/af/065"
+    ]
+   }
+  },
+  "ilustrativo": {
+   "primero": {
+    "texto": "Qué líneas se quitan al pasar a calco.",
+    "af": [
+     "ilustrativo/af/062"
+    ]
+   },
+   "vigila": {
+    "texto": "La trama sin aire.",
+    "af": [
+     "ilustrativo/af/059"
+    ]
+   }
+  }
+ },
+ "avisos_para_apps": [
+  {
+   "cuando": "el diseño lleva texto, fechas o números",
+   "aviso": "Que el cliente lo lea letra por letra, compruebe idioma y fechas, y firme la versión final.",
+   "accion": "avisar_cliente",
+   "af": [
+    "del-encargo-a-la-piel/af/016",
+    "del-encargo-a-la-piel/af/018"
+   ]
+  },
+  {
+   "cuando": "el cliente trae el tatuaje de otra persona",
+   "aviso": "Pregunta qué le gusta y dibuja otro. Copiarlo o adaptarlo pide permiso de su autor.",
+   "accion": "orientar_tatuador",
+   "af": [
+    "del-encargo-a-la-piel/af/006",
+    "del-encargo-a-la-piel/af/007"
+   ]
+  },
+  {
+   "cuando": "tapar un tatuaje o una cicatriz",
+   "aviso": "Se valora en persona: el viejo, la piel y la cicatriz. Suele salir mayor y más oscuro.",
+   "accion": "pasar_a_persona",
+   "af": [
+    "del-encargo-a-la-piel/af/039",
+    "del-encargo-a-la-piel/af/041"
+   ]
+  },
+  {
+   "cuando": "publicar la foto de un cliente",
+   "aviso": "Consentimiento expreso, por escrito, con dónde saldrá. Puede retirarlo. Con menores, no se publica sin asesorarse.",
+   "accion": "avisar_cliente",
+   "af": [
+    "del-encargo-a-la-piel/af/037",
+    "del-encargo-a-la-piel/af/038",
+    "del-encargo-a-la-piel/af/046"
+   ]
+  },
+  {
+   "cuando": "el cliente pregunta por una crema anestésica",
+   "aviso": "Es un medicamento: que lo consulte con su médico o farmacéutico. No comprar cremas sin registro.",
+   "accion": "pasar_a_persona",
+   "af": [
+    "del-encargo-a-la-piel/af/049",
+    "del-encargo-a-la-piel/af/050"
+   ]
+  },
+  {
+   "cuando": "la app da un precio",
+   "aviso": "Precio total con impuestos, o cómo se calculará, antes de que el cliente se comprometa.",
+   "accion": "avisar_cliente",
+   "af": [
+    "del-encargo-a-la-piel/af/008",
+    "del-encargo-a-la-piel/af/009"
+   ]
+  }
+ ],
+ "vacios": [
+  "Temario oficial de tatuaje en España: no localizado. Tampoco una norma británica aprobada para el tatuaje artístico.",
+  "Señal y cancelación en España: sin una norma propia del tatuaje localizada.",
+  "De quién es un diseño por encargo en España: sin fuente que lo trate para el tatuaje.",
+  "Velocidad de mano, ángulo, voltaje y profundidad por tarea: sin cifra fiable.",
+  "Descanso entre sesiones y láser antes de un tapado: sin estudio clínico leído.",
+  "Causas de la línea temblona, las calvas y el negro lavado: solo un tatuador-investigador.",
+  "Calco térmico frente a hectográfico: solo tiendas y fabricantes, que no cuentan."
+ ],
+ "fuentes": [
+  {
+   "id": "src:serup-2015",
+   "apa": "Serup, J., Kluger, N., y Bäumler, W. (Eds.). (2015). Tattooed skin and health (Current Problems in Dermatology, 48). Karger. Capítulos de F. Rosenkilde (pp. 21–30), L. Kristensen (pp. 31–36) y L. Kierstein (pp. 41–44).",
+   "anio": 2015,
+   "clase": "A",
+   "motivo_clase": "monografía académica de dermatología; los dos capítulos son de profesionales del oficio: experiencia, no medición",
+   "grupo": "serup",
+   "tipo": "capitulo",
+   "idioma": "en",
+   "url": "https://library.oapen.org/bitstream/handle/20.500.12657/25856/1004230.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:perzanowski-2013",
+   "apa": "Perzanowski, A. (2013). Tattoos & IP norms. Minnesota Law Review, 98, 511–590.",
+   "anio": 2013,
+   "clase": "A",
+   "motivo_clase": "artículo en revista jurídica universitaria, con entrevistas a tatuadores; aquí, solo por cita de Stockton-Brown",
+   "grupo": "perzanowski",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.minnesotalawreview.org/wp-content/uploads/2013/12/Perzanowski_MLR.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mcdade-2021",
+   "apa": "McDade, A. (2021). Beyond the epidermis: A practical investigation into contemporary western tattooing [Tesis doctoral, University of Sunderland].",
+   "anio": 2021,
+   "clase": "B",
+   "motivo_clase": "tesis de un tatuador-investigador: práctica publicada, sin medición; clase fijada por el canon",
+   "grupo": "mcdade",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:eames-2011",
+   "apa": "Eames, I. (2011, 29 de abril). How tattoos move with age. University College London.",
+   "anio": 2011,
+   "clase": "B",
+   "motivo_clase": "nota universitaria sobre un modelo matemático; no es un estudio con personas",
+   "grupo": "ucl",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:trlpi-1996",
+   "apa": "España. (1996). Real Decreto Legislativo 1/1996, de 12 de abril, texto refundido de la Ley de Propiedad Intelectual. BOE-A-1996-8930 (texto consolidado a 05-11-2014, copia en datos.gob.es).",
+   "anio": 1996,
+   "clase": "A",
+   "motivo_clase": "ley, leída en copia oficial",
+   "grupo": "ley-es",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://datos.gob.es/sites/default/files/doc/file/boe-a-1996-8930-consolidado.pdf",
+   "acceso": "2026-12-25",
+   "nota": "Leída hoy para otra ficha o nota del proyecto; aquí no se reabrió."
+  },
+  {
+   "id": "src:nichols-2012",
+   "apa": "Nichols, C. (2012, 26 de diciembre). DispL.A. case #25: Black and grey tattoos. Los Angeles Magazine.",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "artículo firmado en revista generalista",
+   "grupo": "la-magazine",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.lamag.com/askchris/displa-case-25-black-and-grey-tattoos/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:austria-2021",
+   "apa": "Bundesinnung der Fußpfleger, Kosmetiker und Masseure. (2021). Tätowieren-Befähigungsprüfungsordnung [Reglamento del examen oficial para tatuar en Austria; en vigor desde el 1 de enero de 2022]. Rechtsinformationssystem des Bundes.",
+   "anio": 2021,
+   "clase": "A",
+   "motivo_clase": "norma oficial de un examen profesional",
+   "grupo": "austria-ris",
+   "tipo": "ley",
+   "idioma": "de",
+   "url": "https://www.ris.bka.gv.at/Dokumente/PruefGewO/PRUEF_20210412_2021_0_257_737__BMDW_Gewerberecht_/PRUEF_20210412_2021_0_257_737__BMDW_Gewerberecht_.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:st1360-2024",
+   "apa": "Skills England. (2024, 14 de febrero). ST1360 Tattoo artist, level 3 [Propuesta de aprendizaje oficial, sin aprobar].",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "propuesta no aprobada, publicada en una web oficial",
+   "grupo": "skills-england",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://skillsengland.education.gov.uk/media/qm0bjfei/st1360-tattoo-artist-l3-proposal.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:swantkoski-2022",
+   "apa": "Swantkoski, A. T. (2022, 14 de septiembre). Tattoo artists share 7 mistakes people make when getting word or number tattoos. Business Insider [en Yahoo].",
+   "anio": 2022,
+   "clase": "B",
+   "motivo_clase": "medio generalista; hablan tatuadores de su práctica",
+   "grupo": "business-insider",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.yahoo.com/news/tattoo-artists-share-7-mistakes-123600192.html",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:allen-sf-cuerpo",
+   "apa": "Allen, D. (s. f.). Designing tattoos for the body [Web del tatuador].",
+   "anio": null,
+   "clase": "C",
+   "motivo_clase": "tatuador que explica su propio método",
+   "grupo": "allen",
+   "tipo": "web_artista",
+   "idioma": "en",
+   "url": "https://www.allentattoo.com/designing-tattoos-for-the-body/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ledovskih-2026-tapados",
+   "apa": "Ledovskih, A. (2026, 19 de diciembre). Cover-up tattoos. iNKPPL.",
+   "anio": 2026,
+   "clase": "C",
+   "motivo_clase": "guía de una revista del sector",
+   "grupo": "inkppl",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://inkppl.com/en/magazine/knowledge/cover-up-tattoos",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:consumo-2007",
+   "apa": "España. Real Decreto Legislativo 1/2007, de 16 de noviembre, texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios. BOE-A-2007-20555 [Texto consolidado a 25 de noviembre de 2026].",
+   "anio": 2007,
+   "clase": "A",
+   "motivo_clase": "ley, leída en el BOE",
+   "grupo": "boe-consumo",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:imagen-1982",
+   "apa": "España. Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen. BOE-A-1982-11196 [Texto consolidado].",
+   "anio": 1982,
+   "clase": "A",
+   "motivo_clase": "ley, leída en el BOE",
+   "grupo": "boe-imagen",
+   "tipo": "ley",
+   "idioma": "es",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11196",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:hsl-2008",
+   "apa": "Health and Safety Laboratory. (2008). Permanent tattooing: Guidance for operators [Guía oficial británica, publicada por el Ayuntamiento de Bradford].",
+   "anio": 2008,
+   "clase": "A",
+   "motivo_clase": "guía de un organismo público de salud laboral para quien tatúa",
+   "grupo": "hsl",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://bradford.gov.uk/media/4880/adviceandsafepracticeforpermanenttattooing.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:healthywa-2026",
+   "apa": "HealthyWA, Government of Western Australia, Department of Health. (2026, 13 de marzo). Preparing yourself for body art.",
+   "anio": 2026,
+   "clase": "B",
+   "motivo_clase": "divulgación de una autoridad sanitaria",
+   "grupo": "healthywa",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://healthywa.wa.gov.au/Articles/N_R/Preparing-yourself-for-body-art",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2025-cremas",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2025, 24 de septiembre). La AEMPS retira las cremas Lemon, Proaegis y Dermasa (ICM MI 05/2025).",
+   "anio": 2025,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-retira-las-cremas-lemon-proaegis-y-dermasa/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:aemps-2012-emla",
+   "apa": "Agencia Española de Medicamentos y Productos Sanitarios. (2012, 15 de junio). Posibles efectos adversos del uso de Emla crema aplicada sobre superficies extensas de piel (MUH FV 09/2012).",
+   "anio": 2012,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria competente",
+   "grupo": "aemps",
+   "tipo": "informe",
+   "idioma": "es",
+   "url": "https://www.aemps.gob.es/informa/posibles-efectos-adversos-del-uso-de-emla-crema-lidocaina-y-prilocaina-aplicada-sobre-superficies-extensas-de-piel/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:fda-2024-anestesicos",
+   "apa": "U.S. Food and Drug Administration. (2024, 26 de marzo). FDA warns consumers to avoid certain topical pain relief products due to potential for dangerous health effects.",
+   "anio": 2024,
+   "clase": "A",
+   "motivo_clase": "autoridad sanitaria",
+   "grupo": "fda",
+   "tipo": "informe",
+   "idioma": "en",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-warns-consumers-avoid-certain-topical-pain-relief-products-due-potential-dangerous-health",
+   "acceso": "2026-12-25"
+  }
+ ],
+ "afirmaciones": [
+  {
+   "id": "del-encargo-a-la-piel/af/001",
+   "seccion": "normas",
+   "tipo": "oficial",
+   "texto": "Austria tiene un examen oficial de capacitación para tatuar. Su reglamento, en vigor desde el 1 de enero de 2022, detalla qué debe saber hacer quien lo pasa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "título, §§ 2, 4 y 14, y anexo «Qualifikationsstandard»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/002",
+   "seccion": "normas",
+   "tipo": "catalogo",
+   "texto": "Consulta propia: no se ha localizado en España un título oficial de tatuador con un temario de ese detalle.",
+   "origen": "medicion_propia",
+   "citas": [],
+   "marca_ficha": "📏"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/003",
+   "seccion": "normas",
+   "tipo": "oficial",
+   "texto": "El examen austriaco pide averiguar qué quiere el cliente y aconsejarle sobre motivo, tamaño y zona.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, «Kundenberatung und Motivplanung»: elección, tamaño y colocación"
+    },
+    {
+     "fuente": "src:st1360-2024",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 3: acordar colores, tamaño, estilo y colocación"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/004",
+   "seccion": "normas",
+   "tipo": "oficial",
+   "texto": "El examen austriaco pide explicar los riesgos, cómo puede cambiar el tatuaje con la piel, el tiempo y los factores externos, cómo se elimina y cómo puede sentar en el trabajo del cliente.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, «Kundenberatung und Motivplanung», lista de destrezas"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/005",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Decir que no a lo que no puede quedar bien es parte del oficio: Kristensen (2015) pone de ejemplo los dedos, y el examen austriaco pide decidir si el encargo se hace.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kristensen, p. 32: «say ‘no’»"
+    },
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, última destreza de la consulta"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/006",
+   "seccion": "propiedad_intelectual",
+   "tipo": "atribucion",
+   "texto": "Los tatuadores de Estados Unidos que entrevistó Perzanowski (2013) ven contrario a las normas del oficio copiar un diseño hecho a medida para otra persona. Algunos preguntan qué gusta de esa pieza y dibujan otra.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:perzanowski-2013",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 541 y 545"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/007",
+   "seccion": "propiedad_intelectual",
+   "tipo": "oficial",
+   "texto": "En España, reproducir o transformar un dibujo original ajeno pide permiso de quien tenga los derechos.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:trlpi-1996",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 10, 17, 18 y 21"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/008",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España, antes de contratar, el cliente debe conocer las características del servicio y el precio total con impuestos o, si no puede calcularse, cómo se determinará.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:consumo-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 60.1 y 60.2, letras a y c"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/009",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España, al consumidor se le entrega un recibo, copia o documento con las condiciones esenciales de la operación.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:consumo-2007",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 63.1"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/010",
+   "seccion": "normas",
+   "tipo": "tecnica",
+   "texto": "Conviene dejar por escrito diseño, tamaño, zona, precio, señal, qué pasa si se cancela y en qué plazo entra el retoque.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/011",
+   "seccion": "tecnica",
+   "tipo": "oficial",
+   "texto": "El examen austriaco pide adaptar la plantilla a la parte del cuerpo elegida.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo: «an die ausgewählte Körperstelle ästhetisch anpassen»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/012",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El tatuador D. Allen diseña pensando en cómo cambia el dibujo cuando la zona se mueve, con los pliegues de la articulación.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:allen-sf-cuerpo",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre colocación y movimiento",
+     "interesada": true
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/013",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Cuanto más pequeña es la pieza, menos detalle admite: lo calcula un modelo matemático y lo asume en su práctica un tatuador-investigador.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:eames-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota de prensa",
+     "interesada": false
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pp. 72, 104 y 163-164",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/014",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "McDade recoge la convención de dejar 1,5 mm o más entre líneas. No es una medición.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 163, tabla 10"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/015",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade cierra el tamaño con el cliente el día de la cita; en un caso imprimió cuatro tamaños para que eligiera.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 73 y 494"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/016",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "Erratas, malas traducciones y fechas equivocadas acaban en la piel: lo cuentan tatuadoras entrevistadas por Business Insider (2022).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:swantkoski-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "errores 3 y 4"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/017",
+   "seccion": "tecnica",
+   "tipo": "hecho",
+   "texto": "La letra pequeña o apretada puede cerrarse con el tiempo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:swantkoski-2022",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "errores 1 y 2"
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 117 y 492"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/018",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Conviene que el cliente lea el texto letra por letra, compruebe idioma y fechas, y firme la versión final antes de calcar.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/019",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El dibujo llega a la piel con calco, a mano alzada con rotulador o mezclando las dos cosas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kristensen, p. 33"
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 79–80"
+    },
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo: tipos de plantilla y dibujo a mano alzada"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/020",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade deja en el calco solo las líneas que va a seguir; sombra y color quedan fuera.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 72"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/021",
+   "seccion": "tecnica",
+   "tipo": "oficial",
+   "texto": "El examen austriaco pide limpiar, desinfectar y afeitar la zona antes de poner la plantilla.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, preparación del cliente: «reinigen, desinfizieren, rasieren»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/022",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade pone el calco con el cliente de pie y en postura natural.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 79"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/023",
+   "seccion": "normas",
+   "tipo": "oficial",
+   "texto": "Con la plantilla puesta, el examen austriaco pide el visto bueno final del cliente a sitio, tamaño y motivo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, preparación del cliente: «die finale Zustimmung»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/024",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade deja secar el calco hasta diez minutos y, como es diestro, avanza desde abajo a la derecha para no borrarlo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 80, 82 y 103"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/025",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El calco se mira en la piel y en el espejo; el texto tiene que leerse del derecho en la piel. Si está torcido, se quita y se repite.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/026",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Para línea se publican una sola aguja y agrupaciones redondas de 3 a 15; para sombra y relleno, redondas, planas y magnum.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Rosenkilde, pp. 26 y 30"
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 54–57"
+    },
+    {
+     "fuente": "src:nichols-2012",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "«using only one needle»",
+     "interesada": false
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/027",
+   "seccion": "tecnica",
+   "tipo": "oficial",
+   "texto": "El examen austriaco pide ajustar profundidad, aguja, color y máquina a la piel de la zona. No da cifras.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, ejecución: «Stichtiefe, Auswahl der Farbmittel, Nadelkonfiguration»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/028",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "La piel se estira con la postura del cliente y con la mano libre; costillas y glúteos piden más, según McDade.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 81–82 y 102"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/029",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "El orden de trabajo publicado es línea, negro y sombra, y color al final.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kristensen, p. 33 y fig. 3"
+    },
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 54–57 y 80–89"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/030",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "En el color, McDade va de oscuro a claro y deja el blanco para el final: el pigmento oscuro ensucia el claro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 56 y 88"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/031",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Para rellenar, McDade usa óvalos pequeños, lentos y solapados; la mano rápida degrada.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 56–57, 86 y 89"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/032",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "McDade espera unas cuatro semanas entre sesiones sobre la misma zona. Es práctica suya, no un plazo clínico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 90 y 524"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/033",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Con dolor, el cliente se mueve más y la línea sale temblona, según McDade.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 100–101"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/034",
+   "seccion": "salud",
+   "tipo": "oficial",
+   "texto": "El examen austriaco pide vigilar el estado del cliente y proteger la herida en las pausas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, ejecución: pausas y estado físico"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/035",
+   "seccion": "salud",
+   "tipo": "oficial",
+   "texto": "Al terminar, el examen austriaco pide enseñar la pieza, curarla y entregar por escrito los cuidados, una nota de lo hecho y teléfonos de urgencia.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, cierre: «schriftliche Pflegeempfehlungen»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/036",
+   "seccion": "salud",
+   "tipo": "tecnica",
+   "texto": "Ofrecer una revisión después consta en el examen austriaco y en la práctica de la tatuadora Liz Kierstein.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, cierre: «Möglichkeit einer Nachkontrolle»"
+    },
+    {
+     "fuente": "src:serup-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "Kierstein, p. 44: segunda visita"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/037",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España, usar la imagen de una persona con fines publicitarios o comerciales pide su consentimiento expreso, que puede retirar en cualquier momento, indemnizando en su caso los daños causados.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:imagen-1982",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "arts. 2.2, 2.3 y 7.6"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/038",
+   "seccion": "legal",
+   "tipo": "tecnica",
+   "texto": "El permiso para publicar la foto se pide por escrito y dice dónde saldrá. Un tatuaje puede bastar para reconocer a alguien.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/039",
+   "seccion": "tecnica",
+   "tipo": "oficial",
+   "texto": "Para planear un tapado (en la prueba práctica no se hacen), el examen austriaco pide valorar si el viejo y el motivo nuevo sirven, analizar la piel y la cicatriz, y documentar lo que hay.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "§ 6 y anexo, «Cover-Ups zu planen»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/040",
+   "seccion": "salud",
+   "tipo": "oficial",
+   "texto": "En un tapado, el examen austriaco pide explicar tamaño, color, posibles reacciones y que la curación puede ser distinta.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, «Cover-Ups zu planen», lista de consejos"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/041",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Un tapado suele ser mayor y más oscuro que el original.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 99"
+    },
+    {
+     "fuente": "src:ledovskih-2026-tapados",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre tamaño y tono"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/042",
+   "seccion": "numeros",
+   "tipo": "tecnica",
+   "texto": "McDade da como regla de taller que el tapado mida al menos el triple. El tono claro no cubre el oscuro.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mcdade-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 99"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/043",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Si el tatuaje viejo es muy oscuro o denso, aclararlo antes con láser puede abrir opciones, según iNKPPL (2026).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ledovskih-2026-tapados",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre el láser"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/045",
+   "seccion": "normas",
+   "tipo": "oficial",
+   "texto": "El examen austriaco pide comprobar que el cliente tiene capacidad para contratar, valorar si hay contraindicaciones y explicarle el consentimiento.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:austria-2021",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "anexo, «Kundenberatung und Motivplanung»: «Geschäftsfähigkeit» y «Einverständniserklärung»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/046",
+   "seccion": "legal",
+   "tipo": "oficial",
+   "texto": "En España, el consentimiento de un menor para usar su imagen lo da él si es maduro para ello; si no, su representante legal, por escrito y avisando antes al Ministerio Fiscal.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:imagen-1982",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "art. 3"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/047",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "No se tatúa a quien está bajo los efectos del alcohol o las drogas; se aconseja no beber desde el día anterior.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hsl-2008",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 39"
+    },
+    {
+     "fuente": "src:healthywa-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "consejo sobre el alcohol: 24 horas antes y después"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/048",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "La autoridad sanitaria de Australia Occidental aconseja llegar comido e hidratado, y avisa de que hay quien se marea.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:healthywa-2026",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado para estar cómodo"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/049",
+   "seccion": "salud",
+   "tipo": "oficial",
+   "texto": "Las cremas con lidocaína, prilocaína o tetracaína son medicamentos. En 2025 la AEMPS retiró tres que se vendían como cosméticos y avisó de que crecía la promoción de cremas ilegales para usar antes de tatuar.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:aemps-2025-cremas",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "nota ICM (MI) 05/2025"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/050",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Cubrir la crema anestésica, ponerla en mucha superficie o sobre piel dañada aumenta lo que pasa a la sangre y el riesgo de una reacción grave.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:fda-2024-anestesicos",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "consejos para el público"
+    },
+    {
+     "fuente": "src:aemps-2012-emla",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "casos graves y absorción al cubrir la zona"
+    },
+    {
+     "fuente": "src:aemps-2025-cremas",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "riesgos sobre piel dañada"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/051",
+   "seccion": "salud",
+   "tipo": "hecho",
+   "texto": "Una guía oficial británica (2008) pide camilla con papel, cliente en postura segura y apoyada, y la pieza cubierta al acabar con un apósito estéril que no se pegue, al menos una hora.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:hsl-2008",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 4, 27 y 43"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "del-encargo-a-la-piel/af/044",
+   "seccion": "tecnica",
+   "tipo": "tecnica",
+   "texto": "Conviene parar cuando la piel está muy irritada o el cliente ya no aguanta quieto, y terminar otro día.",
+   "origen": "convencion_taller",
+   "citas": [],
+   "marca_ficha": "🛠"
+  }
+ ]
+}

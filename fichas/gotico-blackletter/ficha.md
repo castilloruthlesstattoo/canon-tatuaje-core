@@ -4,7 +4,7 @@
 **Nivel de verificación:** historia de la letra, medio-alto; decreto de 1941, alto; extremismo, medio-alto (en tatuajes, bajo); uso en el tatuaje, medio-bajo; técnica en piel, baja; propiedad intelectual, media.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
-> Piel, tamaño, curación, tintas y ley: ficha base *Piel y oficio*.
+> Fichas base: *Piel y oficio* y *Del encargo a la piel*.
 
 ## 0. EN 10 SEGUNDOS
 **Qué es:** letra de pluma ancha, vertical y quebrada, nacida en los manuscritos medievales y heredada por la primera imprenta. En el tatuaje se la llama *Old English*.

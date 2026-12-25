@@ -4,7 +4,7 @@
 **Nivel de verificación:** historia, medio; maestros, medio-bajo (salvo Wachob); técnica, medio-bajo; envejecimiento y piel, medio-bajo; legal, alto.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
-> Piel, tamaño, curación, tintas y ley: ficha base *Piel y oficio*.
+> Fichas base: *Piel y oficio* y *Del encargo a la piel*.
 
 ## 0. EN 10 SEGUNDOS
 - **Qué es:** tatuaje que imita la pintura al agua: aguadas, salpicaduras y bordes suaves, con el contorno negro suprimido o disimulado.

@@ -4,7 +4,7 @@
 **Nivel de verificación:** historia, medio; maestros, medio (Collins, bajo); técnica, medio; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
-> Piel, tamaño, curación, tintas y ley: ficha base *Piel y oficio*.
+> Fichas base: *Piel y oficio* y *Del encargo a la piel*.
 
 ## 0. EN 10 SEGUNDOS
 - **Qué es:** tatuaje de contorno negro marcado, pocos colores planos y motivos directos, fijado en las hojas de diseños (*flash*) que los talleres de Estados Unidos copiaban entre sí.

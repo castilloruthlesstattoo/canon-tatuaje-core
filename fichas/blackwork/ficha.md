@@ -4,7 +4,7 @@
 **Nivel de verificación:** movimiento de los 80, medio-alto; tradiciones vivas, medio; blackwork actual, bajo; técnica, medio-bajo; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
-> Piel, tamaño, curación, tintas y ley: ficha base *Piel y oficio*.
+> Fichas base: *Piel y oficio* y *Del encargo a la piel*.
 
 ## 0. EN 10 SEGUNDOS
 - **Qué es:** familia de tatuajes hechos solo con tinta negra, sin gris ni degradado suave. No es un estilo único: la une el negro, no una forma de dibujar. Reúne el movimiento occidental de los 80 y el blackwork actual. No incluye las tradiciones indígenas vivas.

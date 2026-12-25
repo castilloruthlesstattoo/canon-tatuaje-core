@@ -28,7 +28,7 @@ for sid in V.BASES:
     if E: print('✗', sid, E[:3]); sys.exit(1)
     B[sid] = d
 TODO = {**B, **D}
-FAM = carga('familias.json'); famde = {e: f for f in FAM for e in f['estilos']}
+NOM = carga('nombres.json'); FAM = carga('familias.json'); famde = {e: f for f in FAM for e in f['estilos']}
 MARCA = {a['id']: a['marca'] for d in TODO.values() for a in d['afirmaciones']}
 PRUEBA = {a['id']: a['prueba'] for d in TODO.values() for a in d['afirmaciones']}
 
@@ -63,7 +63,7 @@ def bloque(l):
 def estilo(d):
     o = {k: d[k] for k in ('id', 'nombre', 'alias', 'clase')}
     o['familia'] = famde[d['id']]['id']; o['version_ficha'] = d['version_ficha']; o['actualizado'] = d['fecha']
-    o['nivel_verificacion'] = d['nivel_verificacion']
+    o['nivel_verificacion'] = d['nivel_verificacion']; o['presencia_en_listas'] = next({'listas': e['listas'], 'de': e['de']} for e in NOM['estilos'] if e['ficha'] == d['id'])
     c = {}
     for a in d['afirmaciones']: c[a['marca'].replace('≠', '')] = c.get(a['marca'].replace('≠', ''), 0) + 1
     o['recuento_de_pruebas'] = {m: c.get(m, 0) for m in ORDEN}
@@ -86,6 +86,7 @@ def estilo(d):
     o['propiedad_intelectual'] = d['propiedad_intelectual']; o['sensibilidad'] = d['sensibilidad']
     for k in ('subestilos', 'tradiciones_vivas', 'terminos_relacionados', 'informacion_legal', 'notas_estilo', 'salud_informacion_cliente', 'nota_sentidos'):
         if d.get(k): o[k] = d[k]
+    mesa = B['del-encargo-a-la-piel']['por_estilo'][d['id']]; o['en_la_mesa'] = {k: parte(mesa[k]) for k in ('primero', 'vigila')}
     o['vacios'] = d['vacios']
     return o
 def base(d):
@@ -93,6 +94,7 @@ def base(d):
             'apartados': {k: [parte(x) for x in l] for k, l in d['apartados'].items()},
             'avisos_para_apps': [{**{k: x[k] for k in ('cuando', 'aviso', 'accion')}, 'verificacion': peor([MARCA.get(i) for i in x['af']]), 'af': x['af']} for x in d['avisos_para_apps']], 'vacios': d['vacios']}
 CAB = carga('cabecera.json')
+APP = [{k: x[k] for k in ('nombre', 'otros_nombres', 'clase', 'va_a', 'nota', 'politica') if k in x} for x in NOM['nombres']]
 LEYENDA = {'✅': 'dos o más fuentes independientes, una al menos de clase A o B; o documento oficial sobre lo que él mismo acredita', '📏': 'medición u observación propia de Ruthless, sin revisión externa',
  '📰': 'solo fuentes del sector del tatuaje (dos o más independientes)', '⚠️': 'una sola fuente independiente', '🔎': 'pendiente: sin cita válida', '🛠': 'convención de taller, sin fuente',
  'verificacion': 'si hay varias pruebas, es la más débil', 'validado': 'true solo si todas sus pruebas son ✅', 'valor null': 'no hay valor: no rellenar ni estimar',
@@ -100,11 +102,11 @@ LEYENDA = {'✅': 'dos o más fuentes independientes, una al menos de clase A o 
 RES = {'version': VER, 'fecha': FECHA, 'fuente': 'CANON-TATUAJE-CORE',
  'esquema': {'cambia_respecto_a': '2026-12-23', 'compatibilidad': 'Se conservan las claves que ya existían; las nuevas se añaden. En Blackwork, rasgos_habituales pasa de objeto a lista, y en numeros la rama va en ambito y no en el nombre del parámetro.',
   'cambios': ['version pasa a ser semántica (2.0.0) y la fecha va en fecha', 'cada dato remite a sus afirmaciones con af', 'nuevo por estilo: clase, familia, en_10_segundos, etiqueta, cronologia, maestros, perfil_visual, relaciones, vecinos, piezas_de_referencia, sensibilidad, recuento_de_pruebas, vacios',
-   'nuevo global: base_comun (piel, curación, tintas y avisos para apps, comunes a todos los estilos), familias, mapa_relaciones, clave_identificacion, regla_de_clasificacion, escalas_perfil_visual', 'estilos nuevos', 'las marcas las calcula un programa a partir de las fuentes']},
+   'nuevo global: base_comun (piel, curación, tintas y avisos para apps, comunes a todos los estilos), familias, mapa_relaciones, clave_identificacion, regla_de_clasificacion, escalas_perfil_visual', '2.1.0: base_proceso (del encargo al retoque) e indice_de_nombres (adónde va cada nombre); por estilo, en_la_mesa y presencia_en_listas', 'estilos nuevos', 'las marcas las calcula un programa a partir de las fuentes']},
  'estado': 'Aprobado internamente, con nivel de verificación declarado. Sin revisión externa por personas todavía.', **CAB,
  'leyenda_verificacion': LEYENDA,
  'regla_de_clasificacion': carga('regla.json'), 'escalas_perfil_visual': carga('escalas.json'),
- 'politicas_globales': carga('politicas.json'), 'base_comun': base(B['piel-y-oficio']), 'familias': [{**f, 'estilos': [e for e in f['estilos'] if e in D]} for f in FAM],
+ 'politicas_globales': carga('politicas.json'), 'base_comun': base(B['piel-y-oficio']), 'base_proceso': base(B['del-encargo-a-la-piel']), 'indice_de_nombres': APP, 'familias': [{**f, 'estilos': [e for e in f['estilos'] if e in D]} for f in FAM],
  'mapa_relaciones': [{'de': s, 'tipo': r['tipo'], 'a': r['con'], 'verificacion': peor([MARCA.get(i) for i in r.get('af', [])])} for s, d in D.items() for r in d['relaciones']],
  'clave_identificacion': carga('clave.json'), 'estilos': [estilo(d) for d in D.values()]}
 os.makedirs(f'{OUT}/datos', exist_ok=True)
@@ -148,7 +150,7 @@ total = len(MARCA); cu = {}
 for m in MARCA.values(): cu[m.replace('≠', '')] = cu.get(m.replace('≠', ''), 0) + 1
 RECU = ' · '.join(f'{m} {cu.get(m, 0)}' for m in ORDEN)
 def completo():
-    o = ['# CANON-TATUAJE-CORE · Canon completo de estilos de tatuaje', '', f'**Versión {VER}** · {FECHA} · {len(D)} estilos y una ficha base · {total} afirmaciones con su prueba · {len(FU)} fuentes registradas', '',
+    o = ['# CANON-TATUAJE-CORE · Canon completo de estilos de tatuaje', '', f'**Versión {VER}** · {FECHA} · {len(D)} estilos y {len(B)} fichas base · {total} afirmaciones con su prueba · {len(FU)} fuentes registradas', '',
          'Aprobado internamente. Todavía sin revisión externa por personas.', '', USO, '## Índice por familias', '', indice(), '', '## Leyenda', '', LEY, '', f'Recuento actual: {RECU}.', '',
          '## Qué es un estilo y qué no', '', reg['texto'], '', REGLA, '', '## Clave de identificación', '', clave_md(), '', '## Comparador visual', '', 'Escala de 0 a 4. Es criterio de taller salvo donde lleva 📏.', '', tabla_perfil(), '']
     for s, d in B.items(): o += ['---', '', f"## {d['nombre']}: base común a todos los estilos", '', demote(re.sub(r'^# .*\n', '', ficha(s)), 1), '']
@@ -168,6 +170,24 @@ def academia():
         o += ['---', '', f"## {d['nombre']}", '', '### En 10 segundos', '', secc(t, 0), '', '### Historia y maestros', '', secc(t, 1), '', '### Principios técnicos', '', secc(t, 2), '', '### Rasgos habituales y señales para revisar', '', secc(t, 3), '',
               '### Vocabulario técnico (inglés — español)', '', secc(t, 5), '', '### Para ampliar', ''] + [f"{i}. {f['apa']}" for i, f in enumerate(top, 1)] + ['']
     return '\n'.join(o) + '\n'
+TF = {**{s: d['nombre'] for s, d in D.items()}, **{s: d['nombre'] for s, d in B.items()}}
+def nombres():
+    e = NOM['estilos']; L_ = NOM['listas']; n = {l['id']: l for l in L_}
+    va = lambda x: '; '.join(TF[v['ficha']] + (f" ({v['rama']})" if v.get('rama') else '') for v in x['va_a']) or 'ninguna ficha'
+    def como(x):
+        g = {}
+        for v in x['nombre_en_cada_lista'].values(): g.setdefault(re.sub(r'[\s-]', '', v.lower()).rstrip('s'), []).append(v)
+        return ', '.join(max(sorted(set(l)), key=l.count) for l in sorted(g.values(), key=lambda l: (-len(l), l[0])))
+    trib = sum(any('ribal' in y for y in l['nombres']) for l in L_)
+    o = ['# Nombres de estilos: quién usa cuál y adónde va cada uno', '', f'**Versión {VER}** · {FECHA}', '', 'El mismo tatuaje se llama de varias maneras, y no todo lo que se pide como «estilo» lo es. Aquí está qué nombre usan ' + str(len(L_)) + ' listas publicadas entre 1997 y 2026, y a qué ficha del canon va cada nombre.', '',
+         '> Que un nombre salga en una lista prueba que circula, no que sea un estilo coherente. El recuento es propio 📏. A qué clase pertenece cada nombre es criterio del canon 🛠, con la regla de `canon-completo.md`.', '',
+         '## Los dieciséis del canon, en ' + str(len(L_)) + ' listas', '', '| Estilo | Listas | Cómo lo llaman |', '|---|---|---|'] + [f"| {x['nombre']} | {x['listas']} de {x['de']} | {como(x)} |" for x in e] + ['',
+         '- **Tres están en todas:** japonés, realismo y tradicional americano.', '- **El chicano sale con su nombre en dos.** Las demás listas hablan de negro y gris o de realismo, sin decir de dónde viene.', '- **Cyber sigilism e ignorant** apenas salen: en dos listas y en una.', '',
+         '## Por qué no hay ficha de «tribal»', '', f'Es uno de los nombres más repetidos: está en {trib} de las {len(L_)} listas. Pero junta dos cosas distintas:', '', '- **Tradiciones vivas** de pueblos concretos: maorí, samoana, kalinga, iban. No son un estilo que se elige. El canon las nombra y no las ofrece.', '- **Un movimiento occidental de los años 80**, el «New Tribalism», de negro grueso que sigue el cuerpo. Está en la ficha Blackwork.', '', 'Si alguien lo pide, pregunta cuál de las dos quiere.', '',
+         '## Adónde va cada nombre', '', '| Nombre | También | Qué es | Ficha | Nota |', '|---|---|---|---|---|'] + [f"| {x['nombre']} | {', '.join(x['otros_nombres']) or '—'} | {x['clase']} | {va(x)} | {x.get('nota', '')} |" for x in sorted(NOM['nombres'], key=lambda x: x['nombre'].lower().replace('á','a').replace('é','e'))] + ['',
+         '## Las listas', '', '| Año | De quién | Clase | Entradas | Referencia |', '|---|---|---|---|---|'] + [f"| {l['anio']} | {l['de_quien']} | {l['clase']} | {len(l['nombres'])} | {l['referencia']} {l['url']} |" for l in L_] + ['', 'Clase: A, academia; B, autor o medio ajeno al sector, o tesis de quien también tatúa; C, sector. Los nombres de cada lista, sin sus subtítulos, están en `datos/nombres.json`.']
+    return '\n'.join(o) + '\n'
+escribe('datos/nombres.json', {'version': VER, 'fecha': FECHA, **{k: v for k, v in NOM.items() if k != 'version_datos'}}); open(f'{OUT}/NOMBRES.md', 'w', encoding='utf-8').write(nombres())
 open(f'{OUT}/canon-completo.md', 'w', encoding='utf-8').write(completo()); open(f'{OUT}/canon-academia.md', 'w', encoding='utf-8').write(academia())
-print(f'{len(D)} estilos y {len(B)} ficha base · {total} afirmaciones · {len(FU)} fuentes · {RECU}')
+print(f'{len(D)} estilos y {len(B)} fichas base · {total} afirmaciones · {len(FU)} fuentes · {RECU}')
 for a in avisos: print('  aviso', a)

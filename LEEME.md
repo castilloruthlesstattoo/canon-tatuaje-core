@@ -1,4 +1,4 @@
-# Para las apps · versión 2.0.0 (25-12-2026)
+# Para las apps · versión 2.1.0 (25-12-2026)
 
 > **La versión 2.0.0 conserva las claves de la del 23-12-2026 y añade otras.** Dos avisos si ya leías la anterior: en Blackwork, `rasgos_habituales` pasa de objeto a lista, como en los demás; y en `numeros` la rama ya no va en el nombre del parámetro (`porcentaje_negro_blackout`), sino en `ambito`. El resto está en el campo `esquema` del JSON.
 
@@ -32,7 +32,13 @@ Respeta el `alcance` de cada política. El veto de tradiciones indígenas, por e
 
 **`base_comun`: lo que vale para todos los estilos.** Piel, envejecimiento, zonas, piel oscura, reacciones, curación, tintas y ley en España. Trae `avisos_para_apps`: cuándo saltar, qué decir y con qué `accion`. Ninguno bloquea. El color de la piel nunca es motivo para negar un diseño.
 
-**Lo nuevo en general:** `base_comun`, `familias`, `clave_identificacion` (ocho preguntas para reconocer un estilo) y `regla_de_clasificacion`.
+**`base_proceso`: cómo se trabaja una pieza.** Encargo, diseño, calco, día de la cita, orden, sesiones, foto y tapados. También trae `avisos_para_apps`: textos que el cliente debe leer y firmar, foto con permiso, tapados, cremas anestésicas y precio.
+
+**`indice_de_nombres`: qué hacer con lo que escribe la gente.** Busca ahí «tribal», «dotwork», «anime» o «manga» antes de elegir un estilo. `clase` dice qué es (rama, técnica, tema, formato, tradición viva…), `va_a` da las fichas y `politica`, la norma que hay que aplicar. Si `va_a` está vacío, no hay ficha que ofrecer: enseña la `nota`.
+
+**Por estilo, además:** `en_la_mesa` (qué se resuelve primero y qué vigilar) y `presencia_en_listas` (en cuántas de diez listas publicadas aparece).
+
+**Lo nuevo en general:** `base_comun`, `base_proceso`, `indice_de_nombres`, `familias`, `clave_identificacion` (ocho preguntas para reconocer un estilo) y `regla_de_clasificacion`.
 
 **Números.** Un mismo `parametro` puede repetirse con distinto `ambito`: vale solo para esa rama. `validado: true` solo si todas sus pruebas son ✅. `alcance` dice si una medición es un caso de estudio o un rango provisional. `"valor": null` significa que no hay valor: no lo rellenes ni lo estimes.
 

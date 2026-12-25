@@ -2,6 +2,13 @@
 
 Nada se borra: las versiones anteriores siguen en el historial de este repositorio.
 
+## 2.1.0 · 25-12-2026
+- **Ficha base nueva, *Del encargo a la piel*:** cómo se trabaja una pieza, del primer mensaje al retoque. Encargo, diseño, calco, día de la cita, orden, sesiones, foto y tapados, y una tabla con lo que cambia en cada estilo. Se apoya en el examen oficial de Austria para tatuar y en la ley española. En los datos, `base_proceso`.
+- **`NOMBRES.md`:** qué nombre usan diez listas publicadas entre 1997 y 2026, y a qué ficha va cada nombre. Explica por qué no hay ficha de «tribal». En los datos, `indice_de_nombres` y `datos/nombres.json`.
+- **Por estilo:** `en_la_mesa` y `presencia_en_listas`.
+- **Cremas anestésicas:** aviso con lo que dicen la AEMPS y la FDA.
+- **Política `lecturas_policiales_chicanas`:** deja de reproducir las equivalencias que prohíbe usar.
+
 ## 2.0.0 · 25-12-2026
 - **Modelo nuevo.** Cada frase comprobable tiene identificador, fuentes, localizador y nivel de lectura. La marca la calcula un programa, no quien escribe.
 - **Estilos nuevos:** Realismo, New School, Acuarela, Trash Polka, Biomecánico, Cyber sigilism, Ignorant e Ilustrativo.

@@ -5,7 +5,7 @@
 **Nivel de verificación:** historia medio-bajo · maestros bajo · técnica medio · marca registrada alto · marco legal alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
-> Piel, tamaño, curación, tintas y ley: ficha base *Piel y oficio*.
+> Fichas base: *Piel y oficio* y *Del encargo a la piel*.
 
 ## 0. EN 10 SEGUNDOS
 - **Qué es:** collage sobre la piel. Una imagen realista cortada por pinceladas, manchas y letra, casi siempre en negro con acentos rojos.

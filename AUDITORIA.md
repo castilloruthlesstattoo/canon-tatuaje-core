@@ -1,6 +1,6 @@
-# Auditoría de la versión 2.0.0
+# Auditoría de la versión 2.1.0
 
-**25-12-2026.** Cada estilo ha pasado dos auditorías a ciegas, y la ficha base, una. Las hizo el mismo tipo de inteligencia artificial que redacta el canon, en sesiones separadas que no vieron ni el dosier ni las auditorías anteriores. Cada una comprobó en la web una muestra de afirmaciones, parte por sorteo y parte elegidas por riesgo, y puntuó seis cosas: exactitud, fuentes, separación de hecho y atribución, respeto, utilidad para el tatuador y transparencia.
+**25-12-2026.** Cada estilo ha pasado dos auditorías a ciegas, y las dos fichas base, una. Las hizo el mismo tipo de inteligencia artificial que redacta el canon, en sesiones separadas que no vieron ni el dosier ni las auditorías anteriores. Cada una comprobó en la web una muestra de afirmaciones, parte por sorteo y parte elegidas por riesgo, y puntuó seis cosas: exactitud, fuentes, separación de hecho y atribución, respeto, utilidad para el tatuador y transparencia.
 
 **No es una revisión externa.** Sirve para encontrar errores, no para avalar el canon. Falta que lo lean historiadores y tatuadores. Tampoco lo comprueba todo: parte de cada muestra quedó sin abrir, por límite de consultas o porque la página no respondía.
 
@@ -25,9 +25,10 @@ La primera nota es de antes de corregir. La segunda, de después de corregir lo 
 | Acuarela | 7,3 | 7,7 | La fecha de 2008 sale de lo que la propia artista cuenta | Una pieza fechada. Consta prensa de julio de 2009 y el uso de la palabra en junio de 2010 |
 | Ignorant | 6,5 | 7,7 | El origen sale de una sola persona | Un testigo independiente o un documento de los 90 |
 | *Piel y oficio* (base) | 7,9 | — | La lista de tintas autorizadas en España cambia y no se ha leído entera | Consultar el listado de la AEMPS en cada caso |
+| *Del encargo a la piel* (base) | 7,8 | — | El orden, las sesiones y los tapados se apoyan sobre todo en un tatuador-investigador | Más tatuadores con años de oficio que lo revisen |
 
 **Media de los dieciséis estilos: 7,3 antes y 8,0 después.** Ninguno llega a 9.
 
-**Lo más flojo en casi todas es la utilidad para el tatuador** (entre 6 y 8). Por eso existe la ficha *Piel y oficio*. Su auditoría encontró una omisión grave: no decía que nunca se tatúa sobre la cicatriz de un melanoma, ni cerca de ella ni en la zona de su drenaje linfático. Está corregida.
+**Lo más flojo en casi todas es la utilidad para el tatuador** (entre 6 y 8). Por eso existen las dos fichas base, *Piel y oficio* y *Del encargo a la piel*, que las notas de arriba aún no recogen. La auditoría de la primera encontró una omisión grave: no decía que nunca se tatúa sobre la cicatriz de un melanoma, ni cerca de ella ni en la zona de su drenaje linfático. Está corregida.
 
 ¿Has encontrado un error o tienes una de esas fuentes? Abre una incidencia con la plantilla **Propuesta de cambio**.

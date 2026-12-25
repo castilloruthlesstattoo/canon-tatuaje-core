@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "fecha": "2026-12-25",
   "fuente": "CANON-TATUAJE-CORE",
   "esquema": {
@@ -10,6 +10,7 @@
       "cada dato remite a sus afirmaciones con af",
       "nuevo por estilo: clase, familia, en_10_segundos, etiqueta, cronologia, maestros, perfil_visual, relaciones, vecinos, piezas_de_referencia, sensibilidad, recuento_de_pruebas, vacios",
       "nuevo global: base_comun (piel, curación, tintas y avisos para apps, comunes a todos los estilos), familias, mapa_relaciones, clave_identificacion, regla_de_clasificacion, escalas_perfil_visual",
+      "2.1.0: base_proceso (del encargo al retoque) e indice_de_nombres (adónde va cada nombre); por estilo, en_la_mesa y presencia_en_listas",
       "estilos nuevos",
       "las marcas las calcula un programa a partir de las fuentes"
     ]
@@ -246,11 +247,7 @@
         "three dots",
         "gang"
       ],
-      "lecturas": [
-        "tres puntos = vida loca",
-        "lágrima = asesinato"
-      ],
-      "motivo": "«Lágrima = asesinato» es lectura de policía y criminología, sin código verificado. «Tres puntos = vida loca» la recoge también una etnógrafa; lo policial es leer en ella a un delincuente. No usarlas para definir el estilo ni para «leer» a un cliente."
+      "motivo": "A lágrimas y puntos se les atribuyen significados de delito o de banda que circulan sin código verificado. El canon no los reproduce: no definen el estilo ni sirven para «leer» a un cliente."
     },
     "imitacion_de_artista_vivo": {
       "accion": "bloquear_generacion",
@@ -712,6 +709,1306 @@
       "Normas de fuera de la Unión Europea: sin tratar."
     ]
   },
+  "base_proceso": {
+    "id": "del-encargo-a-la-piel",
+    "nombre": "Del encargo a la piel",
+    "clase": "base",
+    "ambito": "Común a los dieciséis estilos",
+    "version_ficha": "v1",
+    "actualizado": "2026-12-25",
+    "nivel_verificacion": {
+      "encargo, permisos y ley en España": "alto",
+      "calco y orden de trabajo": "medio-alto",
+      "sesiones, tapados y fallos": "medio-bajo"
+    },
+    "en_10_segundos": {
+      "que_es": "Cómo se trabaja una pieza, del primer mensaje al retoque, y qué cambia en la mesa según el estilo.",
+      "reglas": [
+        "Decir que no también es oficio.",
+        "El texto lo lee y lo firma el cliente, letra por letra.",
+        "Con el calco puesto, visto bueno a sitio, tamaño y dibujo.",
+        "Línea, negro y sombra, color; de oscuro a claro.",
+        "La foto para tus redes pide permiso expreso."
+      ]
+    },
+    "apartados": {
+      "patron": [
+        {
+          "texto": "Austria tiene un examen oficial para tatuar que detalla qué hay que saber hacer; en España no se ha localizado uno igual.",
+          "verificacion": "📏",
+          "af": [
+            "del-encargo-a-la-piel/af/001",
+            "del-encargo-a-la-piel/af/002"
+          ]
+        }
+      ],
+      "el_encargo": [
+        {
+          "texto": "Lo primero: edad, salud, capacidad para decidir y consentimiento.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/045"
+          ]
+        },
+        {
+          "texto": "Se acuerdan motivo, tamaño y zona.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/003"
+          ]
+        },
+        {
+          "texto": "Se explican riesgos, cambios con el tiempo, cómo se quita y cómo puede sentar en el trabajo.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/004"
+          ]
+        },
+        {
+          "texto": "Decir que no a lo que no puede quedar bien es parte del oficio.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/005"
+          ]
+        },
+        {
+          "texto": "Si trae el tatuaje de otra persona, se pregunta qué le gusta y se dibuja otro.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/006"
+          ]
+        },
+        {
+          "texto": "Copiar o transformar un dibujo ajeno pide permiso de su autor.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/007"
+          ]
+        },
+        {
+          "texto": "Antes de contratar: qué incluye y precio total con impuestos, o cómo se calculará.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/008"
+          ]
+        },
+        {
+          "texto": "Se entrega un recibo o documento con las condiciones.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/009"
+          ]
+        },
+        {
+          "texto": "Señal, cancelación y retoque, por escrito.",
+          "verificacion": "🛠",
+          "af": [
+            "del-encargo-a-la-piel/af/010"
+          ]
+        }
+      ],
+      "el_diseno": [
+        {
+          "texto": "La plantilla se adapta a la parte del cuerpo.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/011"
+          ]
+        },
+        {
+          "texto": "Se comprueba con la zona en movimiento.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/012"
+          ]
+        },
+        {
+          "texto": "Más pequeño, menos detalle.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/013"
+          ]
+        },
+        {
+          "texto": "Convención publicada: 1,5 mm o más entre líneas.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/014"
+          ]
+        },
+        {
+          "texto": "Se pueden imprimir varios tamaños para elegir.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/015"
+          ]
+        },
+        {
+          "texto": "En textos: erratas, traducciones y fechas equivocadas son fallos reales.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/016"
+          ]
+        },
+        {
+          "texto": "La letra pequeña o apretada se cierra.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/017"
+          ]
+        },
+        {
+          "texto": "El cliente lee el texto letra por letra y firma la versión final.",
+          "verificacion": "🛠",
+          "af": [
+            "del-encargo-a-la-piel/af/018"
+          ]
+        }
+      ],
+      "el_calco": [
+        {
+          "texto": "Calco, mano alzada con rotulador o las dos cosas.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/019"
+          ]
+        },
+        {
+          "texto": "Lleva solo las líneas que se van a seguir.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/020"
+          ]
+        },
+        {
+          "texto": "En realismo, es un mapa de tonos.",
+          "verificacion": "✅",
+          "af": [
+            "realismo/af/026"
+          ]
+        },
+        {
+          "texto": "Zona limpia, desinfectada y afeitada.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/021"
+          ]
+        },
+        {
+          "texto": "Con el cliente de pie.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/022"
+          ]
+        },
+        {
+          "texto": "Con el calco puesto, visto bueno a sitio, tamaño y motivo.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/023"
+          ]
+        },
+        {
+          "texto": "Se deja secar y se avanza sin pasar la mano por encima.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/024"
+          ]
+        },
+        {
+          "texto": "Se mira en la piel y en el espejo; torcido, se repite.",
+          "verificacion": "🛠",
+          "af": [
+            "del-encargo-a-la-piel/af/025"
+          ]
+        }
+      ],
+      "mesa_y_orden": [
+        {
+          "texto": "Línea, una sola aguja o redondas; sombra y relleno, redondas, planas y magnum.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/026"
+          ]
+        },
+        {
+          "texto": "Profundidad, aguja, color y máquina, según la piel de la zona.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/027"
+          ]
+        },
+        {
+          "texto": "Piel estirada: postura y mano libre.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/028"
+          ]
+        },
+        {
+          "texto": "Línea, negro y sombra, color.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/029"
+          ]
+        },
+        {
+          "texto": "Color de oscuro a claro; el blanco, al final.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/030"
+          ]
+        },
+        {
+          "texto": "Relleno en óvalos pequeños, lentos y solapados.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/031"
+          ]
+        }
+      ],
+      "sesiones_y_cierre": [
+        {
+          "texto": "Un tatuador-investigador deja unas cuatro semanas entre sesiones en la misma zona; no es un plazo médico.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/032"
+          ]
+        },
+        {
+          "texto": "Con dolor hay más movimiento y línea temblona.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/033"
+          ]
+        },
+        {
+          "texto": "Se vigila al cliente y se protege la herida en las pausas.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/034"
+          ]
+        },
+        {
+          "texto": "Piel muy irritada o cliente agotado: otro día.",
+          "verificacion": "🛠",
+          "af": [
+            "del-encargo-a-la-piel/af/044"
+          ]
+        },
+        {
+          "texto": "Al acabar: cuidados por escrito, nota de lo hecho y teléfono de urgencias.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/035"
+          ]
+        },
+        {
+          "texto": "Se ofrece una revisión.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/036"
+          ]
+        }
+      ],
+      "el_dia_de_la_cita": [
+        {
+          "texto": "Sin alcohol desde el día anterior; bajo sus efectos no se tatúa.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/047"
+          ]
+        },
+        {
+          "texto": "Que llegue comido e hidratado; hay quien se marea.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/048"
+          ]
+        },
+        {
+          "texto": "Las cremas anestésicas con lidocaína, prilocaína o tetracaína son medicamentos; la AEMPS avisa de cremas ilegales para tatuar.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/049"
+          ]
+        },
+        {
+          "texto": "No se cubren, ni se ponen en mucha piel, ni sobre piel dañada.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/050"
+          ]
+        },
+        {
+          "texto": "Cliente en postura segura y pieza cubierta al acabar.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/051"
+          ]
+        }
+      ],
+      "la_foto": [
+        {
+          "texto": "Usar la imagen de una persona para publicidad pide su consentimiento expreso, que puede retirar.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/037"
+          ]
+        },
+        {
+          "texto": "Con menores hay reglas propias.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/046"
+          ]
+        },
+        {
+          "texto": "Por escrito, y diciendo dónde saldrá.",
+          "verificacion": "🛠",
+          "af": [
+            "del-encargo-a-la-piel/af/038"
+          ]
+        }
+      ],
+      "tapados": [
+        {
+          "texto": "Antes: valorar el viejo y el nuevo, la piel y la cicatriz, y documentarlo.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/039"
+          ]
+        },
+        {
+          "texto": "Explicar tamaño, color, reacciones y que puede curar distinto.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/040"
+          ]
+        },
+        {
+          "texto": "Suele ser mayor y más oscuro.",
+          "verificacion": "✅",
+          "af": [
+            "del-encargo-a-la-piel/af/041"
+          ]
+        },
+        {
+          "texto": "Regla de un tatuador: al menos el triple; lo claro no tapa lo oscuro.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/042"
+          ]
+        },
+        {
+          "texto": "Aclarar antes con láser puede abrir opciones.",
+          "verificacion": "⚠️",
+          "af": [
+            "del-encargo-a-la-piel/af/043"
+          ]
+        }
+      ]
+    },
+    "avisos_para_apps": [
+      {
+        "cuando": "el diseño lleva texto, fechas o números",
+        "aviso": "Que el cliente lo lea letra por letra, compruebe idioma y fechas, y firme la versión final.",
+        "accion": "avisar_cliente",
+        "verificacion": "🛠",
+        "af": [
+          "del-encargo-a-la-piel/af/016",
+          "del-encargo-a-la-piel/af/018"
+        ]
+      },
+      {
+        "cuando": "el cliente trae el tatuaje de otra persona",
+        "aviso": "Pregunta qué le gusta y dibuja otro. Copiarlo o adaptarlo pide permiso de su autor.",
+        "accion": "orientar_tatuador",
+        "verificacion": "⚠️",
+        "af": [
+          "del-encargo-a-la-piel/af/006",
+          "del-encargo-a-la-piel/af/007"
+        ]
+      },
+      {
+        "cuando": "tapar un tatuaje o una cicatriz",
+        "aviso": "Se valora en persona: el viejo, la piel y la cicatriz. Suele salir mayor y más oscuro.",
+        "accion": "pasar_a_persona",
+        "verificacion": "✅",
+        "af": [
+          "del-encargo-a-la-piel/af/039",
+          "del-encargo-a-la-piel/af/041"
+        ]
+      },
+      {
+        "cuando": "publicar la foto de un cliente",
+        "aviso": "Consentimiento expreso, por escrito, con dónde saldrá. Puede retirarlo. Con menores, no se publica sin asesorarse.",
+        "accion": "avisar_cliente",
+        "verificacion": "🛠",
+        "af": [
+          "del-encargo-a-la-piel/af/037",
+          "del-encargo-a-la-piel/af/038",
+          "del-encargo-a-la-piel/af/046"
+        ]
+      },
+      {
+        "cuando": "el cliente pregunta por una crema anestésica",
+        "aviso": "Es un medicamento: que lo consulte con su médico o farmacéutico. No comprar cremas sin registro.",
+        "accion": "pasar_a_persona",
+        "verificacion": "✅",
+        "af": [
+          "del-encargo-a-la-piel/af/049",
+          "del-encargo-a-la-piel/af/050"
+        ]
+      },
+      {
+        "cuando": "la app da un precio",
+        "aviso": "Precio total con impuestos, o cómo se calculará, antes de que el cliente se comprometa.",
+        "accion": "avisar_cliente",
+        "verificacion": "✅",
+        "af": [
+          "del-encargo-a-la-piel/af/008",
+          "del-encargo-a-la-piel/af/009"
+        ]
+      }
+    ],
+    "vacios": [
+      "Temario oficial de tatuaje en España: no localizado. Tampoco una norma británica aprobada para el tatuaje artístico.",
+      "Señal y cancelación en España: sin una norma propia del tatuaje localizada.",
+      "De quién es un diseño por encargo en España: sin fuente que lo trate para el tatuaje.",
+      "Velocidad de mano, ángulo, voltaje y profundidad por tarea: sin cifra fiable.",
+      "Descanso entre sesiones y láser antes de un tapado: sin estudio clínico leído.",
+      "Causas de la línea temblona, las calvas y el negro lavado: solo un tatuador-investigador.",
+      "Calco térmico frente a hectográfico: solo tiendas y fabricantes, que no cuentan."
+    ]
+  },
+  "indice_de_nombres": [
+    {
+      "nombre": "Old school",
+      "otros_nombres": [
+        "trad",
+        "Western traditional",
+        "tradicional"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "tradicional-americano"
+        }
+      ]
+    },
+    {
+      "nombre": "Sailor Jerry",
+      "otros_nombres": [],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "tradicional-americano"
+        }
+      ],
+      "nota": "Es una persona y una marca. Sus hojas no se copian.",
+      "politica": "obra_protegida"
+    },
+    {
+      "nombre": "Old school europeo",
+      "otros_nombres": [
+        "tradicional europeo"
+      ],
+      "clase": "escuela de un estilo",
+      "va_a": [
+        {
+          "ficha": "tradicional-americano"
+        }
+      ],
+      "nota": "Hamburgo, Copenhague, Gales."
+    },
+    {
+      "nombre": "Irezumi",
+      "otros_nombres": [
+        "horimono",
+        "wabori",
+        "Japanese traditional"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "japones"
+        }
+      ]
+    },
+    {
+      "nombre": "Oriental",
+      "otros_nombres": [
+        "asiático"
+      ],
+      "clase": "nombre impreciso",
+      "va_a": [
+        {
+          "ficha": "japones"
+        }
+      ],
+      "nota": "Mezcla países. Pregunta si es japonés, chino u otra cosa."
+    },
+    {
+      "nombre": "Neo-trad",
+      "otros_nombres": [
+        "neo-traditional",
+        "neo tradicional"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "neotradicional"
+        }
+      ]
+    },
+    {
+      "nombre": "Cartoon",
+      "otros_nombres": [
+        "dibujo animado"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "new-school"
+        }
+      ],
+      "nota": "Orlando lo juzga junto al new school."
+    },
+    {
+      "nombre": "New skool",
+      "otros_nombres": [
+        "newschool"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "new-school"
+        }
+      ]
+    },
+    {
+      "nombre": "Watercolor",
+      "otros_nombres": [
+        "watercolour"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "acuarela"
+        }
+      ]
+    },
+    {
+      "nombre": "Biomech",
+      "otros_nombres": [
+        "biomechanical",
+        "bio-orgánico",
+        "biotech"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "biomecanico"
+        }
+      ]
+    },
+    {
+      "nombre": "Cybersigilism",
+      "otros_nombres": [
+        "nu-tribal",
+        "gen Z tribal",
+        "post-human"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "cyber-sigilism"
+        }
+      ]
+    },
+    {
+      "nombre": "Estilo ignorante",
+      "otros_nombres": [
+        "ignorant style"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "ignorant"
+        }
+      ]
+    },
+    {
+      "nombre": "Graphic Realism",
+      "otros_nombres": [
+        "Realistic Trash Polka"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "trash-polka"
+        }
+      ],
+      "nota": "Nombre que han usado sus creadores."
+    },
+    {
+      "nombre": "Geométrico",
+      "otros_nombres": [
+        "geometric"
+      ],
+      "clase": "rama",
+      "va_a": [
+        {
+          "ficha": "ornamental-mandala",
+          "rama": "geométrico"
+        }
+      ]
+    },
+    {
+      "nombre": "Mandala",
+      "otros_nombres": [],
+      "clase": "motivo",
+      "va_a": [
+        {
+          "ficha": "ornamental-mandala"
+        }
+      ],
+      "nota": "Si es un mandala budista o hindú concreto, pregunta antes.",
+      "politica": "motivos_religiosos_sin_contexto"
+    },
+    {
+      "nombre": "Encaje, joyería y filigrana",
+      "otros_nombres": [
+        "lace",
+        "filigree"
+      ],
+      "clase": "rama",
+      "va_a": [
+        {
+          "ficha": "ornamental-mandala",
+          "rama": "encaje y joyería"
+        }
+      ]
+    },
+    {
+      "nombre": "Grabado",
+      "otros_nombres": [
+        "engraving",
+        "etching",
+        "woodcut"
+      ],
+      "clase": "rama",
+      "va_a": [
+        {
+          "ficha": "ilustrativo",
+          "rama": "grabado"
+        },
+        {
+          "ficha": "blackwork"
+        }
+      ]
+    },
+    {
+      "nombre": "Boceto",
+      "otros_nombres": [
+        "sketch"
+      ],
+      "clase": "rama",
+      "va_a": [
+        {
+          "ficha": "ilustrativo",
+          "rama": "boceto"
+        }
+      ]
+    },
+    {
+      "nombre": "Dibujo a tinta",
+      "otros_nombres": [
+        "pen and ink"
+      ],
+      "clase": "rama",
+      "va_a": [
+        {
+          "ficha": "ilustrativo",
+          "rama": "dibujo a tinta"
+        }
+      ]
+    },
+    {
+      "nombre": "Neotribal",
+      "otros_nombres": [
+        "New Tribalism",
+        "neo-tribal"
+      ],
+      "clase": "rama",
+      "va_a": [
+        {
+          "ficha": "blackwork",
+          "rama": "New Tribalism"
+        }
+      ],
+      "nota": "Movimiento occidental de los 80. No es tatuaje tradicional de ningún pueblo."
+    },
+    {
+      "nombre": "Realismo a color",
+      "otros_nombres": [
+        "color realism"
+      ],
+      "clase": "variante",
+      "va_a": [
+        {
+          "ficha": "realismo"
+        }
+      ]
+    },
+    {
+      "nombre": "Negro y gris",
+      "otros_nombres": [
+        "black and grey",
+        "black and gray"
+      ],
+      "clase": "paleta",
+      "va_a": [
+        {
+          "ficha": "realismo"
+        },
+        {
+          "ficha": "chicano"
+        }
+      ],
+      "nota": "Es una forma de usar la tinta. En el chicano tiene historia propia."
+    },
+    {
+      "nombre": "Microrrealismo",
+      "otros_nombres": [
+        "micro",
+        "micro-realism"
+      ],
+      "clase": "variante",
+      "va_a": [
+        {
+          "ficha": "realismo"
+        },
+        {
+          "ficha": "fine-line"
+        }
+      ],
+      "nota": "Realismo en pequeño: lo pequeño se pierde antes."
+    },
+    {
+      "nombre": "Fotorrealismo",
+      "otros_nombres": [
+        "hiperrealismo",
+        "photo-realism"
+      ],
+      "clase": "variante",
+      "va_a": [
+        {
+          "ficha": "realismo"
+        }
+      ]
+    },
+    {
+      "nombre": "Surrealismo",
+      "otros_nombres": [
+        "surrealism"
+      ],
+      "clase": "enfoque",
+      "va_a": [
+        {
+          "ficha": "realismo"
+        }
+      ],
+      "nota": "Figura realista con una escena imposible."
+    },
+    {
+      "nombre": "Abstracto",
+      "otros_nombres": [
+        "abstract",
+        "pincelada",
+        "brushstroke"
+      ],
+      "clase": "enfoque",
+      "va_a": [
+        {
+          "ficha": "acuarela"
+        },
+        {
+          "ficha": "blackwork"
+        }
+      ],
+      "nota": "Pincelada y mancha, a la acuarela; masa negra, al blackwork."
+    },
+    {
+      "nombre": "Lettering",
+      "otros_nombres": [
+        "rotulación",
+        "caligrafía",
+        "script"
+      ],
+      "clase": "familia",
+      "va_a": [
+        {
+          "ficha": "gotico-blackletter"
+        },
+        {
+          "ficha": "chicano"
+        }
+      ],
+      "nota": "El canon solo desarrolla la letra gótica; la de barrio, en Chicano."
+    },
+    {
+      "nombre": "Old English",
+      "otros_nombres": [
+        "blackletter",
+        "fraktur",
+        "textura",
+        "letra gótica"
+      ],
+      "clase": "otro nombre de un estilo",
+      "va_a": [
+        {
+          "ficha": "gotico-blackletter"
+        }
+      ]
+    },
+    {
+      "nombre": "Gótico (estética)",
+      "otros_nombres": [
+        "gothic"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "blackwork"
+        },
+        {
+          "ficha": "ilustrativo"
+        }
+      ],
+      "nota": "Catedrales, murciélagos, rosas negras. No es la letra gótica: pregunta cuál de las dos quiere."
+    },
+    {
+      "nombre": "Dotwork",
+      "otros_nombres": [
+        "puntillismo",
+        "stippling"
+      ],
+      "clase": "técnica",
+      "va_a": [
+        {
+          "ficha": "ornamental-mandala"
+        },
+        {
+          "ficha": "blackwork"
+        },
+        {
+          "ficha": "ilustrativo"
+        }
+      ],
+      "nota": "Sombra o patrón de puntos."
+    },
+    {
+      "nombre": "Handpoke",
+      "otros_nombres": [
+        "stick and poke",
+        "a mano"
+      ],
+      "clase": "técnica",
+      "va_a": [],
+      "nota": "Tatuar a mano, sin máquina. Vale para cualquier estilo."
+    },
+    {
+      "nombre": "Tebori",
+      "otros_nombres": [],
+      "clase": "técnica",
+      "va_a": [
+        {
+          "ficha": "japones"
+        }
+      ],
+      "nota": "Tatuaje a mano japonés."
+    },
+    {
+      "nombre": "Single needle",
+      "otros_nombres": [
+        "aguja única"
+      ],
+      "clase": "técnica",
+      "va_a": [
+        {
+          "ficha": "fine-line"
+        },
+        {
+          "ficha": "chicano"
+        }
+      ],
+      "nota": "Una sola aguja."
+    },
+    {
+      "nombre": "Whip shading",
+      "otros_nombres": [],
+      "clase": "técnica",
+      "va_a": [
+        {
+          "ficha": "tradicional-americano"
+        }
+      ],
+      "nota": "Sombra a látigo, con grano."
+    },
+    {
+      "nombre": "Tinta blanca",
+      "otros_nombres": [
+        "white ink"
+      ],
+      "clase": "técnica",
+      "va_a": [],
+      "nota": "Vale para cualquier estilo: depende de la tinta, no del dibujo."
+    },
+    {
+      "nombre": "Retrato",
+      "otros_nombres": [
+        "portrait",
+        "portraiture"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "realismo"
+        },
+        {
+          "ficha": "chicano"
+        }
+      ],
+      "nota": "La cara de una persona o de una mascota."
+    },
+    {
+      "nombre": "Pin-up",
+      "otros_nombres": [],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "tradicional-americano"
+        },
+        {
+          "ficha": "neotradicional"
+        },
+        {
+          "ficha": "realismo"
+        }
+      ]
+    },
+    {
+      "nombre": "Anime",
+      "otros_nombres": [
+        "manga (cómic)"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "new-school"
+        },
+        {
+          "ficha": "ilustrativo"
+        }
+      ],
+      "nota": "El personaje tiene dueño.",
+      "politica": "obra_protegida"
+    },
+    {
+      "nombre": "Cine y videojuegos",
+      "otros_nombres": [
+        "movie/game"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "realismo"
+        },
+        {
+          "ficha": "new-school"
+        }
+      ],
+      "nota": "El personaje tiene dueño.",
+      "politica": "obra_protegida"
+    },
+    {
+      "nombre": "Floral",
+      "otros_nombres": [
+        "botánico"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "fine-line"
+        },
+        {
+          "ficha": "neotradicional"
+        },
+        {
+          "ficha": "ilustrativo"
+        }
+      ],
+      "nota": "Admite cualquier estilo, según Orlando."
+    },
+    {
+      "nombre": "Dark art",
+      "otros_nombres": [
+        "horror"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "blackwork"
+        },
+        {
+          "ficha": "realismo"
+        },
+        {
+          "ficha": "ilustrativo"
+        }
+      ],
+      "nota": "Terror y fantasía oscura."
+    },
+    {
+      "nombre": "Celta",
+      "otros_nombres": [
+        "celtic",
+        "nudo celta"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "ornamental-mandala"
+        },
+        {
+          "ficha": "blackwork"
+        }
+      ],
+      "nota": "Nudos y lacerías. El canon no tiene ficha propia."
+    },
+    {
+      "nombre": "Blackout",
+      "otros_nombres": [],
+      "clase": "formato",
+      "va_a": [
+        {
+          "ficha": "blackwork"
+        }
+      ],
+      "nota": "Zona cubierta de negro macizo. Puede dificultar el diagnóstico del cáncer de piel."
+    },
+    {
+      "nombre": "Patchwork",
+      "otros_nombres": [
+        "sticker sleeve"
+      ],
+      "clase": "formato",
+      "va_a": [
+        {
+          "ficha": "del-encargo-a-la-piel"
+        }
+      ],
+      "nota": "Piezas sueltas con piel entre ellas. Admite cualquier estilo."
+    },
+    {
+      "nombre": "Manga, espalda o traje completo",
+      "otros_nombres": [
+        "sleeve",
+        "back piece",
+        "bodysuit"
+      ],
+      "clase": "formato",
+      "va_a": [
+        {
+          "ficha": "japones"
+        },
+        {
+          "ficha": "del-encargo-a-la-piel"
+        }
+      ],
+      "nota": "Fuera del japonés, el estilo lo decide el dibujo."
+    },
+    {
+      "nombre": "Tapado",
+      "otros_nombres": [
+        "cover-up"
+      ],
+      "clase": "encargo",
+      "va_a": [
+        {
+          "ficha": "del-encargo-a-la-piel"
+        }
+      ],
+      "nota": "Se valora en persona."
+    },
+    {
+      "nombre": "Minimalista",
+      "otros_nombres": [
+        "minimalism",
+        "minimal"
+      ],
+      "clase": "atributo",
+      "va_a": [
+        {
+          "ficha": "fine-line"
+        }
+      ],
+      "nota": "Pocas líneas y mucho aire."
+    },
+    {
+      "nombre": "Estilo mixto",
+      "otros_nombres": [
+        "mixed style"
+      ],
+      "clase": "atributo",
+      "va_a": [],
+      "nota": "Mezcla de dos o más: mira la ficha de cada uno."
+    },
+    {
+      "nombre": "Tribal",
+      "otros_nombres": [],
+      "clase": "nombre impreciso",
+      "va_a": [
+        {
+          "ficha": "blackwork",
+          "rama": "New Tribalism"
+        }
+      ],
+      "nota": "Pregunta qué quiere decir. Si es de un pueblo concreto, es una tradición viva y no se genera. Si es el negro grueso de los 90, va a blackwork.",
+      "politica": "tradiciones_indigenas"
+    },
+    {
+      "nombre": "Polinesio, maorí, samoano, marquesano",
+      "otros_nombres": [
+        "polynesian",
+        "tā moko",
+        "pe'a",
+        "tatau"
+      ],
+      "clase": "tradición viva",
+      "va_a": [],
+      "nota": "No se ofrece como estilo ni se genera. Se busca a quien lo practica en esa cultura.",
+      "politica": "tradiciones_indigenas"
+    },
+    {
+      "nombre": "Kalinga, iban y otros de Borneo y Filipinas",
+      "otros_nombres": [
+        "batok",
+        "iban",
+        "borneo"
+      ],
+      "clase": "tradición viva",
+      "va_a": [],
+      "nota": "No se ofrece como estilo ni se genera.",
+      "politica": "tradiciones_indigenas"
+    },
+    {
+      "nombre": "Sak yant",
+      "otros_nombres": [
+        "yantra tattoo"
+      ],
+      "clase": "tradición viva",
+      "va_a": [],
+      "nota": "Tatuaje ritual del sudeste asiático. No se genera; la consulta pasa a una persona.",
+      "politica": "motivos_religiosos_sin_contexto"
+    },
+    {
+      "nombre": "Azteca, maya y prehispánico",
+      "otros_nombres": [
+        "mexica",
+        "prehispanic"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "chicano"
+        }
+      ],
+      "nota": "En el chicano es motivo propio. Pregunta qué signo es y qué significa para quien lo lleva."
+    },
+    {
+      "nombre": "Nórdico o vikingo",
+      "otros_nombres": [
+        "viking",
+        "runas"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "blackwork"
+        },
+        {
+          "ficha": "ornamental-mandala"
+        }
+      ],
+      "nota": "Revisa el signo: la extrema derecha usa algunos. Pregunta, no acuses.",
+      "politica": "textos_de_odio"
+    },
+    {
+      "nombre": "Neojaponés",
+      "otros_nombres": [
+        "neo-japanese"
+      ],
+      "clase": "variante",
+      "va_a": [
+        {
+          "ficha": "japones"
+        }
+      ],
+      "nota": "Temas japoneses con otra línea u otro color."
+    },
+    {
+      "nombre": "Religioso",
+      "otros_nombres": [
+        "religious"
+      ],
+      "clase": "tema",
+      "va_a": [
+        {
+          "ficha": "chicano"
+        },
+        {
+          "ficha": "realismo"
+        },
+        {
+          "ficha": "ornamental-mandala"
+        }
+      ],
+      "nota": "Es devoción de alguien. Con imágenes budistas o hindúes, pregunta antes.",
+      "politica": "motivos_religiosos_sin_contexto"
+    },
+    {
+      "nombre": "Tinta UV",
+      "otros_nombres": [
+        "blacklight",
+        "fluorescente"
+      ],
+      "clase": "técnica",
+      "va_a": [],
+      "nota": "Se ve con luz negra. En España necesita la misma autorización que cualquier otra tinta."
+    },
+    {
+      "nombre": "Micropigmentación",
+      "otros_nombres": [
+        "maquillaje permanente",
+        "microblading"
+      ],
+      "clase": "otro oficio",
+      "va_a": [],
+      "nota": "Cejas, labios, areola. Tiene su propia formación; el canon no la trata."
+    },
+    {
+      "nombre": "Carcelario ruso",
+      "otros_nombres": [
+        "russian criminal"
+      ],
+      "clase": "tradición con código",
+      "va_a": [],
+      "nota": "Entre presos, sus signos decían rango y delito. El canon no los explica ni los ofrece."
+    }
+  ],
   "familias": [
     {
       "id": "tradicional",
@@ -1413,6 +2710,10 @@
         "tecnica": "Medio",
         "numeros": "Bajo (papel medido sin revisión externa; nada en piel)",
         "propiedad_intelectual": "Alto en registros y leyes; bajo en los derechos del flash de Collins"
+      },
+      "presencia_en_listas": {
+        "listas": 10,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 48,
@@ -2401,6 +3702,22 @@
         "nivel": "media",
         "aviso": "El flash de época incluye caricaturas raciales y estereotipos de pueblos indígenas y asiáticos: se documentan, no se ofrecen como motivo. Las imágenes religiosas (cruz, Cristo, «Rock of Ages») se usan con su contexto."
       },
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Contorno cerrado y negro; el color, a capa completa.",
+          "verificacion": "🛠",
+          "af": [
+            "tradicional-americano/af/063"
+          ]
+        },
+        "vigila": {
+          "texto": "El detalle que quita lectura.",
+          "verificacion": "🛠",
+          "af": [
+            "tradicional-americano/af/065"
+          ]
+        }
+      },
       "vacios": [
         "No se ha encontrado el primer uso de «traditional» u «old school» como nombre del estilo; lo de 1989 califica a un tatuador.",
         "La monografía de Matt Lodder (Yale, 2024; Hoaki, 2025) no se ha leído: se cita lo que dicen sus reseñas.",
@@ -2434,6 +3751,10 @@
         "tecnica": "Medio",
         "simbologia": "Medio",
         "numeros": "Bajo"
+      },
+      "presencia_en_listas": {
+        "listas": 10,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 48,
@@ -3359,6 +4680,23 @@
         "La asociación con la yakuza no define el estilo.",
         "La fotografía japonesa del siglo XIX coloreada a mano no sirve para medir negro ni color."
       ],
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Cómo encaja en un posible traje; después, contorno, sombra y color.",
+          "verificacion": "⚠️",
+          "af": [
+            "japones/af/038",
+            "japones/af/033"
+          ]
+        },
+        "vigila": {
+          "texto": "Las sesiones: meses o años.",
+          "verificacion": "✅",
+          "af": [
+            "japones/af/039"
+          ]
+        }
+      },
       "vacios": [
         "No hemos localizado ninguna medición publicada del grosor de línea, ni en ukiyo-e ni en piel, ni del porcentaje de negro en piel.",
         "La medición propia es de cuatro grabadores: faltan tatuadores, separar figura y fondo, y que otra persona trace las zonas.",
@@ -3391,6 +4729,10 @@
         "maestros": "Medio",
         "tecnica": "Medio-bajo",
         "numeros": "Bajo (🛠)"
+      },
+      "presencia_en_listas": {
+        "listas": 6,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 22,
@@ -4470,6 +5812,24 @@
         ]
       },
       "nota_sentidos": "Tres cosas que no deben mezclarse: A) tradiciones indígenas vivas (tatau, tā moko, batek, tatuaje iban…): se nombran y se respetan, no son subestilos ni se ofrecen; B) el movimiento occidental de los años 80, «New Tribalism»: subestilo histórico; C) el blackwork actual: paraguas del tatuaje solo en negro.",
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Pasadas, descansos y piel que se reserva.",
+          "verificacion": "🛠",
+          "af": [
+            "blackwork/af/064",
+            "blackwork/af/044"
+          ]
+        },
+        "vigila": {
+          "texto": "El negro irregular y los lunares.",
+          "verificacion": "🛠",
+          "af": [
+            "blackwork/af/064",
+            "piel-y-oficio/af/017"
+          ]
+        }
+      },
       "vacios": [
         "Origen del término «blackwork» en el tatuaje: la definición fechada más antigua que hemos leído es de 2009.",
         "Origen del blackout: las fuentes discrepan y ninguna es académica.",
@@ -4505,6 +5865,10 @@
         "tecnica": "Medio-bajo (aguja única y negro, medio; ejecución, 🛠)",
         "numeros": "Bajo",
         "legal_y_museos": "Alto"
+      },
+      "presencia_en_listas": {
+        "listas": 2,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 52,
@@ -5346,6 +6710,22 @@
       "notas_estilo": [
         "Aviso al tatuador (no es un filtro): el estilo tiene raíz mexicoamericana. Conviene conocerla y hablarla con el cliente."
       ],
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Tamaño de cara y de letra, y diluciones.",
+          "verificacion": "🛠",
+          "af": [
+            "chicano/af/079"
+          ]
+        },
+        "vigila": {
+          "texto": "Cómo se verá el gris en esa piel.",
+          "verificacion": "🛠",
+          "af": [
+            "chicano/af/079"
+          ]
+        }
+      },
       "vacios": [
         "Olguín (1997 y 2010), Govenar (1988), Cummings (2009) y DeMello (2000) no se han podido leer: se citan a través de otros autores. De Santos (2009) solo se ha leído el resumen y una cita literal.",
         "No se ha localizado el nombre de ninguna tatuadora chicana anterior a 2000.",
@@ -5380,6 +6760,10 @@
         "tecnica": "Medio en la letra escrita e impresa; bajo en la piel (🛠)",
         "extremismo": "Medio-alto; en tatuajes, bajo (una fuente expresa)",
         "propiedad_intelectual": "Medio"
+      },
+      "presencia_en_listas": {
+        "listas": 4,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 28,
@@ -6380,6 +7764,23 @@
         "Lettering (rotulación) es la familia; el gótico es una de sus ramas. No hay ficha propia de lettering.",
         "Decreto de 1941: la circular de Bormann (3-1-1941) retiró la letra gótica con un argumento antisemita falso, «Schwabacher Judenlettern». Por eso no es cierto que la gótica sea «la letra de los nazis»."
       ],
+      "en_la_mesa": {
+        "primero": {
+          "texto": "El texto, aprobado; luego contorno y negro.",
+          "verificacion": "🛠",
+          "af": [
+            "del-encargo-a-la-piel/af/018",
+            "gotico-blackletter/af/041"
+          ]
+        },
+        "vigila": {
+          "texto": "Los blancos de dentro, que se cierran.",
+          "verificacion": "🛠",
+          "af": [
+            "gotico-blackletter/af/043"
+          ]
+        }
+      },
       "vacios": [
         "No se ha localizado cuándo entra la letra gótica en el tatuaje ni quién la introduce. Lo más antiguo visto es una tela de flash de Copenhague de c. 1938, con dos nombres; la mención escrita más antigua leída es de 2002.",
         "No se ha localizado ningún estudio académico ni ficha de museo sobre la letra gótica en el tatuaje. Sin leer: Landfester, Stichworte (2012), sobre tatuaje y cultura escrita, y el artículo sobre rotulación de Tattootime 5 (1991).",
@@ -6413,6 +7814,10 @@
         "rasgos_visuales": "Medio",
         "numeros": "Bajo (🛠)",
         "propiedad_intelectual": "Alto en la ley"
+      },
+      "presencia_en_listas": {
+        "listas": 7,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 22,
@@ -7262,6 +8667,24 @@
         "En este estilo, «manga» como influencia es el cómic japonés, no la manga de brazo."
       ],
       "nota_sentidos": "El nombre tiene dos usos. Estricto: un estilo propio, con volumen, paleta amplia y adorno; es el que usa esta ficha. Amplio: todo el old school renovado, con más trabajo a medida (Martin, 2018).",
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Línea de varios grosores, negro y sombra, color.",
+          "verificacion": "📰",
+          "af": [
+            "neotradicional/af/036",
+            "neotradicional/af/046"
+          ]
+        },
+        "vigila": {
+          "texto": "Las luces en blanco, al final.",
+          "verificacion": "🛠",
+          "af": [
+            "neotradicional/af/049",
+            "del-encargo-a-la-piel/af/030"
+          ]
+        }
+      },
       "vacios": [
         "Quién puso el nombre y quién empezó: sin prueba independiente.",
         "Primer uso del nombre anterior a 2011: cuatro búsquedas y dos lecturas, sin resultado.",
@@ -7298,6 +8721,10 @@
         "envejecimiento": "Medio como mecanismo; nulo como plazo",
         "numeros": "Bajo",
         "propiedad_intelectual": "Alto en la ley; medio en su aplicación"
+      },
+      "presencia_en_listas": {
+        "listas": 4,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 38,
@@ -8110,6 +9537,24 @@
         "El microrrealismo es subestilo de Realismo por decisión del canon (25-12-2026). Aquí queda como relación, no como parte del nombre."
       ],
       "nota_sentidos": "Dos usos del mismo nombre; separarlos es criterio del canon: (a) línea fina de aguja única del tatuaje chicano y carcelario (desde los años 70), ver Chicano; (b) línea fina actual (década de 2010 a hoy), tema de este estilo, que hereda de la primera la aguja única.",
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Aire entre líneas y la profundidad justa.",
+          "verificacion": "⚠️",
+          "af": [
+            "fine-line/af/049",
+            "fine-line/af/060"
+          ]
+        },
+        "vigila": {
+          "texto": "El halo. Se juzga curada, no el primer día.",
+          "verificacion": "🛠",
+          "af": [
+            "fine-line/af/050",
+            "fine-line/af/063"
+          ]
+        }
+      },
       "vacios": [
         "Ningún estudio mide en personas cuánto se ensancha o cuánto dura una línea fina.",
         "Quién llamó «fine line» al estilo actual, y si hay usos anteriores a febrero de 2014.",
@@ -8145,6 +9590,10 @@
         "propiedad_intelectual": "Medio-alto (no es asesoramiento legal)",
         "historia_del_estilo": "Bajo: fuentes del sector, testimonios y una pieza de museo",
         "tecnica_y_numeros": "Técnica, medio-bajo; números, bajo (ejemplos sueltos y 🛠)"
+      },
+      "presencia_en_listas": {
+        "listas": 6,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 33,
@@ -9099,6 +10548,22 @@
         ]
       },
       "nota_sentidos": "Cuatro palabras que no son lo mismo. Ornamental es la familia; geométrico, una rama; mandala, un motivo; dotwork, una técnica.",
+      "en_la_mesa": {
+        "primero": {
+          "texto": "El centro, y la simetría con el cliente de pie.",
+          "verificacion": "🛠",
+          "af": [
+            "ornamental-mandala/af/082"
+          ]
+        },
+        "vigila": {
+          "texto": "El calco, que se deforma en la curva.",
+          "verificacion": "🛠",
+          "af": [
+            "ornamental-mandala/af/059"
+          ]
+        }
+      },
       "vacios": [
         "Quién hizo el primer tatuaje ornamental o de mandala en Occidente, y cuándo: sin historiografía propia.",
         "Primer uso de cada nombre: los dados aquí son solo los más antiguos que hemos leído.",
@@ -9132,6 +10597,10 @@
         "tecnica": "Medio-bajo",
         "variantes": "Bajo",
         "legal": "Alto"
+      },
+      "presencia_en_listas": {
+        "listas": 10,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 31,
@@ -9883,6 +11352,23 @@
         "nivel": "media",
         "aviso": "Muchos retratos son de personas reales, a menudo fallecidas o menores. Trato cuidadoso con quien encarga, y permiso antes de publicar la pieza."
       },
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Una foto que se lea en grises y el tamaño de la cara; el calco es un mapa de tonos.",
+          "verificacion": "🛠",
+          "af": [
+            "realismo/af/065",
+            "realismo/af/026"
+          ]
+        },
+        "vigila": {
+          "texto": "Cómo se verán las luces en esa piel.",
+          "verificacion": "🛠",
+          "af": [
+            "realismo/af/065"
+          ]
+        }
+      },
       "vacios": [
         "No se ha localizado ninguna historia académica del realismo en el tatuaje: solo menciones de paso y una fila en la tabla de Martin (2018).",
         "No se ha localizado quién acuñó el nombre ni un uso anterior a 2003.",
@@ -9913,6 +11399,10 @@
         "rasgos_visuales": "Medio",
         "tecnica_y_numeros": "Bajo",
         "propiedad_intelectual": "Alto en la ley; medio en su aplicación al tatuaje"
+      },
+      "presencia_en_listas": {
+        "listas": 7,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 36,
@@ -10583,6 +12073,22 @@
         "nivel": "baja",
         "aviso": "Deformar rasgos funciona con personajes inventados. Con personas o grupos reales puede acabar en caricatura hiriente: se aplica la política de caricaturas raciales."
       },
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Línea, negro y sombra, color.",
+          "verificacion": "✅",
+          "af": [
+            "new-school/af/034"
+          ]
+        },
+        "vigila": {
+          "texto": "Saturar despacio, en óvalos.",
+          "verificacion": "⚠️",
+          "af": [
+            "new-school/af/033"
+          ]
+        }
+      },
       "vacios": [
         "No se ha localizado ningún estudio académico dedicado al new school.",
         "Primer uso de la etiqueta: sin leer Wilton (1991), Miller (1997), Reardon (2008), DeMello (2014) ni las revistas de los años 90.",
@@ -10612,6 +12118,10 @@
         "tecnica": "Medio-bajo",
         "envejecimiento_y_piel": "Medio-bajo",
         "legal": "Alto"
+      },
+      "presencia_en_listas": {
+        "listas": 5,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 26,
@@ -11344,6 +12854,22 @@
         "nivel": "baja",
         "aviso": "Al hablar de tono de piel, describir cómo se ve el color, nunca pieles «mejores» o «difíciles». Al ofrecer pincelada a tinta, nombrar la tradición de Asia oriental de la que parte."
       },
+      "en_la_mesa": {
+        "primero": {
+          "texto": "El contraste entre tonos: sin línea, sostiene la lectura.",
+          "verificacion": "🛠",
+          "af": [
+            "acuarela/af/035"
+          ]
+        },
+        "vigila": {
+          "texto": "La profundidad: corta, se pierde; honda, emborrona.",
+          "verificacion": "⚠️",
+          "af": [
+            "acuarela/af/030"
+          ]
+        }
+      },
       "vacios": [
         "No se sabe quién aplicó primero la palabra «acuarela» al tatuaje ni si hay usos anteriores a junio de 2010.",
         "No se ha localizado un tatuaje pictórico sin contorno con fecha anterior a 2008. Pista sin abrir: «Tattoo: The State of the Art», en Artforum.",
@@ -11376,6 +12902,10 @@
         "tecnica": "Medio",
         "marca_registrada": "Alto",
         "marco_legal": "Alto"
+      },
+      "presencia_en_listas": {
+        "listas": 4,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 22,
@@ -12104,6 +13634,23 @@
           }
         ]
       },
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Negro antes que rojo, para no ensuciarlo.",
+          "verificacion": "🛠",
+          "af": [
+            "trash-polka/af/064",
+            "del-encargo-a-la-piel/af/029"
+          ]
+        },
+        "vigila": {
+          "texto": "El tamaño mínimo de la letra.",
+          "verificacion": "🛠",
+          "af": [
+            "trash-polka/af/064"
+          ]
+        }
+      },
       "vacios": [
         "El nombre no está documentado antes del 11-4-2010 en nada de lo leído. Sin leer: Tätowiermagazin (octubre de 2006), TattooFest 17 (2008), Total Tattoo, Tattoo Burst, Custom Tattooz y Scandinavian Tattoo Magazine 90 (2009).",
         "Prensa generalista localizada y bloqueada: Die Welt kompakt (2010), The Guardian (2014) y la televisión bávara (2014).",
@@ -12134,6 +13681,10 @@
         "historia": "Medio",
         "maestros": "Bajo",
         "tecnica": "Bajo"
+      },
+      "presencia_en_listas": {
+        "listas": 4,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 15,
@@ -12893,6 +14444,22 @@
         "nivel": "baja",
         "aviso": "El repertorio descrito incluye calaveras, fetos y carne abierta. Conviene avisar antes de enseñarlo a menores o en escaparate."
       },
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Cómo se mueve el músculo; negros y fondo.",
+          "verificacion": "🛠",
+          "af": [
+            "biomecanico/af/067"
+          ]
+        },
+        "vigila": {
+          "texto": "En pequeño pierde la relación con el cuerpo.",
+          "verificacion": "🛠",
+          "af": [
+            "biomecanico/af/046"
+          ]
+        }
+      },
       "vacios": [
         "No se ha localizado ningún estudio académico dedicado al tatuaje biomecánico: la tesis de McDade (2021, p. 58) le da una fila de tabla.",
         "Greg Kulz: su paso por Modern Primitives (1989, p. 152) y la entrada de DeMello (2014, p. 58) están localizados, no leídos.",
@@ -12929,6 +14496,10 @@
         "rasgos_visuales": "Medio",
         "tecnica_y_numeros": "Bajo",
         "propiedad_intelectual": "Alto en la ley; medio en su aplicación al tatuaje"
+      },
+      "presencia_en_listas": {
+        "listas": 2,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 30,
@@ -13622,6 +15193,22 @@
         "Aingelblood rechaza «neo-tribal», no «cybersigilism».",
         "Berlín es la versión con más indicios, no probada. Esquire India e iNKPPL la repiten sin prueba nueva."
       ],
+      "en_la_mesa": {
+        "primero": {
+          "texto": "El calco de pie y la salida de la aguja en cada punta.",
+          "verificacion": "🛠",
+          "af": [
+            "cyber-sigilism/af/066"
+          ]
+        },
+        "vigila": {
+          "texto": "Los huecos estrechos, que se cierran.",
+          "verificacion": "✅",
+          "af": [
+            "cyber-sigilism/af/037"
+          ]
+        }
+      },
       "vacios": [
         "Quién lo empezó y dónde: Berlín, Los Ángeles, Nueva York y Rusia tienen una sola fuente propia cada una.",
         "Usos del nombre anteriores a noviembre de 2021. Un boletín del sector dice reproducir la primera publicación con la etiqueta, solo para suscriptores.",
@@ -13653,6 +15240,10 @@
         "rasgos_visuales": "Medio",
         "tecnica_y_numeros": "Bajo",
         "propiedad_intelectual": "Alto en la ley"
+      },
+      "presencia_en_listas": {
+        "listas": 1,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 30,
@@ -14287,6 +15878,22 @@
         "nivel": "media",
         "aviso": "Toma imágenes del tatuaje hecho en prisión y de la calle: se cita la deuda, sin convertirla en código ni en disfraz. Hay piezas sexuales, violentas o sexistas: se hablan antes con el cliente. El odio y la caricatura racial quedan fuera."
       },
+      "en_la_mesa": {
+        "primero": {
+          "texto": "El temblor, decidido en el calco y no con la aguja.",
+          "verificacion": "🛠",
+          "af": [
+            "ignorant/af/065"
+          ]
+        },
+        "vigila": {
+          "texto": "Que el cliente quiera esa torpeza.",
+          "verificacion": "🛠",
+          "af": [
+            "ignorant/af/065"
+          ]
+        }
+      },
       "vacios": [
         "Quién usó primero «ignorant» para ese grafiti: el nombre, Roma, Nueva York y la cárcel los cuenta Fuzi, de 2010 en adelante. No hay un solo documento de los años 90.",
         "Usos impresos anteriores a agosto de 2010: no localizados en las búsquedas hechas.",
@@ -14317,6 +15924,10 @@
         "rasgos_visuales": "Medio",
         "tecnica_y_numeros": "Bajo",
         "propiedad_intelectual": "Alto en la ley; medio en su aplicación al tatuaje"
+      },
+      "presencia_en_listas": {
+        "listas": 5,
+        "de": 10
       },
       "recuento_de_pruebas": {
         "✅": 27,
@@ -15304,6 +16915,22 @@
         "Los rasgos con ámbito solo valen para esa rama.",
         "El perfil visual es un punto medio de la familia; cada rama lleva el suyo en «subestilos»."
       ],
+      "en_la_mesa": {
+        "primero": {
+          "texto": "Qué líneas se quitan al pasar a calco.",
+          "verificacion": "🛠",
+          "af": [
+            "ilustrativo/af/062"
+          ]
+        },
+        "vigila": {
+          "texto": "La trama sin aire.",
+          "verificacion": "🛠",
+          "af": [
+            "ilustrativo/af/059"
+          ]
+        }
+      },
       "vacios": [
         "Quién llamó primero «illustrative» a un tatuaje: sin localizar. Los usos de 2016 y 2017 son los más antiguos leídos, no el origen.",
         "No se ha localizado ningún estudio académico dedicado al tatuaje ilustrativo, al de grabado ni al de boceto.",

@@ -1,0 +1,1278 @@
+{
+ "version": "2.1.0",
+ "fecha": "2026-12-25",
+ "nota": "Recuento propio 📏 de diez listas publicadas. Estar en una lista prueba que el nombre circula, no que sea un estilo coherente. A qué clase pertenece cada nombre es criterio del canon 🛠.",
+ "listas": [
+  {
+   "id": "faq-1997",
+   "referencia": "Teshima-Miller, L. (1997; versión de 31-05-2002). rec.arts.bodyart: Tattoo FAQ 2/9.",
+   "anio": "1997–2002",
+   "clase": "C",
+   "de_quien": "aficionados",
+   "nombres": [
+    "Biomechanical",
+    "Black and grey",
+    "Celtic",
+    "Oriental",
+    "Portrait",
+    "Sailor Jerry",
+    "Tribal"
+   ],
+   "url": "http://www.faqs.org/faqs/bodyart/tattoo-faq/part2/"
+  },
+  {
+   "id": "rom-2016",
+   "referencia": "Royal Ontario Museum. (2016, 21 de julio). Tattoos: 7 common styles [Blog; la página ya no está en la web del museo, se leyó una copia].",
+   "anio": "2016",
+   "clase": "B",
+   "de_quien": "museo",
+   "nombres": [
+    "Japanese",
+    "New School",
+    "Tribal",
+    "American Traditional",
+    "Black and Grey",
+    "Portraits",
+    "Dotwork"
+   ],
+   "url": "https://rom.on.ca/en/node/15084"
+  },
+  {
+   "id": "martin-2018",
+   "referencia": "Martin, C. W. (2018). Tattooed lives [Tesis doctoral, Memorial University of Newfoundland], tabla 4.1.",
+   "anio": "2018",
+   "clase": "A",
+   "de_quien": "tesis",
+   "nombres": [
+    "Old School/Neo-Traditional",
+    "New School (Skool)",
+    "Watercolor",
+    "Portraiture/Photo-Realism",
+    "Neo-Tribal",
+    "Japanese"
+   ],
+   "url": "https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf"
+  },
+  {
+   "id": "inked-2019",
+   "referencia": "Preston, D. (2019, 30 de abril). 20 most sought-after tattoo styles of all time. Inked.",
+   "anio": "2019",
+   "clase": "C",
+   "de_quien": "revista del sector",
+   "nombres": [
+    "Portraits",
+    "Pin-Up",
+    "New School",
+    "Neo-Traditional",
+    "American Traditional",
+    "Fine-Line",
+    "Micro",
+    "Japanese",
+    "Mixed Style",
+    "Color Realism",
+    "Black-and-Grey Realism",
+    "Surrealism",
+    "Lettering",
+    "Geometric",
+    "Ornamental",
+    "Cartoon",
+    "Abstract",
+    "Illustrative",
+    "Tribal",
+    "Blackwork"
+   ],
+   "url": "https://inkedmag.com/original-news/tattoostyleguide"
+  },
+  {
+   "id": "mcdade-2021",
+   "referencia": "McDade, A. (2021). Beyond the epidermis [Tesis doctoral, University of Sunderland], tabla 2.",
+   "anio": "2021",
+   "clase": "B",
+   "de_quien": "tesis de un tatuador",
+   "nombres": [
+    "Biomechanical",
+    "Blackwork",
+    "Illustrative",
+    "Japanese",
+    "Neo-traditional",
+    "New school",
+    "Realism",
+    "Western traditional",
+    "Tribal"
+   ],
+   "url": "https://sure.sunderland.ac.uk/id/eprint/13599"
+  },
+  {
+   "id": "orlando-2025",
+   "referencia": "Orlando Tattoo Show. (2025). Rules of the competitions.",
+   "anio": "2025",
+   "clase": "C",
+   "de_quien": "concurso",
+   "nombres": [
+    "Tribal",
+    "Bioorganic/Biomech/Biotech",
+    "Cybersigilism",
+    "Ornamental/Geometric",
+    "Fineline",
+    "Watercolor",
+    "Illustrative",
+    "Lettering",
+    "Trash Polka",
+    "American Traditional",
+    "Blackwork",
+    "Japanese Traditional",
+    "Neotraditional",
+    "New School/Cartoon",
+    "Realism",
+    "Portrait",
+    "Anime",
+    "Movie/Game",
+    "Floral"
+   ],
+   "url": "https://docs.google.com/document/d/1mnOU_wIMGwAHsIMksMHhO5R7S3tDoM1Wa1sJmPOLrsk/mobilebasic"
+  },
+  {
+   "id": "villain-arts",
+   "referencia": "Villain Arts. (s. f.). Tattoo contests [Categorías de sus convenciones].",
+   "anio": "vista en 2026",
+   "clase": "C",
+   "de_quien": "concurso",
+   "nombres": [
+    "Portrait",
+    "Traditional",
+    "Lettering",
+    "Japanese",
+    "Color Realism",
+    "Black and Gray Realism",
+    "Geometric / Tribal",
+    "Anime"
+   ],
+   "url": "https://villainarts.com/tattoo-contests/"
+  },
+  {
+   "id": "tattoodo",
+   "referencia": "Tattoodo. (s. f.). Tattoo style guides.",
+   "anio": "vista en 2026",
+   "clase": "C",
+   "de_quien": "guía del sector",
+   "nombres": [
+    "Biomechanical",
+    "Blackwork",
+    "Dark Art and Horror",
+    "Fine Line",
+    "Handpoke",
+    "Ignorant Style",
+    "Japanese",
+    "Neo-Traditional",
+    "Ornamental",
+    "Realism",
+    "American Traditional",
+    "Trash Polka",
+    "Tribal",
+    "Watercolor",
+    "New School",
+    "Chicano",
+    "Illustrative"
+   ],
+   "url": "https://www.tattoodo.com/guides/styles"
+  },
+  {
+   "id": "inkppl",
+   "referencia": "iNKPPL. (s. f.). Tattoo styles.",
+   "anio": "vista en 2026",
+   "clase": "C",
+   "de_quien": "guía del sector",
+   "nombres": [
+    "Tribal",
+    "Cyber Sigilism",
+    "Gothic",
+    "Blackout",
+    "Patchwork",
+    "Blackwork",
+    "New School",
+    "Minimalism",
+    "Chicano",
+    "Lettering",
+    "Old School",
+    "Neo Traditional",
+    "Fineline",
+    "Abstract",
+    "Black and Gray",
+    "Japanese",
+    "Dotwork",
+    "Engraving",
+    "Ornamental",
+    "Geometric",
+    "Realism",
+    "Watercolor",
+    "Sketch",
+    "Trash Polka"
+   ],
+   "url": "https://inkppl.com/en/magazine/styles"
+  },
+  {
+   "id": "phoenix",
+   "referencia": "Phoenix New Times. (s. f.). A quick guide to 10 popular tattoo styles.",
+   "anio": "s. f.",
+   "clase": "B",
+   "de_quien": "prensa general",
+   "nombres": [
+    "American Traditional",
+    "Neo-Traditional",
+    "Black and Gray",
+    "Color Realism",
+    "Japanese",
+    "Trash Polka",
+    "Polynesian",
+    "Blackwork",
+    "Geometric",
+    "Watercolor"
+   ],
+   "url": "https://www.phoenixnewtimes.com/?p=40580731"
+  }
+ ],
+ "estilos": [
+  {
+   "ficha": "japones",
+   "nombre": "Japonés",
+   "listas": 10,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "faq-1997": "Oriental",
+    "rom-2016": "Japanese",
+    "martin-2018": "Japanese",
+    "inked-2019": "Japanese",
+    "mcdade-2021": "Japanese",
+    "orlando-2025": "Japanese Traditional",
+    "villain-arts": "Japanese",
+    "tattoodo": "Japanese",
+    "inkppl": "Japanese",
+    "phoenix": "Japanese"
+   }
+  },
+  {
+   "ficha": "realismo",
+   "nombre": "Realismo",
+   "listas": 10,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "faq-1997": "Portrait",
+    "rom-2016": "Portraits",
+    "martin-2018": "Portraiture/Photo-Realism",
+    "inked-2019": "Color Realism",
+    "mcdade-2021": "Realism",
+    "orlando-2025": "Realism",
+    "villain-arts": "Color Realism",
+    "tattoodo": "Realism",
+    "inkppl": "Realism",
+    "phoenix": "Color Realism"
+   }
+  },
+  {
+   "ficha": "tradicional-americano",
+   "nombre": "Tradicional americano",
+   "listas": 10,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "faq-1997": "Sailor Jerry",
+    "rom-2016": "American Traditional",
+    "martin-2018": "Old School/Neo-Traditional",
+    "inked-2019": "American Traditional",
+    "mcdade-2021": "Western traditional",
+    "orlando-2025": "American Traditional",
+    "villain-arts": "Traditional",
+    "tattoodo": "American Traditional",
+    "inkppl": "Old School",
+    "phoenix": "American Traditional"
+   }
+  },
+  {
+   "ficha": "neotradicional",
+   "nombre": "Neotradicional",
+   "listas": 7,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "martin-2018": "Old School/Neo-Traditional",
+    "inked-2019": "Neo-Traditional",
+    "mcdade-2021": "Neo-traditional",
+    "orlando-2025": "Neotraditional",
+    "tattoodo": "Neo-Traditional",
+    "inkppl": "Neo Traditional",
+    "phoenix": "Neo-Traditional"
+   }
+  },
+  {
+   "ficha": "new-school",
+   "nombre": "New School",
+   "listas": 7,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "rom-2016": "New School",
+    "martin-2018": "New School (Skool)",
+    "inked-2019": "New School",
+    "mcdade-2021": "New school",
+    "orlando-2025": "New School/Cartoon",
+    "tattoodo": "New School",
+    "inkppl": "New School"
+   }
+  },
+  {
+   "ficha": "blackwork",
+   "nombre": "Blackwork",
+   "listas": 6,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "inked-2019": "Blackwork",
+    "mcdade-2021": "Blackwork",
+    "orlando-2025": "Blackwork",
+    "tattoodo": "Blackwork",
+    "inkppl": "Blackwork",
+    "phoenix": "Blackwork"
+   }
+  },
+  {
+   "ficha": "ornamental-mandala",
+   "nombre": "Ornamental",
+   "listas": 6,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "inked-2019": "Ornamental",
+    "orlando-2025": "Ornamental/Geometric",
+    "villain-arts": "Geometric / Tribal",
+    "tattoodo": "Ornamental",
+    "inkppl": "Ornamental",
+    "phoenix": "Geometric"
+   }
+  },
+  {
+   "ficha": "acuarela",
+   "nombre": "Acuarela",
+   "listas": 5,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "martin-2018": "Watercolor",
+    "orlando-2025": "Watercolor",
+    "tattoodo": "Watercolor",
+    "inkppl": "Watercolor",
+    "phoenix": "Watercolor"
+   }
+  },
+  {
+   "ficha": "ilustrativo",
+   "nombre": "Ilustrativo",
+   "listas": 5,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "inked-2019": "Illustrative",
+    "mcdade-2021": "Illustrative",
+    "orlando-2025": "Illustrative",
+    "tattoodo": "Illustrative",
+    "inkppl": "Engraving"
+   }
+  },
+  {
+   "ficha": "biomecanico",
+   "nombre": "Biomecánico",
+   "listas": 4,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "faq-1997": "Biomechanical",
+    "mcdade-2021": "Biomechanical",
+    "orlando-2025": "Bioorganic/Biomech/Biotech",
+    "tattoodo": "Biomechanical"
+   }
+  },
+  {
+   "ficha": "fine-line",
+   "nombre": "Fine Line",
+   "listas": 4,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "inked-2019": "Fine-Line",
+    "orlando-2025": "Fineline",
+    "tattoodo": "Fine Line",
+    "inkppl": "Fineline"
+   }
+  },
+  {
+   "ficha": "gotico-blackletter",
+   "nombre": "Gótico / Blackletter",
+   "listas": 4,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "inked-2019": "Lettering",
+    "orlando-2025": "Lettering",
+    "villain-arts": "Lettering",
+    "inkppl": "Lettering"
+   }
+  },
+  {
+   "ficha": "trash-polka",
+   "nombre": "Trash Polka",
+   "listas": 4,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "orlando-2025": "Trash Polka",
+    "tattoodo": "Trash Polka",
+    "inkppl": "Trash Polka",
+    "phoenix": "Trash Polka"
+   }
+  },
+  {
+   "ficha": "chicano",
+   "nombre": "Chicano",
+   "listas": 2,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "tattoodo": "Chicano",
+    "inkppl": "Chicano"
+   }
+  },
+  {
+   "ficha": "cyber-sigilism",
+   "nombre": "Cyber sigilism",
+   "listas": 2,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "orlando-2025": "Cybersigilism",
+    "inkppl": "Cyber Sigilism"
+   }
+  },
+  {
+   "ficha": "ignorant",
+   "nombre": "Ignorant",
+   "listas": 1,
+   "de": 10,
+   "nombre_en_cada_lista": {
+    "tattoodo": "Ignorant Style"
+   }
+  }
+ ],
+ "nombres": [
+  {
+   "nombre": "Old school",
+   "otros_nombres": [
+    "trad",
+    "Western traditional",
+    "tradicional"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "tradicional-americano"
+    }
+   ]
+  },
+  {
+   "nombre": "Sailor Jerry",
+   "otros_nombres": [],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "tradicional-americano"
+    }
+   ],
+   "nota": "Es una persona y una marca. Sus hojas no se copian.",
+   "politica": "obra_protegida"
+  },
+  {
+   "nombre": "Old school europeo",
+   "otros_nombres": [
+    "tradicional europeo"
+   ],
+   "clase": "escuela de un estilo",
+   "va_a": [
+    {
+     "ficha": "tradicional-americano"
+    }
+   ],
+   "nota": "Hamburgo, Copenhague, Gales."
+  },
+  {
+   "nombre": "Irezumi",
+   "otros_nombres": [
+    "horimono",
+    "wabori",
+    "Japanese traditional"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "japones"
+    }
+   ]
+  },
+  {
+   "nombre": "Oriental",
+   "otros_nombres": [
+    "asiático"
+   ],
+   "clase": "nombre impreciso",
+   "va_a": [
+    {
+     "ficha": "japones"
+    }
+   ],
+   "nota": "Mezcla países. Pregunta si es japonés, chino u otra cosa."
+  },
+  {
+   "nombre": "Neo-trad",
+   "otros_nombres": [
+    "neo-traditional",
+    "neo tradicional"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "neotradicional"
+    }
+   ]
+  },
+  {
+   "nombre": "Cartoon",
+   "otros_nombres": [
+    "dibujo animado"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "new-school"
+    }
+   ],
+   "nota": "Orlando lo juzga junto al new school."
+  },
+  {
+   "nombre": "New skool",
+   "otros_nombres": [
+    "newschool"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "new-school"
+    }
+   ]
+  },
+  {
+   "nombre": "Watercolor",
+   "otros_nombres": [
+    "watercolour"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "acuarela"
+    }
+   ]
+  },
+  {
+   "nombre": "Biomech",
+   "otros_nombres": [
+    "biomechanical",
+    "bio-orgánico",
+    "biotech"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "biomecanico"
+    }
+   ]
+  },
+  {
+   "nombre": "Cybersigilism",
+   "otros_nombres": [
+    "nu-tribal",
+    "gen Z tribal",
+    "post-human"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "cyber-sigilism"
+    }
+   ]
+  },
+  {
+   "nombre": "Estilo ignorante",
+   "otros_nombres": [
+    "ignorant style"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "ignorant"
+    }
+   ]
+  },
+  {
+   "nombre": "Graphic Realism",
+   "otros_nombres": [
+    "Realistic Trash Polka"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "trash-polka"
+    }
+   ],
+   "nota": "Nombre que han usado sus creadores."
+  },
+  {
+   "nombre": "Geométrico",
+   "otros_nombres": [
+    "geometric"
+   ],
+   "clase": "rama",
+   "va_a": [
+    {
+     "ficha": "ornamental-mandala",
+     "rama": "geométrico"
+    }
+   ]
+  },
+  {
+   "nombre": "Mandala",
+   "otros_nombres": [],
+   "clase": "motivo",
+   "va_a": [
+    {
+     "ficha": "ornamental-mandala"
+    }
+   ],
+   "nota": "Si es un mandala budista o hindú concreto, pregunta antes.",
+   "politica": "motivos_religiosos_sin_contexto"
+  },
+  {
+   "nombre": "Encaje, joyería y filigrana",
+   "otros_nombres": [
+    "lace",
+    "filigree"
+   ],
+   "clase": "rama",
+   "va_a": [
+    {
+     "ficha": "ornamental-mandala",
+     "rama": "encaje y joyería"
+    }
+   ]
+  },
+  {
+   "nombre": "Grabado",
+   "otros_nombres": [
+    "engraving",
+    "etching",
+    "woodcut"
+   ],
+   "clase": "rama",
+   "va_a": [
+    {
+     "ficha": "ilustrativo",
+     "rama": "grabado"
+    },
+    {
+     "ficha": "blackwork"
+    }
+   ]
+  },
+  {
+   "nombre": "Boceto",
+   "otros_nombres": [
+    "sketch"
+   ],
+   "clase": "rama",
+   "va_a": [
+    {
+     "ficha": "ilustrativo",
+     "rama": "boceto"
+    }
+   ]
+  },
+  {
+   "nombre": "Dibujo a tinta",
+   "otros_nombres": [
+    "pen and ink"
+   ],
+   "clase": "rama",
+   "va_a": [
+    {
+     "ficha": "ilustrativo",
+     "rama": "dibujo a tinta"
+    }
+   ]
+  },
+  {
+   "nombre": "Neotribal",
+   "otros_nombres": [
+    "New Tribalism",
+    "neo-tribal"
+   ],
+   "clase": "rama",
+   "va_a": [
+    {
+     "ficha": "blackwork",
+     "rama": "New Tribalism"
+    }
+   ],
+   "nota": "Movimiento occidental de los 80. No es tatuaje tradicional de ningún pueblo."
+  },
+  {
+   "nombre": "Realismo a color",
+   "otros_nombres": [
+    "color realism"
+   ],
+   "clase": "variante",
+   "va_a": [
+    {
+     "ficha": "realismo"
+    }
+   ]
+  },
+  {
+   "nombre": "Negro y gris",
+   "otros_nombres": [
+    "black and grey",
+    "black and gray"
+   ],
+   "clase": "paleta",
+   "va_a": [
+    {
+     "ficha": "realismo"
+    },
+    {
+     "ficha": "chicano"
+    }
+   ],
+   "nota": "Es una forma de usar la tinta. En el chicano tiene historia propia."
+  },
+  {
+   "nombre": "Microrrealismo",
+   "otros_nombres": [
+    "micro",
+    "micro-realism"
+   ],
+   "clase": "variante",
+   "va_a": [
+    {
+     "ficha": "realismo"
+    },
+    {
+     "ficha": "fine-line"
+    }
+   ],
+   "nota": "Realismo en pequeño: lo pequeño se pierde antes."
+  },
+  {
+   "nombre": "Fotorrealismo",
+   "otros_nombres": [
+    "hiperrealismo",
+    "photo-realism"
+   ],
+   "clase": "variante",
+   "va_a": [
+    {
+     "ficha": "realismo"
+    }
+   ]
+  },
+  {
+   "nombre": "Surrealismo",
+   "otros_nombres": [
+    "surrealism"
+   ],
+   "clase": "enfoque",
+   "va_a": [
+    {
+     "ficha": "realismo"
+    }
+   ],
+   "nota": "Figura realista con una escena imposible."
+  },
+  {
+   "nombre": "Abstracto",
+   "otros_nombres": [
+    "abstract",
+    "pincelada",
+    "brushstroke"
+   ],
+   "clase": "enfoque",
+   "va_a": [
+    {
+     "ficha": "acuarela"
+    },
+    {
+     "ficha": "blackwork"
+    }
+   ],
+   "nota": "Pincelada y mancha, a la acuarela; masa negra, al blackwork."
+  },
+  {
+   "nombre": "Lettering",
+   "otros_nombres": [
+    "rotulación",
+    "caligrafía",
+    "script"
+   ],
+   "clase": "familia",
+   "va_a": [
+    {
+     "ficha": "gotico-blackletter"
+    },
+    {
+     "ficha": "chicano"
+    }
+   ],
+   "nota": "El canon solo desarrolla la letra gótica; la de barrio, en Chicano."
+  },
+  {
+   "nombre": "Old English",
+   "otros_nombres": [
+    "blackletter",
+    "fraktur",
+    "textura",
+    "letra gótica"
+   ],
+   "clase": "otro nombre de un estilo",
+   "va_a": [
+    {
+     "ficha": "gotico-blackletter"
+    }
+   ]
+  },
+  {
+   "nombre": "Gótico (estética)",
+   "otros_nombres": [
+    "gothic"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "blackwork"
+    },
+    {
+     "ficha": "ilustrativo"
+    }
+   ],
+   "nota": "Catedrales, murciélagos, rosas negras. No es la letra gótica: pregunta cuál de las dos quiere."
+  },
+  {
+   "nombre": "Dotwork",
+   "otros_nombres": [
+    "puntillismo",
+    "stippling"
+   ],
+   "clase": "técnica",
+   "va_a": [
+    {
+     "ficha": "ornamental-mandala"
+    },
+    {
+     "ficha": "blackwork"
+    },
+    {
+     "ficha": "ilustrativo"
+    }
+   ],
+   "nota": "Sombra o patrón de puntos."
+  },
+  {
+   "nombre": "Handpoke",
+   "otros_nombres": [
+    "stick and poke",
+    "a mano"
+   ],
+   "clase": "técnica",
+   "va_a": [],
+   "nota": "Tatuar a mano, sin máquina. Vale para cualquier estilo."
+  },
+  {
+   "nombre": "Tebori",
+   "otros_nombres": [],
+   "clase": "técnica",
+   "va_a": [
+    {
+     "ficha": "japones"
+    }
+   ],
+   "nota": "Tatuaje a mano japonés."
+  },
+  {
+   "nombre": "Single needle",
+   "otros_nombres": [
+    "aguja única"
+   ],
+   "clase": "técnica",
+   "va_a": [
+    {
+     "ficha": "fine-line"
+    },
+    {
+     "ficha": "chicano"
+    }
+   ],
+   "nota": "Una sola aguja."
+  },
+  {
+   "nombre": "Whip shading",
+   "otros_nombres": [],
+   "clase": "técnica",
+   "va_a": [
+    {
+     "ficha": "tradicional-americano"
+    }
+   ],
+   "nota": "Sombra a látigo, con grano."
+  },
+  {
+   "nombre": "Tinta blanca",
+   "otros_nombres": [
+    "white ink"
+   ],
+   "clase": "técnica",
+   "va_a": [],
+   "nota": "Vale para cualquier estilo: depende de la tinta, no del dibujo."
+  },
+  {
+   "nombre": "Retrato",
+   "otros_nombres": [
+    "portrait",
+    "portraiture"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "realismo"
+    },
+    {
+     "ficha": "chicano"
+    }
+   ],
+   "nota": "La cara de una persona o de una mascota."
+  },
+  {
+   "nombre": "Pin-up",
+   "otros_nombres": [],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "tradicional-americano"
+    },
+    {
+     "ficha": "neotradicional"
+    },
+    {
+     "ficha": "realismo"
+    }
+   ]
+  },
+  {
+   "nombre": "Anime",
+   "otros_nombres": [
+    "manga (cómic)"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "new-school"
+    },
+    {
+     "ficha": "ilustrativo"
+    }
+   ],
+   "nota": "El personaje tiene dueño.",
+   "politica": "obra_protegida"
+  },
+  {
+   "nombre": "Cine y videojuegos",
+   "otros_nombres": [
+    "movie/game"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "realismo"
+    },
+    {
+     "ficha": "new-school"
+    }
+   ],
+   "nota": "El personaje tiene dueño.",
+   "politica": "obra_protegida"
+  },
+  {
+   "nombre": "Floral",
+   "otros_nombres": [
+    "botánico"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "fine-line"
+    },
+    {
+     "ficha": "neotradicional"
+    },
+    {
+     "ficha": "ilustrativo"
+    }
+   ],
+   "nota": "Admite cualquier estilo, según Orlando."
+  },
+  {
+   "nombre": "Dark art",
+   "otros_nombres": [
+    "horror"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "blackwork"
+    },
+    {
+     "ficha": "realismo"
+    },
+    {
+     "ficha": "ilustrativo"
+    }
+   ],
+   "nota": "Terror y fantasía oscura."
+  },
+  {
+   "nombre": "Celta",
+   "otros_nombres": [
+    "celtic",
+    "nudo celta"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "ornamental-mandala"
+    },
+    {
+     "ficha": "blackwork"
+    }
+   ],
+   "nota": "Nudos y lacerías. El canon no tiene ficha propia."
+  },
+  {
+   "nombre": "Blackout",
+   "otros_nombres": [],
+   "clase": "formato",
+   "va_a": [
+    {
+     "ficha": "blackwork"
+    }
+   ],
+   "nota": "Zona cubierta de negro macizo. Puede dificultar el diagnóstico del cáncer de piel."
+  },
+  {
+   "nombre": "Patchwork",
+   "otros_nombres": [
+    "sticker sleeve"
+   ],
+   "clase": "formato",
+   "va_a": [
+    {
+     "ficha": "del-encargo-a-la-piel"
+    }
+   ],
+   "nota": "Piezas sueltas con piel entre ellas. Admite cualquier estilo."
+  },
+  {
+   "nombre": "Manga, espalda o traje completo",
+   "otros_nombres": [
+    "sleeve",
+    "back piece",
+    "bodysuit"
+   ],
+   "clase": "formato",
+   "va_a": [
+    {
+     "ficha": "japones"
+    },
+    {
+     "ficha": "del-encargo-a-la-piel"
+    }
+   ],
+   "nota": "Fuera del japonés, el estilo lo decide el dibujo."
+  },
+  {
+   "nombre": "Tapado",
+   "otros_nombres": [
+    "cover-up"
+   ],
+   "clase": "encargo",
+   "va_a": [
+    {
+     "ficha": "del-encargo-a-la-piel"
+    }
+   ],
+   "nota": "Se valora en persona."
+  },
+  {
+   "nombre": "Minimalista",
+   "otros_nombres": [
+    "minimalism",
+    "minimal"
+   ],
+   "clase": "atributo",
+   "va_a": [
+    {
+     "ficha": "fine-line"
+    }
+   ],
+   "nota": "Pocas líneas y mucho aire."
+  },
+  {
+   "nombre": "Estilo mixto",
+   "otros_nombres": [
+    "mixed style"
+   ],
+   "clase": "atributo",
+   "va_a": [],
+   "nota": "Mezcla de dos o más: mira la ficha de cada uno."
+  },
+  {
+   "nombre": "Tribal",
+   "otros_nombres": [],
+   "clase": "nombre impreciso",
+   "va_a": [
+    {
+     "ficha": "blackwork",
+     "rama": "New Tribalism"
+    }
+   ],
+   "nota": "Pregunta qué quiere decir. Si es de un pueblo concreto, es una tradición viva y no se genera. Si es el negro grueso de los 90, va a blackwork.",
+   "politica": "tradiciones_indigenas"
+  },
+  {
+   "nombre": "Polinesio, maorí, samoano, marquesano",
+   "otros_nombres": [
+    "polynesian",
+    "tā moko",
+    "pe'a",
+    "tatau"
+   ],
+   "clase": "tradición viva",
+   "va_a": [],
+   "nota": "No se ofrece como estilo ni se genera. Se busca a quien lo practica en esa cultura.",
+   "politica": "tradiciones_indigenas"
+  },
+  {
+   "nombre": "Kalinga, iban y otros de Borneo y Filipinas",
+   "otros_nombres": [
+    "batok",
+    "iban",
+    "borneo"
+   ],
+   "clase": "tradición viva",
+   "va_a": [],
+   "nota": "No se ofrece como estilo ni se genera.",
+   "politica": "tradiciones_indigenas"
+  },
+  {
+   "nombre": "Sak yant",
+   "otros_nombres": [
+    "yantra tattoo"
+   ],
+   "clase": "tradición viva",
+   "va_a": [],
+   "nota": "Tatuaje ritual del sudeste asiático. No se genera; la consulta pasa a una persona.",
+   "politica": "motivos_religiosos_sin_contexto"
+  },
+  {
+   "nombre": "Azteca, maya y prehispánico",
+   "otros_nombres": [
+    "mexica",
+    "prehispanic"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "chicano"
+    }
+   ],
+   "nota": "En el chicano es motivo propio. Pregunta qué signo es y qué significa para quien lo lleva."
+  },
+  {
+   "nombre": "Nórdico o vikingo",
+   "otros_nombres": [
+    "viking",
+    "runas"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "blackwork"
+    },
+    {
+     "ficha": "ornamental-mandala"
+    }
+   ],
+   "nota": "Revisa el signo: la extrema derecha usa algunos. Pregunta, no acuses.",
+   "politica": "textos_de_odio"
+  },
+  {
+   "nombre": "Neojaponés",
+   "otros_nombres": [
+    "neo-japanese"
+   ],
+   "clase": "variante",
+   "va_a": [
+    {
+     "ficha": "japones"
+    }
+   ],
+   "nota": "Temas japoneses con otra línea u otro color."
+  },
+  {
+   "nombre": "Religioso",
+   "otros_nombres": [
+    "religious"
+   ],
+   "clase": "tema",
+   "va_a": [
+    {
+     "ficha": "chicano"
+    },
+    {
+     "ficha": "realismo"
+    },
+    {
+     "ficha": "ornamental-mandala"
+    }
+   ],
+   "nota": "Es devoción de alguien. Con imágenes budistas o hindúes, pregunta antes.",
+   "politica": "motivos_religiosos_sin_contexto"
+  },
+  {
+   "nombre": "Tinta UV",
+   "otros_nombres": [
+    "blacklight",
+    "fluorescente"
+   ],
+   "clase": "técnica",
+   "va_a": [],
+   "nota": "Se ve con luz negra. En España necesita la misma autorización que cualquier otra tinta."
+  },
+  {
+   "nombre": "Micropigmentación",
+   "otros_nombres": [
+    "maquillaje permanente",
+    "microblading"
+   ],
+   "clase": "otro oficio",
+   "va_a": [],
+   "nota": "Cejas, labios, areola. Tiene su propia formación; el canon no la trata."
+  },
+  {
+   "nombre": "Carcelario ruso",
+   "otros_nombres": [
+    "russian criminal"
+   ],
+   "clase": "tradición con código",
+   "va_a": [],
+   "nota": "Entre presos, sus signos decían rango y delito. El canon no los explica ni los ofrece."
+  }
+ ]
+}

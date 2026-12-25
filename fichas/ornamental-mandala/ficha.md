@@ -4,7 +4,7 @@
 **Nivel de verificación:** religión, henna y casos, medio-alto; derechos, medio-alto; técnica, medio-bajo; historia del tatuaje y números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
-> Piel, tamaño, curación, tintas y ley: ficha base *Piel y oficio*.
+> Fichas base: *Piel y oficio* y *Del encargo a la piel*.
 
 ## 0. EN 10 SEGUNDOS
 - **Qué es:** familia de tatuaje en la que manda el ornamento: patrón geométrico, mandala, encaje, filigrana. Lo ordenan la simetría y la repetición.

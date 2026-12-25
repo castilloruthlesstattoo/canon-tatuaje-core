@@ -3,7 +3,7 @@
 **Estado:** aprobada por delegación. **Versión:** v6, 2026-12-25. **Nivel de verificación:** leyes, alto; historia, medio-alto; maestros, técnica y simbología, medio; números, bajo.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
-> Piel, tamaño, curación, tintas y ley: ficha base *Piel y oficio*.
+> Fichas base: *Piel y oficio* y *Del encargo a la piel*.
 
 ## 0. EN 10 SEGUNDOS
 - **Qué es:** tatuaje pictórico de gran formato nacido en el Japón urbano del XIX: un solo diseño para el cuerpo, unido por un fondo de agua, nubes o viento.
