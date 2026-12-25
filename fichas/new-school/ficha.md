@@ -1,7 +1,7 @@
 # NEW SCHOOL (New school / New skool)
 
 **Estado:** aprobada por delegación
-**Versión:** v5 · 2026-12-25
+**Versión:** v6 · 2026-12-25
 **Nivel de verificación:** nombre e historia, medio-bajo · referentes y rasgos visuales, medio · técnica y números, bajo · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -190,6 +190,9 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 - Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2003-05 [P]
 - Oberosler, D. (2005, agosto). [Perfil de un tatuador]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_2005.08 [P]
 - Prick. (2007, diciembre). [Entrevista a un tatuador de Denver y perfil del estudio Ink & Dagger]. Prick. [Copia digital en Internet Archive]. https://archive.org/details/Prick_Magazine_2007-12 [P]
-- Skin Deep. (2010, julio). [Crónica de la convención de San José, California]. Skin Deep, (186). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2010-07 [P]
+- Skin Deep. (2010, julio). [Crónica de la convención de San José, California, de octubre de 2009]. Skin Deep, (186). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2010-07 [P]
 - Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
 - Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU [P]
+- Teshima-Miller, L. (1995, 18 de mayo; texto revisado el 25 de marzo). rec.arts.bodyart: Tattoo FAQ part 4/9: Conventions [Mensaje en un foro de Usenet]. https://groups.google.com/g/rec.answers/c/Kgxo1OsrdOM [P]
+- Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas]. https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA [P]

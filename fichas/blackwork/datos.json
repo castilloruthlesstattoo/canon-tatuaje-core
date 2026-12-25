@@ -12,7 +12,7 @@
  ],
  "clase": "familia",
  "familia": "negro",
- "version_ficha": "v7",
+ "version_ficha": "v8",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio (movimiento de los 80, medio-alto; tradiciones vivas, medio; blackwork actual, bajo)",
@@ -50,10 +50,13 @@
   ]
  },
  "etiqueta": {
-  "texto": "«Blackwork»: tatuaje solo en negro. La palabra ha cambiado de sentido: en 1986 nombraba el negro y gris de cárcel, de aguja única; en 2002 ya va aparte del black and gray. «New Tribalism»: título del n.º 1 de Tattootime (Don Ed Hardy, 1982). «Neotribal» es solo alias de búsqueda; «tribal» no se usa como nombre de estilo.",
+  "texto": "«Blackwork»: tatuaje solo en negro. La palabra ha cambiado de sentido: de 1986 a 1989, en la revista Tattoo, es trabajo sin color, a menudo de aguja única; en julio de 2000 un foro lo junta con «tribal»; en 2002 va aparte del black and gray. «New Tribalism»: título del n.º 1 de Tattootime (Don Ed Hardy, 1982). «Neotribal» circula desde los 80; este canon lo guarda solo como alias de búsqueda. «Tribal» no se usa como nombre de estilo.",
   "af": [
    "blackwork/af/001",
    "blackwork/af/066",
+   "blackwork/af/076",
+   "blackwork/af/080",
+   "blackwork/af/083",
    "blackwork/af/069",
    "blackwork/af/070",
    "blackwork/af/002",
@@ -64,6 +67,16 @@
   ]
  },
  "cronologia": [
+  {
+   "visible": "mediados de los 60",
+   "inicio": 1964,
+   "fin": 1966,
+   "hecho": "Thom DeVita empieza a tatuar en Nueva York, cuando es ilegal, según VICE (2012).",
+   "ambito": "general",
+   "af": [
+    "blackwork/af/089"
+   ]
+  },
   {
    "visible": "finales de los 70",
    "inicio": 1977,
@@ -108,7 +121,7 @@
    "visible": "verano de 1986",
    "inicio": 1986,
    "fin": 1986,
-   "hecho": "Tattoo llama «blackwork» al negro y gris de cárcel, con aguja única.",
+   "hecho": "Tattoo llama «blackwork» a un estilo sin color, de aguja única, ligado a la cárcel.",
    "af": [
     "blackwork/af/066"
    ]
@@ -134,6 +147,16 @@
    ]
   },
   {
+   "visible": "1989",
+   "inicio": 1989,
+   "fin": 1989,
+   "hecho": "El sociólogo Clinton Sanders habla de la popularidad creciente de lo «neotribal».",
+   "af": [
+    "blackwork/af/005"
+   ],
+   "ambito": "New Tribalism"
+  },
+  {
    "visible": "1993",
    "inicio": 1993,
    "fin": 1993,
@@ -157,9 +180,28 @@
    "visible": "1994",
    "inicio": 1994,
    "fin": 1994,
-   "hecho": "El «tribal» es lo más pedido en Estados Unidos, según recordaba Tattoo.",
+   "hecho": "El «tribal» encabeza las modas del tatuaje, según recordaba Tattoo en 2001.",
    "af": [
     "blackwork/af/071"
+   ]
+  },
+  {
+   "visible": "enero de 1994",
+   "inicio": 1994,
+   "fin": 1994,
+   "hecho": "Un foro dice «blackwork» de quien hace diseños celtas y de quien hace fine line.",
+   "af": [
+    "blackwork/af/081"
+   ]
+  },
+  {
+   "visible": "julio de 2000",
+   "inicio": 2000,
+   "fin": 2000,
+   "hecho": "La lista de tatuadores de un foro junta «blackwork» y «tribal», también para Leo Zulueta. Una de sus reseñas lleva fecha de agosto de 1993, sin confirmar.",
+   "af": [
+    "blackwork/af/082",
+    "blackwork/af/083"
    ]
   },
   {
@@ -170,6 +212,15 @@
    "ambito": "New Tribalism",
    "af": [
     "blackwork/af/026"
+   ]
+  },
+  {
+   "visible": "julio de 2001",
+   "inicio": 2001,
+   "fin": 2001,
+   "hecho": "Tattoo nombra por separado el neotribal y el blackwork.",
+   "af": [
+    "blackwork/af/084"
    ]
   },
   {
@@ -232,6 +283,18 @@
   }
  ],
  "maestros": [
+  {
+   "nombre": "Thom DeVita",
+   "vida": "1932–2018",
+   "papel": "Nueva York. Tatuó cuando era ilegal; The New York Times lo da por quizá el primer estadounidense en lo «tribal».",
+   "ambito": "New Tribalism",
+   "nota": "Precursor, no miembro del movimiento.",
+   "af": [
+    "blackwork/af/087",
+    "blackwork/af/088",
+    "blackwork/af/089"
+   ]
+  },
   {
    "nombre": "Leo Zulueta",
    "vida": "",
@@ -980,11 +1043,10 @@
   ]
  },
  "vacios": [
-  "Cuándo pasa «blackwork» a su sentido actual: en lo leído, 1986 y 1988 son el negro y gris de cárcel, 1998 vale para las dos cosas y 2002 ya las separa.",
   "Origen del blackout: las fuentes discrepan y ninguna es académica.",
-  "Tatuaje occidental en negro anterior a 1977: hay una cita académica (Rubin, 1988, por Lodder) y un pie de foto de hacia 1964, pero ninguna pieza descrita.",
+  "Tatuaje occidental en negro anterior a 1977: hay una cita académica (Rubin, 1988, por Lodder), un pie de foto de hacia 1964 y dos nombres, Thom DeVita y Cliff Raven, pero ninguna pieza descrita con fecha.",
   "Tattootime n.º 1, Modern Primitives, Rubin (1988), Thomas, Cole y Douglas (2005) y Lodder (2024) no se han leído; ningún ✅ depende de ellos.",
-  "Artforum, «Tattoo: The State of the Art»: localizado y no leído; la página no abre desde esta sesión.",
+  "Artforum, «Tattoo: The State of the Art» (1981): solo leído en extracto.",
   "Voz māori sobre el moko: un solo equipo; de sus tres textos, uno leído por pasajes y dos en resumen.",
   "Fechas de nacimiento de Zulueta, Raven, Binnie, Hooper y Chester Lee: sin fuente válida.",
   "Porcentaje de negro, agujas para relleno, sesiones y curación: sin fuente.",
@@ -1599,10 +1661,10 @@
   },
   {
    "id": "src:power-1986",
-   "apa": "Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
+   "apa": "Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
    "anio": 1986,
    "clase": "C",
-   "motivo_clase": "revista del sector; documento de época",
+   "motivo_clase": "revista del sector; documento de época. Lo firma un tatuador que se cuenta entre los maestros de lo que describe",
    "grupo": "rev-tattoo",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -1635,7 +1697,7 @@
   },
   {
    "id": "src:skin-ink-1998",
-   "apa": "Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
+   "apa": "Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
    "anio": 1998,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -1647,7 +1709,7 @@
   },
   {
    "id": "src:tattoo-2001-dave",
-   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "apa": "Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive].",
    "anio": 2001,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -1686,7 +1748,7 @@
    "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
    "anio": 2011,
    "clase": "C",
-   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "motivo_clase": "director de una revista del sector; recuerdos escritos en 2011, que él mismo da por falibles",
    "grupo": "rev-ita",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -1715,6 +1777,150 @@
    "tipo": "prensa_sector",
    "idioma": "en",
    "url": "https://archive.org/details/Skin_Deep_2012_Summer",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1988-10",
+   "apa": "Tattoo. (1988, invierno). [Reportaje sobre la obra de Gene Bernardo]. Tattoo, (10), 61. [Copia digital en Internet Archive].",
+   "anio": 1988,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_10_1988",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1989",
+   "apa": "Tattoo. (1989, verano). [Perfiles de tatuadores]. Tattoo, (14). [Copia digital en Internet Archive].",
+   "anio": 1989,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_014_1989",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-bible-2011",
+   "apa": "Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive].",
+   "anio": 2011,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "skin-deep",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1992",
+   "apa": "Mensaje en rec.arts.bodyart. (1992, 18 de noviembre). [Foro de Usenet, conservado en un CD-ROM de la época].",
+   "anio": 1992,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-1992",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://discmaster.textfiles.com/view/28245/NN_1992_27.iso/spool/rec/arts/bodyart/3431",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1994-lista",
+   "apa": "Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet].",
+   "anio": 1994,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-2000-lista",
+   "apa": "Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas].",
+   "anio": 2000,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados, con reseñas de clientes fechadas",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-1986-anuncios",
+   "apa": "Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive].",
+   "anio": 1986,
+   "clase": "C",
+   "motivo_clase": "anuncios de estudios en una revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_05_1986",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tattoo-2001-laminas",
+   "apa": "Tattoo. (2001, julio). [Llamada para enviar láminas]. Tattoo, (143). [Copia digital en Internet Archive].",
+   "anio": 2001,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2001-07",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:velliquette-1998",
+   "apa": "Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com).",
+   "anio": 1998,
+   "clase": "A",
+   "motivo_clase": "actas académicas de sociología del consumo, con trabajo de campo de 1996",
+   "grupo": "velliquette",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:fabiani-2017-tesis",
+   "apa": "Fabiani, C. (2017). (Im)permanent body ink: The fluid meanings of tattoos, deviance, and normativity in twentieth-century American culture [Tesis de máster, University of Victoria].",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "tesis de máster de historia, no doctoral",
+   "grupo": "fabiani",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://dspace.library.uvic.ca/bitstreams/878135f4-0cde-4b47-8ca3-e07a209ec7cf/download",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:wolfe-2018",
+   "apa": "Wolfe, J. (2018, 5 de mayo). Thom DeVita, 85, dies; revolutionized the art of tattooing. The New York Times. (Leído en la reproducción de WRAL).",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "obituario de prensa generalista, con firma",
+   "grupo": "nyt",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.wral.com/archive/17532546/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:vice-2012-devita",
+   "apa": "VICE. (2012, noviembre). Tattoo Age: Thom deVita, part 1 [Presentación de la serie documental].",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "medio generalista; presentación sin firma de una serie con entrevistas",
+   "grupo": "vice",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "https://www.vice.com/en/article/thom-devita-part-1/",
    "acceso": "2026-12-25"
   }
  ],
@@ -1826,7 +2032,7 @@
    "id": "blackwork/af/005",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "Hardy usa también «neo-tribal» en Tattootime n.º 1; Lodder lo cita por la reimpresión de 1988.",
+   "texto": "«Neotribal» circula ya en los 80: Lodder (2011) se lo atribuye a Ed Hardy, por una reimpresión de 1988, y en 1989 el sociólogo Clinton Sanders habla de su popularidad creciente.",
    "origen": "publicada",
    "citas": [
     {
@@ -1835,9 +2041,15 @@
      "lectura": "parcial",
      "localizador": "p. 104",
      "interesada": false
+    },
+    {
+     "fuente": "src:fabiani-2017-tesis",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 99, nota 494, que cita a Sanders (1989), p. 20"
     }
    ],
-   "marca_ficha": "⚠️"
+   "marca_ficha": "✅"
   },
   {
    "id": "blackwork/af/006",
@@ -3003,7 +3215,7 @@
    "id": "blackwork/af/066",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En el verano de 1986, la revista Tattoo llama «blackwork» a un estilo nuevo, nacido en las subculturas «outlaw» del oeste de Estados Unidos y en la cárcel: sin color, con aguja única y medios tonos, en busca de realismo. No es el blackwork de hoy.",
+   "texto": "En el verano de 1986, un artículo de Tattoo llama «blackwork» a un estilo nuevo: sin color, de aguja única y con medios tonos, en busca de realismo. Lo hace nacer en las subculturas «outlaw» del oeste de Estados Unidos y lo liga a la cárcel. No es el blackwork de hoy.",
    "origen": "publicada",
    "citas": [
     {
@@ -3035,7 +3247,7 @@
    "id": "blackwork/af/068",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En 1998 la palabra vale para dos cosas: un suplemento de Tattoo habla de una espalda de «blackwork done in photo-realistic style», y Skin & Ink pregunta en Hawái por un «black work» de aire polinesio.",
+   "texto": "En 1998, un suplemento de Tattoo habla de una espalda de «blackwork done in photo-realistic style»: la palabra dice que no hay color, no de qué estilo es.",
    "origen": "publicada",
    "citas": [
     {
@@ -3043,15 +3255,9 @@
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "texto sobre Dawei Zhang"
-    },
-    {
-     "fuente": "src:skin-ink-1998",
-     "rol": "apoya",
-     "lectura": "parcial",
-     "localizador": "entrevista a Igor Mortis"
     }
    ],
-   "marca_ficha": "📰"
+   "marca_ficha": "⚠️"
   },
   {
    "id": "blackwork/af/069",
@@ -3089,7 +3295,7 @@
    "id": "blackwork/af/071",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "En los años 90 el «tribal» fue la gran moda del tatuaje en Estados Unidos: Tattoo lo pone en cabeza en 1994, y el director de International Tattoo Art lo recuerda como la primera de las olas de la década.",
+   "texto": "En los años 90 el «tribal» fue una de las grandes modas del tatuaje en Estados Unidos. Tattoo dice en 2001 que en 1994 iba en cabeza, y el director de International Tattoo Art lo recuerda en 2011 entre las olas de la década.",
    "origen": "publicada",
    "citas": [
     {
@@ -3159,10 +3365,258 @@
    "id": "blackwork/af/075",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «blackwork» sale en 4 de los 5 números leídos de 1986 a 1989, en 7 de 11 de 1997 a 2005 y en 16 de 128 de 2010 a 2012.",
+   "texto": "En revistas de tatuaje en inglés, «blackwork» sale en 4 de los 5 números leídos de 1986 a 1989, en 7 de 11 de 1997 a 2005 y en 15 de 128 de 2010 a 2012.",
    "origen": "medicion_propia",
    "citas": [],
    "marca_ficha": "📏"
+  },
+  {
+   "id": "blackwork/af/076",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Otros dos números de Tattoo usan «blackwork» igual. Dan como especialistas a Gene Bernardo, con aguja única (n.º 10, invierno de 1988), y a Ed «Mouse» Massimiano, que aprendió, entre otros, de Jack Rudy (n.º 14, verano de 1989).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1988-10",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, pie de foto"
+    },
+    {
+     "fuente": "src:tattoo-1989",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil de Ed «Mouse» Massimiano"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/077",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En julio de 1998, Skin & Ink pregunta en un estudio de Hawái por el «black work» frente al color, y aparte por el estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:skin-ink-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reportaje sobre Hawái"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/078",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El sentido antiguo seguía impreso en 2011: el glosario de The Tattoo Bible (Skin Deep) define «blackwork» como un tatuaje hecho solo en tonos de negro y gris, mientras un capítulo de la misma guía lo usa en el sentido de hoy.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "glosario y capítulo «Blackwork»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/079",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Quien firma ese artículo de 1986, Tattoo Bob, es tatuador y se cuenta entre los maestros del blackwork: es una sola voz, y es parte interesada. En el mismo número, dos perfiles de estudios de Denver usan la palabra solo para el trabajo en negro, frente al color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:power-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 70–73, artículo completo"
+    },
+    {
+     "fuente": "src:tattoo-1986-anuncios",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "guía de estudios de Denver, hacia las pp. 39 y 43"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/080",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En noviembre de 1992, un mensaje del foro rec.arts.bodyart llama «black-work» a un tatuaje en negro, frente al trabajo en color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-1992",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "mensaje completo"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/081",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En enero de 1994, la lista de tatuadores del foro rec.arts.bodyart usa «blackwork» sin definirlo: junto a diseños celtas en San Francisco, y junto a fine line en Redwood City (California).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entradas de San Francisco y Redwood City"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/082",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Una reseña fechada en agosto de 1993 habla de «my blackwork tribal piece». Solo se ha leído en la versión de julio de 2000 de la lista de tatuadores del foro rec.arts.bodyart; la de enero de 1994 trae ese estudio sin la frase. La fecha es posible, no segura.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Carrboro, reseña fechada en 8/93"
+    },
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entrada de Carrboro"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/083",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En julio de 2000, la lista de tatuadores del foro rec.arts.bodyart da a Leo Zulueta por tatuador de fama internacional por su «bold tribal blackwork».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Black Wave, Los Ángeles"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/084",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En julio de 2001, la revista Tattoo pide láminas y nombra por separado el neotribal y el blackwork.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-2001-laminas",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "llamada para enviar láminas"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/085",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La misma lista de julio de 2000 tiene otros dos usos en que la palabra solo dice «en negro»: una reseña de Filadelfia de marzo de 1995 alaba lo negro que queda, y otra de Pocatello (Idaho), sin fecha, lo opone al color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entradas de Filadelfia y Pocatello"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/086",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Un estudio académico de 1998 define el tatuaje «tribal» como interpretación de diseños de Polinesia, Indonesia y el sudeste de Asia, siguiendo a Rubin (1988).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:velliquette-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tatuaje de vanguardia"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/087",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Thom DeVita (1932–2018) tatuaba en Nueva York cuando era ilegal: en el Lower East Side, según VICE; en el East Village, según The New York Times.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:wolfe-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del obituario"
+    },
+    {
+     "fuente": "src:vice-2012-devita",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "presentación, leída en extracto el 25-12-2026: «in New York City’s Lower East Side in the mid 60s»"
+    }
+   ],
+   "marca_ficha": "✅"
+  },
+  {
+   "id": "blackwork/af/088",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "The New York Times (2018) da a Thom DeVita, con un «arguably», por el primer estadounidense en hacer tatuaje «tribal»: diseños gráficos abstractos sacados de National Geographic o de una tapa de alcantarilla. No da fecha ni pieza.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:wolfe-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre los tatuajes «tribales»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "blackwork/af/089",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "VICE (2012) sitúa el comienzo de Thom DeVita a mediados de los 60 y nombra, entre sus fuentes, diseños de los indios pueblo y bolsas de unos grandes almacenes.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:vice-2012-devita",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación, leída en extracto el 25-12-2026"
+    }
+   ],
+   "marca_ficha": "⚠️"
   }
  ]
 }

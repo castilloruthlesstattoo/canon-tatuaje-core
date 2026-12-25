@@ -1,6 +1,6 @@
 # PIEL Y OFICIO (ficha base, común a todos los estilos)
 
-**Estado:** aprobada por delegación. **Versión:** v2 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v3 · 2026-12-25
 **Nivel de verificación:** salud, higiene, curación y ley en España, alto; la tinta en la piel, medio-alto; zonas y envejecimiento, medio-bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -23,7 +23,7 @@
 ## 2. CÓMO ENVEJECE
 - El detalle pequeño se pierde antes que lo grande ✅: lo calcula un modelo matemático y lo asume en su práctica un tatuador-investigador.
 - No hemos localizado ningún estudio que mida en personas cuánto se ensancha o cuánto dura una línea 📏. Desconfía de quien dé una cifra en años.
-- **Un caso contado,** no una regla: en 1994, un tatuaje tradicional de hacia 1971 conservaba el contorno grueso y la sombra; de sus cuatro colores solo quedaba el verde ⚠️ (*Tattoo*, 2001).
+- **Un caso contado,** no una regla: en 1994, un tatuaje tradicional de hacia 1971 conservaba el contorno grueso y la sombra; de sus cuatro colores solo quedaba el verde ⚠️. La revista culpa a las tintas de entonces (*Tattoo*, 2001).
 - **Sol.** Puede apagar algunas tintas ✅. En ratón, a los 42 días faltaba cerca del 32 % de un pigmento rojo; con 32 días de simulador solar, cerca del 60 % ⚠️.
 - **Ya curado:** protector de amplio espectro, SPF 30 o más, cada dos horas al aire libre ✅.
 
@@ -137,4 +137,4 @@ Consulta: 25-12-2026. Al final de cada una, cuánto se ha leído.
 **C · Sector**
 - Aulas de Salud. (2026, 15 de noviembre). Tintas de tatuaje y micropigmentación legales en 2026: AEMPS, REACH y si se puede tatuar a color. https://aulasdesalud.com/tintas-tatuaje-legales-aemps-reach/ [pasajes]
 - iNKPPL. (s. f.). Contraindications to tattoo. https://inkppl.com/en/magazine/ink-people/contraindications-to-tattoo [extracto]
-- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [pasajes]
+- Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [pasajes]

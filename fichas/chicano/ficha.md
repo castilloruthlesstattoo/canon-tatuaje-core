@@ -1,6 +1,6 @@
 # CHICANO (Chicano tattooing)
 
-**Estado:** aprobada por delegación. **Versión:** v8 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v9 · 2026-12-25
 **Nivel de verificación:** historia, maestros y motivos, medio; mujeres y técnica, medio-bajo; números, bajo; leyes y museos, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -206,7 +206,7 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 - World Wide Tattoo Museum. (s. f.). Jack Rudy. https://worldwidetattoomuseum.com/jackrudy/ [P]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
+- Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
 - International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/international-tattoo-art-2002-05-may [P]
 - Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
 - NPR Code Switch. (2018, 16 de mayo). What’s black and gray and inked all over? [Pódcast, transcripción; S. M. Meraji y G. Demby]. NPR. https://www.npr.org/transcripts/611306395 [P]

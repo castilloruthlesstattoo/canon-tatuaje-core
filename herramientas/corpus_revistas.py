@@ -3,6 +3,7 @@
 
 Lee el texto reconocido (OCR) de cada número en memoria, cuenta y lo descarta: no guarda ni copia las revistas.
 Uso: python corpus_revistas.py salida.json [contextos.json]
+     python corpus_revistas.py --recalcula salida.json      (rehace la tabla con lo ya contado, sin volver a leer)
 Solo hace falta Python 3. Tarda unos minutos.
 """
 import collections, concurrent.futures as cf, datetime, json, re, sys, time, urllib.parse, urllib.request
@@ -49,6 +50,9 @@ LENG = {'en': r'\b(?:the|and|with)\b', 'es': r'\b(?:los|las|una|del|con)\b', 'it
 ANIO = {'Prick_Magazine_02': 2011, 'Prick_Magazine_03': 2011, 'Prick_Magazine_06': 2012, 'Teen_Spirit_002': 2012, 'Teen_Spirit_005': 2012}
 FUERA = re.compile(r'Inked_Girls|Calendar|Kalender|The_Japanese_Tattoo|Bizarre|MOVE_Magazine|Subculture', re.I)  # no son revistas de tatuaje
 
+REPETIDOS = {'Skin_Deep_Tattoo_September_2015_UK': 'Skin_Deep_September_2015_UK'}  # el mismo numero (253), escaneado dos veces
+FALSOS = {('Skin_Deep_2012-04', 'blackwork')}  # leido: habla de combinar rojo y negro, no del estilo
+
 def pide(u, n=4):
     for k in range(n):
         try:
@@ -81,7 +85,31 @@ def lee(i):
     y = anio(i, M.get('title', ''), M.get('date', ''))
     return {'id': i, 'titulo': M.get('title'), 'anio': y, 'idioma': lg, 'caracteres': len(t), 'cuenta': cu}, cx
 
+TRAMOS = [('1986–1989', 1986, 1989), ('1997–2005', 1997, 2005), ('2007–2009', 2007, 2009), ('2010–2012', 2010, 2012), ('2013–2016', 2013, 2016)]
+MIDE = 'En cuántos números de revista aparece cada nombre, no cuántos tatuajes hay de cada estilo.'
+LIMITES = [
+ 'Cuenta también los anuncios, que se repiten de un número a otro, y algún uso corriente de la palabra («fine lines», «black work»).',
+ 'Es un mínimo: lo que el texto reconocido lee mal no se cuenta.',
+ 'Cada número vale uno, aunque algunos tengan muy poco texto.',
+ 'No es toda la prensa del tatuaje, sino lo digitalizado en el Internet Archive. De 2010 a 2012, un tercio es de una sola casa británica, la de Skin Deep.',
+]
+def guarda(R, E, sal):
+    vistos = {}
+    for a in R:
+        k = (a['caracteres'] // 200, a['anio'], json.dumps(a['cuenta'], sort_keys=True))
+        a['uso'] = 'sin texto' if not a['caracteres'] else 'fuera' if FUERA.search(a['id']) else 'duplicado' if k in vistos or a['id'] in REPETIDOS else 'sin fecha' if not a['anio'] else 'otro idioma' if a['idioma'] != 'en' else 'tabla'
+        vistos.setdefault(k, a['id'])
+    tabla = {'tramos': [], 'nombres': {k: [] for k in N}}
+    for n, a, b in TRAMOS:
+        S = [x for x in R if x['uso'] == 'tabla' and a <= x['anio'] <= b]; tabla['tramos'].append({'tramo': n, 'numeros': len(S)})
+        for k in N: tabla['nombres'][k].append(sum(1 for x in S if k in x['cuenta'] and (x['id'], k) not in FALSOS))
+    json.dump({'fecha': datetime.date.today().isoformat(), 'origen': 'https://archive.org/details/tattoomagazines', 'que_mide': MIDE, 'limites': LIMITES, 'nombres': {k: {'cuenta': v[1], 'expresion': v[0]} for k, v in N.items()}, 'tabla': tabla, 'numeros': sorted(R, key=lambda x: (x['anio'] or 0, x['id'])), 'sin_leer': E}, open(sal, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('leidos', len(R), 'fallos', len(E), collections.Counter(x['uso'] for x in R)); print(tabla['tramos'])
+    for k, v in tabla['nombres'].items(): print(k, v)
+
 def main():
+    if sys.argv[1] == '--recalcula':
+        d = json.load(open(sys.argv[2], encoding='utf-8')); return guarda(d['numeros'], d['sin_leer'], sys.argv[2])
     ids = sorted(set(busca('collection:tattoomagazines') + busca('collection:zines AND title:(tattoo OR "skin & ink" OR "skin and ink")')))
     R, X, E = [], {}, []
     with cf.ThreadPoolExecutor(5) as p:
@@ -89,19 +117,6 @@ def main():
             try: a, b = f.result(); R.append(a); X[i] = b
             except Exception as e: E.append([i, str(e)[:120]])
             if (len(R) + len(E)) % 25 == 0: print(len(R) + len(E), 'de', len(ids), flush=True)
-    vistos = {}
-    for a in R:
-        k = (a['caracteres'] // 200, a['anio'], json.dumps(a['cuenta'], sort_keys=True))
-        a['uso'] = 'sin texto' if not a['caracteres'] else 'fuera' if FUERA.search(a['id']) else 'duplicado' if k in vistos else 'sin fecha' if not a['anio'] else 'otro idioma' if a['idioma'] != 'en' else 'tabla'
-        vistos.setdefault(k, a['id'])
-    T = [('1986–1989', 1986, 1989), ('1997–2005', 1997, 2005), ('2007–2009', 2007, 2009), ('2010–2012', 2010, 2012), ('2013–2016', 2013, 2016)]
-    tabla = {'tramos': [], 'nombres': {k: [] for k in N}}
-    for n, a, b in T:
-        S = [x for x in R if x['uso'] == 'tabla' and a <= x['anio'] <= b]; tabla['tramos'].append({'tramo': n, 'numeros': len(S)})
-        for k in N: tabla['nombres'][k].append(sum(1 for x in S if k in x['cuenta']))
-    json.dump({'fecha': datetime.date.today().isoformat(), 'origen': 'https://archive.org/details/tattoomagazines', 'que_mide': 'En cuántos números de revista aparece cada nombre, no cuántos tatuajes hay de cada estilo. Cuenta también los anuncios, que se repiten de un número a otro, y algún uso corriente de la palabra («fine lines», «black work»).', 'nombres': {k: {'cuenta': v[1], 'expresion': v[0]} for k, v in N.items()}, 'tabla': tabla, 'numeros': sorted(R, key=lambda x: (x['anio'] or 0, x['id'])), 'sin_leer': E}, open(sys.argv[1], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    guarda(R, E, sys.argv[1])
     if len(sys.argv) > 2: json.dump(X, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    print('hecho', len(R), 'leidos', len(E), 'fallos', collections.Counter(x['uso'] for x in R))
-    for k, v in tabla['nombres'].items(): print(k, v)
-    print(tabla['tramos'])
 main()

@@ -12,7 +12,7 @@
  ],
  "clase": "estilo",
  "familia": "realismo",
- "version_ficha": "v5",
+ "version_ficha": "v6",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio",
@@ -175,6 +175,15 @@
    "hecho": "Skin & Ink presenta a un especialista belga, en Lovaina.",
    "af": [
     "biomecanico/af/072"
+   ]
+  },
+  {
+   "visible": "noviembre de 1998",
+   "inicio": 1998,
+   "fin": 1998,
+   "hecho": "La palabra circula en Europa: una reseña la usa para un tatuador de Lisboa.",
+   "af": [
+    "biomecanico/af/077"
    ]
   },
   {
@@ -1104,7 +1113,7 @@
   },
   {
    "id": "src:tattoo-2001-dave",
-   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "apa": "Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive].",
    "anio": 2001,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -1131,7 +1140,7 @@
    "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
    "anio": 2011,
    "clase": "C",
-   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "motivo_clase": "director de una revista del sector; recuerdos escritos en 2011, que él mismo da por falibles",
    "grupo": "rev-ita",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -1148,6 +1157,18 @@
    "tipo": "prensa_sector",
    "idioma": "en",
    "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-2000-lista",
+   "apa": "Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas].",
+   "anio": 2000,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados, con reseñas de clientes fechadas",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA",
    "acceso": "2026-12-25"
   }
  ],
@@ -2604,7 +2625,7 @@
    "id": "biomecanico/af/070",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "En 1994, lo biomecánico y el trabajo espacial a la manera de Guy Aitchison iban justo detrás del «tribal» entre lo más pedido en Estados Unidos, según Tattoo (2001).",
+   "texto": "En 1994, lo biomecánico y el trabajo espacial a la manera de Guy Aitchison iban justo detrás del «tribal» entre las modas del tatuaje, según recordaba Tattoo en 2001.",
    "origen": "publicada",
    "citas": [
     {
@@ -2620,7 +2641,7 @@
    "id": "biomecanico/af/071",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "En los 90, Guy Aitchison y Aaron Cain llevan el estilo hacia lo orgánico y el color: lo cuentan The Tattoo Bible (2011) y el director de International Tattoo Art, que recuerda la ola de Chicago y su mote, «space cheese».",
+   "texto": "En los 90, Guy Aitchison lleva el estilo hacia el color: lo cuentan The Tattoo Bible (2011) y el director de International Tattoo Art, que en 2011 recuerda la ola de Chicago y su mote, «space cheese».",
    "origen": "publicada",
    "citas": [
     {
@@ -2694,6 +2715,38 @@
    "origen": "medicion_propia",
    "citas": [],
    "marca_ficha": "📏"
+  },
+  {
+   "id": "biomecanico/af/076",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "The Tattoo Bible (2011) atribuye a Guy Aitchison y a Aaron Cain el giro del estilo hacia lo orgánico.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «Biomechanical»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "biomecanico/af/077",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En noviembre de 1998, la reseña de un cliente nombra lo «bio-mechanical» entre lo que hace un tatuador de Lisboa.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Lisboa, reseña fechada en 11/98"
+    }
+   ],
+   "marca_ficha": "⚠️"
   }
  ]
 }

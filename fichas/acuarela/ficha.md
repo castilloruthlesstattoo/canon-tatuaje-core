@@ -1,6 +1,6 @@
 # ACUARELA (Watercolor)
 
-**Estado:** aprobada por delegación. **Versión:** v5 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v6 · 2026-12-25
 **Nivel de verificación:** historia, medio; maestros, medio-bajo (salvo Wachob); técnica, medio-bajo; envejecimiento y piel, medio-bajo; legal, alto.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -15,24 +15,24 @@
 ## 1. HISTORIA Y MAESTROS
 **El nombre**
 - Vino de fuera. El MCA Denver cuenta que el estilo de Amanda Wachob acabó llamándose así; para Ondrash es la palabra de los profanos ✅.
-- Uso más antiguo localizado de la palabra: 21-6-2010, un blog personal, sobre las «watercolor strokes» de Wachob ⚠️. Un mes antes, *TwistedSifter* describía una pieza como «waterpainting» ⚠️. En un centro de arte: Burchfield Penney, 3-5-2013, que ya duda de que encaje ⚠️.
+- Uso más antiguo localizado para este estilo: 21-6-2010, un blog personal, sobre las «watercolor strokes» de Wachob ⚠️. Un mes antes, *TwistedSifter* habla de «waterpainting» ⚠️.
 - La técnica precede a la etiqueta: en julio de 2009 la prensa de diseño hablaba de «abstract brush marks», sin «watercolor» ⚠️.
 
 **El origen**
 - **c. 2008.** Arranca el giro pictórico de Wachob, según ella misma ⚠️. El MCA Denver, que la expuso, le atribuye la iniciativa del estilo ⚠️.
-- **c. 2009.** Ondrash sitúa entonces el nacimiento del suyo ⚠️ (testimonio propio).
-- Dos arranques casi simultáneos y sin contacto probado: el canon no nombra fundador.
-- **Auge:** 2010–2015 ✅; a finales de 2015 un tatuador ya la ve bajar ⚠️. En 2025, categoría en Orlando ⚠️.
+- **c. 2009.** Ondrash sitúa entonces el nacimiento del suyo ⚠️.
+- Dos arranques casi simultáneos, sin contacto probado: no hay fundador.
+- **Auge:** desde 2010 y aún en 2015 ✅, aunque un tatuador la ve bajar ⚠️. En 2025, categoría en Orlando ⚠️.
 - **Museos:** docena de sesiones con el New Museum (2014) ✅; exposición «Tattoo This» en el MCA Denver (2019) ✅.
 
 **¿Hubo precedentes?**
 - Evitar el contorno no es exclusivo: el realismo también lo hace ✅.
-- El recelo venía de antes: hacia 1984 a Kari Barba, de retrato realista en color, ya le decían que no aguantaría ⚠️.
+- Kari Barba, de retrato realista en color: hacia 1984 ya le decían que no aguantaría ⚠️, y en 1994 un foro le ve una calidad «watercolor-like» ⚠️.
 - Paralelo asiático: Joey Pang (Hong Kong), entre la caligrafía y la pintura a tinta ✅.
-- Tatuaje pictórico sin contorno anterior a 2008: 🔎.
+- **1981:** en *Artforum*, Jamie Summers funde tonos suaves, a menudo pastel, sin línea que los encierre ⚠️. Sin fotos vistas 🔎.
 
 **Nombres de referencia**
-- **Amanda Wachob** (Brooklyn): viene de las bellas artes ✅; su referente es Hans Hofmann, expresionista abstracto ✅. El MCA Denver cita proyectos con el Whitney y el Metropolitan ⚠️.
+- **Amanda Wachob** (Brooklyn): viene de las bellas artes ✅; su referente es Hans Hofmann, expresionista abstracto ✅.
 - **Ondřej Konupčík, «Ondrash»** (Znojmo, Chequia) ✅.
 - **Gene Coffey** (Brooklyn) ✅: mezcla realismo, abstracción y acuarela ⚠️.
 - **Sasha Unisex** (San Petersburgo) ✅: siluetas nítidas con degradado ⚠️.
@@ -47,7 +47,7 @@
 - **Motivos.** Flores, animales, retratos, paisajes y abstracción ✅.
 
 **¿Aguanta sin línea negra?**
-- **La crítica:** sin línea oscura, el color se dispersa y se apaga antes ✅ (como opinión).
+- **La crítica:** sin línea oscura, el color se dispersa y se apaga antes ✅ (como opinión). McCabe ya la escribe en 1994 ⚠️.
 - **La defensa:** Deanna Wardin concede que, casi sin negro y con tonos suaves, se apagará bastante antes; por eso pide «high contrast and a black base». Joel Wright dice que puede apagarse antes, no que lo hará ⚠️.
 - **Lo que hay:**
   - La luz puede restar color: visto en laboratorio ✅ y en ratón ⚠️; en piel humana no consta una descomposición intensa ⚠️.
@@ -173,8 +173,8 @@ Clase (A, B, C) y nivel de lectura entre corchetes: **P** = pasajes literales vi
 - Real Decreto Legislativo 1/1996, de 12 de abril (TRLPI), arts. 10, 17, 18, 21, 26 y 30, y DT 4.ª. Copia oficial de WIPO Lex, consolidada hasta 2011; el BOE no se pudo abrir. https://www.wipo.int/wipolex/es/text/469362 [A · P]
 
 **Sector (📰)**
-- Eliza Kate. (2010, 21 de junio). Amanda Wachob. 12 linden [Blog]. https://12linden.blogspot.com/2010/06/amanda-wachob.html [P]
-- TwistedSifter. (2010, 24 de mayo). Abstract ink: Tattoos with a twist. https://twistedsifter.com/2010/05/abstract-tattoos-amanda-wachob/ [P]
+- Eliza Kate. (2010, 21 de junio). Amanda Wachob. 12 linden [Blog]. https://12linden.blogspot.com/2010/06/amanda-wachob.html [C · P]
+- TwistedSifter. (2010, 24 de mayo). Abstract ink: Tattoos with a twist. https://twistedsifter.com/2010/05/abstract-tattoos-amanda-wachob/ [C · P]
 - iNKPPL. (s. f.). Tattoo styles. https://inkppl.com/en/magazine/styles [C · P]
 - Inked Mag Staff. (2015, 26 de marzo). Wearing watercolors. *Inked*. https://inkedmag.com/art/wearing-watercolors [C · P]
 - Ledovskih, A. (2018, 13 de abril). Lee Stewart’s brushstroke tattoos. *iNKPPL*. https://inkppl.com/en/magazine/tattoo-artists/lee-stewarts-brushstroke-tattoos [C · P]
@@ -183,4 +183,8 @@ Clase (A, B, C) y nivel de lectura entre corchetes: **P** = pasajes literales vi
 - Tattoodo. (s. f.). Watercolor. https://www.tattoodo.com/guides/styles/watercolor [C · P]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Total Tattoo. (2015, diciembre). [Entrevista al tatuador Lehel]. Total Tattoo, 17. [Copia digital en Internet Archive]. https://archive.org/details/Total_Tattoo_December_2015_UK [P]
+- Total Tattoo. (2015, diciembre). [Entrevista al tatuador Lehel]. Total Tattoo, 17. [Copia digital en Internet Archive]. https://archive.org/details/Total_Tattoo_December_2015_UK [C · P]
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU [C · P]
+- Tucker, M. (1981, mayo). Tattoo: The state of the art. Artforum, 19(9), 42–47. https://www.artforum.com/features/tattoo-the-state-of-the-art-214046/ [B · X]
+- McCabe, M. (1994). Flash and flashbacks: The enduring art of tattoo. Folk Art, 19(2), 34–41. American Folk Art Museum. https://issuu.com/american_folk_art_museum/docs/folkart_19_2_sum1994/42 [B · X]
+- San Francisco Chronicle. (2024, noviembre). Ed Hardy’s S.F. tattoo shop changed the industry forever. https://www.sfchronicle.com/entertainment/article/ed-hardy-sf-tattoo-shop-closure-19811662.php [B · X]

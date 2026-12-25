@@ -1,6 +1,6 @@
 # BLACKWORK (Blackwork)
 
-**Estado:** aprobada por delegación · **Versión:** v7 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v8 · 2026-12-25
 **Nivel de verificación:** movimiento de los 80, medio-alto; tradiciones vivas, medio; blackwork actual, bajo; técnica, medio-bajo; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -20,8 +20,8 @@
 
 ## 1. HISTORIA Y MAESTROS
 ### El nombre
-- **«Blackwork»**: tatuaje solo en tinta negra ✅. **Ha cambiado de sentido:** en 1986 era el negro y gris de cárcel, de aguja única y aire realista (*Tattoo*, n.º 5) ⚠️; en 2002 ya va aparte del *black and gray* ⚠️; en 2012, *Skin Deep* lo pone en lugar de «tribal» ⚠️.
-- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman y Aingelblood, de Los Ángeles ✅.
+- **«Blackwork»**: tatuaje solo en tinta negra ✅. **Ha cambiado de sentido:** de 1986 a 1989, en *Tattoo*, es trabajo sin color, de aguja única ⚠️; en 2000, un foro lo junta con «tribal» ⚠️; en 2002 va aparte del *black and gray* ⚠️; en 2012, *Skin Deep* lo pone en lugar de «tribal» ⚠️.
+- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman y Aingelblood (Los Ángeles) ✅.
 
 ### A. Tradiciones vivas: no son subestilos
 Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no se ofrecen.
@@ -32,15 +32,15 @@ Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no 
 - Las normas cambian de un pueblo a otro y las fija cada comunidad: pregunta a un practicante.
 
 ### B. El movimiento de los 80: «New Tribalism»
-- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Don Ed Hardy ✅.
-- **Qué fue:** una reelaboración occidental, no tatuaje tradicional auténtico ✅. Según Matt Lodder, Hardy nombró en broma una mezcla de blackwork de inspiración antropológica y diseño gráfico ⚠️.
-- **Raíces:** EE. UU., finales de los 70 ⚠️; Rubin (1988), según Lodder, las ve desde los 50 ⚠️.
+- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Ed Hardy ✅.
+- **Qué fue:** una reelaboración occidental, no tatuaje tradicional auténtico ✅. Según Lodder, Hardy nombró en broma una mezcla de blackwork de inspiración antropológica y diseño gráfico ⚠️.
+- **Raíces:** EE. UU., finales de los 70 ⚠️; Rubin (1988), según Lodder, las ve desde los 50 ⚠️. **Thom DeVita** (1932–2018) tatuaba en Nueva York cuando era ilegal ✅, desde los 60 ⚠️; *The New York Times* lo da por quizá el primer estadounidense en lo «tribal» ⚠️.
 - **Leo Zulueta:** pionero y divulgador reconocido ✅, nacido en Hawái en una familia filipina ⚠️. Animado por Hardy, partió de diseños de Borneo, entre otros ✅. Creaba dibujos propios: copiar los tradicionales sin relación con esas culturas le parece una falta de respeto ⚠️.
 - ***Tattootime* n.º 1:** Borneo y Samoa ✅, Nueva Zelanda ⚠️; Cliff Raven, sobre el negro geométrico ⚠️.
-- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, hacia 1990 ⚠️; gran moda en EE. UU. en los 90 📰 (Zulueta y el neoyorquino Jonathan Shaw, más afilado ⚠️); cine, 1994–1996; burla a principios de los 2000; regreso hacia 2023 ⚠️.
+- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, hacia 1990 ⚠️; gran moda de los 90 📰 (Zulueta y el neoyorquino Jonathan Shaw, más afilado ⚠️); regreso hacia 2023 ⚠️.
 
 ### C. Blackwork actual
-- **Paraguas** de frontera borrosa: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía, geometría, grabado y letra; un concurso juzga aparte los dos primeros 📰.
+- **Paraguas** borroso: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía, geometría, grabado y letra; un concurso juzga aparte los dos primeros 📰.
 - **Alex Binnie:** Into You, Londres, desde 1993 ✅≠ (McDade dice 1990). El V&A conserva su portafolio de 2001 ✅.
 - **Thomas Hooper:** ornamento, geometría e imaginería oriental 📰. **Yann Black:** negro gráfico y pesado, desde hacia 1997 según un colega ⚠️.
 - **Blackout (formato):** la prensa de 2016 lo presentó como alternativa al láser ✅ y asocia su popularización a Chester Lee, de Singapur ✅. Hay quien lo ve insensible con las personas negras ⚠️.
@@ -100,16 +100,15 @@ Ninguna fuente localizada da cifras de estilo.
   - Según el Waitangi Tribunal (2011), la ley neozelandesa deja comercializar el tā moko sin consentimiento de iwi o hapū y apenas protege frente a usos ofensivos ✅.
   - *Whitmill v. Warner Bros.* (2011), por el tatuaje facial de Tyson: medida cautelar denegada y acuerdo, sin sentencia de fondo ✅. Académicas māori criticaron la apropiación ⚠️.
   - El *kirituhi*, inspirado en el moko para no māori, se discute ⚠️.
-- **Marcas:** «Ed Hardy» (ver Tradicional Americano); «Sang Bleu», sin comprobar 🔎.
+- **Marcas:** ver Tradicional Americano; «Sang Bleu», sin comprobar 🔎.
 - No es asesoramiento legal.
 
 ## 7. VACÍOS DE INVESTIGACIÓN
-- Cuándo pasa «blackwork» a su sentido actual, y origen del blackout.
+- Origen del blackout.
 - Tatuaje occidental en negro anterior a 1977: indicios, ninguna pieza descrita.
-- Sin leer: *Tattootime* n.º 1, *Modern Primitives*, Rubin (1988), Thomas et al. (2005), Lodder (2024). Ningún ✅ depende de ellos.
-- Blackwork actual: solo una fila en la tesis de McDade.
+- Sin leer: *Tattootime* n.º 1, *Modern Primitives*, Rubin (1988), Thomas et al. (2005), Lodder (2024), Zulueta (*The Black Wave*). Ningún ✅ depende de ellos.
 - El moko, en voz māori: un solo equipo.
-- Sin fuente: % de negro, agujas de relleno, sesiones, curación.
+- Sin fuente: % de negro, agujas de relleno, sesiones.
 
 ## ANEXO DE FUENTES
 *No cuenta en el límite de 1.500 palabras. Cada dato, con su cita y su página: `datos.json`.*
@@ -182,13 +181,25 @@ Clase: **A** académica, oficial o de museo; **B** autor identificado en medio a
 - Whitmill v. Warner Bros. Entertainment Inc., n.º 4:11-cv-00752 (E. D. Mo., 2011) [Registro del caso en Justia Dockets]. [A · pasajes] [Enlace](https://dockets.justia.com/docket/missouri/moedce/4:2011cv00752/113287)
 
 **Revistas y libros añadidos en la 2.2.0**
-- Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
-- Tattoo. (1988, primavera). [Cartas de lectores y pies de foto]. Tattoo, (11). [Copia digital en Internet Archive]. https://archive.org/details/tattoo_11_1988 [P]
-- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [P]
-- Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
-- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [P]
-- International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/international-tattoo-art-2002-05-may [P]
-- Prick. (2010, febrero). [Reseña de Black Tattoo Art, de M. Kakoulas]. Prick, 10(2). [Copia digital en Internet Archive]. https://archive.org/details/Volume_10_Issue_2 [P]
-- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
-- Skin Deep. (2012, mayo). Style counsel. Skin Deep, (210). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012-05 [P]
-- Skin Deep. (2012, verano). [Entrevista a un tatuador de The Circle, Londres]. Skin Deep. [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012_Summer [P]
+- Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_05_1986)
+- Tattoo. (1988, primavera). [Cartas de lectores y pies de foto]. Tattoo, (11). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_11_1988)
+- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/los-angeles-98)
+- Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/skin_and_ink_1998.07)
+- Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo-2001-07)
+- International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/international-tattoo-art-2002-05-may)
+- Prick. (2010, febrero). [Reseña de Black Tattoo Art, de M. Kakoulas]. Prick, 10(2). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/Volume_10_Issue_2)
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/International_Tattoo_Art_2011-02)
+- Skin Deep. (2012, mayo). Style counsel. Skin Deep, (210). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/Skin_Deep_2012-05)
+- Skin Deep. (2012, verano). [Entrevista a un tatuador de The Circle, Londres]. Skin Deep. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/Skin_Deep_2012_Summer)
+- Tattoo. (1988, invierno). [Reportaje sobre la obra de Gene Bernardo]. Tattoo, (10), 61. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_10_1988)
+- Tattoo. (1989, verano). [Perfiles de tatuadores]. Tattoo, (14). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_014_1989)
+- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/The_Tattoo_Bible_2011-08S370)
+- Mensaje en rec.arts.bodyart. (1992, 18 de noviembre). [Foro de Usenet, conservado en un CD-ROM de la época]. [C · pasajes] [Enlace](https://discmaster.textfiles.com/view/28245/NN_1992_27.iso/spool/rec/arts/bodyart/3431)
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. [C · pasajes] [Enlace](https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU)
+- Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas]. [C · pasajes] [Enlace](https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA)
+- Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_05_1986)
+- Tattoo. (2001, julio). [Llamada para enviar láminas]. Tattoo, (143). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo-2001-07)
+- Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com). [A · pasajes] [Enlace](http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf)
+- Fabiani, C. (2017). (Im)permanent body ink: The fluid meanings of tattoos, deviance, and normativity in twentieth-century American culture [Tesis de máster, University of Victoria]. [B · pasajes] [Enlace](https://dspace.library.uvic.ca/bitstreams/878135f4-0cde-4b47-8ca3-e07a209ec7cf/download)
+- Wolfe, J. (2018, 5 de mayo). Thom DeVita, 85, dies; revolutionized the art of tattooing. The New York Times. (Leído en la reproducción de WRAL). [B · pasajes] [Enlace](https://www.wral.com/archive/17532546/)
+- VICE. (2012, noviembre). Tattoo Age: Thom deVita, part 1 [Presentación de la serie documental]. [B · resumen] [Enlace](https://www.vice.com/en/article/thom-devita-part-1/)

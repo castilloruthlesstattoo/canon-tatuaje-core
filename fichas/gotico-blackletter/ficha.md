@@ -1,6 +1,6 @@
 # GÓTICO / BLACKLETTER («Old English»)
 
-**Estado:** aprobada por delegación. **Versión:** v7 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v8 · 2026-12-25
 **Nivel de verificación:** historia de la letra, medio-alto; decreto de 1941, alto; extremismo, medio-alto (en tatuajes, bajo); uso en el tatuaje, medio-bajo; técnica en piel, baja; propiedad intelectual, media.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -37,7 +37,7 @@
 - **Edward Johnston** (1872–1944): manual de 1906, referencia de la caligrafía moderna (Ditchling; DNB) ✅.
 - **Chaz Bojórquez** (n. 1949): llevó el grafiti cholo al museo (SAAM; Lopez Rivas, 2020) ✅.
 - **Mister Cartoon**, tatuador: rotula en *Old English* (Norris) ⚠️.
-- **California.** La letra en el vientre sale de ahí 📰: Freddy Negrete dice que la empezaron ellos (NPR, 2018); Chris Pfouts la trae de las cárceles y recuerda un «Venice» de hacia 1974 (*International Tattoo Art*, 2011).
+- **California.** Freddy Negrete dice que los suyos empezaron la letra en el vientre (NPR, 2018) ⚠️; Chris Pfouts trae el arco de las cárceles y recuerda un «Venice» de hacia 1974 (*International Tattoo Art*, 2011) ⚠️.
 
 ## 2. PRINCIPIOS TÉCNICOS
 Las fuentes hablan de letra escrita o impresa; llevarla a la piel es convención de taller 🛠.
@@ -222,5 +222,5 @@ La muestra de Van de Velde da el 1/6 que él prefiere por escrito: coincide, per
 - **Norsk Maritimt Museum** · Tatoveringsplakater, ca. 1938 [Láminas de flash de Holger Jürgens; tela NSM.K03283]. DigitaltMuseum. https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938 [P; objeto observado]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
+- Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
 - Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]

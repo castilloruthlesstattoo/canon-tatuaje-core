@@ -1,4 +1,4 @@
-# Para las apps · versión 2.2.0 (25-12-2026)
+# Para las apps · versión 2.3.0 (25-12-2026)
 
 > **La versión 2.0.0 conserva las claves de la del 23-12-2026 y añade otras.** Dos avisos si ya leías la anterior: en Blackwork, `rasgos_habituales` pasa de objeto a lista, como en los demás; y en `numeros` la rama ya no va en el nombre del parámetro (`porcentaje_negro_blackout`), sino en `ambito`. El resto está en el campo `esquema` del JSON.
 

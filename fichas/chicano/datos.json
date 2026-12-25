@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "chicano",
- "version_ficha": "v8",
+ "version_ficha": "v9",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio",
@@ -1467,10 +1467,10 @@
   },
   {
    "id": "src:power-1986",
-   "apa": "Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
+   "apa": "Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
    "anio": 1986,
    "clase": "C",
-   "motivo_clase": "revista del sector; documento de época",
+   "motivo_clase": "revista del sector; documento de época. Lo firma un tatuador que se cuenta entre los maestros de lo que describe",
    "grupo": "rev-tattoo",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -1494,7 +1494,7 @@
    "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
    "anio": 2011,
    "clase": "C",
-   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "motivo_clase": "director de una revista del sector; recuerdos escritos en 2011, que él mismo da por falibles",
    "grupo": "rev-ita",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -3456,7 +3456,7 @@
    "id": "chicano/af/082",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En 1986, un artículo de la revista Tattoo llama «blackwork» al negro y gris de cárcel, lo hace nacer en las subculturas «outlaw» del oeste y nombra a Jack Rudy y Ed Hardy, pero en ningún momento a los chicanos.",
+   "texto": "En 1986, un artículo de la revista Tattoo llama «blackwork» al trabajo sin color y de aguja única, ligado a la cárcel. Lo hace nacer en las subculturas «outlaw» del oeste y nombra a Jack Rudy y Ed Hardy, pero en ningún momento a los chicanos.",
    "origen": "publicada",
    "citas": [
     {
@@ -3472,7 +3472,7 @@
    "id": "chicano/af/083",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "En 2002, un tatuador de San José (California) cuenta en International Tattoo Art que cholos y clientela mexicana le piden sobre todo black and gray.",
+   "texto": "En 2002, un tatuador de San José (California) cuenta en International Tattoo Art que cholos y clientela mexicana le piden black and gray.",
    "origen": "publicada",
    "citas": [
     {
@@ -3496,8 +3496,8 @@
   {
    "id": "chicano/af/085",
    "seccion": "motivos",
-   "tipo": "hecho",
-   "texto": "La letra Old English en arco sobre el vientre se extiende desde California: Freddy Negrete la atribuye a los suyos, y Chris Pfouts, director de International Tattoo Art, a las cárceles; recuerda un «Venice» visto hacia 1974.",
+   "tipo": "atribucion",
+   "texto": "Freddy Negrete atribuye a los suyos la letra Old English sobre el vientre.",
    "origen": "publicada",
    "citas": [
     {
@@ -3506,7 +3506,17 @@
      "lectura": "parcial",
      "localizador": "pódcast, sobre la rotulación",
      "interesada": true
-    },
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "chicano/af/086",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda en 2011 que la letra Old English se hizo popular en las cárceles de California y que allí nació el arco de letras sobre el vientre; vio uno, «Venice», hacia 1974.",
+   "origen": "publicada",
+   "citas": [
     {
      "fuente": "src:pfouts-2011",
      "rol": "apoya",
@@ -3514,7 +3524,7 @@
      "localizador": "editorial"
     }
    ],
-   "marca_ficha": "📰"
+   "marca_ficha": "⚠️"
   }
  ]
 }

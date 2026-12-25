@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "tradicional",
- "version_ficha": "v7",
+ "version_ficha": "v8",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "etiqueta": "Medio",
@@ -1374,6 +1374,18 @@
    "idioma": "en",
    "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:ita-2002",
+   "apa": "International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive].",
+   "anio": 2002,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-ita",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/international-tattoo-art-2002-05-may",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1419,7 +1431,7 @@
    "id": "neotradicional/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo leído es de diciembre de 2008: un estudio de Nashville se presenta en Prick como bueno en «traditional, neo-traditional, and black and gray realism». No es el origen del nombre.",
+   "texto": "El uso fechado más antiguo leído en su sentido de hoy es de diciembre de 2008: un estudio de Nashville se presenta en Prick como bueno en «traditional, neo-traditional, and black and gray realism». No es el origen del nombre.",
    "origen": "publicada",
    "citas": [
     {
@@ -3096,7 +3108,7 @@
    "id": "neotradicional/af/075",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «neo-traditional» sale en 2 de los 26 números leídos hasta 2009, y uno de los dos habla de tatuaje de Nueva Zelanda; en 13 de 128 de 2010 a 2012, y en 8 de 15 de 2013 a 2016.",
+   "texto": "En revistas de tatuaje en inglés, «neo-traditional» sale en 2 de los 26 números leídos hasta 2009, y uno de los dos habla de tatuaje de Nueva Zelanda; en 13 de 128 de 2010 a 2012, y en 7 de 14 de 2013 a 2016.",
    "origen": "medicion_propia",
    "citas": [],
    "marca_ficha": "📏"
@@ -3113,6 +3125,22 @@
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "capítulo «Traditional»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "neotradicional/af/077",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En mayo de 2002, International Tattoo Art ya escribe «neo-traditional», pero para tatuaje de Nueva Zelanda, no para el estilo de hoy.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:ita-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "crónica de Auckland"
     }
    ],
    "marca_ficha": "⚠️"

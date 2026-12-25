@@ -12,7 +12,7 @@
  ],
  "clase": "estilo",
  "familia": "letra",
- "version_ficha": "v7",
+ "version_ficha": "v8",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "global": "Medio",
@@ -223,7 +223,7 @@
    "visible": "julio de 1998",
    "inicio": 1998,
    "fin": 1998,
-   "hecho": "Un tatuador de Hawái habla en Skin & Ink de la demanda de Old English: la mención escrita más antigua leída.",
+   "hecho": "Mike Malone, de Honolulu, habla en Skin & Ink de la demanda de Old English: la mención escrita más antigua leída.",
    "af": [
     "gotico-blackletter/af/063"
    ]
@@ -1623,7 +1623,7 @@
   },
   {
    "id": "src:skin-ink-1998",
-   "apa": "Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
+   "apa": "Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
    "anio": 1998,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -1638,7 +1638,7 @@
    "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
    "anio": 2011,
    "clase": "C",
-   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "motivo_clase": "director de una revista del sector; recuerdos escritos en 2011, que él mismo da por falibles",
    "grupo": "rev-ita",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -1737,7 +1737,7 @@
      "fuente": "src:skin-ink-1998",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "entrevista a Igor Mortis, tatuador en Hawái"
+     "localizador": "entrevista a Mike Malone, de China Sea Tattoo (Honolulu)"
     }
    ],
    "marca_ficha": "✅"
@@ -3006,14 +3006,14 @@
    "id": "gotico-blackletter/af/063",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "En julio de 1998 un tatuador de Hawái cuenta en Skin & Ink que la rotulación Old English en la espalda es de lo que más le piden, junto a los brazaletes hawaianos. Es la mención escrita más antigua leída en el tatuaje.",
+   "texto": "En julio de 1998, Mike Malone, de China Sea Tattoo (Honolulu), cuenta en Skin & Ink que la rotulación Old English en la espalda es de lo que más le piden, junto a los brazaletes hawaianos. Es la mención escrita más antigua leída en el tatuaje.",
    "origen": "publicada",
    "citas": [
     {
      "fuente": "src:skin-ink-1998",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "entrevista a Igor Mortis"
+     "localizador": "entrevista a Mike Malone, de China Sea Tattoo (Honolulu)"
     }
    ],
    "marca_ficha": "⚠️"
@@ -3021,8 +3021,8 @@
   {
    "id": "gotico-blackletter/af/064",
    "seccion": "historia",
-   "tipo": "hecho",
-   "texto": "La letra Old English en arco sobre el vientre se extiende desde California: Freddy Negrete la atribuye a los suyos, y Chris Pfouts, director de International Tattoo Art, a las cárceles; recuerda un «Venice» visto hacia 1974.",
+   "tipo": "atribucion",
+   "texto": "Freddy Negrete atribuye a los suyos la letra Old English sobre el vientre.",
    "origen": "publicada",
    "citas": [
     {
@@ -3031,7 +3031,17 @@
      "lectura": "parcial",
      "localizador": "pódcast, sobre la rotulación",
      "interesada": true
-    },
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "gotico-blackletter/af/065",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda en 2011 que la letra Old English se hizo popular en las cárceles de California y que allí nació el arco de letras sobre el vientre; vio uno, «Venice», hacia 1974.",
+   "origen": "publicada",
+   "citas": [
     {
      "fuente": "src:pfouts-2011",
      "rol": "apoya",
@@ -3039,7 +3049,7 @@
      "localizador": "editorial"
     }
    ],
-   "marca_ficha": "📰"
+   "marca_ficha": "⚠️"
   }
  ]
 }

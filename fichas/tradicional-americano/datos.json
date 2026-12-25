@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "tradicional",
- "version_ficha": "v9",
+ "version_ficha": "v10",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio",
@@ -48,9 +48,11 @@
   ]
  },
  "etiqueta": {
-  "texto": "«Traditional» y «old school» son nombres puestos después, mirando hacia atrás. Lo más antiguo localizado es de 1989: Ed Hardy se llama «old-school tattooer». El primer uso como nombre del estilo no se ha encontrado.",
+  "texto": "«Traditional» es un nombre puesto después, mirando hacia atrás. «Old school» consta en 1980, como tarde: Stoney St. Clair, tatuador desde 1928, lo lleva en su rótulo y Ed Hardy le habla de «the old school style». Es lo más antiguo leído, no el origen. En 1988, el historiador del arte Arnold Rubin habla de «international folk style».",
   "af": [
    "tradicional-americano/af/001",
+   "tradicional-americano/af/087",
+   "tradicional-americano/af/086",
    "tradicional-americano/af/002"
   ]
  },
@@ -147,6 +149,15 @@
    ]
   },
   {
+   "visible": "1980, como tarde",
+   "inicio": 1980,
+   "fin": 1980,
+   "hecho": "En el documental Stoney Knows How, Stoney St. Clair se llama tatuador «of the old school» y Ed Hardy habla de «the old school style».",
+   "af": [
+    "tradicional-americano/af/087"
+   ]
+  },
+  {
    "visible": "1982",
    "inicio": 1982,
    "fin": 1982,
@@ -156,10 +167,19 @@
    ]
   },
   {
+   "visible": "1988",
+   "inicio": 1988,
+   "fin": 1988,
+   "hecho": "El historiador del arte Arnold Rubin habla de «international folk style».",
+   "af": [
+    "tradicional-americano/af/086"
+   ]
+  },
+  {
    "visible": "1989–1990",
    "inicio": 1989,
    "fin": 1990,
-   "hecho": "Hardy se llama «old-school tattooer» y anuncia el «new old style».",
+   "hecho": "Hardy se llama «old-school tattooer» en una entrevista y, en 1990, escribe «new old style» en una carta, según Lodder (2015).",
    "af": [
     "tradicional-americano/af/002"
    ]
@@ -172,6 +192,33 @@
    "af": [
     "tradicional-americano/af/081",
     "tradicional-americano/af/001"
+   ]
+  },
+  {
+   "visible": "1991",
+   "inicio": 1991,
+   "fin": 1991,
+   "hecho": "Ed Hardy llama «Sailor Jerry on acid» al trabajo de una generación que vuelve a lo antiguo, con Bob Roberts al frente.",
+   "af": [
+    "tradicional-americano/af/091"
+   ]
+  },
+  {
+   "visible": "agosto de 1994",
+   "inicio": 1994,
+   "fin": 1994,
+   "hecho": "Se anuncia en San Diego un seminario de Mike Malone sobre «Traditional Flash Painting».",
+   "af": [
+    "tradicional-americano/af/085"
+   ]
+  },
+  {
+   "visible": "1995",
+   "inicio": 1995,
+   "fin": 1995,
+   "hecho": "Un foro pone «traditional» entre sus ejemplos de categorías de concurso.",
+   "af": [
+    "tradicional-americano/af/084"
    ]
   },
   {
@@ -345,6 +392,12 @@
      "tradicional-americano/af/040",
      "tradicional-americano/af/057"
     ]
+   },
+   {
+    "texto": "El contorno macizo sostiene la pieza y da contraste al color, según McCabe (1994).",
+    "af": [
+     "tradicional-americano/af/090"
+    ]
    }
   ],
   "color": [
@@ -399,7 +452,7 @@
     ]
    },
    {
-    "texto": "Escaso según Osterud; McDade describe sombra densa.",
+    "texto": "Cargado, según DeMello, McDade y St. Clair; Osterud ve poco.",
     "af": [
      "tradicional-americano/af/048"
     ]
@@ -675,6 +728,14 @@
     "tradicional-americano/af/079"
    ],
    "nota": "regla de taller, sin fuente"
+  },
+  {
+   "parametro": "agujas_contorno_del_estilo",
+   "valor": "Normalmente, cinco o más",
+   "af": [
+    "tradicional-americano/af/089"
+   ],
+   "nota": "DeMello (2000), citada por Brugnoni (2016), sobre el tatuaje estadounidense de máquina"
   }
  ],
  "vocabulario": [
@@ -893,13 +954,13 @@
   "aviso": "El flash de época incluye caricaturas raciales y estereotipos de pueblos indígenas y asiáticos: se documentan, no se ofrecen como motivo. Las imágenes religiosas (cruz, Cristo, «Rock of Ages») se usan con su contexto."
  },
  "vacios": [
-  "No se ha encontrado el primer uso de «traditional» u «old school» como nombre del estilo; lo de 1989 califica a un tatuador.",
+  "No se ha encontrado el primer uso de «traditional» como nombre del estilo. «Old school» consta en 1980, como tarde; puede haber uno anterior.",
   "La monografía de Matt Lodder (Yale, 2024; Hoaki, 2025) no se ha leído: se cita lo que dicen sus reseñas.",
   "Dye (1989), Parry (1933), Morgan (1912) y Modern Primitives (1989) se citan a través de otros autores.",
   "Las innovaciones atribuidas a Collins solo tienen fuentes de su entorno comercial, y Taylor (2021) las discute.",
   "No está claro quién tiene los derechos del flash de Collins ni cómo se reparte hoy la marca Ed Hardy.",
   "No hay medición de negro ni de grosor de línea en piel, solo en flash; y ninguna lámina medida es de Coleman, Dietzel, Rogers, Grimm o Collins.",
-  "La cantidad de sombra del estilo se discute: Osterud la ve escasa y McDade, densa.",
+  "La cantidad de sombra del estilo se discute: Osterud ve poca; DeMello, McDade y St. Clair la describen cargada.",
   "La escuela europea (Copenhague, Hamburgo, Reino Unido) está solo apuntada: de su flash solo se han medido dos manos danesas.",
   "Varias fechas de vida (Coleman, Rogers, Grimm, Dietzel) dependen de una sola fuente o de fuentes interesadas.",
   "No se ha comprobado si hay marcas «Sailor Jerry» o «Ed Hardy» registradas en la Unión Europea."
@@ -1342,11 +1403,11 @@
    "apa": "Osterud, A. K. (entrevistada). (2026, 31 de julio). How Milwaukee changed tattoo history [episodio y transcripción]. En The Look Back. PBS Wisconsin.",
    "anio": 2026,
    "clase": "B",
-   "motivo_clase": "historiadora entrevistada en televisión pública; la transcripción no rotula a quien habla",
+   "motivo_clase": "historiadora entrevistada en televisión pública",
    "grupo": "osterud-pbs",
    "tipo": "documental",
    "idioma": "en",
-   "url": "https://mmingest.pbswi.wisc.edu/Education/6TLB0401.web.txt",
+   "url": "https://pbswisconsin.org/watch/the-look-back/how-milwaukee-changed-tattoo-history-etgalo/",
    "acceso": "2026-12-25"
   },
   {
@@ -1855,7 +1916,7 @@
   },
   {
    "id": "src:tattoo-2001-dave",
-   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "apa": "Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive].",
    "anio": 2001,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -1870,11 +1931,107 @@
    "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
    "anio": 2011,
    "clase": "C",
-   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "motivo_clase": "director de una revista del sector; recuerdos escritos en 2011, que él mismo da por falibles",
    "grupo": "rev-ita",
    "tipo": "prensa_sector",
    "idioma": "en",
    "url": "https://archive.org/details/International_Tattoo_Art_2011-02",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1995-convenciones",
+   "apa": "Teshima-Miller, L. (1995, 18 de mayo; texto revisado el 25 de marzo). rec.arts.bodyart: Tattoo FAQ part 4/9: Conventions [Mensaje en un foro de Usenet].",
+   "anio": 1995,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.answers/c/Kgxo1OsrdOM",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1994-tour",
+   "apa": "Tattoo Tour. (1994, 6 de agosto). [Convocatoria de la convención de San Diego, del 6 al 9 de octubre de 1994]. Mensaje en rec.arts.bodyart.",
+   "anio": 1994,
+   "clase": "C",
+   "motivo_clase": "convocatoria de la propia convención, reproducida en un foro",
+   "grupo": "tattoo-tour",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/fLms-YspEIU",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:velliquette-1998",
+   "apa": "Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com).",
+   "anio": 1998,
+   "clase": "A",
+   "motivo_clase": "actas académicas de sociología del consumo, con trabajo de campo de 1996",
+   "grupo": "velliquette",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mahony-1992",
+   "apa": "Mahony, A. M. (1992). The art of tattooing and its social relevance [Trabajo de fin de grado, National College of Art and Design, Dublín].",
+   "anio": 1992,
+   "clase": "B",
+   "motivo_clase": "trabajo de fin de grado de una escuela de arte; documento de época",
+   "grupo": "mahony",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://thesis.ncad.ie/T1212_The%20Art%20of%20Tattooing%20and%20Its%20social%20relevance%20_NC00204544.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:stoney-1981",
+   "apa": "Govenar, A., y Lane, B. (Directores). (1981). Stoney Knows How [Documental, 29 min]. Documentary Arts. Transcripción y ficha en Folkstreams.",
+   "anio": 1981,
+   "clase": "B",
+   "motivo_clase": "documental etnográfico ajeno al sector; recoge a dos tatuadores en conversación",
+   "grupo": "govenar",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "https://www.folkstreams.net/contexts/stoney-knows-how-transcript",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:brugnoni-2016",
+   "apa": "Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University].",
+   "anio": 2016,
+   "clase": "A",
+   "motivo_clase": "tesis doctoral",
+   "grupo": "brugnoni",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/CSGS/DLitt/2016/Brugnoni/openaccess/TBrugnoni.pdf",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mccabe-1994",
+   "apa": "McCabe, M. (1994). Flash and flashbacks: The enduring art of tattoo. Folk Art, 19(2), 34–41. American Folk Art Museum.",
+   "anio": 1994,
+   "clase": "B",
+   "motivo_clase": "revista de un museo; el autor firma como antropólogo cultural que estudia el tatuaje de Nueva York",
+   "grupo": "mccabe",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://issuu.com/american_folk_art_museum/docs/folkart_19_2_sum1994/42",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:folkstreams-stoney",
+   "apa": "Folkstreams. (s. f.). Stoney Knows How: About the film [Ficha de la película].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "archivo de cine etnográfico; ficha sin firma",
+   "grupo": "govenar",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "https://folkstreams.net/films/stoney-knows-how",
    "acceso": "2026-12-25"
   }
  ],
@@ -1883,7 +2040,7 @@
    "id": "tradicional-americano/af/001",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "«Traditional» y «old school» son nombres puestos a posteriori: así se llama hoy a un repertorio occidental anterior.",
+   "texto": "«Traditional» y «old school», como nombres del estilo, se ponen mirando hacia atrás: así se llama hoy a un repertorio occidental anterior.",
    "origen": "publicada",
    "citas": [
     {
@@ -1913,7 +2070,7 @@
    "id": "tradicional-americano/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "Ed Hardy se llama «old-school tattooer» en una entrevista de 1989 y anuncia el «new old style» en una carta de 1990.",
+   "texto": "Según Lodder (2015), Ed Hardy se llama a sí mismo «old-school tattooer» en una entrevista de 1989 y escribe «new old style» en una carta del 5 de marzo de 1990.",
    "origen": "publicada",
    "citas": [
     {
@@ -3255,25 +3412,37 @@
    "id": "tradicional-americano/af/048",
    "seccion": "tecnica",
    "tipo": "tecnica",
-   "texto": "El sombreado del tradicional es escaso.",
+   "texto": "El sombreado del tradicional es cargado (negro, según DeMello): así lo describen la antropóloga Margo DeMello (2000, citada por Brugnoni, 2016) y McDade (2021), que lo tatúa, y así cuenta St. Clair que le enseñaron. La historiadora Osterud (2026) dice que lleva poco.",
    "origen": "publicada",
    "citas": [
     {
-     "fuente": "src:osterud-2026",
+     "fuente": "src:brugnoni-2016",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "respuesta sobre el estilo: «not a lot of shading»",
-     "interesada": false
+     "localizador": "p. 26, que cita a DeMello (2000), p. 50"
     },
     {
      "fuente": "src:mcdade-2021",
-     "rol": "disputa",
+     "rol": "apoya",
      "lectura": "parcial",
      "localizador": "p. 62: «heavy block/whip shading»",
      "interesada": false
+    },
+    {
+     "fuente": "src:stoney-1981",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción, sobre la sombra"
+    },
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el estilo: «not a lot of shading»",
+     "interesada": false
     }
    ],
-   "marca_ficha": "⚠️≠"
+   "marca_ficha": "✅≠"
   },
   {
    "id": "tradicional-americano/af/049",
@@ -3975,14 +4144,154 @@
    "id": "tradicional-americano/af/083",
    "seccion": "tecnica",
    "tipo": "hecho",
-   "texto": "Un caso contado: en 1994, una sirena que Tennessee Dave había tatuado hacia 1971 conservaba el contorno grueso y la sombra densa. De sus cuatro colores se habían perdido el marrón, el amarillo y el rojo; quedaba el verde.",
+   "texto": "Un caso contado: en 1994, una sirena que Tennessee Dave había tatuado hacia 1971 conservaba el contorno grueso y la sombra densa. De sus cuatro colores se habían perdido el marrón, el amarillo y el rojo; quedaba el verde. El autor lo achaca a las tintas de entonces.",
    "origen": "publicada",
    "citas": [
     {
      "fuente": "src:tattoo-2001-dave",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "p. 61"
+     "localizador": "p. 63"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/084",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1995, las preguntas frecuentes del foro rec.arts.bodyart ponen «best traditional piece» entre sus ejemplos de categorías de concurso. No explican qué entienden por «traditional».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-1995-convenciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre los concursos"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/085",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En agosto de 1994, la convocatoria del Tattoo Tour de San Diego anuncia un seminario de Mike Malone titulado «Traditional Flash Painting & Spit-shading». Que «traditional» apunte ahí al flash americano es lectura del canon.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-tour",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "programa de seminarios"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/086",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1988, el historiador del arte Arnold Rubin habla de «international folk style» (p. 207, citado por Velliquette, Murray y Creyer, 1998). Un trabajo de Dublín de 1992, que lleva a Rubin en la bibliografía, da ese nombre al cuerpo lleno de dibujos sueltos: rosas, serpientes, banderas.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:velliquette-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción, cita de Rubin (1988, p. 207)"
+    },
+    {
+     "fuente": "src:mahony-1992",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "pp. 96–100 y fig. 39; Rubin (1988) en la bibliografía"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/087",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Old school» consta ya en 1980, como tarde. En el documental Stoney Knows How (1981), Stoney St. Clair, que murió en 1980, se lo aplica a sí mismo («Tattooist of the old school since 1928», dice su rótulo), y Ed Hardy le habla de «the old school style».",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stoney-1981",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción: lectura del rótulo y visita de Hardy"
+    },
+    {
+     "fuente": "src:folkstreams-stoney",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fechas de St. Clair (1912–1980)"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/088",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "Stoney St. Clair, tatuador desde 1928, cuenta que le enseñaron a tatuar con sombra cargada y que lo que hace el arte es la sombra, no el color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:stoney-1981",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción, sobre la sombra"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/089",
+   "seccion": "numeros",
+   "tipo": "atribucion",
+   "texto": "DeMello (2000, p. 50), citada por Brugnoni (2016, p. 26), describe el tatuaje estadounidense de máquina: líneas negras fuertes, normalmente de cinco agujas o más, sombra negra cargada y un toque de color.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 26, que cita a DeMello (2000), p. 50"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/090",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "En 1994, el antropólogo Michael McCabe explica en la revista del American Folk Art Museum el porqué del contorno macizo: sin él, un tatuaje no aguanta y el color pierde contraste. Los antiguos se apoyaban en la línea porque los primeros pigmentos eran inestables.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mccabe-1994",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 40, leído en extracto el 25-12-2026: «Without a solid outline, a tattoo will not hold up technically»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "tradicional-americano/af/091",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 1991, Ed Hardy describe como «Sailor Jerry on acid» el trabajo de una generación que vuelve a lo antiguo, con Bob Roberts al frente (Tattootime 5, citado por Lodder, 2015, p. 110).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 110 y nota 23, que cita Tattootime 5 (1991), p. 74"
     }
    ],
    "marca_ficha": "⚠️"

@@ -35,9 +35,9 @@ Es lo que el canon no ha podido resolver.
 
 | Ficha | Qué necesitamos saber |
 |---|---|
-| Tradicional americano | ¿Hay flash fechado de Coleman, Dietzel, Grimm o Collins que se pueda medir? |
+| Tradicional americano | ¿Hay flash fechado de Coleman, Dietzel, Grimm o Collins que se pueda medir? ¿Quién decía ya «old school» antes de 1980? |
 | Japonés | ¿Qué cambia en los orígenes si se leen Van Gulik, Poysden y Bratt, y Thompson? ¿Están bien usados *irezumi*, *horimono* y *wabori*? |
-| Blackwork | ¿Cuándo empieza a decirse *blackwork* en el sentido de hoy? En 1986 nombraba el negro y gris de cárcel. |
+| Blackwork | ¿Cuándo empieza a decirse *blackwork* en el sentido de hoy? En 1986 era trabajo sin color, de aguja única; en julio de 2000 un foro lo junta ya con «tribal». ¿Qué pasó en medio? ¿Hay piezas en negro de Thom DeVita o de Cliff Raven, con fecha anterior a 1977? |
 | Chicano | ¿Quién falta? ¿Qué cambian las memorias de Negrete y de Hardy? ¿Se reconoce la comunidad en lo que se cuenta? |
 | Gótico / Blackletter | ¿Hay tatuajes o láminas con letra gótica anteriores a 1938? |
 | Neotradicional | ¿Quién usaba la palabra antes de diciembre de 2008, y para qué? |
@@ -45,7 +45,7 @@ Es lo que el canon no ha podido resolver.
 | Ornamental | ¿Quién lo vivió entre 1990 y 2010 y puede contarlo con piezas y fechas? |
 | Realismo | ¿Quién llevó el realismo a color entre 1984 y 2000? |
 | New School | ¿Una pieza o una revista de 1990 a 1996 con la etiqueta? |
-| Acuarela | ¿Una pieza fechada antes de 2009? |
+| Acuarela | ¿Una pieza fechada antes de 2009? ¿Hay fotos de lo que tatuaba Jamie Summers hacia 1980, que se describe sin contorno? |
 | Trash Polka | ¿Un documento anterior a 2007 que no venga de sus autores? |
 | Biomecánico | ¿Quién pasó a Giger a la piel entre 1975 y 1988? |
 | Cyber sigilism | ¿Publicaciones fechadas de 2016 a 2021 en Berlín, Los Ángeles, Nueva York o Rusia? |

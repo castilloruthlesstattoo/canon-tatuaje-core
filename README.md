@@ -4,7 +4,7 @@ Obra de consulta en español sobre estilos de tatuaje: qué los define, de dónd
 
 *In English: a source-graded reference work on tattoo styles. Every claim has an ID, its sources, where to find them and a proof mark computed by a script. Text in Spanish; prompts vocabulary in English and Spanish.*
 
-**Estado:** versión 2.2.0, 25-12-2026. Aprobado internamente. **Todavía sin revisión externa por personas.**
+**Estado:** versión 2.3.0, 25-12-2026. Aprobado internamente. **Todavía sin revisión externa por personas.**
 
 ## Por dónde empezar
 
@@ -50,6 +50,6 @@ Abre una incidencia con la plantilla **Propuesta de cambio**: qué frase, qué f
 
 ## Citar
 
-Ruthless Art Gallery. (2026). *CANON-TATUAJE-CORE: canon de estilos de tatuaje* (versión 2.2.0). https://github.com/castilloruthlesstattoo/canon-tatuaje-core
+Ruthless Art Gallery. (2026). *CANON-TATUAJE-CORE: canon de estilos de tatuaje* (versión 2.3.0). https://github.com/castilloruthlesstattoo/canon-tatuaje-core
 
 Se puede leer, enlazar y citar. La licencia para reutilizar los datos está por decidir; hasta entonces, pregunta antes.

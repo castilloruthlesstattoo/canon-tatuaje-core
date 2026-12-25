@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "fecha": "2026-12-25",
   "fuente": "CANON-TATUAJE-CORE",
   "esquema": {
@@ -318,7 +318,7 @@
     "nombre": "Piel y oficio",
     "clase": "base",
     "ambito": "Común a los dieciséis estilos",
-    "version_ficha": "v2",
+    "version_ficha": "v3",
     "actualizado": "2026-12-25",
     "nivel_verificacion": {
       "reacciones y curación": "alto",
@@ -1485,7 +1485,7 @@
           "ficha": "chicano"
         }
       ],
-      "nota": "Es una forma de usar la tinta. En el chicano tiene historia propia. En revistas de los 80 se la llama también blackwork."
+      "nota": "Es una forma de usar la tinta. En el chicano tiene historia propia. En los 80, la revista Tattoo llama «blackwork» al trabajo sin color."
     },
     {
       "nombre": "Microrrealismo",
@@ -2710,7 +2710,7 @@
       ],
       "clase": "estilo",
       "familia": "tradicional",
-      "version_ficha": "v9",
+      "version_ficha": "v10",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "historia": "Medio",
@@ -2724,18 +2724,20 @@
         "de": 11
       },
       "desde_cuando": {
-        "visible": "1989",
-        "donde": "«Old-school», en una entrevista a Ed Hardy",
-        "sentido": "El tatuador, no el estilo",
+        "visible": "1980 o antes",
+        "donde": "«Old school», en el documental Stoney Knows How (1981): en el rótulo de Stoney St. Clair y en boca de Ed Hardy",
+        "sentido": "La manera de los veteranos. «International folk style», de Arnold Rubin, 1988; «Traditional Flash», en un seminario, 1994",
         "af": [
-          "tradicional-americano/af/002"
+          "tradicional-americano/af/087",
+          "tradicional-americano/af/086",
+          "tradicional-americano/af/085"
         ]
       },
       "recuento_de_pruebas": {
-        "✅": 49,
+        "✅": 50,
         "📏": 5,
         "📰": 1,
-        "⚠️": 23,
+        "⚠️": 30,
         "🔎": 0,
         "🛠": 5
       },
@@ -2769,10 +2771,12 @@
         ]
       },
       "etiqueta": {
-        "texto": "«Traditional» y «old school» son nombres puestos después, mirando hacia atrás. Lo más antiguo localizado es de 1989: Ed Hardy se llama «old-school tattooer». El primer uso como nombre del estilo no se ha encontrado.",
+        "texto": "«Traditional» es un nombre puesto después, mirando hacia atrás. «Old school» consta en 1980, como tarde: Stoney St. Clair, tatuador desde 1928, lo lleva en su rótulo y Ed Hardy le habla de «the old school style». Es lo más antiguo leído, no el origen. En 1988, el historiador del arte Arnold Rubin habla de «international folk style».",
         "verificacion": "⚠️",
         "af": [
           "tradicional-americano/af/001",
+          "tradicional-americano/af/087",
+          "tradicional-americano/af/086",
           "tradicional-americano/af/002"
         ]
       },
@@ -2879,6 +2883,16 @@
           ]
         },
         {
+          "visible": "1980, como tarde",
+          "inicio": 1980,
+          "fin": 1980,
+          "hecho": "En el documental Stoney Knows How, Stoney St. Clair se llama tatuador «of the old school» y Ed Hardy habla de «the old school style».",
+          "verificacion": "⚠️",
+          "af": [
+            "tradicional-americano/af/087"
+          ]
+        },
+        {
           "visible": "1982",
           "inicio": 1982,
           "fin": 1982,
@@ -2889,10 +2903,20 @@
           ]
         },
         {
+          "visible": "1988",
+          "inicio": 1988,
+          "fin": 1988,
+          "hecho": "El historiador del arte Arnold Rubin habla de «international folk style».",
+          "verificacion": "⚠️",
+          "af": [
+            "tradicional-americano/af/086"
+          ]
+        },
+        {
           "visible": "1989–1990",
           "inicio": 1989,
           "fin": 1990,
-          "hecho": "Hardy se llama «old-school tattooer» y anuncia el «new old style».",
+          "hecho": "Hardy se llama «old-school tattooer» en una entrevista y, en 1990, escribe «new old style» en una carta, según Lodder (2015).",
           "verificacion": "⚠️",
           "af": [
             "tradicional-americano/af/002"
@@ -2907,6 +2931,36 @@
           "af": [
             "tradicional-americano/af/081",
             "tradicional-americano/af/001"
+          ]
+        },
+        {
+          "visible": "1991",
+          "inicio": 1991,
+          "fin": 1991,
+          "hecho": "Ed Hardy llama «Sailor Jerry on acid» al trabajo de una generación que vuelve a lo antiguo, con Bob Roberts al frente.",
+          "verificacion": "⚠️",
+          "af": [
+            "tradicional-americano/af/091"
+          ]
+        },
+        {
+          "visible": "agosto de 1994",
+          "inicio": 1994,
+          "fin": 1994,
+          "hecho": "Se anuncia en San Diego un seminario de Mike Malone sobre «Traditional Flash Painting».",
+          "verificacion": "⚠️",
+          "af": [
+            "tradicional-americano/af/085"
+          ]
+        },
+        {
+          "visible": "1995",
+          "inicio": 1995,
+          "fin": 1995,
+          "hecho": "Un foro pone «traditional» entre sus ejemplos de categorías de concurso.",
+          "verificacion": "⚠️",
+          "af": [
+            "tradicional-americano/af/084"
           ]
         },
         {
@@ -3072,7 +3126,7 @@
       ],
       "principios": {
         "linea": {
-          "texto": "Contorno negro, marcado y grueso en la versión actual. Grosor en general uniforme. Contorno continuo que cierra las formas. El flash antiguo no siempre es grueso: el trazo medido en papel ronda 0,5 mm.",
+          "texto": "Contorno negro, marcado y grueso en la versión actual. Grosor en general uniforme. Contorno continuo que cierra las formas. El flash antiguo no siempre es grueso: el trazo medido en papel ronda 0,5 mm. El contorno macizo sostiene la pieza y da contraste al color, según McCabe (1994).",
           "verificacion": "🛠",
           "partes": [
             {
@@ -3102,6 +3156,13 @@
               "af": [
                 "tradicional-americano/af/040",
                 "tradicional-americano/af/057"
+              ]
+            },
+            {
+              "texto": "El contorno macizo sostiene la pieza y da contraste al color, según McCabe (1994).",
+              "verificacion": "⚠️",
+              "af": [
+                "tradicional-americano/af/090"
               ]
             }
           ]
@@ -3162,8 +3223,8 @@
           ]
         },
         "sombreado": {
-          "texto": "Contorno y sombra en negro. Escaso según Osterud; McDade describe sombra densa. El whip shading es un recurso documentado, no una norma.",
-          "verificacion": "⚠️",
+          "texto": "Contorno y sombra en negro. Cargado, según DeMello, McDade y St. Clair; Osterud ve poco. El whip shading es un recurso documentado, no una norma.",
+          "verificacion": "✅",
           "partes": [
             {
               "texto": "Contorno y sombra en negro.",
@@ -3173,8 +3234,8 @@
               ]
             },
             {
-              "texto": "Escaso según Osterud; McDade describe sombra densa.",
-              "verificacion": "⚠️",
+              "texto": "Cargado, según DeMello, McDade y St. Clair; Osterud ve poco.",
+              "verificacion": "✅",
               "af": [
                 "tradicional-americano/af/048"
               ]
@@ -3486,8 +3547,8 @@
         {
           "parametro": "densidad_sombreado",
           "valor": "Baja",
-          "verificacion": "⚠️",
-          "validado": false,
+          "verificacion": "✅",
+          "validado": true,
           "nota": "las fuentes no coinciden: Osterud la ve escasa y McDade, densa",
           "af": [
             "tradicional-americano/af/048"
@@ -3501,6 +3562,16 @@
           "nota": "regla de taller, sin fuente",
           "af": [
             "tradicional-americano/af/079"
+          ]
+        },
+        {
+          "parametro": "agujas_contorno_del_estilo",
+          "valor": "Normalmente, cinco o más",
+          "verificacion": "⚠️",
+          "validado": false,
+          "nota": "DeMello (2000), citada por Brugnoni (2016), sobre el tatuaje estadounidense de máquina",
+          "af": [
+            "tradicional-americano/af/089"
           ]
         }
       ],
@@ -3745,13 +3816,13 @@
         }
       },
       "vacios": [
-        "No se ha encontrado el primer uso de «traditional» u «old school» como nombre del estilo; lo de 1989 califica a un tatuador.",
+        "No se ha encontrado el primer uso de «traditional» como nombre del estilo. «Old school» consta en 1980, como tarde; puede haber uno anterior.",
         "La monografía de Matt Lodder (Yale, 2024; Hoaki, 2025) no se ha leído: se cita lo que dicen sus reseñas.",
         "Dye (1989), Parry (1933), Morgan (1912) y Modern Primitives (1989) se citan a través de otros autores.",
         "Las innovaciones atribuidas a Collins solo tienen fuentes de su entorno comercial, y Taylor (2021) las discute.",
         "No está claro quién tiene los derechos del flash de Collins ni cómo se reparte hoy la marca Ed Hardy.",
         "No hay medición de negro ni de grosor de línea en piel, solo en flash; y ninguna lámina medida es de Coleman, Dietzel, Rogers, Grimm o Collins.",
-        "La cantidad de sombra del estilo se discute: Osterud la ve escasa y McDade, densa.",
+        "La cantidad de sombra del estilo se discute: Osterud ve poca; DeMello, McDade y St. Clair la describen cargada.",
         "La escuela europea (Copenhague, Hamburgo, Reino Unido) está solo apuntada: de su flash solo se han medido dos manos danesas.",
         "Varias fechas de vida (Coleman, Rogers, Grimm, Dietzel) dependen de una sola fuente o de fuentes interesadas.",
         "No se ha comprobado si hay marcas «Sailor Jerry» o «Ed Hardy» registradas en la Unión Europea."
@@ -4748,7 +4819,7 @@
       ],
       "clase": "familia",
       "familia": "negro",
-      "version_ficha": "v7",
+      "version_ficha": "v8",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "historia": "Medio (movimiento de los 80, medio-alto; tradiciones vivas, medio; blackwork actual, bajo)",
@@ -4763,17 +4834,18 @@
       "desde_cuando": {
         "visible": "1986",
         "donde": "Artículo en Tattoo",
-        "sentido": "Negro y gris de cárcel. En su sentido de hoy, va aparte desde 2002",
+        "sentido": "Trabajo sin color, a menudo de aguja única. Junto a «tribal», julio de 2000; definido en su sentido de hoy, 2009",
         "af": [
           "blackwork/af/066",
-          "blackwork/af/069"
+          "blackwork/af/083",
+          "blackwork/af/002"
         ]
       },
       "recuento_de_pruebas": {
-        "✅": 22,
+        "✅": 24,
         "📏": 1,
-        "📰": 5,
-        "⚠️": 39,
+        "📰": 4,
+        "⚠️": 52,
         "🔎": 0,
         "🛠": 8
       },
@@ -4806,11 +4878,14 @@
         ]
       },
       "etiqueta": {
-        "texto": "«Blackwork»: tatuaje solo en negro. La palabra ha cambiado de sentido: en 1986 nombraba el negro y gris de cárcel, de aguja única; en 2002 ya va aparte del black and gray. «New Tribalism»: título del n.º 1 de Tattootime (Don Ed Hardy, 1982). «Neotribal» es solo alias de búsqueda; «tribal» no se usa como nombre de estilo.",
+        "texto": "«Blackwork»: tatuaje solo en negro. La palabra ha cambiado de sentido: de 1986 a 1989, en la revista Tattoo, es trabajo sin color, a menudo de aguja única; en julio de 2000 un foro lo junta con «tribal»; en 2002 va aparte del black and gray. «New Tribalism»: título del n.º 1 de Tattootime (Don Ed Hardy, 1982). «Neotribal» circula desde los 80; este canon lo guarda solo como alias de búsqueda. «Tribal» no se usa como nombre de estilo.",
         "verificacion": "⚠️",
         "af": [
           "blackwork/af/001",
           "blackwork/af/066",
+          "blackwork/af/076",
+          "blackwork/af/080",
+          "blackwork/af/083",
           "blackwork/af/069",
           "blackwork/af/070",
           "blackwork/af/002",
@@ -4821,6 +4896,16 @@
         ]
       },
       "cronologia": [
+        {
+          "visible": "mediados de los 60",
+          "inicio": 1964,
+          "fin": 1966,
+          "hecho": "Thom DeVita empieza a tatuar en Nueva York, cuando es ilegal, según VICE (2012).",
+          "verificacion": "⚠️",
+          "af": [
+            "blackwork/af/089"
+          ]
+        },
         {
           "visible": "finales de los 70",
           "inicio": 1977,
@@ -4865,7 +4950,7 @@
           "visible": "verano de 1986",
           "inicio": 1986,
           "fin": 1986,
-          "hecho": "Tattoo llama «blackwork» al negro y gris de cárcel, con aguja única.",
+          "hecho": "Tattoo llama «blackwork» a un estilo sin color, de aguja única, ligado a la cárcel.",
           "verificacion": "⚠️",
           "af": [
             "blackwork/af/066"
@@ -4892,6 +4977,16 @@
           ]
         },
         {
+          "visible": "1989",
+          "inicio": 1989,
+          "fin": 1989,
+          "hecho": "El sociólogo Clinton Sanders habla de la popularidad creciente de lo «neotribal».",
+          "verificacion": "✅",
+          "af": [
+            "blackwork/af/005"
+          ]
+        },
+        {
           "visible": "1993",
           "inicio": 1993,
           "fin": 1993,
@@ -4915,10 +5010,31 @@
           "visible": "1994",
           "inicio": 1994,
           "fin": 1994,
-          "hecho": "El «tribal» es lo más pedido en Estados Unidos, según recordaba Tattoo.",
+          "hecho": "El «tribal» encabeza las modas del tatuaje, según recordaba Tattoo en 2001.",
           "verificacion": "📰",
           "af": [
             "blackwork/af/071"
+          ]
+        },
+        {
+          "visible": "enero de 1994",
+          "inicio": 1994,
+          "fin": 1994,
+          "hecho": "Un foro dice «blackwork» de quien hace diseños celtas y de quien hace fine line.",
+          "verificacion": "⚠️",
+          "af": [
+            "blackwork/af/081"
+          ]
+        },
+        {
+          "visible": "julio de 2000",
+          "inicio": 2000,
+          "fin": 2000,
+          "hecho": "La lista de tatuadores de un foro junta «blackwork» y «tribal», también para Leo Zulueta. Una de sus reseñas lleva fecha de agosto de 1993, sin confirmar.",
+          "verificacion": "⚠️",
+          "af": [
+            "blackwork/af/082",
+            "blackwork/af/083"
           ]
         },
         {
@@ -4929,6 +5045,16 @@
           "verificacion": "⚠️",
           "af": [
             "blackwork/af/026"
+          ]
+        },
+        {
+          "visible": "julio de 2001",
+          "inicio": 2001,
+          "fin": 2001,
+          "hecho": "Tattoo nombra por separado el neotribal y el blackwork.",
+          "verificacion": "⚠️",
+          "af": [
+            "blackwork/af/084"
           ]
         },
         {
@@ -4993,6 +5119,17 @@
         }
       ],
       "maestros": [
+        {
+          "nombre": "Thom DeVita",
+          "vida": "1932–2018",
+          "papel": "Nueva York. Tatuó cuando era ilegal; The New York Times lo da por quizá el primer estadounidense en lo «tribal».",
+          "verificacion": "⚠️",
+          "af": [
+            "blackwork/af/087",
+            "blackwork/af/088",
+            "blackwork/af/089"
+          ]
+        },
         {
           "nombre": "Leo Zulueta",
           "vida": "",
@@ -5909,11 +6046,10 @@
         }
       },
       "vacios": [
-        "Cuándo pasa «blackwork» a su sentido actual: en lo leído, 1986 y 1988 son el negro y gris de cárcel, 1998 vale para las dos cosas y 2002 ya las separa.",
         "Origen del blackout: las fuentes discrepan y ninguna es académica.",
-        "Tatuaje occidental en negro anterior a 1977: hay una cita académica (Rubin, 1988, por Lodder) y un pie de foto de hacia 1964, pero ninguna pieza descrita.",
+        "Tatuaje occidental en negro anterior a 1977: hay una cita académica (Rubin, 1988, por Lodder), un pie de foto de hacia 1964 y dos nombres, Thom DeVita y Cliff Raven, pero ninguna pieza descrita con fecha.",
         "Tattootime n.º 1, Modern Primitives, Rubin (1988), Thomas, Cole y Douglas (2005) y Lodder (2024) no se han leído; ningún ✅ depende de ellos.",
-        "Artforum, «Tattoo: The State of the Art»: localizado y no leído; la página no abre desde esta sesión.",
+        "Artforum, «Tattoo: The State of the Art» (1981): solo leído en extracto.",
         "Voz māori sobre el moko: un solo equipo; de sus tres textos, uno leído por pasajes y dos en resumen.",
         "Fechas de nacimiento de Zulueta, Raven, Binnie, Hooper y Chester Lee: sin fuente válida.",
         "Porcentaje de negro, agujas para relleno, sesiones y curación: sin fuente.",
@@ -5932,7 +6068,7 @@
       ],
       "clase": "estilo",
       "familia": "chicano",
-      "version_ficha": "v8",
+      "version_ficha": "v9",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "nombre": "Medio",
@@ -5959,8 +6095,8 @@
       "recuento_de_pruebas": {
         "✅": 52,
         "📏": 1,
-        "📰": 2,
-        "⚠️": 22,
+        "📰": 1,
+        "⚠️": 24,
         "🔎": 0,
         "🛠": 8
       },
@@ -6847,7 +6983,7 @@
       ],
       "clase": "estilo",
       "familia": "letra",
-      "version_ficha": "v7",
+      "version_ficha": "v8",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "global": "Medio",
@@ -6872,8 +7008,8 @@
       "recuento_de_pruebas": {
         "✅": 28,
         "📏": 4,
-        "📰": 2,
-        "⚠️": 26,
+        "📰": 1,
+        "⚠️": 28,
         "🔎": 1,
         "🛠": 3
       },
@@ -7057,7 +7193,7 @@
           "inicio": 1974,
           "fin": 1974,
           "hecho": "Chris Pfouts recuerda haber visto un «Venice» en arco sobre un vientre, en Los Ángeles.",
-          "verificacion": "📰",
+          "verificacion": "⚠️",
           "af": [
             "gotico-blackletter/af/064"
           ]
@@ -7096,7 +7232,7 @@
           "visible": "julio de 1998",
           "inicio": 1998,
           "fin": 1998,
-          "hecho": "Un tatuador de Hawái habla en Skin & Ink de la demanda de Old English: la mención escrita más antigua leída.",
+          "hecho": "Mike Malone, de Honolulu, habla en Skin & Ink de la demanda de Old English: la mención escrita más antigua leída.",
           "verificacion": "⚠️",
           "af": [
             "gotico-blackletter/af/063"
@@ -7929,7 +8065,7 @@
       ],
       "clase": "estilo",
       "familia": "tradicional",
-      "version_ficha": "v7",
+      "version_ficha": "v8",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "etiqueta": "Medio",
@@ -7944,10 +8080,11 @@
         "de": 11
       },
       "desde_cuando": {
-        "visible": "diciembre de 2008",
-        "donde": "Un estudio de Nashville, en Prick",
-        "sentido": "El de hoy",
+        "visible": "mayo de 2002",
+        "donde": "International Tattoo Art",
+        "sentido": "Tatuaje de Nueva Zelanda. En su sentido de hoy, diciembre de 2008, en Prick",
         "af": [
+          "neotradicional/af/077",
           "neotradicional/af/002"
         ]
       },
@@ -7955,7 +8092,7 @@
         "✅": 22,
         "📏": 3,
         "📰": 11,
-        "⚠️": 34,
+        "⚠️": 35,
         "🔎": 0,
         "🛠": 6
       },
@@ -8861,7 +8998,7 @@
       ],
       "clase": "estilo",
       "familia": "fine-line",
-      "version_ficha": "v6",
+      "version_ficha": "v7",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "nombre": "Medio-alto",
@@ -8881,7 +9018,7 @@
       "desde_cuando": {
         "visible": "1986",
         "donde": "Anuncios en la revista Tattoo",
-        "sentido": "Aguja única, de cárcel. Para la pieza pequeña de hoy, febrero de 2014",
+        "sentido": "Lo ofrecen estudios comerciales. Para la pieza pequeña de hoy, febrero de 2014",
         "af": [
           "fine-line/af/079",
           "fine-line/af/007"
@@ -8891,7 +9028,7 @@
         "✅": 38,
         "📏": 5,
         "📰": 1,
-        "⚠️": 32,
+        "⚠️": 35,
         "🔎": 0,
         "🛠": 7
       },
@@ -9010,6 +9147,16 @@
           ]
         },
         {
+          "visible": "enero de 1994",
+          "inicio": 1994,
+          "fin": 1994,
+          "hecho": "Un foro presenta a una especialista en «fineline» y la compara con el grabado en acero.",
+          "verificacion": "⚠️",
+          "af": [
+            "fine-line/af/084"
+          ]
+        },
+        {
           "visible": "1997",
           "inicio": 1997,
           "fin": 1997,
@@ -9017,6 +9164,17 @@
           "verificacion": "⚠️",
           "af": [
             "fine-line/af/083"
+          ]
+        },
+        {
+          "visible": "1998",
+          "inicio": 1998,
+          "fin": 1998,
+          "hecho": "Un estudio académico lo define por la aguja única y, siguiendo a Govenar (1988), lo une al negro y a la cultura latina.",
+          "verificacion": "⚠️",
+          "af": [
+            "fine-line/af/085",
+            "fine-line/af/086"
           ]
         },
         {
@@ -9757,7 +9915,7 @@
       ],
       "clase": "familia",
       "familia": "ornamento",
-      "version_ficha": "v6",
+      "version_ficha": "v7",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "significado_religioso_mehndi_y_casos_de_conflicto": "Alto ✅",
@@ -9781,7 +9939,7 @@
         "✅": 33,
         "📏": 2,
         "📰": 8,
-        "⚠️": 32,
+        "⚠️": 33,
         "🔎": 0,
         "🛠": 12
       },
@@ -9892,6 +10050,16 @@
           "verificacion": "✅",
           "af": [
             "ornamental-mandala/af/013"
+          ]
+        },
+        {
+          "visible": "enero de 1994",
+          "inicio": 1994,
+          "fin": 1994,
+          "hecho": "Un foro habla de las «flowing abstract geometrics», a color, de Vyvyn Lazonga.",
+          "verificacion": "⚠️",
+          "af": [
+            "ornamental-mandala/af/088"
           ]
         },
         {
@@ -10791,7 +10959,7 @@
       ],
       "clase": "estilo",
       "familia": "realismo",
-      "version_ficha": "v4",
+      "version_ficha": "v5",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "nombre": "Medio-alto",
@@ -10809,17 +10977,17 @@
       "desde_cuando": {
         "visible": "1986",
         "donde": "Anuncios de «realistic portraits» en Tattoo",
-        "sentido": "Retrato. Como categoría de concurso, 1997",
+        "sentido": "Retrato. Como premio de concurso, 1994",
         "af": [
           "realismo/af/069",
           "realismo/af/071"
         ]
       },
       "recuento_de_pruebas": {
-        "✅": 33,
+        "✅": 32,
         "📏": 1,
-        "📰": 4,
-        "⚠️": 37,
+        "📰": 5,
+        "⚠️": 38,
         "🔎": 0,
         "🛠": 1
       },
@@ -10949,11 +11117,11 @@
           ]
         },
         {
-          "visible": "1997–2001",
-          "inicio": 1997,
+          "visible": "1994–2001",
+          "inicio": 1994,
           "fin": 2001,
           "hecho": "Los concursos premian aparte retrato y realismo.",
-          "verificacion": "✅",
+          "verificacion": "📰",
           "af": [
             "realismo/af/071"
           ]
@@ -11626,7 +11794,7 @@
       ],
       "clase": "estilo",
       "familia": "tradicional",
-      "version_ficha": "v5",
+      "version_ficha": "v6",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "etiqueta": "Medio-bajo",
@@ -11642,7 +11810,7 @@
       },
       "desde_cuando": {
         "visible": "1997",
-        "donde": "Glosario de The Body Art Book (Miller)",
+        "donde": "Glosario de The Body Art Book (Miller), leído en la tirada de 1999",
         "sentido": "Mezcla de estilos y color sin límite",
         "af": [
           "new-school/af/003"
@@ -11652,7 +11820,7 @@
         "✅": 37,
         "📏": 2,
         "📰": 4,
-        "⚠️": 25,
+        "⚠️": 27,
         "🔎": 0,
         "🛠": 5
       },
@@ -12384,7 +12552,7 @@
       ],
       "clase": "estilo",
       "familia": "pictorica",
-      "version_ficha": "v5",
+      "version_ficha": "v6",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "historia": "Medio",
@@ -12400,16 +12568,17 @@
       "desde_cuando": {
         "visible": "junio de 2010",
         "donde": "Un blog personal",
-        "sentido": "El de hoy",
+        "sentido": "El de hoy. En 1994, un foro ya ve algo «watercolor-like» en Kari Barba",
         "af": [
-          "acuarela/af/002"
+          "acuarela/af/002",
+          "acuarela/af/069"
         ]
       },
       "recuento_de_pruebas": {
         "✅": 27,
         "📏": 0,
         "📰": 2,
-        "⚠️": 34,
+        "⚠️": 38,
         "🔎": 0,
         "🛠": 5
       },
@@ -12459,6 +12628,16 @@
       },
       "cronologia": [
         {
+          "visible": "mayo de 1981",
+          "inicio": 1981,
+          "fin": 1981,
+          "hecho": "Artforum describe el tatuaje de Jamie Summers: tonos pastel fundidos, sin línea que los encierre (leído en extracto).",
+          "verificacion": "⚠️",
+          "af": [
+            "acuarela/af/070"
+          ]
+        },
+        {
           "visible": "1984",
           "inicio": 1984,
           "fin": 1984,
@@ -12466,6 +12645,16 @@
           "verificacion": "⚠️",
           "af": [
             "acuarela/af/013"
+          ]
+        },
+        {
+          "visible": "enero de 1994",
+          "inicio": 1994,
+          "fin": 1994,
+          "hecho": "Un foro ve en Kari Barba «a watercolor-like quality».",
+          "verificacion": "⚠️",
+          "af": [
+            "acuarela/af/069"
           ]
         },
         {
@@ -13164,7 +13353,7 @@
       },
       "vacios": [
         "No se sabe quién aplicó primero la palabra «acuarela» al tatuaje ni si hay usos anteriores a junio de 2010.",
-        "No se ha localizado un tatuaje pictórico sin contorno con fecha anterior a 2008. Pista sin abrir: «Tattoo: The State of the Art», en Artforum.",
+        "El color tatuado sin contorno consta en 1981, con Jamie Summers, solo por un extracto de Artforum: falta leer el artículo entero y ver fotos con fecha.",
         "No consta en lo leído si Amanda Wachob acepta o rechaza la etiqueta.",
         "No se ha localizado ningún estudio académico dedicado al estilo.",
         "No se ha localizado ningún estudio que compare cómo envejecen piezas con y sin contorno, ni sobre tonos pastel.",
@@ -13985,7 +14174,7 @@
       ],
       "clase": "estilo",
       "familia": "realismo",
-      "version_ficha": "v5",
+      "version_ficha": "v6",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "historia": "Medio",
@@ -14008,7 +14197,7 @@
         "✅": 15,
         "📏": 2,
         "📰": 9,
-        "⚠️": 39,
+        "⚠️": 41,
         "🔎": 1,
         "🛠": 9
       },
@@ -14182,6 +14371,16 @@
           "verificacion": "⚠️",
           "af": [
             "biomecanico/af/072"
+          ]
+        },
+        {
+          "visible": "noviembre de 1998",
+          "inicio": 1998,
+          "fin": 1998,
+          "hecho": "La palabra circula en Europa: una reseña la usa para un tatuador de Lisboa.",
+          "verificacion": "⚠️",
+          "af": [
+            "biomecanico/af/077"
           ]
         },
         {
@@ -14825,7 +15024,7 @@
       ],
       "clase": "estilo",
       "familia": "negro",
-      "version_ficha": "v5",
+      "version_ficha": "v6",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "nombre": "Medio",
@@ -15578,7 +15777,7 @@
       ],
       "clase": "estilo",
       "familia": "dibujo",
-      "version_ficha": "v4",
+      "version_ficha": "v5",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "nombre": "Medio",
@@ -16272,7 +16471,7 @@
       ],
       "clase": "familia",
       "familia": "dibujo",
-      "version_ficha": "v5",
+      "version_ficha": "v6",
       "actualizado": "2026-12-25",
       "nivel_verificacion": {
         "nombre": "Medio (uso probado dentro y fuera del sector; origen, sin documentar)",
@@ -16289,7 +16488,7 @@
       "desde_cuando": {
         "visible": "diciembre de 2007",
         "donde": "Prick",
-        "sentido": "El de hoy",
+        "sentido": "Un adjetivo: «bold and illustrative»",
         "af": [
           "ilustrativo/af/002"
         ]
@@ -16424,7 +16623,7 @@
           "visible": "2011",
           "inicio": 2011,
           "fin": 2011,
-          "hecho": "Varios tatuadores llaman «illustrative» a su estilo en tres revistas.",
+          "hecho": "Dos tatuadores llaman «illustrative» a su estilo en dos revistas.",
           "verificacion": "📰",
           "af": [
             "ilustrativo/af/064"

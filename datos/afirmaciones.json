@@ -1,5 +1,5 @@
 {
- "version": "2.2.0",
+ "version": "2.3.0",
  "fecha": "2026-12-25",
  "codigo": "letra = clase de la mejor fuente · cifra = fuentes independientes (3 = tres o más) · * = apoyo leído solo en extracto · ≠ = hay fuente en contra · M = medición propia · T = taller · P = pendiente",
  "afirmaciones": [
@@ -164,7 +164,7 @@
    "id": "piel-y-oficio/af/057",
    "seccion": "tecnica",
    "tipo": "hecho",
-   "texto": "Un caso contado, no una regla: en 1994, un tatuaje tradicional de hacia 1971 conservaba el contorno grueso y la sombra densa; de sus cuatro colores se habían perdido el marrón, el amarillo y el rojo, y quedaba el verde.",
+   "texto": "Un caso contado, no una regla: en 1994, un tatuaje tradicional de hacia 1971 conservaba el contorno grueso y la sombra densa; de sus cuatro colores se habían perdido el marrón, el amarillo y el rojo, y quedaba el verde. El autor lo achaca a las tintas de entonces.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -173,7 +173,7 @@
      "fuente": "src:tattoo-2001-dave",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "p. 61"
+     "localizador": "p. 63"
     }
    ]
   },
@@ -2030,7 +2030,7 @@
    "id": "tradicional-americano/af/001",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "«Traditional» y «old school» son nombres puestos a posteriori: así se llama hoy a un repertorio occidental anterior.",
+   "texto": "«Traditional» y «old school», como nombres del estilo, se ponen mirando hacia atrás: así se llama hoy a un repertorio occidental anterior.",
    "origen": "publicada",
    "marca": "✅",
    "prueba": "A3",
@@ -2061,7 +2061,7 @@
    "id": "tradicional-americano/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "Ed Hardy se llama «old-school tattooer» en una entrevista de 1989 y anuncia el «new old style» en una carta de 1990.",
+   "texto": "Según Lodder (2015), Ed Hardy se llama a sí mismo «old-school tattooer» en una entrevista de 1989 y escribe «new old style» en una carta del 5 de marzo de 1990.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "A1",
@@ -3449,23 +3449,35 @@
    "id": "tradicional-americano/af/048",
    "seccion": "tecnica",
    "tipo": "tecnica",
-   "texto": "El sombreado del tradicional es escaso.",
+   "texto": "El sombreado del tradicional es cargado (negro, según DeMello): así lo describen la antropóloga Margo DeMello (2000, citada por Brugnoni, 2016) y McDade (2021), que lo tatúa, y así cuenta St. Clair que le enseñaron. La historiadora Osterud (2026) dice que lleva poco.",
    "origen": "publicada",
-   "marca": "⚠️≠",
-   "prueba": "B1≠",
+   "marca": "✅≠",
+   "prueba": "A3≠",
    "citas": [
     {
-     "fuente": "src:osterud-2026",
+     "fuente": "src:brugnoni-2016",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "respuesta sobre el estilo: «not a lot of shading»",
-     "interesada": false
+     "localizador": "p. 26, que cita a DeMello (2000), p. 50"
     },
     {
      "fuente": "src:mcdade-2021",
-     "rol": "disputa",
+     "rol": "apoya",
      "lectura": "parcial",
      "localizador": "p. 62: «heavy block/whip shading»",
+     "interesada": false
+    },
+    {
+     "fuente": "src:stoney-1981",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción, sobre la sombra"
+    },
+    {
+     "fuente": "src:osterud-2026",
+     "rol": "disputa",
+     "lectura": "parcial",
+     "localizador": "respuesta sobre el estilo: «not a lot of shading»",
      "interesada": false
     }
    ]
@@ -4204,7 +4216,7 @@
    "id": "tradicional-americano/af/083",
    "seccion": "tecnica",
    "tipo": "hecho",
-   "texto": "Un caso contado: en 1994, una sirena que Tennessee Dave había tatuado hacia 1971 conservaba el contorno grueso y la sombra densa. De sus cuatro colores se habían perdido el marrón, el amarillo y el rojo; quedaba el verde.",
+   "texto": "Un caso contado: en 1994, una sirena que Tennessee Dave había tatuado hacia 1971 conservaba el contorno grueso y la sombra densa. De sus cuatro colores se habían perdido el marrón, el amarillo y el rojo; quedaba el verde. El autor lo achaca a las tintas de entonces.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -4213,7 +4225,155 @@
      "fuente": "src:tattoo-2001-dave",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "p. 61"
+     "localizador": "p. 63"
+    }
+   ]
+  },
+  {
+   "id": "tradicional-americano/af/084",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1995, las preguntas frecuentes del foro rec.arts.bodyart ponen «best traditional piece» entre sus ejemplos de categorías de concurso. No explican qué entienden por «traditional».",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-1995-convenciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre los concursos"
+    }
+   ]
+  },
+  {
+   "id": "tradicional-americano/af/085",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En agosto de 1994, la convocatoria del Tattoo Tour de San Diego anuncia un seminario de Mike Malone titulado «Traditional Flash Painting & Spit-shading». Que «traditional» apunte ahí al flash americano es lectura del canon.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-tour",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "programa de seminarios"
+    }
+   ]
+  },
+  {
+   "id": "tradicional-americano/af/086",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En 1988, el historiador del arte Arnold Rubin habla de «international folk style» (p. 207, citado por Velliquette, Murray y Creyer, 1998). Un trabajo de Dublín de 1992, que lleva a Rubin en la bibliografía, da ese nombre al cuerpo lleno de dibujos sueltos: rosas, serpientes, banderas.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "A1",
+   "citas": [
+    {
+     "fuente": "src:velliquette-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "introducción, cita de Rubin (1988, p. 207)"
+    },
+    {
+     "fuente": "src:mahony-1992",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "pp. 96–100 y fig. 39; Rubin (1988) en la bibliografía"
+    }
+   ]
+  },
+  {
+   "id": "tradicional-americano/af/087",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«Old school» consta ya en 1980, como tarde. En el documental Stoney Knows How (1981), Stoney St. Clair, que murió en 1980, se lo aplica a sí mismo («Tattooist of the old school since 1928», dice su rótulo), y Ed Hardy le habla de «the old school style».",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "B1",
+   "citas": [
+    {
+     "fuente": "src:stoney-1981",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción: lectura del rótulo y visita de Hardy"
+    },
+    {
+     "fuente": "src:folkstreams-stoney",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "fechas de St. Clair (1912–1980)"
+    }
+   ]
+  },
+  {
+   "id": "tradicional-americano/af/088",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "Stoney St. Clair, tatuador desde 1928, cuenta que le enseñaron a tatuar con sombra cargada y que lo que hace el arte es la sombra, no el color.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "B1",
+   "citas": [
+    {
+     "fuente": "src:stoney-1981",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "transcripción, sobre la sombra"
+    }
+   ]
+  },
+  {
+   "id": "tradicional-americano/af/089",
+   "seccion": "numeros",
+   "tipo": "atribucion",
+   "texto": "DeMello (2000, p. 50), citada por Brugnoni (2016, p. 26), describe el tatuaje estadounidense de máquina: líneas negras fuertes, normalmente de cinco agujas o más, sombra negra cargada y un toque de color.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "A1",
+   "citas": [
+    {
+     "fuente": "src:brugnoni-2016",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 26, que cita a DeMello (2000), p. 50"
+    }
+   ]
+  },
+  {
+   "id": "tradicional-americano/af/090",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "En 1994, el antropólogo Michael McCabe explica en la revista del American Folk Art Museum el porqué del contorno macizo: sin él, un tatuaje no aguanta y el color pierde contraste. Los antiguos se apoyaban en la línea porque los primeros pigmentos eran inestables.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "B1*",
+   "citas": [
+    {
+     "fuente": "src:mccabe-1994",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 40, leído en extracto el 25-12-2026: «Without a solid outline, a tattoo will not hold up technically»"
+    }
+   ]
+  },
+  {
+   "id": "tradicional-americano/af/091",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En 1991, Ed Hardy describe como «Sailor Jerry on acid» el trabajo de una generación que vuelve a lo antiguo, con Bob Roberts al frente (Tattootime 5, citado por Lodder, 2015, p. 110).",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "A1",
+   "citas": [
+    {
+     "fuente": "src:lodder-2015",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 110 y nota 23, que cita Tattootime 5 (1991), p. 74"
     }
    ]
   },
@@ -6280,10 +6440,10 @@
    "id": "blackwork/af/005",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "Hardy usa también «neo-tribal» en Tattootime n.º 1; Lodder lo cita por la reimpresión de 1988.",
+   "texto": "«Neotribal» circula ya en los 80: Lodder (2011) se lo atribuye a Ed Hardy, por una reimpresión de 1988, y en 1989 el sociólogo Clinton Sanders habla de su popularidad creciente.",
    "origen": "publicada",
-   "marca": "⚠️",
-   "prueba": "A1",
+   "marca": "✅",
+   "prueba": "A2",
    "citas": [
     {
      "fuente": "src:lodder-2011",
@@ -6291,6 +6451,12 @@
      "lectura": "parcial",
      "localizador": "p. 104",
      "interesada": false
+    },
+    {
+     "fuente": "src:fabiani-2017-tesis",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 99, nota 494, que cita a Sanders (1989), p. 20"
     }
    ]
   },
@@ -7518,7 +7684,7 @@
    "id": "blackwork/af/066",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En el verano de 1986, la revista Tattoo llama «blackwork» a un estilo nuevo, nacido en las subculturas «outlaw» del oeste de Estados Unidos y en la cárcel: sin color, con aguja única y medios tonos, en busca de realismo. No es el blackwork de hoy.",
+   "texto": "En el verano de 1986, un artículo de Tattoo llama «blackwork» a un estilo nuevo: sin color, de aguja única y con medios tonos, en busca de realismo. Lo hace nacer en las subculturas «outlaw» del oeste de Estados Unidos y lo liga a la cárcel. No es el blackwork de hoy.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -7552,22 +7718,16 @@
    "id": "blackwork/af/068",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En 1998 la palabra vale para dos cosas: un suplemento de Tattoo habla de una espalda de «blackwork done in photo-realistic style», y Skin & Ink pregunta en Hawái por un «black work» de aire polinesio.",
+   "texto": "En 1998, un suplemento de Tattoo habla de una espalda de «blackwork done in photo-realistic style»: la palabra dice que no hay color, no de qué estilo es.",
    "origen": "publicada",
-   "marca": "📰",
-   "prueba": "C2",
+   "marca": "⚠️",
+   "prueba": "C1",
    "citas": [
     {
      "fuente": "src:tattoo-1998-la",
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "texto sobre Dawei Zhang"
-    },
-    {
-     "fuente": "src:skin-ink-1998",
-     "rol": "apoya",
-     "lectura": "parcial",
-     "localizador": "entrevista a Igor Mortis"
     }
    ]
   },
@@ -7609,7 +7769,7 @@
    "id": "blackwork/af/071",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "En los años 90 el «tribal» fue la gran moda del tatuaje en Estados Unidos: Tattoo lo pone en cabeza en 1994, y el director de International Tattoo Art lo recuerda como la primera de las olas de la década.",
+   "texto": "En los años 90 el «tribal» fue una de las grandes modas del tatuaje en Estados Unidos. Tattoo dice en 2001 que en 1994 iba en cabeza, y el director de International Tattoo Art lo recuerda en 2011 entre las olas de la década.",
    "origen": "publicada",
    "marca": "📰",
    "prueba": "C2",
@@ -7683,11 +7843,273 @@
    "id": "blackwork/af/075",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «blackwork» sale en 4 de los 5 números leídos de 1986 a 1989, en 7 de 11 de 1997 a 2005 y en 16 de 128 de 2010 a 2012.",
+   "texto": "En revistas de tatuaje en inglés, «blackwork» sale en 4 de los 5 números leídos de 1986 a 1989, en 7 de 11 de 1997 a 2005 y en 15 de 128 de 2010 a 2012.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",
    "citas": []
+  },
+  {
+   "id": "blackwork/af/076",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Otros dos números de Tattoo usan «blackwork» igual. Dan como especialistas a Gene Bernardo, con aguja única (n.º 10, invierno de 1988), y a Ed «Mouse» Massimiano, que aprendió, entre otros, de Jack Rudy (n.º 14, verano de 1989).",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:tattoo-1988-10",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "p. 61, pie de foto"
+    },
+    {
+     "fuente": "src:tattoo-1989",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "perfil de Ed «Mouse» Massimiano"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/077",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En julio de 1998, Skin & Ink pregunta en un estudio de Hawái por el «black work» frente al color, y aparte por el estilo.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:skin-ink-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "reportaje sobre Hawái"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/078",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El sentido antiguo seguía impreso en 2011: el glosario de The Tattoo Bible (Skin Deep) define «blackwork» como un tatuaje hecho solo en tonos de negro y gris, mientras un capítulo de la misma guía lo usa en el sentido de hoy.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "glosario y capítulo «Blackwork»"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/079",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Quien firma ese artículo de 1986, Tattoo Bob, es tatuador y se cuenta entre los maestros del blackwork: es una sola voz, y es parte interesada. En el mismo número, dos perfiles de estudios de Denver usan la palabra solo para el trabajo en negro, frente al color.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:power-1986",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pp. 70–73, artículo completo"
+    },
+    {
+     "fuente": "src:tattoo-1986-anuncios",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "guía de estudios de Denver, hacia las pp. 39 y 43"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/080",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En noviembre de 1992, un mensaje del foro rec.arts.bodyart llama «black-work» a un tatuaje en negro, frente al trabajo en color.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-1992",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "mensaje completo"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/081",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En enero de 1994, la lista de tatuadores del foro rec.arts.bodyart usa «blackwork» sin definirlo: junto a diseños celtas en San Francisco, y junto a fine line en Redwood City (California).",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entradas de San Francisco y Redwood City"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/082",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Una reseña fechada en agosto de 1993 habla de «my blackwork tribal piece». Solo se ha leído en la versión de julio de 2000 de la lista de tatuadores del foro rec.arts.bodyart; la de enero de 1994 trae ese estudio sin la frase. La fecha es posible, no segura.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Carrboro, reseña fechada en 8/93"
+    },
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "matiza",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entrada de Carrboro"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/083",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En julio de 2000, la lista de tatuadores del foro rec.arts.bodyart da a Leo Zulueta por tatuador de fama internacional por su «bold tribal blackwork».",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Black Wave, Los Ángeles"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/084",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En julio de 2001, la revista Tattoo pide láminas y nombra por separado el neotribal y el blackwork.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:tattoo-2001-laminas",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "llamada para enviar láminas"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/085",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "La misma lista de julio de 2000 tiene otros dos usos en que la palabra solo dice «en negro»: una reseña de Filadelfia de marzo de 1995 alaba lo negro que queda, y otra de Pocatello (Idaho), sin fecha, lo opone al color.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entradas de Filadelfia y Pocatello"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/086",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "Un estudio académico de 1998 define el tatuaje «tribal» como interpretación de diseños de Polinesia, Indonesia y el sudeste de Asia, siguiendo a Rubin (1988).",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "A1",
+   "citas": [
+    {
+     "fuente": "src:velliquette-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tatuaje de vanguardia"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/087",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "Thom DeVita (1932–2018) tatuaba en Nueva York cuando era ilegal: en el Lower East Side, según VICE; en el East Village, según The New York Times.",
+   "origen": "publicada",
+   "marca": "✅",
+   "prueba": "B2*",
+   "citas": [
+    {
+     "fuente": "src:wolfe-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "cuerpo del obituario"
+    },
+    {
+     "fuente": "src:vice-2012-devita",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "presentación, leída en extracto el 25-12-2026: «in New York City’s Lower East Side in the mid 60s»"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/088",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "The New York Times (2018) da a Thom DeVita, con un «arguably», por el primer estadounidense en hacer tatuaje «tribal»: diseños gráficos abstractos sacados de National Geographic o de una tapa de alcantarilla. No da fecha ni pieza.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "B1",
+   "citas": [
+    {
+     "fuente": "src:wolfe-2018",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "pasaje sobre los tatuajes «tribales»"
+    }
+   ]
+  },
+  {
+   "id": "blackwork/af/089",
+   "seccion": "maestros",
+   "tipo": "hecho",
+   "texto": "VICE (2012) sitúa el comienzo de Thom DeVita a mediados de los 60 y nombra, entre sus fuentes, diseños de los indios pueblo y bolsas de unos grandes almacenes.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "B1",
+   "citas": [
+    {
+     "fuente": "src:vice-2012-devita",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "presentación, leída en extracto el 25-12-2026"
+    }
+   ]
   },
   {
    "id": "chicano/af/001",
@@ -9711,7 +10133,7 @@
    "id": "chicano/af/082",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En 1986, un artículo de la revista Tattoo llama «blackwork» al negro y gris de cárcel, lo hace nacer en las subculturas «outlaw» del oeste y nombra a Jack Rudy y Ed Hardy, pero en ningún momento a los chicanos.",
+   "texto": "En 1986, un artículo de la revista Tattoo llama «blackwork» al trabajo sin color y de aguja única, ligado a la cárcel. Lo hace nacer en las subculturas «outlaw» del oeste y nombra a Jack Rudy y Ed Hardy, pero en ningún momento a los chicanos.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -9728,7 +10150,7 @@
    "id": "chicano/af/083",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "En 2002, un tatuador de San José (California) cuenta en International Tattoo Art que cholos y clientela mexicana le piden sobre todo black and gray.",
+   "texto": "En 2002, un tatuador de San José (California) cuenta en International Tattoo Art que cholos y clientela mexicana le piden black and gray.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -9754,11 +10176,11 @@
   {
    "id": "chicano/af/085",
    "seccion": "motivos",
-   "tipo": "hecho",
-   "texto": "La letra Old English en arco sobre el vientre se extiende desde California: Freddy Negrete la atribuye a los suyos, y Chris Pfouts, director de International Tattoo Art, a las cárceles; recuerda un «Venice» visto hacia 1974.",
+   "tipo": "atribucion",
+   "texto": "Freddy Negrete atribuye a los suyos la letra Old English sobre el vientre.",
    "origen": "publicada",
-   "marca": "📰",
-   "prueba": "C2",
+   "marca": "⚠️",
+   "prueba": "C1",
    "citas": [
     {
      "fuente": "src:npr-code-switch-2018",
@@ -9766,7 +10188,18 @@
      "lectura": "parcial",
      "localizador": "pódcast, sobre la rotulación",
      "interesada": true
-    },
+    }
+   ]
+  },
+  {
+   "id": "chicano/af/086",
+   "seccion": "motivos",
+   "tipo": "atribucion",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda en 2011 que la letra Old English se hizo popular en las cárceles de California y que allí nació el arco de letras sobre el vientre; vio uno, «Venice», hacia 1974.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
     {
      "fuente": "src:pfouts-2011",
      "rol": "apoya",
@@ -9870,7 +10303,7 @@
      "fuente": "src:skin-ink-1998",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "entrevista a Igor Mortis, tatuador en Hawái"
+     "localizador": "entrevista a Mike Malone, de China Sea Tattoo (Honolulu)"
     }
    ]
   },
@@ -11196,7 +11629,7 @@
    "id": "gotico-blackletter/af/063",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "En julio de 1998 un tatuador de Hawái cuenta en Skin & Ink que la rotulación Old English en la espalda es de lo que más le piden, junto a los brazaletes hawaianos. Es la mención escrita más antigua leída en el tatuaje.",
+   "texto": "En julio de 1998, Mike Malone, de China Sea Tattoo (Honolulu), cuenta en Skin & Ink que la rotulación Old English en la espalda es de lo que más le piden, junto a los brazaletes hawaianos. Es la mención escrita más antigua leída en el tatuaje.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -11205,18 +11638,18 @@
      "fuente": "src:skin-ink-1998",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "entrevista a Igor Mortis"
+     "localizador": "entrevista a Mike Malone, de China Sea Tattoo (Honolulu)"
     }
    ]
   },
   {
    "id": "gotico-blackletter/af/064",
    "seccion": "historia",
-   "tipo": "hecho",
-   "texto": "La letra Old English en arco sobre el vientre se extiende desde California: Freddy Negrete la atribuye a los suyos, y Chris Pfouts, director de International Tattoo Art, a las cárceles; recuerda un «Venice» visto hacia 1974.",
+   "tipo": "atribucion",
+   "texto": "Freddy Negrete atribuye a los suyos la letra Old English sobre el vientre.",
    "origen": "publicada",
-   "marca": "📰",
-   "prueba": "C2",
+   "marca": "⚠️",
+   "prueba": "C1",
    "citas": [
     {
      "fuente": "src:npr-code-switch-2018",
@@ -11224,7 +11657,18 @@
      "lectura": "parcial",
      "localizador": "pódcast, sobre la rotulación",
      "interesada": true
-    },
+    }
+   ]
+  },
+  {
+   "id": "gotico-blackletter/af/065",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda en 2011 que la letra Old English se hizo popular en las cárceles de California y que allí nació el arco de letras sobre el vientre; vio uno, «Venice», hacia 1974.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
     {
      "fuente": "src:pfouts-2011",
      "rol": "apoya",
@@ -11276,7 +11720,7 @@
    "id": "neotradicional/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo leído es de diciembre de 2008: un estudio de Nashville se presenta en Prick como bueno en «traditional, neo-traditional, and black and gray realism». No es el origen del nombre.",
+   "texto": "El uso fechado más antiguo leído en su sentido de hoy es de diciembre de 2008: un estudio de Nashville se presenta en Prick como bueno en «traditional, neo-traditional, and black and gray realism». No es el origen del nombre.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -13026,7 +13470,7 @@
    "id": "neotradicional/af/075",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «neo-traditional» sale en 2 de los 26 números leídos hasta 2009, y uno de los dos habla de tatuaje de Nueva Zelanda; en 13 de 128 de 2010 a 2012, y en 8 de 15 de 2013 a 2016.",
+   "texto": "En revistas de tatuaje en inglés, «neo-traditional» sale en 2 de los 26 números leídos hasta 2009, y uno de los dos habla de tatuaje de Nueva Zelanda; en 13 de 128 de 2010 a 2012, y en 7 de 14 de 2013 a 2016.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",
@@ -13046,6 +13490,23 @@
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "capítulo «Traditional»"
+    }
+   ]
+  },
+  {
+   "id": "neotradicional/af/077",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En mayo de 2002, International Tattoo Art ya escribe «neo-traditional», pero para tatuaje de Nueva Zelanda, no para el estilo de hoy.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:ita-2002",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "crónica de Auckland"
     }
    ]
   },
@@ -14899,7 +15360,7 @@
    "id": "fine-line/af/079",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En el verano de 1986, estudios de varios estados anuncian «fine line work» en la revista Tattoo; uno de Texas ofrece «West Coast fine line».",
+   "texto": "En el verano de 1986, estudios de Texas, California, Minnesota y Luisiana anuncian fine line en la revista Tattoo; uno de Texas ofrece «West Coast fine line».",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -14916,7 +15377,7 @@
    "id": "fine-line/af/080",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «fine line» sale en los 5 números leídos de 1986 a 1989, en 4 de 11 de 1997 a 2005, en 38 de 128 de 2010 a 2012 y en 8 de 15 de 2013 a 2016.",
+   "texto": "En revistas de tatuaje en inglés, «fine line» sale en los 5 números leídos de 1986 a 1989, en 4 de 11 de 1997 a 2005, en 2 de 10 de 2007 a 2009, en 38 de 128 de 2010 a 2012 y en 7 de 14 de 2013 a 2016.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",
@@ -14926,7 +15387,7 @@
    "id": "fine-line/af/081",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "La tesis de Michael Rees (Universidad de Kent) define «fine line» como un estilo de cárcel, negro o azul, de aguja única, que sale a la calle con los presos.",
+   "texto": "La tesis de Michael Rees (Universidad de Kent) describe el tatuaje de cárcel como azul o negro, de línea fina y aguja única, y cuenta que salió a la calle con los presos.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "A1*",
@@ -14943,7 +15404,7 @@
    "id": "fine-line/af/082",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "Chris Pfouts, director de International Tattoo Art, dice que al empezar los 90 había dos estilos, fine line y el luego llamado American Traditional, y que la línea fina moderna salió de las cárceles de California con Jack Rudy y Brian Everett, entre otros.",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda en 2011 que al empezar los 90 había dos estilos, fine line y el luego llamado American Traditional, y que la línea fina moderna nació en las cárceles de California y la sacaron a la calle, entre otros, Jack Rudy y Brian Everett.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -14960,7 +15421,7 @@
    "id": "fine-line/af/083",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En 1997, el glosario de The Body Art Book (Miller) separa el tatuaje de contorno negro y bloques de color del «Fine Line», de líneas más estrechas y finas.",
+   "texto": "En 1997, el glosario de The Body Art Book (Miller; leído en la tirada de 1999) separa el tatuaje de contorno negro y bloques de color del «Fine Line», de líneas más estrechas y finas.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "B1*",
@@ -14970,6 +15431,57 @@
      "rol": "apoya",
      "lectura": "extracto",
      "localizador": "glosario, en la tirada de octubre de 1999"
+    }
+   ]
+  },
+  {
+   "id": "fine-line/af/084",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En enero de 1994, la lista de tatuadores del foro rec.arts.bodyart presenta como especialista en «fineline» a una tatuadora de Prescott (Arizona), y compara su estilo con el grabado en acero. También nombra el «fine line» en Redwood City (California) y en Waterloo (Canadá).",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entradas de Prescott, Redwood City y Waterloo"
+    }
+   ]
+  },
+  {
+   "id": "fine-line/af/085",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Un estudio académico de 1998 (Velliquette, Murray y Creyer) define el «fineline» como tatuaje figurativo hecho con una aguja en lugar de tres.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "A1",
+   "citas": [
+    {
+     "fuente": "src:velliquette-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tatuaje de vanguardia"
+    }
+   ]
+  },
+  {
+   "id": "fine-line/af/086",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Velliquette, Murray y Creyer (1998) ponen el «fineline» entre las tres ramas del tatuaje de vanguardia, con el japonés y el tribal. Siguiendo a Govenar (1988), lo unen al negro y a la cultura latina.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "A1",
+   "citas": [
+    {
+     "fuente": "src:velliquette-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tatuaje de vanguardia"
     }
    ]
   },
@@ -15016,7 +15528,7 @@
    "id": "ornamental-mandala/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo de «ornamental» que hemos leído es de julio de 1998, en Skin & Ink: el organizador de la Brussels Expo no premiaba al mejor «tribal», sino al mejor «ornamental», para evitar confusiones con las tradiciones vivas.",
+   "texto": "El uso fechado más antiguo de «ornamental» que hemos leído es de julio de 1998, en Skin & Ink: el organizador de la Brussels Expo no convoca premio al mejor «tribal», sino al mejor «ornamental», para evitar confusión. Para él, los tatuajes celtas también son tribales.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -16798,11 +17310,28 @@
    "id": "ornamental-mandala/af/087",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «ornamental» sale en 3 de los 128 números leídos de 2010 a 2012, casi siempre como adjetivo, y «mandala», en 2; de 2013 a 2016, «mandala» sale en 4 de 15 y «dotwork», en 11.",
+   "texto": "En revistas de tatuaje en inglés, «ornamental» sale en 3 de los 128 números leídos de 2010 a 2012, casi siempre como adjetivo, y «mandala», en 2; de 2013 a 2016, «mandala» sale en 4 de 14 y «dotwork», en 10.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",
    "citas": []
+  },
+  {
+   "id": "ornamental-mandala/af/088",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En enero de 1994, la lista de tatuadores del foro rec.arts.bodyart habla de las «flowing abstract geometrics» de Vyvyn Lazonga, de Seattle. Las describe a color: no son el geométrico en negro de hoy.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entrada de Seattle"
+    }
+   ]
   },
   {
    "id": "realismo/af/001",
@@ -18311,7 +18840,7 @@
    "id": "realismo/af/070",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "Del negro y gris carcelario de aguja única salen el retrato y el fotorrealismo: en 1986 Tattoo lo describe con medios tonos y sombra suave en busca de realismo, y la tesis de Martin (2018) hace el mismo recorrido.",
+   "texto": "El retrato y el fotorrealismo en negro y gris vienen de la aguja única de cárcel: un artículo de Tattoo (1986) la describe con medios tonos, en busca de realismo, y la tesis de Martin (2018) hace el mismo recorrido. Retratos en la piel ya había antes.",
    "origen": "publicada",
    "marca": "✅",
    "prueba": "A3*",
@@ -18320,7 +18849,8 @@
      "fuente": "src:power-1986",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "pp. 72–73"
+     "localizador": "pp. 72–73",
+     "interesada": true
     },
     {
      "fuente": "src:martin-2018",
@@ -18340,10 +18870,10 @@
    "id": "realismo/af/071",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "Entre 1997 y 2001, concursos de Estados Unidos premian aparte el mejor retrato y la mejor pieza realista: Frisco Ink (San Francisco, 1997), Marked for Life (1998) y los premios de 2001 que recibió Tom Renshaw.",
+   "texto": "Entre 1994 y 2001, varias convenciones convocan o dan aparte premios al mejor retrato y a la mejor pieza realista: Tattoo Tour (San Diego, 1994), Frisco Ink (San Francisco, 1997), Marked for Life (1998) y la de San Juan de Puerto Rico (enero de 2001).",
    "origen": "publicada",
-   "marca": "✅",
-   "prueba": "B3",
+   "marca": "📰",
+   "prueba": "C3",
    "citas": [
     {
      "fuente": "src:tattoo-1997-frisco",
@@ -18358,10 +18888,16 @@
      "localizador": "noticias de concursos"
     },
     {
-     "fuente": "src:klein-2003",
+     "fuente": "src:tattoo-2001-pr",
      "rol": "apoya",
      "lectura": "parcial",
-     "localizador": "premios de 2001"
+     "localizador": "p. 38, lista de premios"
+    },
+    {
+     "fuente": "src:rab-1994-tour",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de concursos"
     }
    ]
   },
@@ -18392,7 +18928,7 @@
    "id": "realismo/af/073",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda que ya había buen realismo y retrato en artistas de circo tatuados de principios del siglo XX.",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda en 2011 que ya había buen realismo y retrato en artistas de circo tatuados de principios del siglo XX.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -18426,7 +18962,7 @@
    "id": "realismo/af/075",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, el realismo se nombra en 1 de los 5 números leídos de 1986 a 1989, en 7 de 11 de 1997 a 2005 y en 92 de 128 de 2010 a 2012.",
+   "texto": "En revistas de tatuaje en inglés, el realismo se nombra al menos en 2 de los 5 números leídos de 1986 a 1989, en 8 de 11 de 1997 a 2005 y en 92 de 128 de 2010 a 2012. El contador da 1 y 7: pierde un anuncio de 1987 y un premio de 1997.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",
@@ -18452,6 +18988,23 @@
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "p. 16"
+    }
+   ]
+  },
+  {
+   "id": "realismo/af/077",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En junio de 1996, la reseña de un cliente llama «photo-realistic work» a lo que hace un tatuador de Reading (Reino Unido).",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Reading, reseña fechada en 6/96"
     }
    ]
   },
@@ -18516,7 +19069,7 @@
    "id": "new-school/af/003",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "The Body Art Book, de Jean-Chris Miller (1997), es el libro más antiguo leído que explica la etiqueta: el new school junta otros estilos, estira las posibilidades del pigmento y supone una revolución «not only in style».",
+   "texto": "The Body Art Book, de Jean-Chris Miller (1997, leído en la tirada de 1999), es el libro más antiguo leído que explica la etiqueta: el new school junta otros estilos, estira las posibilidades del pigmento y supone una revolución «not only in style».",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "B1*",
@@ -20109,7 +20662,7 @@
    "id": "new-school/af/071",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "La convención de San José (California) de 2010 tenía un concurso de «best new school».",
+   "texto": "La convención de San José (California) de octubre de 2009, contada por Skin Deep en julio de 2010, tenía un concurso de «best new school».",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -20126,7 +20679,7 @@
    "id": "new-school/af/072",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "La guía The Tattoo Bible (2011) sitúa el desarrollo del new school a finales de los 80 y principios de los 90, y pone a Adrian Lee, de San José (California), como su mejor exponente.",
+   "texto": "La guía The Tattoo Bible (2011) sitúa el desarrollo del new school a finales de los 80 y principios de los 90, y da a Adrian Lee, de San José (California), como quizá su mejor exponente. Usa el nombre también como cajón para lo que no cabe en otras categorías.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -20143,11 +20696,63 @@
    "id": "new-school/af/073",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «new school» o «new skool» no sale en los 5 números leídos de 1986 a 1989; sí en 3 de 11 de 1997 a 2005, en 69 de 128 de 2010 a 2012 y en 11 de 15 de 2013 a 2016.",
+   "texto": "En revistas de tatuaje en inglés, «new school» o «new skool» no sale en los 5 números leídos de 1986 a 1989; sí en 3 de 11 de 1997 a 2005, en 4 de 10 de 2007 a 2009, en 69 de 128 de 2010 a 2012 y en 10 de 14 de 2013 a 2016.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",
    "citas": []
+  },
+  {
+   "id": "new-school/af/074",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«New school» no aparece en el foro rec.arts.bodyart ni en la lista de tatuadores de enero de 1994, ni en la de julio de 2000, ni entre los ejemplos de premios que daba en 1995.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, completa"
+    },
+    {
+     "fuente": "src:rab-1995-convenciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre los concursos"
+    },
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista completa"
+    }
+   ]
+  },
+  {
+   "id": "new-school/af/075",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El foro habla de grafiti sin decir «new school»: «graffiti art» de un tatuador de San Diego, en enero de 1994, y «graffiti style» de la mayor parte del portafolio de otro de Seattle, en una reseña de abril de 1998.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Seattle, reseña fechada en 4/98"
+    },
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entrada de San Diego"
+    }
+   ]
   },
   {
    "id": "acuarela/af/001",
@@ -20178,7 +20783,7 @@
    "id": "acuarela/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso más antiguo localizado de «watercolor» para el tatuaje es del 21 de junio de 2010: un blog personal habla de las «abstract watercolor strokes» de Amanda Wachob.",
+   "texto": "El uso más antiguo localizado de «watercolor» para este estilo es del 21 de junio de 2010: un blog personal habla de las «abstract watercolor strokes» de Amanda Wachob.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -20338,7 +20943,7 @@
    "id": "acuarela/af/009",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "El auge del tatuaje acuarela va de 2010 a 2015: Business Insider lo situaba en 2015 en los cinco años anteriores, y un tatuador decía ese diciembre en Total Tattoo que todo el mundo lo hacía.",
+   "texto": "El tatuaje acuarela despega hacia 2010 y en 2015 seguía muy pedido: Business Insider situaba ese año su auge en los cinco anteriores, y un tatuador decía en diciembre, en Total Tattoo, que todo el mundo lo hacía, aunque ya veía bajar la moda.",
    "origen": "publicada",
    "marca": "✅",
    "prueba": "B2",
@@ -21595,7 +22200,7 @@
    "id": "acuarela/af/068",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "En diciembre de 2015, el tatuador Lehel decía en Total Tattoo que la moda de la acuarela ya bajaba y que en dos años podía desaparecer. En 2025 seguía siendo categoría de concurso en Orlando.",
+   "texto": "En diciembre de 2015, el tatuador Lehel decía en Total Tattoo que la moda de la acuarela ya bajaba y que en dos años podía desaparecer.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -21605,6 +22210,74 @@
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "p. 17"
+    }
+   ]
+  },
+  {
+   "id": "acuarela/af/069",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En enero de 1994, la lista de tatuadores del foro rec.arts.bodyart ve en el estilo de Kari Barba, de Anaheim (California), «a watercolor-like quality». Es una comparación, no el nombre de un estilo.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entrada de Anaheim"
+    }
+   ]
+  },
+  {
+   "id": "acuarela/af/070",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En mayo de 1981, Marcia Tucker cuenta en Artforum que Jamie Summers, que expone en galerías de Nueva York, funde en la piel tonos suaves, a menudo pastel, sin encerrarlos en líneas. Es lo más antiguo leído de color tatuado sin contorno.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "B1*",
+   "citas": [
+    {
+     "fuente": "src:tucker-1981",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre la técnica de Summers, leído en extracto el 25-12-2026: «tones into areas of skin without enclosing them in linear patterns»"
+    }
+   ]
+  },
+  {
+   "id": "acuarela/af/071",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "La advertencia es anterior al nombre: en 1994, el antropólogo Michael McCabe escribe en la revista del American Folk Art Museum que, sin un contorno macizo, un tatuaje no aguanta y el color pierde contraste.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "B1*",
+   "citas": [
+    {
+     "fuente": "src:mccabe-1994",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 40, leído en extracto el 25-12-2026: «Without a solid outline, a tattoo will not hold up technically»"
+    }
+   ]
+  },
+  {
+   "id": "acuarela/af/072",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El San Francisco Chronicle (2024) nombra a Jamie «Sommers» entre los primeros tatuadores de Tattoo City, el estudio que Ed Hardy abrió en San Francisco en septiembre de 1977. Probablemente es Jamie Summers; falta una fuente que una los dos nombres.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "B1*",
+   "citas": [
+    {
+     "fuente": "src:sfchronicle-2024",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre los primeros tatuadores de Tattoo City, leído en extracto el 25-12-2026"
     }
    ]
   },
@@ -24686,7 +25359,7 @@
    "id": "biomecanico/af/070",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "En 1994, lo biomecánico y el trabajo espacial a la manera de Guy Aitchison iban justo detrás del «tribal» entre lo más pedido en Estados Unidos, según Tattoo (2001).",
+   "texto": "En 1994, lo biomecánico y el trabajo espacial a la manera de Guy Aitchison iban justo detrás del «tribal» entre las modas del tatuaje, según recordaba Tattoo en 2001.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -24703,7 +25376,7 @@
    "id": "biomecanico/af/071",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "En los 90, Guy Aitchison y Aaron Cain llevan el estilo hacia lo orgánico y el color: lo cuentan The Tattoo Bible (2011) y el director de International Tattoo Art, que recuerda la ola de Chicago y su mote, «space cheese».",
+   "texto": "En los 90, Guy Aitchison lleva el estilo hacia el color: lo cuentan The Tattoo Bible (2011) y el director de International Tattoo Art, que en 2011 recuerda la ola de Chicago y su mote, «space cheese».",
    "origen": "publicada",
    "marca": "📰",
    "prueba": "C2",
@@ -24782,6 +25455,40 @@
    "marca": "📏",
    "prueba": "M",
    "citas": []
+  },
+  {
+   "id": "biomecanico/af/076",
+   "seccion": "historia",
+   "tipo": "atribucion",
+   "texto": "The Tattoo Bible (2011) atribuye a Guy Aitchison y a Aaron Cain el giro del estilo hacia lo orgánico.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:tattoo-bible-2011",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "capítulo «Biomechanical»"
+    }
+   ]
+  },
+  {
+   "id": "biomecanico/af/077",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En noviembre de 1998, la reseña de un cliente nombra lo «bio-mechanical» entre lo que hace un tatuador de Lisboa.",
+   "origen": "publicada",
+   "marca": "⚠️",
+   "prueba": "C1",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Lisboa, reseña fechada en 11/98"
+    }
+   ]
   },
   {
    "id": "cyber-sigilism/af/001",
@@ -26476,7 +27183,7 @@
    "id": "cyber-sigilism/af/069",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El nombre «cyber sigilism» no aparece en ninguno de los 169 números de revistas de tatuaje en inglés, de 1986 a 2016, que ha contado el canon.",
+   "texto": "El nombre «cyber sigilism» no aparece en ninguno de los 168 números de revistas de tatuaje en inglés, de 1986 a 2016, que ha contado el canon.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",
@@ -28161,7 +28868,7 @@
    "id": "ignorant/af/069",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "«Ignorant style» no aparece en ninguno de los 169 números de revistas de tatuaje en inglés, de 1986 a 2016, que ha contado el canon, aunque el nombre circulaba en blogs desde 2010.",
+   "texto": "«Ignorant style» no aparece en ninguno de los 168 números de revistas de tatuaje en inglés, de 1986 a 2016, que ha contado el canon, aunque el nombre circulaba en blogs desde 2010.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",
@@ -28217,7 +28924,7 @@
    "id": "ilustrativo/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo leído por el canon es de diciembre de 2007: Prick habla del «bold and illustrative tattoo style» de un tatuador de Decatur (Georgia). No es el origen del nombre.",
+   "texto": "El uso fechado más antiguo leído por el canon es de diciembre de 2007: Prick habla del «bold and illustrative tattoo style» de un tatuador de Decatur (Georgia). Ahí es un adjetivo, todavía no el nombre de un estilo. No es el origen.",
    "origen": "publicada",
    "marca": "⚠️",
    "prueba": "C1",
@@ -29659,17 +30366,11 @@
    "id": "ilustrativo/af/064",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En 2011 varios tatuadores llaman «illustrative» a su propio estilo en tres revistas distintas: Bound By Ink, International Tattoo Art y Skin Deep.",
+   "texto": "En 2011, dos tatuadores llaman «illustrative» a su propio estilo, en International Tattoo Art y en Skin Deep.",
    "origen": "publicada",
    "marca": "📰",
-   "prueba": "C3",
+   "prueba": "C2",
    "citas": [
-    {
-     "fuente": "src:bound-2011",
-     "rol": "apoya",
-     "lectura": "parcial",
-     "localizador": "entrevista, pregunta por el estilo"
-    },
     {
      "fuente": "src:ita-2011-10",
      "rol": "apoya",
@@ -29705,7 +30406,7 @@
    "id": "ilustrativo/af/066",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «illustrative» no sale en ninguno de los 16 números leídos de 1986 a 2005; sí en 19 de 128 de 2010 a 2012 y en 8 de 15 de 2013 a 2016.",
+   "texto": "En revistas de tatuaje en inglés, «illustrative» no sale en ninguno de los 16 números leídos de 1986 a 2005; sí en 2 de 10 de 2007 a 2009, en 19 de 128 de 2010 a 2012 y en 7 de 14 de 2013 a 2016.",
    "origen": "medicion_propia",
    "marca": "📏",
    "prueba": "M",

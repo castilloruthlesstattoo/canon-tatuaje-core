@@ -1,6 +1,6 @@
 # Política editorial del CANON-TATUAJE-CORE
 
-**Versión 2.2.0 · 25-12-2026**
+**Versión 2.3.0 · 25-12-2026**
 
 ## Qué es
 Una obra de consulta en español sobre estilos de tatuaje: qué los define, de dónde vienen, cómo se hacen y qué parte de lo que se cuenta está probada. La leen las apps, el atlas y la academia de Ruthless. Ninguna escribe en ella.

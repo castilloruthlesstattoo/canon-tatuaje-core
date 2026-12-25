@@ -13,7 +13,7 @@
  ],
  "clase": "familia",
  "familia": "ornamento",
- "version_ficha": "v6",
+ "version_ficha": "v7",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "significado_religioso_mehndi_y_casos_de_conflicto": "Alto ✅",
@@ -122,6 +122,15 @@
    "hecho": "Alex Binnie abre Into You en Londres. McDade (2021) da 1990, sin citar fuente.",
    "af": [
     "ornamental-mandala/af/013"
+   ]
+  },
+  {
+   "visible": "enero de 1994",
+   "inicio": 1994,
+   "fin": 1994,
+   "hecho": "Un foro habla de las «flowing abstract geometrics», a color, de Vyvyn Lazonga.",
+   "af": [
+    "ornamental-mandala/af/088"
    ]
   },
   {
@@ -1802,6 +1811,18 @@
    "idioma": "en",
    "url": "https://archive.org/details/Skin_Deep_2012-03",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1994-lista",
+   "apa": "Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet].",
+   "anio": 1994,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1847,7 +1868,7 @@
    "id": "ornamental-mandala/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo de «ornamental» que hemos leído es de julio de 1998, en Skin & Ink: el organizador de la Brussels Expo no premiaba al mejor «tribal», sino al mejor «ornamental», para evitar confusiones con las tradiciones vivas.",
+   "texto": "El uso fechado más antiguo de «ornamental» que hemos leído es de julio de 1998, en Skin & Ink: el organizador de la Brussels Expo no convoca premio al mejor «tribal», sino al mejor «ornamental», para evitar confusión. Para él, los tatuajes celtas también son tribales.",
    "origen": "publicada",
    "citas": [
     {
@@ -3544,10 +3565,26 @@
    "id": "ornamental-mandala/af/087",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «ornamental» sale en 3 de los 128 números leídos de 2010 a 2012, casi siempre como adjetivo, y «mandala», en 2; de 2013 a 2016, «mandala» sale en 4 de 15 y «dotwork», en 11.",
+   "texto": "En revistas de tatuaje en inglés, «ornamental» sale en 3 de los 128 números leídos de 2010 a 2012, casi siempre como adjetivo, y «mandala», en 2; de 2013 a 2016, «mandala» sale en 4 de 14 y «dotwork», en 10.",
    "origen": "medicion_propia",
    "citas": [],
    "marca_ficha": "📏"
+  },
+  {
+   "id": "ornamental-mandala/af/088",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En enero de 1994, la lista de tatuadores del foro rec.arts.bodyart habla de las «flowing abstract geometrics» de Vyvyn Lazonga, de Seattle. Las describe a color: no son el geométrico en negro de hoy.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entrada de Seattle"
+    }
+   ],
+   "marca_ficha": "⚠️"
   }
  ]
 }

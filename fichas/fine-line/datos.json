@@ -9,7 +9,7 @@
  ],
  "clase": "estilo",
  "familia": "fine-line",
- "version_ficha": "v6",
+ "version_ficha": "v7",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio-alto",
@@ -130,12 +130,31 @@
    ]
   },
   {
+   "visible": "enero de 1994",
+   "inicio": 1994,
+   "fin": 1994,
+   "hecho": "Un foro presenta a una especialista en «fineline» y la compara con el grabado en acero.",
+   "af": [
+    "fine-line/af/084"
+   ]
+  },
+  {
    "visible": "1997",
    "inicio": 1997,
    "fin": 1997,
    "hecho": "El glosario de The Body Art Book lo separa del contorno negro con color en bloque.",
    "af": [
     "fine-line/af/083"
+   ]
+  },
+  {
+   "visible": "1998",
+   "inicio": 1998,
+   "fin": 1998,
+   "hecho": "Un estudio académico lo define por la aguja única y, siguiendo a Govenar (1988), lo une al negro y a la cultura latina.",
+   "af": [
+    "fine-line/af/085",
+    "fine-line/af/086"
    ]
   },
   {
@@ -1447,7 +1466,7 @@
    "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
    "anio": 2011,
    "clase": "C",
-   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "motivo_clase": "director de una revista del sector; recuerdos escritos en 2011, que él mismo da por falibles",
    "grupo": "rev-ita",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -1476,6 +1495,30 @@
    "tipo": "libro",
    "idioma": "en",
    "url": "https://archive.org/details/isbn_9780425159859/page/61",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1994-lista",
+   "apa": "Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet].",
+   "anio": 1994,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:velliquette-1998",
+   "apa": "Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com).",
+   "anio": 1998,
+   "clase": "A",
+   "motivo_clase": "actas académicas de sociología del consumo, con trabajo de campo de 1996",
+   "grupo": "velliquette",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf",
    "acceso": "2026-12-25"
   }
  ],
@@ -3252,7 +3295,7 @@
    "id": "fine-line/af/079",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En el verano de 1986, estudios de varios estados anuncian «fine line work» en la revista Tattoo; uno de Texas ofrece «West Coast fine line».",
+   "texto": "En el verano de 1986, estudios de Texas, California, Minnesota y Luisiana anuncian fine line en la revista Tattoo; uno de Texas ofrece «West Coast fine line».",
    "origen": "publicada",
    "citas": [
     {
@@ -3268,7 +3311,7 @@
    "id": "fine-line/af/080",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «fine line» sale en los 5 números leídos de 1986 a 1989, en 4 de 11 de 1997 a 2005, en 38 de 128 de 2010 a 2012 y en 8 de 15 de 2013 a 2016.",
+   "texto": "En revistas de tatuaje en inglés, «fine line» sale en los 5 números leídos de 1986 a 1989, en 4 de 11 de 1997 a 2005, en 2 de 10 de 2007 a 2009, en 38 de 128 de 2010 a 2012 y en 7 de 14 de 2013 a 2016.",
    "origen": "medicion_propia",
    "citas": [],
    "marca_ficha": "📏"
@@ -3277,7 +3320,7 @@
    "id": "fine-line/af/081",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "La tesis de Michael Rees (Universidad de Kent) define «fine line» como un estilo de cárcel, negro o azul, de aguja única, que sale a la calle con los presos.",
+   "texto": "La tesis de Michael Rees (Universidad de Kent) describe el tatuaje de cárcel como azul o negro, de línea fina y aguja única, y cuenta que salió a la calle con los presos.",
    "origen": "publicada",
    "citas": [
     {
@@ -3293,7 +3336,7 @@
    "id": "fine-line/af/082",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "Chris Pfouts, director de International Tattoo Art, dice que al empezar los 90 había dos estilos, fine line y el luego llamado American Traditional, y que la línea fina moderna salió de las cárceles de California con Jack Rudy y Brian Everett, entre otros.",
+   "texto": "Chris Pfouts, director de International Tattoo Art, recuerda en 2011 que al empezar los 90 había dos estilos, fine line y el luego llamado American Traditional, y que la línea fina moderna nació en las cárceles de California y la sacaron a la calle, entre otros, Jack Rudy y Brian Everett.",
    "origen": "publicada",
    "citas": [
     {
@@ -3309,7 +3352,7 @@
    "id": "fine-line/af/083",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En 1997, el glosario de The Body Art Book (Miller) separa el tatuaje de contorno negro y bloques de color del «Fine Line», de líneas más estrechas y finas.",
+   "texto": "En 1997, el glosario de The Body Art Book (Miller; leído en la tirada de 1999) separa el tatuaje de contorno negro y bloques de color del «Fine Line», de líneas más estrechas y finas.",
    "origen": "publicada",
    "citas": [
     {
@@ -3317,6 +3360,54 @@
      "rol": "apoya",
      "lectura": "extracto",
      "localizador": "glosario, en la tirada de octubre de 1999"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/084",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "En enero de 1994, la lista de tatuadores del foro rec.arts.bodyart presenta como especialista en «fineline» a una tatuadora de Prescott (Arizona), y compara su estilo con el grabado en acero. También nombra el «fine line» en Redwood City (California) y en Waterloo (Canadá).",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entradas de Prescott, Redwood City y Waterloo"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/085",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Un estudio académico de 1998 (Velliquette, Murray y Creyer) define el «fineline» como tatuaje figurativo hecho con una aguja en lugar de tres.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:velliquette-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tatuaje de vanguardia"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "fine-line/af/086",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "Velliquette, Murray y Creyer (1998) ponen el «fineline» entre las tres ramas del tatuaje de vanguardia, con el japonés y el tribal. Siguiendo a Govenar (1988), lo unen al negro y a la cultura latina.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:velliquette-1998",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "párrafo sobre el tatuaje de vanguardia"
     }
    ],
    "marca_ficha": "⚠️"

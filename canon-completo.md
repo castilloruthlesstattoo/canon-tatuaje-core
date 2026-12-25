@@ -1,6 +1,6 @@
 # CANON-TATUAJE-CORE · Canon completo de estilos de tatuaje
 
-**Versión 2.2.0** · 2026-12-25 · 16 estilos y 2 fichas base · 1298 afirmaciones con su prueba · 654 fuentes registradas
+**Versión 2.3.0** · 2026-12-25 · 16 estilos y 2 fichas base · 1336 afirmaciones con su prueba · 672 fuentes registradas
 
 Aprobado internamente. Todavía sin revisión externa por personas.
 
@@ -33,7 +33,7 @@ Aprobado internamente. Todavía sin revisión externa por personas.
 | 🛠 | Convención de taller, sin fuente |
 | ≠ | Hay una fuente válida que lo contradice |
 
-Recuento actual: ✅ 568 · 📏 39 · 📰 66 · ⚠️ 521 · 🔎 3 · 🛠 101.
+Recuento actual: ✅ 570 · 📏 39 · 📰 64 · ⚠️ 559 · 🔎 3 · 🛠 101.
 
 ## Qué es un estilo y qué no
 
@@ -131,7 +131,7 @@ Escala de 0 a 4. Es criterio de taller salvo donde lleva 📏.
 ## Piel y oficio: base común a todos los estilos
 
 
-**Estado:** aprobada por delegación. **Versión:** v2 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v3 · 2026-12-25
 **Nivel de verificación:** salud, higiene, curación y ley en España, alto; la tinta en la piel, medio-alto; zonas y envejecimiento, medio-bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -154,7 +154,7 @@ Escala de 0 a 4. Es criterio de taller salvo donde lleva 📏.
 ### 2. CÓMO ENVEJECE
 - El detalle pequeño se pierde antes que lo grande ✅: lo calcula un modelo matemático y lo asume en su práctica un tatuador-investigador.
 - No hemos localizado ningún estudio que mida en personas cuánto se ensancha o cuánto dura una línea 📏. Desconfía de quien dé una cifra en años.
-- **Un caso contado,** no una regla: en 1994, un tatuaje tradicional de hacia 1971 conservaba el contorno grueso y la sombra; de sus cuatro colores solo quedaba el verde ⚠️ (*Tattoo*, 2001).
+- **Un caso contado,** no una regla: en 1994, un tatuaje tradicional de hacia 1971 conservaba el contorno grueso y la sombra; de sus cuatro colores solo quedaba el verde ⚠️. La revista culpa a las tintas de entonces (*Tattoo*, 2001).
 - **Sol.** Puede apagar algunas tintas ✅. En ratón, a los 42 días faltaba cerca del 32 % de un pigmento rojo; con 32 días de simulador solar, cerca del 60 % ⚠️.
 - **Ya curado:** protector de amplio espectro, SPF 30 o más, cada dos horas al aire libre ✅.
 
@@ -268,7 +268,7 @@ Consulta: 25-12-2026. Al final de cada una, cuánto se ha leído.
 **C · Sector**
 - Aulas de Salud. (2026, 15 de noviembre). Tintas de tatuaje y micropigmentación legales en 2026: AEMPS, REACH y si se puede tatuar a color. https://aulasdesalud.com/tintas-tatuaje-legales-aemps-reach/ [pasajes]
 - iNKPPL. (s. f.). Contraindications to tattoo. https://inkppl.com/en/magazine/ink-people/contraindications-to-tattoo [extracto]
-- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [pasajes]
+- Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [pasajes]
 
 ---
 
@@ -398,7 +398,7 @@ Entre corchetes, cuánto se leyó: pasajes literales, solo el extracto de la her
 ## Tradicional Americano
 
 
-**Estado:** aprobada por delegación · **Versión:** v9 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v10 · 2026-12-25
 **Nivel de verificación:** historia, medio; maestros, medio (Collins, bajo); técnica, medio; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -411,20 +411,19 @@ Entre corchetes, cuánto se leyó: pasajes literales, solo el extracto de la her
 - **Ojo con:** las hojas de Sailor Jerry y Ed Hardy no se copian; el significado de un motivo no es un código: pregunta; el flash antiguo trae caricaturas raciales.
 
 ### 1. HISTORIA Y MAESTROS
-**El nombre.** «Traditional» y «old school» se pusieron después ✅. Lo más antiguo localizado es de 1989: Ed Hardy se llama «old-school tattooer»; en 1990 anuncia el «new old style» ⚠️ (Lodder, 2015). «Flash» viene de la jerga de feria ✅.
+**El nombre.** «Traditional» se puso después ✅. «Old school» consta en 1980, como tarde: en un documental, Stoney St. Clair, tatuador desde 1928, lo lleva en su rótulo y Ed Hardy se lo dice de su estilo ⚠️. En 1988, el historiador Arnold Rubin habla de «international folk style» ⚠️.
 
-- **Antes de la máquina.** Registros de marineros (1796–1818) traen ya motivos del mar, del amor y patrióticos ⚠️. Un cuaderno anónimo de mediados del XIX (Winterthur) repite el repertorio y añade el religioso ✅.
+- **Antes de la máquina.** Registros de marineros (1796–1818) traen motivos del mar, del amor y patrióticos ⚠️. Un cuaderno de mediados del XIX repite el repertorio y añade el religioso ✅.
 - **El marinero, en su sitio.** Fue la base del negocio, no su único cliente: hacia 1876 ya se tatuaban hombres y mujeres de clase alta ✅. Los archivos lo agrandan, dice Lodder, porque registran sobre todo cuerpos vigilados ⚠️.
-- **Martin Hildebrandt,** inmigrante alemán ✅, tenía negocio en Nueva York en 1859 ✅. Se le suele llamar primer tatuador profesional: de la ciudad, según la New-York Historical Society; de Occidente, según una reseña ✅. Aprendió en la Armada ⚠️.
-- **Industria.** O'Reilly patentó la máquina eléctrica en 1891, a partir de la pluma de Edison; siguieron Wagner (1904) y Waters (1929) ✅. El flash corría por puertos y ferias, se vendía por correo ✅ y se copiaba por rutina ✅.
-- **Tamaño.** Tras la Primera Guerra Mundial, con clientes más modestos, los diseños británicos encogen y se abaratan ⚠️.
+- **Martin Hildebrandt,** inmigrante alemán ✅, tenía negocio en Nueva York en 1859 ✅. Se le suele llamar primer tatuador profesional de la ciudad ✅. Aprendió en la Armada ⚠️.
+- **Industria.** O'Reilly patentó la máquina eléctrica en 1891, a partir de la pluma de Edison; siguieron Wagner (1904) y Waters (1929) ✅. El flash (jerga de feria ✅) se vendía por correo ✅ y se copiaba por rutina ✅.
 - **Prohibición y vuelta.** Nueva York, 1961–1997, por hepatitis B, según la ciudad ✅; Massachusetts, 1962–2000, y Milwaukee, 1967–1998 ✅. El estilo vuelve en los 90 ✅; al menos desde 2013 lo exponen museos ✅.
 
 **Maestros**
 - **Samuel O'Reilly** (m. 1908 o 1909) y **Charlie Wagner** (m. 1953): sucesivos en el 11 de Chatham Square, Nueva York ✅.
 - **Lew «the Jew» Alberts** (n. 1880): del papel pintado al taller de Wagner ✅. Que rediseñara el flash se discute ⚠️≠.
 - **Percy Waters** (1888–1952): flash y máquinas por catálogo, desde Detroit ✅.
-- **Mildred Hull:** estudio en el Bowery, años 30 y 40 ✅.
+- **Mildred Hull:** estudio en el Bowery, años 30–40 ✅.
 - **Amund Dietzel** (1891–1974 ⚠️): marinero noruego, en Milwaukee desde 1912–1913 ✅. Piezas pequeñas, náuticas y patrióticas ⚠️.
 - **«Cap» Coleman** (c. 1884–1973 ⚠️): Norfolk; un museo compró su material en 1936 ✅.
 - **Bert Grimm** (1900–1985 📰): St. Louis y Long Beach ✅.
@@ -432,12 +431,12 @@ Entre corchetes, cuánto se leyó: pasajes literales, solo el extracto de la her
 - **Norman Collins, «Sailor Jerry»** (1911–1973): Honolulu; maestro de Hardy ✅. Un artículo de Hardy (1982) ayudó a fijar su fama ⚠️. La fusión japonesa, los colores nuevos y la esterilización son atribuciones del entorno de la marca ⚠️≠.
 - **Don Ed Hardy** (n. 1945): editor del archivo clásico ✅ y parte interesada: licenció el arte de Collins con Mike Malone ✅.
 
-**Escuelas emparentadas.** Copenhague: el cuaderno de W. Christiansen (siglo XIX) mezcla emblemas daneses y estadounidenses ✅; en los años 30, las láminas de Holger Jürgens repiten el repertorio ✅📏. Hamburgo: Christian Warlich (1891–1964), tabernero y tatuador ⚠️. Gales: Jessie Knight, con estudio desde 1927 ✅.
+**Escuelas emparentadas.** Copenhague: el cuaderno de W. Christiansen (siglo XIX) mezcla emblemas daneses y estadounidenses ✅; en los 30, las láminas de Holger Jürgens repiten el repertorio ✅📏. Hamburgo: Christian Warlich (1891–1964), tabernero y tatuador ⚠️. Gales: Jessie Knight, estudio desde 1927 ✅.
 
 ### 2. PRINCIPIOS TÉCNICOS
-- **Línea:** contorno negro, marcado y grueso en la versión actual ✅; grosor bastante uniforme ⚠️; cierra las formas 🛠. El flash antiguo puede ser más fino: Lodder lo ve al comparar a Dietzel (c. 1916) con Hardy (1990) ⚠️.
+- **Línea:** contorno negro, marcado y grueso en la versión actual ✅; grosor bastante uniforme ⚠️; cierra las formas 🛠. Sin él, la pieza no aguanta, escribe McCabe (1994) ⚠️. El flash antiguo puede ser más fino: Lodder lo ve al comparar a Dietzel (c. 1916) con Hardy (1990) ⚠️.
 - **Color:** plano y en bloque ✅; a capa completa, con transiciones admitidas 🛠. Cuatro o cinco colores ✅; Osterud nombra verde, amarillo, rojo y azul ⚠️. Antes de la máquina dominaban azul y rojo ⚠️. Pigmentos documentados: negro, rojo, verde, amarillo y marrón ✅. Se imita el aspecto, no la química.
-- **Sombreado:** en negro ✅. Osterud lo ve escaso; McDade, denso ⚠️≠. El látigo (*whip shading*) es recurso, no norma ✅.
+- **Sombreado:** en negro ✅ y cargado, según DeMello, McDade y St. Clair ✅≠; Osterud ve poco. El látigo (*whip shading*) es recurso, no norma ✅.
 - **Composición:** motivo único y frontal 🛠. También hay espaldas completas ✅. Orden de trabajo: contorno, negro y sombra, color ✅.
 - **Motivos:** golondrina, ancla, estrella náutica, barco, águila, bandera, *pin-up*, rosa, corazón, calavera, pantera, serpiente, daga y «HOLD FAST» ✅. Mar, patria y amor, ejes desde el XIX ✅. Dragones y geishas, de origen japonés ✅. La golondrina de las 5.000 millas o el cerdo y el gallo contra el ahogamiento son tradición oral: no prueban intención ✅. Hay caricaturas raciales 📏: se estudian, no se reproducen.
 
@@ -462,7 +461,7 @@ Entre corchetes, cuánto se leyó: pasajes literales, solo el extracto de la her
 - **Negro, en esta muestra:** mediana del 9 al 13 % según la mano; media, 10,5 (intervalo, 8,7–12,4). La mitad de los diseños queda entre el 6 y el 14 %. Dos manos son danesas; una, en tela, con otro umbral. Rango provisional 📏.
 - **Contorno en papel, dos manos:** 0,42 y 0,57 mm 📏.
 - **Reparto de taller:** un tercio negro, un tercio color, un tercio piel 🛠; el papel medido da menos negro 📏.
-- **Agujas para línea:** de 3 a 15, en redondo ✅. Taller: contorno 7RL–14RL, detalle 3RL–5RL 🛠. Sombra y relleno: magnum ✅, sin cifra.
+- **Agujas para línea:** de 3 a 15, en redondo ✅; normalmente cinco o más en este estilo, según DeMello ⚠️. Taller: contorno 7RL–14RL, detalle 3RL–5RL 🛠. Sombra y relleno: magnum ✅, sin cifra.
 - **Calibre:** #12 (0,35 mm), el más usado; #10 (0,30 mm), para línea ⚠️.
 - **Separación entre líneas:** 1,5 mm o más, sin medir ⚠️.
 
@@ -491,7 +490,7 @@ Entre corchetes, cuánto se leyó: pasajes literales, solo el extracto de la her
 - **El estilo no tiene dueño;** cada pieza se comprueba. La tabla de B. King (1914; SAAM 1998.84.22) es de dominio público ✅. No es asesoramiento legal.
 
 ### 7. VACÍOS DE INVESTIGACIÓN
-1. Primer uso de «traditional» u «old school» como nombre del estilo.
+1. Primer uso de «traditional» como nombre del estilo. «Old school» consta en 1980; puede haber uno anterior.
 2. Lodder (2024), Dye (1989), Parry (1933) y Morgan (1912): sin leer; citados por otros.
 3. Innovaciones de Collins: solo fuentes de su entorno.
 4. Derechos del flash de Collins; marcas en la UE.
@@ -524,7 +523,7 @@ La hoja de Berlín lleva al dorso, a lápiz, los pasos del tatuaje: rasurar, moj
 - **Cuaderno de Winterthur:** 1853–1860 según la ficha en línea; c. 1865 según Schonberger.
 - **Hildebrandt:** aprendió en la Armada en los años 1840 (reseña de Lodder); llegó a Boston en 1846 (Schonberger).
 - **Alberts y el flash:** la New-York Historical Society le atribuye haberlo desarrollado; el Tattoo Archive lo trata como leyenda y recoge que Bert Grimm decía que compró los diseños de Charlie Western.
-- **Cantidad de sombra:** «not a lot of shading» (Osterud); «heavy block/whip shading» (McDade).
+- **Cantidad de sombra:** «not a lot of shading» (Osterud); «heavy block/whip shading» (McDade); cargada también en DeMello, por Brugnoni, y en lo que le enseñaron a St. Clair. Una voz habla de cuánta hay; las otras, de lo cargada que va.
 - **Hepatitis B en Nueva York:** en 1997 el ayuntamiento reconoció que no constaba ningún caso transmitido por tatuaje desde la prohibición; Cohen recoge otras hipótesis.
 
 #### Hasta cuándo, como máximo, protege España a estos autores
@@ -597,7 +596,7 @@ Tras el enlace: clase (A documento, academia o museo; B medio de calidad ajeno a
 
 **Prensa y audiovisual**
 
-- Osterud, A. K. (entrevistada). (2026, 31 de julio). How Milwaukee changed tattoo history [episodio y transcripción]. En The Look Back. PBS Wisconsin. [enlace](https://mmingest.pbswi.wisc.edu/Education/6TLB0401.web.txt) · B · parcial
+- Osterud, A. K. (entrevistada). (2026, 31 de julio). How Milwaukee changed tattoo history [episodio y transcripción]. En The Look Back. PBS Wisconsin. [enlace](https://pbswisconsin.org/watch/the-look-back/how-milwaukee-changed-tattoo-history-etgalo/) · B · parcial
 - Strini, T. (2013, 20 de julio). Tattoo art history at the Milwaukee Art Museum. Urban Milwaukee. [enlace](https://urbanmilwaukee.com/2013/07/20/tattoo-art-history-at-the-milwaukee-art-museum/) · B · parcial
 - Miller, R. N. (2018, 24 de julio). Tattoos and taboos: New CJM exhibit features famed Jewish body artist. J. The Jewish News of Northern California. [enlace](https://www.jweekly.com/2018/07/24/tattoos-and-taboos-new-cjm-exhibit-features-famed-jewish-body-artist/) · B · extracto
 - Who was St. Louis’ first professional tattoo artist? (2021, 11 de enero). St. Louis Magazine. [enlace](https://www.stlmag.com/history/st-louis-sage/who-was-st-louis%E2%80%99-first-professional-tattoo-artist/) · B · parcial
@@ -643,9 +642,17 @@ Tras el enlace: clase (A documento, academia o museo; B medio de calidad ajeno a
 - Belgum, D. (2011, 27 de abril). Iconix acquires majority of Ed Hardy license. California Apparel News. [enlace](https://www.apparelnews.net/news/2011/apr/27/iconix-acquires-majority-of-ed-hardy-license/) · B · extracto
 
 **Revistas y libros añadidos en la 2.2.0**
-- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [P]
-- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [P]
-- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
+- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. [enlace](https://archive.org/details/los-angeles-98) · C · parcial
+- Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive]. [enlace](https://archive.org/details/tattoo-2001-07) · C · parcial
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. [enlace](https://archive.org/details/International_Tattoo_Art_2011-02) · C · parcial
+- Teshima-Miller, L. (1995, 18 de mayo; texto revisado el 25 de marzo). rec.arts.bodyart: Tattoo FAQ part 4/9: Conventions [Mensaje en un foro de Usenet]. [enlace](https://groups.google.com/g/rec.answers/c/Kgxo1OsrdOM) · C · parcial
+- Tattoo Tour. (1994, 6 de agosto). [Convocatoria de la convención de San Diego, del 6 al 9 de octubre de 1994]. Mensaje en rec.arts.bodyart. [enlace](https://groups.google.com/g/rec.arts.bodyart/c/fLms-YspEIU) · C · parcial
+- Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com). [enlace](http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf) · A · parcial
+- Mahony, A. M. (1992). The art of tattooing and its social relevance [Trabajo de fin de grado, National College of Art and Design, Dublín]. [enlace](https://thesis.ncad.ie/T1212_The%20Art%20of%20Tattooing%20and%20Its%20social%20relevance%20_NC00204544.pdf) · B · parcial
+- Govenar, A., y Lane, B. (Directores). (1981). Stoney Knows How [Documental, 29 min]. Documentary Arts. Transcripción y ficha en Folkstreams. [enlace](https://www.folkstreams.net/contexts/stoney-knows-how-transcript) · B · parcial
+- Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University]. [enlace](https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/CSGS/DLitt/2016/Brugnoni/openaccess/TBrugnoni.pdf) · A · parcial
+- McCabe, M. (1994). Flash and flashbacks: The enduring art of tattoo. Folk Art, 19(2), 34–41. American Folk Art Museum. [enlace](https://issuu.com/american_folk_art_museum/docs/folkart_19_2_sum1994/42) · B · extracto
+- Folkstreams. (s. f.). Stoney Knows How: About the film [Ficha de la película]. [enlace](https://folkstreams.net/films/stoney-knows-how) · B · parcial
 
 ---
 
@@ -835,7 +842,7 @@ Tras el enlace: clase (A documento, academia o museo; B medio de calidad ajeno a
 ## Blackwork
 
 
-**Estado:** aprobada por delegación · **Versión:** v7 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v8 · 2026-12-25
 **Nivel de verificación:** movimiento de los 80, medio-alto; tradiciones vivas, medio; blackwork actual, bajo; técnica, medio-bajo; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -855,8 +862,8 @@ Tras el enlace: clase (A documento, academia o museo; B medio de calidad ajeno a
 
 ### 1. HISTORIA Y MAESTROS
 #### El nombre
-- **«Blackwork»**: tatuaje solo en tinta negra ✅. **Ha cambiado de sentido:** en 1986 era el negro y gris de cárcel, de aguja única y aire realista (*Tattoo*, n.º 5) ⚠️; en 2002 ya va aparte del *black and gray* ⚠️; en 2012, *Skin Deep* lo pone en lugar de «tribal» ⚠️.
-- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman y Aingelblood, de Los Ángeles ✅.
+- **«Blackwork»**: tatuaje solo en tinta negra ✅. **Ha cambiado de sentido:** de 1986 a 1989, en *Tattoo*, es trabajo sin color, de aguja única ⚠️; en 2000, un foro lo junta con «tribal» ⚠️; en 2002 va aparte del *black and gray* ⚠️; en 2012, *Skin Deep* lo pone en lugar de «tribal» ⚠️.
+- **«Tribal»** no es aquí nombre de estilo: mezcla pueblos concretos con un movimiento occidental. También lo cuestionan la historiadora Anna Felicity Friedman y Aingelblood (Los Ángeles) ✅.
 
 #### A. Tradiciones vivas: no son subestilos
 Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no se ofrecen.
@@ -867,15 +874,15 @@ Tienen nombre, normas y practicantes propios. Se nombran para distinguirlas; no 
 - Las normas cambian de un pueblo a otro y las fija cada comunidad: pregunta a un practicante.
 
 #### B. El movimiento de los 80: «New Tribalism»
-- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Don Ed Hardy ✅.
-- **Qué fue:** una reelaboración occidental, no tatuaje tradicional auténtico ✅. Según Matt Lodder, Hardy nombró en broma una mezcla de blackwork de inspiración antropológica y diseño gráfico ⚠️.
-- **Raíces:** EE. UU., finales de los 70 ⚠️; Rubin (1988), según Lodder, las ve desde los 50 ⚠️.
+- **Nombre:** título del n.º 1 de *Tattootime* (1982), la revista de Ed Hardy ✅.
+- **Qué fue:** una reelaboración occidental, no tatuaje tradicional auténtico ✅. Según Lodder, Hardy nombró en broma una mezcla de blackwork de inspiración antropológica y diseño gráfico ⚠️.
+- **Raíces:** EE. UU., finales de los 70 ⚠️; Rubin (1988), según Lodder, las ve desde los 50 ⚠️. **Thom DeVita** (1932–2018) tatuaba en Nueva York cuando era ilegal ✅, desde los 60 ⚠️; *The New York Times* lo da por quizá el primer estadounidense en lo «tribal» ⚠️.
 - **Leo Zulueta:** pionero y divulgador reconocido ✅, nacido en Hawái en una familia filipina ⚠️. Animado por Hardy, partió de diseños de Borneo, entre otros ✅. Creaba dibujos propios: copiar los tradicionales sin relación con esas culturas le parece una falta de respeto ⚠️.
 - ***Tattootime* n.º 1:** Borneo y Samoa ✅, Nueva Zelanda ⚠️; Cliff Raven, sobre el negro geométrico ⚠️.
-- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, hacia 1990 ⚠️; gran moda en EE. UU. en los 90 📰 (Zulueta y el neoyorquino Jonathan Shaw, más afilado ⚠️); cine, 1994–1996; burla a principios de los 2000; regreso hacia 2023 ⚠️.
+- **Difusión:** convenciones, 1983 ⚠️; *Modern Primitives*, 1989 ✅; Dinamarca, hacia 1990 ⚠️; gran moda de los 90 📰 (Zulueta y el neoyorquino Jonathan Shaw, más afilado ⚠️); regreso hacia 2023 ⚠️.
 
 #### C. Blackwork actual
-- **Paraguas** de frontera borrosa: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía, geometría, grabado y letra; un concurso juzga aparte los dos primeros 📰.
+- **Paraguas** borroso: McDade (2021, p. 59) incluye punteado, aire de grabado y mandalas ⚠️; una guía, geometría, grabado y letra; un concurso juzga aparte los dos primeros 📰.
 - **Alex Binnie:** Into You, Londres, desde 1993 ✅≠ (McDade dice 1990). El V&A conserva su portafolio de 2001 ✅.
 - **Thomas Hooper:** ornamento, geometría e imaginería oriental 📰. **Yann Black:** negro gráfico y pesado, desde hacia 1997 según un colega ⚠️.
 - **Blackout (formato):** la prensa de 2016 lo presentó como alternativa al láser ✅ y asocia su popularización a Chester Lee, de Singapur ✅. Hay quien lo ve insensible con las personas negras ⚠️.
@@ -935,16 +942,15 @@ Ninguna fuente localizada da cifras de estilo.
   - Según el Waitangi Tribunal (2011), la ley neozelandesa deja comercializar el tā moko sin consentimiento de iwi o hapū y apenas protege frente a usos ofensivos ✅.
   - *Whitmill v. Warner Bros.* (2011), por el tatuaje facial de Tyson: medida cautelar denegada y acuerdo, sin sentencia de fondo ✅. Académicas māori criticaron la apropiación ⚠️.
   - El *kirituhi*, inspirado en el moko para no māori, se discute ⚠️.
-- **Marcas:** «Ed Hardy» (ver Tradicional Americano); «Sang Bleu», sin comprobar 🔎.
+- **Marcas:** ver Tradicional Americano; «Sang Bleu», sin comprobar 🔎.
 - No es asesoramiento legal.
 
 ### 7. VACÍOS DE INVESTIGACIÓN
-- Cuándo pasa «blackwork» a su sentido actual, y origen del blackout.
+- Origen del blackout.
 - Tatuaje occidental en negro anterior a 1977: indicios, ninguna pieza descrita.
-- Sin leer: *Tattootime* n.º 1, *Modern Primitives*, Rubin (1988), Thomas et al. (2005), Lodder (2024). Ningún ✅ depende de ellos.
-- Blackwork actual: solo una fila en la tesis de McDade.
+- Sin leer: *Tattootime* n.º 1, *Modern Primitives*, Rubin (1988), Thomas et al. (2005), Lodder (2024), Zulueta (*The Black Wave*). Ningún ✅ depende de ellos.
 - El moko, en voz māori: un solo equipo.
-- Sin fuente: % de negro, agujas de relleno, sesiones, curación.
+- Sin fuente: % de negro, agujas de relleno, sesiones.
 
 ### ANEXO DE FUENTES
 *No cuenta en el límite de 1.500 palabras. Cada dato, con su cita y su página: `datos.json`.*
@@ -1017,23 +1023,35 @@ Clase: **A** académica, oficial o de museo; **B** autor identificado en medio a
 - Whitmill v. Warner Bros. Entertainment Inc., n.º 4:11-cv-00752 (E. D. Mo., 2011) [Registro del caso en Justia Dockets]. [A · pasajes] [Enlace](https://dockets.justia.com/docket/missouri/moedce/4:2011cv00752/113287)
 
 **Revistas y libros añadidos en la 2.2.0**
-- Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
-- Tattoo. (1988, primavera). [Cartas de lectores y pies de foto]. Tattoo, (11). [Copia digital en Internet Archive]. https://archive.org/details/tattoo_11_1988 [P]
-- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [P]
-- Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
-- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [P]
-- International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/international-tattoo-art-2002-05-may [P]
-- Prick. (2010, febrero). [Reseña de Black Tattoo Art, de M. Kakoulas]. Prick, 10(2). [Copia digital en Internet Archive]. https://archive.org/details/Volume_10_Issue_2 [P]
-- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
-- Skin Deep. (2012, mayo). Style counsel. Skin Deep, (210). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012-05 [P]
-- Skin Deep. (2012, verano). [Entrevista a un tatuador de The Circle, Londres]. Skin Deep. [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012_Summer [P]
+- Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_05_1986)
+- Tattoo. (1988, primavera). [Cartas de lectores y pies de foto]. Tattoo, (11). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_11_1988)
+- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/los-angeles-98)
+- Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/skin_and_ink_1998.07)
+- Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo-2001-07)
+- International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/international-tattoo-art-2002-05-may)
+- Prick. (2010, febrero). [Reseña de Black Tattoo Art, de M. Kakoulas]. Prick, 10(2). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/Volume_10_Issue_2)
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/International_Tattoo_Art_2011-02)
+- Skin Deep. (2012, mayo). Style counsel. Skin Deep, (210). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/Skin_Deep_2012-05)
+- Skin Deep. (2012, verano). [Entrevista a un tatuador de The Circle, Londres]. Skin Deep. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/Skin_Deep_2012_Summer)
+- Tattoo. (1988, invierno). [Reportaje sobre la obra de Gene Bernardo]. Tattoo, (10), 61. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_10_1988)
+- Tattoo. (1989, verano). [Perfiles de tatuadores]. Tattoo, (14). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_014_1989)
+- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/The_Tattoo_Bible_2011-08S370)
+- Mensaje en rec.arts.bodyart. (1992, 18 de noviembre). [Foro de Usenet, conservado en un CD-ROM de la época]. [C · pasajes] [Enlace](https://discmaster.textfiles.com/view/28245/NN_1992_27.iso/spool/rec/arts/bodyart/3431)
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. [C · pasajes] [Enlace](https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU)
+- Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas]. [C · pasajes] [Enlace](https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA)
+- Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo_05_1986)
+- Tattoo. (2001, julio). [Llamada para enviar láminas]. Tattoo, (143). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/tattoo-2001-07)
+- Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com). [A · pasajes] [Enlace](http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf)
+- Fabiani, C. (2017). (Im)permanent body ink: The fluid meanings of tattoos, deviance, and normativity in twentieth-century American culture [Tesis de máster, University of Victoria]. [B · pasajes] [Enlace](https://dspace.library.uvic.ca/bitstreams/878135f4-0cde-4b47-8ca3-e07a209ec7cf/download)
+- Wolfe, J. (2018, 5 de mayo). Thom DeVita, 85, dies; revolutionized the art of tattooing. The New York Times. (Leído en la reproducción de WRAL). [B · pasajes] [Enlace](https://www.wral.com/archive/17532546/)
+- VICE. (2012, noviembre). Tattoo Age: Thom deVita, part 1 [Presentación de la serie documental]. [B · resumen] [Enlace](https://www.vice.com/en/article/thom-devita-part-1/)
 
 ---
 
 ## Chicano
 
 
-**Estado:** aprobada por delegación. **Versión:** v8 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v9 · 2026-12-25
 **Nivel de verificación:** historia, maestros y motivos, medio; mujeres y técnica, medio-bajo; números, bajo; leyes y museos, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -1239,7 +1257,7 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 - World Wide Tattoo Museum. (s. f.). Jack Rudy. https://worldwidetattoomuseum.com/jackrudy/ [P]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
+- Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
 - International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/international-tattoo-art-2002-05-may [P]
 - Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
 - NPR Code Switch. (2018, 16 de mayo). What’s black and gray and inked all over? [Pódcast, transcripción; S. M. Meraji y G. Demby]. NPR. https://www.npr.org/transcripts/611306395 [P]
@@ -1249,7 +1267,7 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 ## Gótico / Blackletter
 
 
-**Estado:** aprobada por delegación. **Versión:** v7 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v8 · 2026-12-25
 **Nivel de verificación:** historia de la letra, medio-alto; decreto de 1941, alto; extremismo, medio-alto (en tatuajes, bajo); uso en el tatuaje, medio-bajo; técnica en piel, baja; propiedad intelectual, media.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -1286,7 +1304,7 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 - **Edward Johnston** (1872–1944): manual de 1906, referencia de la caligrafía moderna (Ditchling; DNB) ✅.
 - **Chaz Bojórquez** (n. 1949): llevó el grafiti cholo al museo (SAAM; Lopez Rivas, 2020) ✅.
 - **Mister Cartoon**, tatuador: rotula en *Old English* (Norris) ⚠️.
-- **California.** La letra en el vientre sale de ahí 📰: Freddy Negrete dice que la empezaron ellos (NPR, 2018); Chris Pfouts la trae de las cárceles y recuerda un «Venice» de hacia 1974 (*International Tattoo Art*, 2011).
+- **California.** Freddy Negrete dice que los suyos empezaron la letra en el vientre (NPR, 2018) ⚠️; Chris Pfouts trae el arco de las cárceles y recuerda un «Venice» de hacia 1974 (*International Tattoo Art*, 2011) ⚠️.
 
 ### 2. PRINCIPIOS TÉCNICOS
 Las fuentes hablan de letra escrita o impresa; llevarla a la piel es convención de taller 🛠.
@@ -1471,7 +1489,7 @@ La muestra de Van de Velde da el 1/6 que él prefiere por escrito: coincide, per
 - **Norsk Maritimt Museum** · Tatoveringsplakater, ca. 1938 [Láminas de flash de Holger Jürgens; tela NSM.K03283]. DigitaltMuseum. https://digitaltmuseum.org/021098340364/tatoveringsplakater-ca-1938 [P; objeto observado]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
+- Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
 - Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
 
 ---
@@ -1479,7 +1497,7 @@ La muestra de Van de Velde da el 1/6 que él prefiere por escrito: coincide, per
 ## Neotradicional
 
 
-**Estado:** aprobada por delegación. **Versión:** v7, 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v8, 2026-12-25
 **Nivel de verificación:** nombre y procedencia, medio; quién y cuándo, bajo; rasgos visuales, medio; referentes, medio-bajo; números, bajo; ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -1512,7 +1530,7 @@ La muestra de Van de Velde da el 1/6 que él prefiere por escrito: coincide, per
 
 **El nombre**
 - Fuera de las revistas del sector lo usan un artículo revisado por pares (Force, 2022) y dos tesis (Martin, 2018; McDade, 2021) ✅, y cada uno define otra cosa. También tatuadores que se presentan así 📰 y concursos: Cracovia 2017 y Orlando 2025 📰; Villain Arts no lo tiene ⚠️.
-- Uso fechado más antiguo leído: diciembre de 2008, un estudio de Nashville, en *Prick* ⚠️. No es el origen. En revistas en inglés casi no sale antes de 2010; está en 13 de 128 números de 2010 a 2012 y en 8 de 15 de 2013 a 2016 📏. En 2015 titula un libro ⚠️.
+- Uso fechado más antiguo leído, en su sentido de hoy: diciembre de 2008, un estudio de Nashville, en *Prick* ⚠️. No es el origen. En revistas en inglés casi no sale antes de 2010; está en 13 de 128 números de 2010 a 2012 y en 7 de 14 de 2013 a 2016 📏. En 2015 titula un libro ⚠️.
 - Tiene un sentido amplio: Martin llama así al *old school* de hoy, con menos *flash*, más trabajo a medida, línea más precisa y color más vivo ⚠️. Lo cree más académico que de taller ⚠️≠. Force vio a los tatuadores reacios a las viejas etiquetas ⚠️.
 
 **De dónde sale**
@@ -1698,13 +1716,14 @@ Las cabezas de mujer con tocado pueden caer en el tópico de un pueblo real (git
 **Revistas y libros añadidos en la 2.2.0**
 - Prick. (2008, diciembre). [Entrevista al estudio Kustom Thrills, de Nashville]. Prick, 24. [Copia digital en Internet Archive]. https://archive.org/details/Prick_Magazine_2008-12 [P]
 - Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]
+- International Tattoo Art. (2002, mayo). [Crónica de las convenciones de Samoa y Auckland]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/international-tattoo-art-2002-05-may [P]
 
 ---
 
 ## Fine Line
 
 
-**Estado:** aprobada por delegación. **Versión:** v6 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v7 · 2026-12-25
 **Nivel de verificación:** nombre, historia y referentes, medio-alto; Corea y leyes, alto; rasgos, técnica y envejecimiento, medio; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -1740,12 +1759,12 @@ Las cabezas de mujer con tocado pueden caer en el tópico de un pueblo real (git
 - **(b) Actual, el de esta ficha.** La pieza pequeña y limpia que se populariza en la década de 2010 ✅. Así la llama la prensa general ✅. «Fineline» es categoría en Orlando 2025; en Villain Arts, no 📰.
 
 **Fechas leídas.** Ninguna es el origen.
-- 1986: estudios que anuncian «fine line» en la revista *Tattoo* ⚠️. Sale en los cinco números leídos de 1986 a 1989 📏.
+- 1986: estudios que anuncian «fine line» en la revista *Tattoo* ⚠️. Sale en los cinco leídos de 1986 a 1989 📏.
 - Hacia 1986: Brian Everett abre Route 66 Fine Line Tattoo (Albuquerque) ⚠️.
-- 1997: *The Body Art Book* (Miller) lo distingue por sus líneas más finas ⚠️.
-- Febrero de 2014 (según la dirección web): primer uso leído para (b), en *Into The Gloss*, que hace a Dr. Woo responsable de su popularidad entre clientela de moda ⚠️.
+- 1997: Miller, por líneas más finas ⚠️. 1998: una revista académica, por usar una aguja, no tres ⚠️.
+- Febrero de 2014 (según la dirección web): primer uso leído para (b), en *Into The Gloss*, que da a Dr. Woo el mérito de su popularidad ⚠️.
 
-**En la academia.** Una tesis (Rees) lo define como estilo de cárcel, de aguja única ⚠️. No está en lo leído de McDade (2021), Force (2022) y Jerrentrup (2025) 📏.
+**En la academia.** Una tesis (Rees) describe así el tatuaje de cárcel, de aguja única ⚠️. No está en lo leído de McDade (2021), Force (2022) y Jerrentrup (2025) 📏.
 
 **De (a) a (b)**
 - La patente de O'Reilly (1891) ya admite una sola aguja ✅.
@@ -1925,13 +1944,15 @@ Solo una. No se ha localizado ningún tatuaje de línea fina actual en un catál
 - Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
 - Rees, M. (s. f.). Identity and authenticity: A figurational exploration of tattooing practices in twenty-first century Britain [Tesis doctoral, University of Kent]. https://kar.kent.ac.uk/id/document/32014 [E]
 - Miller, J.-C. (1997). The body art book: A complete, illustrated guide to tattoos, piercings, and other body modifications. Berkley Books. ISBN 0-425-15985-X. https://archive.org/details/isbn_9780425159859/page/61 [E]
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU [P]
+- Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com). http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf [P]
 
 ---
 
 ## Ornamental
 
 
-**Estado:** aprobada por delegación · **Versión:** v6 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v7 · 2026-12-25
 **Nivel de verificación:** religión, henna y casos, medio-alto; derechos, medio-alto; técnica, medio-bajo; historia del tatuaje y números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -2166,8 +2187,9 @@ Clase: **A** académica, oficial o ficha de museo; **B** autor o medio de calida
 - Circle of Life Studio. (s. f.). Pacchai kuthu. En *Tattoo cultures of India*. [C · extracto] [Enlace](https://circleoflife-studio.com/traditions/pacchai-kuthu)
 
 **Revistas y libros añadidos en la 2.2.0**
-- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
-- Skin Deep. (2012, marzo). Berlin tattoo convention. Skin Deep, (208). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012-03 [P]
+- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/skin_and_ink_1998.07)
+- Skin Deep. (2012, marzo). Berlin tattoo convention. Skin Deep, (208). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/Skin_Deep_2012-03)
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. [C · pasajes] [Enlace](https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU)
 
 ---
 
@@ -2175,7 +2197,7 @@ Clase: **A** académica, oficial o ficha de museo; **B** autor o medio de calida
 
 
 **Estado:** aprobada por delegación
-**Versión:** v4 · 2026-12-25
+**Versión:** v5 · 2026-12-25
 **Nivel de verificación:** nombre, medio-alto; historia, medio; maestros, medio; España, bajo; técnica, medio-bajo; variantes, bajo; leyes y sentencias, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -2193,20 +2215,20 @@ Clase: **A** académica, oficial o ficha de museo; **B** autor o medio de calida
 
 ### 1. HISTORIA Y MAESTROS
 **El nombre**
-- «Realismo» y «realista» circulan en la academia como estilo o especialidad (Lodder, 2015; Jerrentrup, 2025) ✅.
+- «Realismo» y «realista» circulan en la academia como estilo (Lodder, 2015; Jerrentrup, 2025) ✅.
 - La prensa general escribe «black-and-gray realism» desde 2003 (*Metro Times*) ✅.
 - En el oficio, anuncios de 1986 ofrecen «realistic portraits» ⚠️. Quién acuñó el nombre: 🔎.
 
 **Antes del nombre**
 - **C. 1900.** Tatuadores británicos como Tom Riley copian en la piel cuadros conocidos ✅; en 1899 se habla de retratos de la reina ⚠️.
-- **1901.** Un tatuador copia en la piel la fotografía de un amigo del cliente por 3,50 dólares (*Washington Post*) ⚠️: lo más antiguo localizado con una foto de modelo.
+- **1901.** Un tatuador copia en la piel la fotografía de un amigo del cliente (*Washington Post*) ⚠️: lo más antiguo localizado con una foto de modelo.
 - **1938.** Betty Broadbent, artista de circo, posa con retratos tatuados de famosos, como Lindbergh ✅.
 
 **Del gris chicano al fotorrealismo**
-- **El negro y gris** viene de la aguja única de las cárceles de California, sin fecha probada. Hacia 1975, Good Time Charlie's Tattooland la lleva al estudio en East Los Angeles ✅ (ver Chicano). Las fuentes comparan su detalle con una fotografía ✅, y de ahí salen el retrato y el fotorrealismo ✅ (*Tattoo*, 1986; Martin, 2018).
+- **El negro y gris** viene de la aguja única de las cárceles de California, sin fecha probada. Hacia 1975, Good Time Charlie's Tattooland la lleva al estudio en East Los Angeles ✅ (ver Chicano). Las fuentes comparan su detalle con una fotografía ✅, y de ahí salen el retrato y el fotorrealismo en negro y gris ✅ (*Tattoo*, 1986; Martin, 2018).
 - **Sin inventor:** Sexton (2017) señala a Freddy Negrete ⚠️; Jack Rudy, al taller donde entró ⚠️.
 - **El color tiene otra raíz.** Kari Barba hizo su primer retrato realista en color en 1984 ⚠️. En Nikko Hurtado, *LA Weekly* (2017) ve el color de Filip Leu y Tin-Tin y el detalle de Tyrrell y Negrete ⚠️.
-- **Concursos:** de 1997 a 2001, «Portrait» y «Realistic» se premian aparte ✅; entre los ganadores, Renshaw y **Dawei Zhang** ⚠️.
+- **Concursos:** de 1994 a 2001, «Portrait» y «Realistic» se premian aparte 📰; entre los ganadores, Renshaw y **Dawei Zhang** ⚠️.
 
 **Maestros**
 - **Jack Rudy** (East Los Angeles): pionero del retrato de línea fina ✅.
@@ -2310,7 +2332,7 @@ Orientativos: no son límites.
 Entre corchetes, clase de la fuente (A, B o C) y nivel de lectura: P, pasajes literales; E, resumen. Ninguna se ha leído íntegra. Localizadores en `datos.json`.
 
 **Academia y documentos de época**
-- Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland]. https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf [P]
+- Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland]. https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf [A · P]
 - Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University]. https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/CSGS/DLitt/2016/Brugnoni/openaccess/TBrugnoni.pdf [A · P]
 - Eames, I. (2011, 29 de abril). How tattoos move with age. University College London. https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age [B · P]
 - Fabiani, C. (2017). Betty Broadbent: "The lady who's different". The Graduate History Review, 6(1), 29-62. https://journals.uvic.ca/index.php/ghr/article/view/16551/7455 [A · P]
@@ -2367,14 +2389,17 @@ Entre corchetes, clase de la fuente (A, B o C) y nivel de lectura: P, pasajes li
 - Villain Arts. (2026). Tattoo contests [Lista de categorías; página modificada el 24-12-2026]. https://villainarts.com/tattoo-contests/ [C · P]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
-- Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
-- Tattoo. (1997). Inkslinger’s Ball [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/inkslingers-ball [P]
-- Tattoo. (1997). Frisco Ink [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/frisco-ink [P]
-- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [P]
-- Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
-- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
-- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]
+- Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [C · P]
+- Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [C · P]
+- Tattoo. (1997). Inkslinger’s Ball [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/inkslingers-ball [C · P]
+- Tattoo. (1997). Frisco Ink [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/frisco-ink [C · P]
+- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [C · P]
+- Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [C · P]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [C · P]
+- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [C · P]
+- Tattoo. (2001, julio). Sun Splash III [Crónica de la convención de San Juan de Puerto Rico, de enero de 2001, con la lista de premios]. Tattoo, (143), 32–38. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [C · P]
+- Tattoo Tour. (1994, 6 de agosto). [Convocatoria de la convención de San Diego, del 6 al 9 de octubre de 1994]. Mensaje en rec.arts.bodyart. https://groups.google.com/g/rec.arts.bodyart/c/fLms-YspEIU [C · P]
+- Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas]. https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA [C · P]
 
 ---
 
@@ -2382,7 +2407,7 @@ Entre corchetes, clase de la fuente (A, B o C) y nivel de lectura: P, pasajes li
 
 
 **Estado:** aprobada por delegación
-**Versión:** v5 · 2026-12-25
+**Versión:** v6 · 2026-12-25
 **Nivel de verificación:** nombre e historia, medio-bajo · referentes y rasgos visuales, medio · técnica y números, bajo · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -2571,16 +2596,19 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 - Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2003-05 [P]
 - Oberosler, D. (2005, agosto). [Perfil de un tatuador]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_2005.08 [P]
 - Prick. (2007, diciembre). [Entrevista a un tatuador de Denver y perfil del estudio Ink & Dagger]. Prick. [Copia digital en Internet Archive]. https://archive.org/details/Prick_Magazine_2007-12 [P]
-- Skin Deep. (2010, julio). [Crónica de la convención de San José, California]. Skin Deep, (186). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2010-07 [P]
+- Skin Deep. (2010, julio). [Crónica de la convención de San José, California, de octubre de 2009]. Skin Deep, (186). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2010-07 [P]
 - Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
 - Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU [P]
+- Teshima-Miller, L. (1995, 18 de mayo; texto revisado el 25 de marzo). rec.arts.bodyart: Tattoo FAQ part 4/9: Conventions [Mensaje en un foro de Usenet]. https://groups.google.com/g/rec.answers/c/Kgxo1OsrdOM [P]
+- Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas]. https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA [P]
 
 ---
 
 ## Acuarela
 
 
-**Estado:** aprobada por delegación. **Versión:** v5 · 2026-12-25
+**Estado:** aprobada por delegación. **Versión:** v6 · 2026-12-25
 **Nivel de verificación:** historia, medio; maestros, medio-bajo (salvo Wachob); técnica, medio-bajo; envejecimiento y piel, medio-bajo; legal, alto.
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -2595,24 +2623,24 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 ### 1. HISTORIA Y MAESTROS
 **El nombre**
 - Vino de fuera. El MCA Denver cuenta que el estilo de Amanda Wachob acabó llamándose así; para Ondrash es la palabra de los profanos ✅.
-- Uso más antiguo localizado de la palabra: 21-6-2010, un blog personal, sobre las «watercolor strokes» de Wachob ⚠️. Un mes antes, *TwistedSifter* describía una pieza como «waterpainting» ⚠️. En un centro de arte: Burchfield Penney, 3-5-2013, que ya duda de que encaje ⚠️.
+- Uso más antiguo localizado para este estilo: 21-6-2010, un blog personal, sobre las «watercolor strokes» de Wachob ⚠️. Un mes antes, *TwistedSifter* habla de «waterpainting» ⚠️.
 - La técnica precede a la etiqueta: en julio de 2009 la prensa de diseño hablaba de «abstract brush marks», sin «watercolor» ⚠️.
 
 **El origen**
 - **c. 2008.** Arranca el giro pictórico de Wachob, según ella misma ⚠️. El MCA Denver, que la expuso, le atribuye la iniciativa del estilo ⚠️.
-- **c. 2009.** Ondrash sitúa entonces el nacimiento del suyo ⚠️ (testimonio propio).
-- Dos arranques casi simultáneos y sin contacto probado: el canon no nombra fundador.
-- **Auge:** 2010–2015 ✅; a finales de 2015 un tatuador ya la ve bajar ⚠️. En 2025, categoría en Orlando ⚠️.
+- **c. 2009.** Ondrash sitúa entonces el nacimiento del suyo ⚠️.
+- Dos arranques casi simultáneos, sin contacto probado: no hay fundador.
+- **Auge:** desde 2010 y aún en 2015 ✅, aunque un tatuador la ve bajar ⚠️. En 2025, categoría en Orlando ⚠️.
 - **Museos:** docena de sesiones con el New Museum (2014) ✅; exposición «Tattoo This» en el MCA Denver (2019) ✅.
 
 **¿Hubo precedentes?**
 - Evitar el contorno no es exclusivo: el realismo también lo hace ✅.
-- El recelo venía de antes: hacia 1984 a Kari Barba, de retrato realista en color, ya le decían que no aguantaría ⚠️.
+- Kari Barba, de retrato realista en color: hacia 1984 ya le decían que no aguantaría ⚠️, y en 1994 un foro le ve una calidad «watercolor-like» ⚠️.
 - Paralelo asiático: Joey Pang (Hong Kong), entre la caligrafía y la pintura a tinta ✅.
-- Tatuaje pictórico sin contorno anterior a 2008: 🔎.
+- **1981:** en *Artforum*, Jamie Summers funde tonos suaves, a menudo pastel, sin línea que los encierre ⚠️. Sin fotos vistas 🔎.
 
 **Nombres de referencia**
-- **Amanda Wachob** (Brooklyn): viene de las bellas artes ✅; su referente es Hans Hofmann, expresionista abstracto ✅. El MCA Denver cita proyectos con el Whitney y el Metropolitan ⚠️.
+- **Amanda Wachob** (Brooklyn): viene de las bellas artes ✅; su referente es Hans Hofmann, expresionista abstracto ✅.
 - **Ondřej Konupčík, «Ondrash»** (Znojmo, Chequia) ✅.
 - **Gene Coffey** (Brooklyn) ✅: mezcla realismo, abstracción y acuarela ⚠️.
 - **Sasha Unisex** (San Petersburgo) ✅: siluetas nítidas con degradado ⚠️.
@@ -2627,7 +2655,7 @@ Lectura: [P] pasajes literales · [E] solo resumen · [Cat] solo ficha bibliogr�
 - **Motivos.** Flores, animales, retratos, paisajes y abstracción ✅.
 
 **¿Aguanta sin línea negra?**
-- **La crítica:** sin línea oscura, el color se dispersa y se apaga antes ✅ (como opinión).
+- **La crítica:** sin línea oscura, el color se dispersa y se apaga antes ✅ (como opinión). McCabe ya la escribe en 1994 ⚠️.
 - **La defensa:** Deanna Wardin concede que, casi sin negro y con tonos suaves, se apagará bastante antes; por eso pide «high contrast and a black base». Joel Wright dice que puede apagarse antes, no que lo hará ⚠️.
 - **Lo que hay:**
   - La luz puede restar color: visto en laboratorio ✅ y en ratón ⚠️; en piel humana no consta una descomposición intensa ⚠️.
@@ -2753,8 +2781,8 @@ Clase (A, B, C) y nivel de lectura entre corchetes: **P** = pasajes literales vi
 - Real Decreto Legislativo 1/1996, de 12 de abril (TRLPI), arts. 10, 17, 18, 21, 26 y 30, y DT 4.ª. Copia oficial de WIPO Lex, consolidada hasta 2011; el BOE no se pudo abrir. https://www.wipo.int/wipolex/es/text/469362 [A · P]
 
 **Sector (📰)**
-- Eliza Kate. (2010, 21 de junio). Amanda Wachob. 12 linden [Blog]. https://12linden.blogspot.com/2010/06/amanda-wachob.html [P]
-- TwistedSifter. (2010, 24 de mayo). Abstract ink: Tattoos with a twist. https://twistedsifter.com/2010/05/abstract-tattoos-amanda-wachob/ [P]
+- Eliza Kate. (2010, 21 de junio). Amanda Wachob. 12 linden [Blog]. https://12linden.blogspot.com/2010/06/amanda-wachob.html [C · P]
+- TwistedSifter. (2010, 24 de mayo). Abstract ink: Tattoos with a twist. https://twistedsifter.com/2010/05/abstract-tattoos-amanda-wachob/ [C · P]
 - iNKPPL. (s. f.). Tattoo styles. https://inkppl.com/en/magazine/styles [C · P]
 - Inked Mag Staff. (2015, 26 de marzo). Wearing watercolors. *Inked*. https://inkedmag.com/art/wearing-watercolors [C · P]
 - Ledovskih, A. (2018, 13 de abril). Lee Stewart’s brushstroke tattoos. *iNKPPL*. https://inkppl.com/en/magazine/tattoo-artists/lee-stewarts-brushstroke-tattoos [C · P]
@@ -2763,7 +2791,11 @@ Clase (A, B, C) y nivel de lectura entre corchetes: **P** = pasajes literales vi
 - Tattoodo. (s. f.). Watercolor. https://www.tattoodo.com/guides/styles/watercolor [C · P]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Total Tattoo. (2015, diciembre). [Entrevista al tatuador Lehel]. Total Tattoo, 17. [Copia digital en Internet Archive]. https://archive.org/details/Total_Tattoo_December_2015_UK [P]
+- Total Tattoo. (2015, diciembre). [Entrevista al tatuador Lehel]. Total Tattoo, 17. [Copia digital en Internet Archive]. https://archive.org/details/Total_Tattoo_December_2015_UK [C · P]
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU [C · P]
+- Tucker, M. (1981, mayo). Tattoo: The state of the art. Artforum, 19(9), 42–47. https://www.artforum.com/features/tattoo-the-state-of-the-art-214046/ [B · X]
+- McCabe, M. (1994). Flash and flashbacks: The enduring art of tattoo. Folk Art, 19(2), 34–41. American Folk Art Museum. https://issuu.com/american_folk_art_museum/docs/folkart_19_2_sum1994/42 [B · X]
+- San Francisco Chronicle. (2024, noviembre). Ed Hardy’s S.F. tattoo shop changed the industry forever. https://www.sfchronicle.com/entertainment/article/ed-hardy-sf-tattoo-shop-closure-19811662.php [B · X]
 
 ---
 
@@ -2946,7 +2978,7 @@ Consulta: 25-12-2026. Lectura mediante herramienta: **[Í]** íntegra · **[P]**
 ## Biomecánico y bio-orgánico
 
 
-**Estado:** aprobada por delegación · **Versión:** v5 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v6 · 2026-12-25
 **Nivel de verificación:** historia, medio · maestros, bajo · técnica, bajo (casi todo del sector) · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -3125,11 +3157,12 @@ Clase A, B o C según la especificación. Lectura: **parcial** = se vieron pasaj
 - Vale, V., y Juno, A. (Eds.). (1989). *Modern primitives*. RE/Search. P. 152. [B · catálogo]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
-- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [P]
-- Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2003-05 [P]
-- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
-- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]
+- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [C · parcial]
+- Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [C · parcial]
+- Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2003-05 [C · parcial]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [C · parcial]
+- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [C · parcial]
+- Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas]. https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA [C · parcial]
 
 ---
 
@@ -3137,7 +3170,7 @@ Clase A, B o C según la especificación. Lectura: **parcial** = se vieron pasaj
 
 
 **Estado:** aprobada por delegación
-**Versión:** v5 · 2026-12-25 · **Próxima revisión:** diciembre de 2027
+**Versión:** v6 · 2026-12-25 · **Próxima revisión:** diciembre de 2027
 **Nivel de verificación:** nombre, medio · historia, medio-bajo · referentes, bajo · rasgos visuales, medio · técnica y números, bajo · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -3317,7 +3350,7 @@ Lectura: [Í] íntegra · [P] pasajes literales · [E] solo resumen · [Cat] sol
 
 
 **Estado:** aprobada por delegación
-**Versión:** v4 · 2026-12-25
+**Versión:** v5 · 2026-12-25
 **Nivel de verificación:** nombre, medio · historia, medio-bajo · referentes, bajo · rasgos visuales, medio · técnica y números, bajo · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -3504,7 +3537,7 @@ Lectura: [P] pasajes literales · [E] solo resumen, o dato tomado de otras ficha
 
 
 **Estado:** aprobada por delegación
-**Versión:** v5 · 2026-12-25 · **Clase:** familia
+**Versión:** v6 · 2026-12-25 · **Clase:** familia
 **Nivel de verificación:** nombre, medio; historia, bajo; quién lo practica, medio-bajo; rasgos visuales, medio; técnica y números, bajo; ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -3536,7 +3569,7 @@ Lectura: [P] pasajes literales · [E] solo resumen, o dato tomado de otras ficha
 
 **El nombre**
 - «Illustrative» lo usan una tesis (McDade, 2021), una revista de arte (*My Modern Met*), prensa y guías del sector y un concurso (Orlando, 2025) ✅.
-- Uso fechado más antiguo leído: diciembre de 2007, «bold and illustrative tattoo style», en *Prick* ⚠️. En 2011 varios tatuadores llaman así lo suyo 📰. Fuera del sector, *My Modern Met*, 2017 ⚠️. No es el origen. En 2003 un cliente habla ya de «pen and ink style» ⚠️.
+- Uso fechado más antiguo leído: diciembre de 2007, «bold and illustrative tattoo style», en *Prick* ⚠️. En 2011 dos tatuadores llaman así lo suyo 📰. Fuera del sector, *My Modern Met*, 2017 ⚠️. No es el origen. En 2003 un cliente habla ya de «pen and ink style» ⚠️.
 - Es un paraguas ✅: McDade lo llama «blanket term» y lo descartó para su obra por amplio. Martin (2018) no lo recoge ⚠️.
 - Orlando e *Inked* lo definen por la técnica, no por el aspecto 📰.
 
@@ -3704,7 +3737,6 @@ Lectura: [P] pasajes literales · [E] solo resumen o nota del proyecto. Nada se 
 
 **Revistas y libros añadidos en la 2.2.0**
 - Prick. (2007, diciembre). [Entrevista a un tatuador de Denver y perfil del estudio Ink & Dagger]. Prick. [Copia digital en Internet Archive]. https://archive.org/details/Prick_Magazine_2007-12 [P]
-- Bound By Ink. (2011). [Entrevista a un tatuador]. Bound By Ink, (6). [Copia digital en Internet Archive]. https://archive.org/details/Bound_By_Ink_Issue_06_2011 [P]
 - International Tattoo Art. (2011, octubre). [Perfil de un tatuador]. International Tattoo Art. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-10 [P]
 - Skin Deep. (2011, diciembre). [Perfil de un tatuador]. Skin Deep. [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2011-12 [P]
 

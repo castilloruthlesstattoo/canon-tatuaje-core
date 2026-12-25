@@ -1,6 +1,6 @@
 # ORNAMENTAL / MANDALA (Ornamental · Geometric · Mandala)
 
-**Estado:** aprobada por delegación · **Versión:** v6 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v7 · 2026-12-25
 **Nivel de verificación:** religión, henna y casos, medio-alto; derechos, medio-alto; técnica, medio-bajo; historia del tatuaje y números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -235,5 +235,6 @@ Clase: **A** académica, oficial o ficha de museo; **B** autor o medio de calida
 - Circle of Life Studio. (s. f.). Pacchai kuthu. En *Tattoo cultures of India*. [C · extracto] [Enlace](https://circleoflife-studio.com/traditions/pacchai-kuthu)
 
 **Revistas y libros añadidos en la 2.2.0**
-- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
-- Skin Deep. (2012, marzo). Berlin tattoo convention. Skin Deep, (208). [Copia digital en Internet Archive]. https://archive.org/details/Skin_Deep_2012-03 [P]
+- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/skin_and_ink_1998.07)
+- Skin Deep. (2012, marzo). Berlin tattoo convention. Skin Deep, (208). [Copia digital en Internet Archive]. [C · pasajes] [Enlace](https://archive.org/details/Skin_Deep_2012-03)
+- Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet]. [C · pasajes] [Enlace](https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU)

@@ -9,7 +9,7 @@
  ],
  "clase": "familia",
  "familia": "dibujo",
- "version_ficha": "v5",
+ "version_ficha": "v6",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "nombre": "Medio (uso probado dentro y fuera del sector; origen, sin documentar)",
@@ -133,7 +133,7 @@
    "visible": "2011",
    "inicio": 2011,
    "fin": 2011,
-   "hecho": "Varios tatuadores llaman «illustrative» a su estilo en tres revistas.",
+   "hecho": "Dos tatuadores llaman «illustrative» a su estilo en dos revistas.",
    "af": [
     "ilustrativo/af/064"
    ]
@@ -1425,18 +1425,6 @@
    "acceso": "2026-12-25"
   },
   {
-   "id": "src:bound-2011",
-   "apa": "Bound By Ink. (2011). [Entrevista a un tatuador]. Bound By Ink, (6). [Copia digital en Internet Archive].",
-   "anio": 2011,
-   "clase": "C",
-   "motivo_clase": "revista del sector; documento de época",
-   "grupo": "rev-bound",
-   "tipo": "prensa_sector",
-   "idioma": "en",
-   "url": "https://archive.org/details/Bound_By_Ink_Issue_06_2011",
-   "acceso": "2026-12-25"
-  },
-  {
    "id": "src:ita-2011-10",
    "apa": "International Tattoo Art. (2011, octubre). [Perfil de un tatuador]. International Tattoo Art. [Copia digital en Internet Archive].",
    "anio": 2011,
@@ -1511,7 +1499,7 @@
    "id": "ilustrativo/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso fechado más antiguo leído por el canon es de diciembre de 2007: Prick habla del «bold and illustrative tattoo style» de un tatuador de Decatur (Georgia). No es el origen del nombre.",
+   "texto": "El uso fechado más antiguo leído por el canon es de diciembre de 2007: Prick habla del «bold and illustrative tattoo style» de un tatuador de Decatur (Georgia). Ahí es un adjetivo, todavía no el nombre de un estilo. No es el origen.",
    "origen": "publicada",
    "citas": [
     {
@@ -2891,15 +2879,9 @@
    "id": "ilustrativo/af/064",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En 2011 varios tatuadores llaman «illustrative» a su propio estilo en tres revistas distintas: Bound By Ink, International Tattoo Art y Skin Deep.",
+   "texto": "En 2011, dos tatuadores llaman «illustrative» a su propio estilo, en International Tattoo Art y en Skin Deep.",
    "origen": "publicada",
    "citas": [
-    {
-     "fuente": "src:bound-2011",
-     "rol": "apoya",
-     "lectura": "parcial",
-     "localizador": "entrevista, pregunta por el estilo"
-    },
     {
      "fuente": "src:ita-2011-10",
      "rol": "apoya",
@@ -2935,7 +2917,7 @@
    "id": "ilustrativo/af/066",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «illustrative» no sale en ninguno de los 16 números leídos de 1986 a 2005; sí en 19 de 128 de 2010 a 2012 y en 8 de 15 de 2013 a 2016.",
+   "texto": "En revistas de tatuaje en inglés, «illustrative» no sale en ninguno de los 16 números leídos de 1986 a 2005; sí en 2 de 10 de 2007 a 2009, en 19 de 128 de 2010 a 2012 y en 7 de 14 de 2013 a 2016.",
    "origen": "medicion_propia",
    "citas": [],
    "marca_ficha": "📏"

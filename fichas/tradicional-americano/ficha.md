@@ -1,6 +1,6 @@
 # TRADICIONAL AMERICANO (American Traditional / Old School)
 
-**Estado:** aprobada por delegación · **Versión:** v9 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v10 · 2026-12-25
 **Nivel de verificación:** historia, medio; maestros, medio (Collins, bajo); técnica, medio; números, bajo
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -13,20 +13,19 @@
 - **Ojo con:** las hojas de Sailor Jerry y Ed Hardy no se copian; el significado de un motivo no es un código: pregunta; el flash antiguo trae caricaturas raciales.
 
 ## 1. HISTORIA Y MAESTROS
-**El nombre.** «Traditional» y «old school» se pusieron después ✅. Lo más antiguo localizado es de 1989: Ed Hardy se llama «old-school tattooer»; en 1990 anuncia el «new old style» ⚠️ (Lodder, 2015). «Flash» viene de la jerga de feria ✅.
+**El nombre.** «Traditional» se puso después ✅. «Old school» consta en 1980, como tarde: en un documental, Stoney St. Clair, tatuador desde 1928, lo lleva en su rótulo y Ed Hardy se lo dice de su estilo ⚠️. En 1988, el historiador Arnold Rubin habla de «international folk style» ⚠️.
 
-- **Antes de la máquina.** Registros de marineros (1796–1818) traen ya motivos del mar, del amor y patrióticos ⚠️. Un cuaderno anónimo de mediados del XIX (Winterthur) repite el repertorio y añade el religioso ✅.
+- **Antes de la máquina.** Registros de marineros (1796–1818) traen motivos del mar, del amor y patrióticos ⚠️. Un cuaderno de mediados del XIX repite el repertorio y añade el religioso ✅.
 - **El marinero, en su sitio.** Fue la base del negocio, no su único cliente: hacia 1876 ya se tatuaban hombres y mujeres de clase alta ✅. Los archivos lo agrandan, dice Lodder, porque registran sobre todo cuerpos vigilados ⚠️.
-- **Martin Hildebrandt,** inmigrante alemán ✅, tenía negocio en Nueva York en 1859 ✅. Se le suele llamar primer tatuador profesional: de la ciudad, según la New-York Historical Society; de Occidente, según una reseña ✅. Aprendió en la Armada ⚠️.
-- **Industria.** O'Reilly patentó la máquina eléctrica en 1891, a partir de la pluma de Edison; siguieron Wagner (1904) y Waters (1929) ✅. El flash corría por puertos y ferias, se vendía por correo ✅ y se copiaba por rutina ✅.
-- **Tamaño.** Tras la Primera Guerra Mundial, con clientes más modestos, los diseños británicos encogen y se abaratan ⚠️.
+- **Martin Hildebrandt,** inmigrante alemán ✅, tenía negocio en Nueva York en 1859 ✅. Se le suele llamar primer tatuador profesional de la ciudad ✅. Aprendió en la Armada ⚠️.
+- **Industria.** O'Reilly patentó la máquina eléctrica en 1891, a partir de la pluma de Edison; siguieron Wagner (1904) y Waters (1929) ✅. El flash (jerga de feria ✅) se vendía por correo ✅ y se copiaba por rutina ✅.
 - **Prohibición y vuelta.** Nueva York, 1961–1997, por hepatitis B, según la ciudad ✅; Massachusetts, 1962–2000, y Milwaukee, 1967–1998 ✅. El estilo vuelve en los 90 ✅; al menos desde 2013 lo exponen museos ✅.
 
 **Maestros**
 - **Samuel O'Reilly** (m. 1908 o 1909) y **Charlie Wagner** (m. 1953): sucesivos en el 11 de Chatham Square, Nueva York ✅.
 - **Lew «the Jew» Alberts** (n. 1880): del papel pintado al taller de Wagner ✅. Que rediseñara el flash se discute ⚠️≠.
 - **Percy Waters** (1888–1952): flash y máquinas por catálogo, desde Detroit ✅.
-- **Mildred Hull:** estudio en el Bowery, años 30 y 40 ✅.
+- **Mildred Hull:** estudio en el Bowery, años 30–40 ✅.
 - **Amund Dietzel** (1891–1974 ⚠️): marinero noruego, en Milwaukee desde 1912–1913 ✅. Piezas pequeñas, náuticas y patrióticas ⚠️.
 - **«Cap» Coleman** (c. 1884–1973 ⚠️): Norfolk; un museo compró su material en 1936 ✅.
 - **Bert Grimm** (1900–1985 📰): St. Louis y Long Beach ✅.
@@ -34,12 +33,12 @@
 - **Norman Collins, «Sailor Jerry»** (1911–1973): Honolulu; maestro de Hardy ✅. Un artículo de Hardy (1982) ayudó a fijar su fama ⚠️. La fusión japonesa, los colores nuevos y la esterilización son atribuciones del entorno de la marca ⚠️≠.
 - **Don Ed Hardy** (n. 1945): editor del archivo clásico ✅ y parte interesada: licenció el arte de Collins con Mike Malone ✅.
 
-**Escuelas emparentadas.** Copenhague: el cuaderno de W. Christiansen (siglo XIX) mezcla emblemas daneses y estadounidenses ✅; en los años 30, las láminas de Holger Jürgens repiten el repertorio ✅📏. Hamburgo: Christian Warlich (1891–1964), tabernero y tatuador ⚠️. Gales: Jessie Knight, con estudio desde 1927 ✅.
+**Escuelas emparentadas.** Copenhague: el cuaderno de W. Christiansen (siglo XIX) mezcla emblemas daneses y estadounidenses ✅; en los 30, las láminas de Holger Jürgens repiten el repertorio ✅📏. Hamburgo: Christian Warlich (1891–1964), tabernero y tatuador ⚠️. Gales: Jessie Knight, estudio desde 1927 ✅.
 
 ## 2. PRINCIPIOS TÉCNICOS
-- **Línea:** contorno negro, marcado y grueso en la versión actual ✅; grosor bastante uniforme ⚠️; cierra las formas 🛠. El flash antiguo puede ser más fino: Lodder lo ve al comparar a Dietzel (c. 1916) con Hardy (1990) ⚠️.
+- **Línea:** contorno negro, marcado y grueso en la versión actual ✅; grosor bastante uniforme ⚠️; cierra las formas 🛠. Sin él, la pieza no aguanta, escribe McCabe (1994) ⚠️. El flash antiguo puede ser más fino: Lodder lo ve al comparar a Dietzel (c. 1916) con Hardy (1990) ⚠️.
 - **Color:** plano y en bloque ✅; a capa completa, con transiciones admitidas 🛠. Cuatro o cinco colores ✅; Osterud nombra verde, amarillo, rojo y azul ⚠️. Antes de la máquina dominaban azul y rojo ⚠️. Pigmentos documentados: negro, rojo, verde, amarillo y marrón ✅. Se imita el aspecto, no la química.
-- **Sombreado:** en negro ✅. Osterud lo ve escaso; McDade, denso ⚠️≠. El látigo (*whip shading*) es recurso, no norma ✅.
+- **Sombreado:** en negro ✅ y cargado, según DeMello, McDade y St. Clair ✅≠; Osterud ve poco. El látigo (*whip shading*) es recurso, no norma ✅.
 - **Composición:** motivo único y frontal 🛠. También hay espaldas completas ✅. Orden de trabajo: contorno, negro y sombra, color ✅.
 - **Motivos:** golondrina, ancla, estrella náutica, barco, águila, bandera, *pin-up*, rosa, corazón, calavera, pantera, serpiente, daga y «HOLD FAST» ✅. Mar, patria y amor, ejes desde el XIX ✅. Dragones y geishas, de origen japonés ✅. La golondrina de las 5.000 millas o el cerdo y el gallo contra el ahogamiento son tradición oral: no prueban intención ✅. Hay caricaturas raciales 📏: se estudian, no se reproducen.
 
@@ -64,7 +63,7 @@
 - **Negro, en esta muestra:** mediana del 9 al 13 % según la mano; media, 10,5 (intervalo, 8,7–12,4). La mitad de los diseños queda entre el 6 y el 14 %. Dos manos son danesas; una, en tela, con otro umbral. Rango provisional 📏.
 - **Contorno en papel, dos manos:** 0,42 y 0,57 mm 📏.
 - **Reparto de taller:** un tercio negro, un tercio color, un tercio piel 🛠; el papel medido da menos negro 📏.
-- **Agujas para línea:** de 3 a 15, en redondo ✅. Taller: contorno 7RL–14RL, detalle 3RL–5RL 🛠. Sombra y relleno: magnum ✅, sin cifra.
+- **Agujas para línea:** de 3 a 15, en redondo ✅; normalmente cinco o más en este estilo, según DeMello ⚠️. Taller: contorno 7RL–14RL, detalle 3RL–5RL 🛠. Sombra y relleno: magnum ✅, sin cifra.
 - **Calibre:** #12 (0,35 mm), el más usado; #10 (0,30 mm), para línea ⚠️.
 - **Separación entre líneas:** 1,5 mm o más, sin medir ⚠️.
 
@@ -93,7 +92,7 @@
 - **El estilo no tiene dueño;** cada pieza se comprueba. La tabla de B. King (1914; SAAM 1998.84.22) es de dominio público ✅. No es asesoramiento legal.
 
 ## 7. VACÍOS DE INVESTIGACIÓN
-1. Primer uso de «traditional» u «old school» como nombre del estilo.
+1. Primer uso de «traditional» como nombre del estilo. «Old school» consta en 1980; puede haber uno anterior.
 2. Lodder (2024), Dye (1989), Parry (1933) y Morgan (1912): sin leer; citados por otros.
 3. Innovaciones de Collins: solo fuentes de su entorno.
 4. Derechos del flash de Collins; marcas en la UE.
@@ -126,7 +125,7 @@ La hoja de Berlín lleva al dorso, a lápiz, los pasos del tatuaje: rasurar, moj
 - **Cuaderno de Winterthur:** 1853–1860 según la ficha en línea; c. 1865 según Schonberger.
 - **Hildebrandt:** aprendió en la Armada en los años 1840 (reseña de Lodder); llegó a Boston en 1846 (Schonberger).
 - **Alberts y el flash:** la New-York Historical Society le atribuye haberlo desarrollado; el Tattoo Archive lo trata como leyenda y recoge que Bert Grimm decía que compró los diseños de Charlie Western.
-- **Cantidad de sombra:** «not a lot of shading» (Osterud); «heavy block/whip shading» (McDade).
+- **Cantidad de sombra:** «not a lot of shading» (Osterud); «heavy block/whip shading» (McDade); cargada también en DeMello, por Brugnoni, y en lo que le enseñaron a St. Clair. Una voz habla de cuánta hay; las otras, de lo cargada que va.
 - **Hepatitis B en Nueva York:** en 1997 el ayuntamiento reconoció que no constaba ningún caso transmitido por tatuaje desde la prohibición; Cohen recoge otras hipótesis.
 
 ### Hasta cuándo, como máximo, protege España a estos autores
@@ -199,7 +198,7 @@ Tras el enlace: clase (A documento, academia o museo; B medio de calidad ajeno a
 
 **Prensa y audiovisual**
 
-- Osterud, A. K. (entrevistada). (2026, 31 de julio). How Milwaukee changed tattoo history [episodio y transcripción]. En The Look Back. PBS Wisconsin. [enlace](https://mmingest.pbswi.wisc.edu/Education/6TLB0401.web.txt) · B · parcial
+- Osterud, A. K. (entrevistada). (2026, 31 de julio). How Milwaukee changed tattoo history [episodio y transcripción]. En The Look Back. PBS Wisconsin. [enlace](https://pbswisconsin.org/watch/the-look-back/how-milwaukee-changed-tattoo-history-etgalo/) · B · parcial
 - Strini, T. (2013, 20 de julio). Tattoo art history at the Milwaukee Art Museum. Urban Milwaukee. [enlace](https://urbanmilwaukee.com/2013/07/20/tattoo-art-history-at-the-milwaukee-art-museum/) · B · parcial
 - Miller, R. N. (2018, 24 de julio). Tattoos and taboos: New CJM exhibit features famed Jewish body artist. J. The Jewish News of Northern California. [enlace](https://www.jweekly.com/2018/07/24/tattoos-and-taboos-new-cjm-exhibit-features-famed-jewish-body-artist/) · B · extracto
 - Who was St. Louis’ first professional tattoo artist? (2021, 11 de enero). St. Louis Magazine. [enlace](https://www.stlmag.com/history/st-louis-sage/who-was-st-louis%E2%80%99-first-professional-tattoo-artist/) · B · parcial
@@ -245,6 +244,14 @@ Tras el enlace: clase (A documento, academia o museo; B medio de calidad ajeno a
 - Belgum, D. (2011, 27 de abril). Iconix acquires majority of Ed Hardy license. California Apparel News. [enlace](https://www.apparelnews.net/news/2011/apr/27/iconix-acquires-majority-of-ed-hardy-license/) · B · extracto
 
 **Revistas y libros añadidos en la 2.2.0**
-- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [P]
-- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [P]
-- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
+- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. [enlace](https://archive.org/details/los-angeles-98) · C · parcial
+- Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive]. [enlace](https://archive.org/details/tattoo-2001-07) · C · parcial
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. [enlace](https://archive.org/details/International_Tattoo_Art_2011-02) · C · parcial
+- Teshima-Miller, L. (1995, 18 de mayo; texto revisado el 25 de marzo). rec.arts.bodyart: Tattoo FAQ part 4/9: Conventions [Mensaje en un foro de Usenet]. [enlace](https://groups.google.com/g/rec.answers/c/Kgxo1OsrdOM) · C · parcial
+- Tattoo Tour. (1994, 6 de agosto). [Convocatoria de la convención de San Diego, del 6 al 9 de octubre de 1994]. Mensaje en rec.arts.bodyart. [enlace](https://groups.google.com/g/rec.arts.bodyart/c/fLms-YspEIU) · C · parcial
+- Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com). [enlace](http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf) · A · parcial
+- Mahony, A. M. (1992). The art of tattooing and its social relevance [Trabajo de fin de grado, National College of Art and Design, Dublín]. [enlace](https://thesis.ncad.ie/T1212_The%20Art%20of%20Tattooing%20and%20Its%20social%20relevance%20_NC00204544.pdf) · B · parcial
+- Govenar, A., y Lane, B. (Directores). (1981). Stoney Knows How [Documental, 29 min]. Documentary Arts. Transcripción y ficha en Folkstreams. [enlace](https://www.folkstreams.net/contexts/stoney-knows-how-transcript) · B · parcial
+- Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University]. [enlace](https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/CSGS/DLitt/2016/Brugnoni/openaccess/TBrugnoni.pdf) · A · parcial
+- McCabe, M. (1994). Flash and flashbacks: The enduring art of tattoo. Folk Art, 19(2), 34–41. American Folk Art Museum. [enlace](https://issuu.com/american_folk_art_museum/docs/folkart_19_2_sum1994/42) · B · extracto
+- Folkstreams. (s. f.). Stoney Knows How: About the film [Ficha de la película]. [enlace](https://folkstreams.net/films/stoney-knows-how) · B · parcial

@@ -1,5 +1,5 @@
 {
- "version": "2.2.0",
+ "version": "2.3.0",
  "fecha": "2026-12-25",
  "nota": "Recuento propio 📏 de once listas publicadas. Estar en una lista prueba que el nombre circula, no que sea un estilo coherente. A qué clase pertenece cada nombre es criterio del canon 🛠.",
  "listas": [
@@ -766,7 +766,7 @@
      "ficha": "chicano"
     }
    ],
-   "nota": "Es una forma de usar la tinta. En el chicano tiene historia propia. En revistas de los 80 se la llama también blackwork."
+   "nota": "Es una forma de usar la tinta. En el chicano tiene historia propia. En los 80, la revista Tattoo llama «blackwork» al trabajo sin color."
   },
   {
    "nombre": "Microrrealismo",
@@ -1300,12 +1300,25 @@
  ],
  "desde_cuando": [
   {
+   "ficha": "tradicional-americano",
+   "nombre": "Tradicional americano",
+   "visible": "1980 o antes",
+   "inicio": 1980,
+   "donde": "«Old school», en el documental Stoney Knows How (1981): en el rótulo de Stoney St. Clair y en boca de Ed Hardy",
+   "sentido": "La manera de los veteranos. «International folk style», de Arnold Rubin, 1988; «Traditional Flash», en un seminario, 1994",
+   "af": [
+    "tradicional-americano/af/087",
+    "tradicional-americano/af/086",
+    "tradicional-americano/af/085"
+   ]
+  },
+  {
    "ficha": "fine-line",
    "nombre": "Fine Line",
    "visible": "1986",
    "inicio": 1986,
    "donde": "Anuncios en la revista Tattoo",
-   "sentido": "Aguja única, de cárcel. Para la pieza pequeña de hoy, febrero de 2014",
+   "sentido": "Lo ofrecen estudios comerciales. Para la pieza pequeña de hoy, febrero de 2014",
    "af": [
     "fine-line/af/079",
     "fine-line/af/007"
@@ -1317,10 +1330,11 @@
    "visible": "1986",
    "inicio": 1986,
    "donde": "Artículo en Tattoo",
-   "sentido": "Negro y gris de cárcel. En su sentido de hoy, va aparte desde 2002",
+   "sentido": "Trabajo sin color, a menudo de aguja única. Junto a «tribal», julio de 2000; definido en su sentido de hoy, 2009",
    "af": [
     "blackwork/af/066",
-    "blackwork/af/069"
+    "blackwork/af/083",
+    "blackwork/af/002"
    ]
   },
   {
@@ -1329,7 +1343,7 @@
    "visible": "1986",
    "inicio": 1986,
    "donde": "Anuncios de «realistic portraits» en Tattoo",
-   "sentido": "Retrato. Como categoría de concurso, 1997",
+   "sentido": "Retrato. Como premio de concurso, 1994",
    "af": [
     "realismo/af/069",
     "realismo/af/071"
@@ -1344,17 +1358,6 @@
    "sentido": "El de hoy",
    "af": [
     "chicano/af/001"
-   ]
-  },
-  {
-   "ficha": "tradicional-americano",
-   "nombre": "Tradicional americano",
-   "visible": "1989",
-   "inicio": 1989,
-   "donde": "«Old-school», en una entrevista a Ed Hardy",
-   "sentido": "El tatuador, no el estilo",
-   "af": [
-    "tradicional-americano/af/002"
    ]
   },
   {
@@ -1373,7 +1376,7 @@
    "nombre": "New School",
    "visible": "1997",
    "inicio": 1997,
-   "donde": "Glosario de The Body Art Book (Miller)",
+   "donde": "Glosario de The Body Art Book (Miller), leído en la tirada de 1999",
    "sentido": "Mezcla de estilos y color sin límite",
    "af": [
     "new-school/af/003"
@@ -1402,25 +1405,26 @@
    ]
   },
   {
+   "ficha": "neotradicional",
+   "nombre": "Neotradicional",
+   "visible": "mayo de 2002",
+   "inicio": 2002,
+   "donde": "International Tattoo Art",
+   "sentido": "Tatuaje de Nueva Zelanda. En su sentido de hoy, diciembre de 2008, en Prick",
+   "af": [
+    "neotradicional/af/077",
+    "neotradicional/af/002"
+   ]
+  },
+  {
    "ficha": "ilustrativo",
    "nombre": "Ilustrativo",
    "visible": "diciembre de 2007",
    "inicio": 2007,
    "donde": "Prick",
-   "sentido": "El de hoy",
+   "sentido": "Un adjetivo: «bold and illustrative»",
    "af": [
     "ilustrativo/af/002"
-   ]
-  },
-  {
-   "ficha": "neotradicional",
-   "nombre": "Neotradicional",
-   "visible": "diciembre de 2008",
-   "inicio": 2008,
-   "donde": "Un estudio de Nashville, en Prick",
-   "sentido": "El de hoy",
-   "af": [
-    "neotradicional/af/002"
    ]
   },
   {
@@ -1440,9 +1444,10 @@
    "visible": "junio de 2010",
    "inicio": 2010,
    "donde": "Un blog personal",
-   "sentido": "El de hoy",
+   "sentido": "El de hoy. En 1994, un foro ya ve algo «watercolor-like» en Kari Barba",
    "af": [
-    "acuarela/af/002"
+    "acuarela/af/002",
+    "acuarela/af/069"
    ]
   },
   {
@@ -1472,18 +1477,27 @@
  "cambios_de_sentido": [
   {
    "nombre": "Blackwork",
-   "texto": "En 1986 y 1988, la revista Tattoo llama así al negro y gris de cárcel, con aguja única y aire realista. En 1998 vale para las dos cosas. En 2002, International Tattoo Art ya lo nombra aparte del black and gray. En 2012, Skin Deep explica que lo dice en lugar de «tribal».",
+   "texto": "De 1986 a 1989, la revista Tattoo llama así al trabajo sin color, a menudo de aguja única; un artículo de 1986 lo liga a la cárcel. En los 90 muchas veces solo dice que no hay color, sea cual sea el estilo. En julio de 2000, la lista de tatuadores de un foro lo junta dos veces con «tribal»; una de esas reseñas lleva fecha de agosto de 1993, sin confirmar. En 2001 y 2002, dos revistas lo nombran aparte del neotribal y del black and gray, sin definirlo. La primera definición leída en su sentido de hoy es de 2009. El cambio no fue limpio: en 2011, el glosario de The Tattoo Bible aún lo define como negro y gris. En 2012, Skin Deep explica que lo dice en lugar de «tribal».",
    "af": [
     "blackwork/af/066",
-    "blackwork/af/067",
+    "blackwork/af/076",
+    "blackwork/af/080",
+    "blackwork/af/081",
+    "blackwork/af/085",
+    "blackwork/af/082",
+    "blackwork/af/083",
+    "blackwork/af/084",
     "blackwork/af/068",
+    "blackwork/af/077",
     "blackwork/af/069",
+    "blackwork/af/002",
+    "blackwork/af/078",
     "blackwork/af/070"
    ]
   },
   {
    "nombre": "Fine line",
-   "texto": "En los 80 es la aguja única que sale de la cárcel. Desde 2014, en lo leído, es la pieza pequeña y limpia que se ve en Instagram.",
+   "texto": "En los 80 lo anuncian estudios comerciales, y las fuentes lo hacen venir de la aguja única de cárcel. Desde 2014, en lo leído, es la pieza pequeña y limpia que se ve en Instagram.",
    "af": [
     "fine-line/af/079",
     "fine-line/af/007"
@@ -1491,7 +1505,7 @@
   },
   {
    "nombre": "Tribal",
-   "texto": "En los 90 nombra casi todo lo negro y grueso. Ya en 1998 un concurso de Bruselas prefiere decir «ornamental», y en 2012 Skin Deep prefiere «blackwork».",
+   "texto": "En los 90 es una de las grandes modas. Ya en 1998 un concurso de Bruselas prefiere decir «ornamental», y en 2012 Skin Deep prefiere «blackwork».",
    "af": [
     "blackwork/af/071",
     "ornamental-mandala/af/002",
@@ -1500,6 +1514,12 @@
   }
  ],
  "concursos": [
+  {
+   "anio": "1994",
+   "concurso": "Tattoo Tour, San Diego",
+   "categorias_de_estilo": "Black and Grey, Tribal, Realistic, Portrait",
+   "fuente": "Convocatoria en un foro, agosto de 1994"
+  },
   {
    "anio": "1997",
    "concurso": "Inkslinger's Ball, Los Ángeles",
@@ -1516,7 +1536,13 @@
    "anio": "1998",
    "concurso": "National Tattoo Association, Los Ángeles",
    "categorias_de_estilo": "Nostalgic, Realistic",
-   "fuente": "Tattoo, suplemento de 1998"
+   "fuente": "Tattoo, suplemento de 1998 (un título, ilegible)"
+  },
+  {
+   "anio": "1998",
+   "concurso": "Am-Jam, Schenectady (Nueva York)",
+   "categorias_de_estilo": "Realistic",
+   "fuente": "Skin & Ink, julio de 1998"
   },
   {
    "anio": "1998",
@@ -1537,7 +1563,7 @@
    "fuente": "Tattoo, mayo de 2003"
   },
   {
-   "anio": "2010",
+   "anio": "2009",
    "concurso": "San José, California",
    "categorias_de_estilo": "New School, Japanese",
    "fuente": "Skin Deep, julio de 2010 (solo los del domingo)"

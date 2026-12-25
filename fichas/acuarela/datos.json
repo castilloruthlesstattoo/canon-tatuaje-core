@@ -8,7 +8,7 @@
  ],
  "clase": "estilo",
  "familia": "pictorica",
- "version_ficha": "v5",
+ "version_ficha": "v6",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "historia": "Medio",
@@ -62,12 +62,30 @@
  },
  "cronologia": [
   {
+   "visible": "mayo de 1981",
+   "inicio": 1981,
+   "fin": 1981,
+   "hecho": "Artforum describe el tatuaje de Jamie Summers: tonos pastel fundidos, sin línea que los encierre (leído en extracto).",
+   "af": [
+    "acuarela/af/070"
+   ]
+  },
+  {
    "visible": "1984",
    "inicio": 1984,
    "fin": 1984,
    "hecho": "Kari Barba hace su primer retrato realista en color; colegas sostienen que su color detallado no aguantará.",
    "af": [
     "acuarela/af/013"
+   ]
+  },
+  {
+   "visible": "enero de 1994",
+   "inicio": 1994,
+   "fin": 1994,
+   "hecho": "Un foro ve en Kari Barba «a watercolor-like quality».",
+   "af": [
+    "acuarela/af/069"
    ]
   },
   {
@@ -658,7 +676,7 @@
  },
  "vacios": [
   "No se sabe quién aplicó primero la palabra «acuarela» al tatuaje ni si hay usos anteriores a junio de 2010.",
-  "No se ha localizado un tatuaje pictórico sin contorno con fecha anterior a 2008. Pista sin abrir: «Tattoo: The State of the Art», en Artforum.",
+  "El color tatuado sin contorno consta en 1981, con Jamie Summers, solo por un extracto de Artforum: falta leer el artículo entero y ver fotos con fecha.",
   "No consta en lo leído si Amanda Wachob acepta o rechaza la etiqueta.",
   "No se ha localizado ningún estudio académico dedicado al estilo.",
   "No se ha localizado ningún estudio que compare cómo envejecen piezas con y sin contorno, ni sobre tonos pastel.",
@@ -1196,6 +1214,54 @@
    "idioma": "en",
    "url": "https://archive.org/details/Total_Tattoo_December_2015_UK",
    "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1994-lista",
+   "apa": "Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet].",
+   "anio": 1994,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:tucker-1981",
+   "apa": "Tucker, M. (1981, mayo). Tattoo: The state of the art. Artforum, 19(9), 42–47.",
+   "anio": 1981,
+   "clase": "B",
+   "motivo_clase": "revista de arte de referencia; la autora fundó el New Museum",
+   "grupo": "tucker",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.artforum.com/features/tattoo-the-state-of-the-art-214046/",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:mccabe-1994",
+   "apa": "McCabe, M. (1994). Flash and flashbacks: The enduring art of tattoo. Folk Art, 19(2), 34–41. American Folk Art Museum.",
+   "anio": 1994,
+   "clase": "B",
+   "motivo_clase": "revista de un museo; el autor firma como antropólogo cultural que estudia el tatuaje de Nueva York",
+   "grupo": "mccabe",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://issuu.com/american_folk_art_museum/docs/folkart_19_2_sum1994/42",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:sfchronicle-2024",
+   "apa": "San Francisco Chronicle. (2024, noviembre). Ed Hardy’s S.F. tattoo shop changed the industry forever.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "prensa generalista",
+   "grupo": "sfchronicle",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.sfchronicle.com/entertainment/article/ed-hardy-sf-tattoo-shop-closure-19811662.php",
+   "acceso": "2026-12-25"
   }
  ],
  "afirmaciones": [
@@ -1227,7 +1293,7 @@
    "id": "acuarela/af/002",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "El uso más antiguo localizado de «watercolor» para el tatuaje es del 21 de junio de 2010: un blog personal habla de las «abstract watercolor strokes» de Amanda Wachob.",
+   "texto": "El uso más antiguo localizado de «watercolor» para este estilo es del 21 de junio de 2010: un blog personal habla de las «abstract watercolor strokes» de Amanda Wachob.",
    "origen": "publicada",
    "citas": [
     {
@@ -1380,7 +1446,7 @@
    "id": "acuarela/af/009",
    "seccion": "historia",
    "tipo": "hecho",
-   "texto": "El auge del tatuaje acuarela va de 2010 a 2015: Business Insider lo situaba en 2015 en los cinco años anteriores, y un tatuador decía ese diciembre en Total Tattoo que todo el mundo lo hacía.",
+   "texto": "El tatuaje acuarela despega hacia 2010 y en 2015 seguía muy pedido: Business Insider situaba ese año su auge en los cinco anteriores, y un tatuador decía en diciembre, en Total Tattoo, que todo el mundo lo hacía, aunque ya veía bajar la moda.",
    "origen": "publicada",
    "citas": [
     {
@@ -2578,7 +2644,7 @@
    "id": "acuarela/af/068",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "En diciembre de 2015, el tatuador Lehel decía en Total Tattoo que la moda de la acuarela ya bajaba y que en dos años podía desaparecer. En 2025 seguía siendo categoría de concurso en Orlando.",
+   "texto": "En diciembre de 2015, el tatuador Lehel decía en Total Tattoo que la moda de la acuarela ya bajaba y que en dos años podía desaparecer.",
    "origen": "publicada",
    "citas": [
     {
@@ -2586,6 +2652,70 @@
      "rol": "apoya",
      "lectura": "parcial",
      "localizador": "p. 17"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/069",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En enero de 1994, la lista de tatuadores del foro rec.arts.bodyart ve en el estilo de Kari Barba, de Anaheim (California), «a watercolor-like quality». Es una comparación, no el nombre de un estilo.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entrada de Anaheim"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/070",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "En mayo de 1981, Marcia Tucker cuenta en Artforum que Jamie Summers, que expone en galerías de Nueva York, funde en la piel tonos suaves, a menudo pastel, sin encerrarlos en líneas. Es lo más antiguo leído de color tatuado sin contorno.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:tucker-1981",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "pasaje sobre la técnica de Summers, leído en extracto el 25-12-2026: «tones into areas of skin without enclosing them in linear patterns»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/071",
+   "seccion": "tecnica",
+   "tipo": "atribucion",
+   "texto": "La advertencia es anterior al nombre: en 1994, el antropólogo Michael McCabe escribe en la revista del American Folk Art Museum que, sin un contorno macizo, un tatuaje no aguanta y el color pierde contraste.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:mccabe-1994",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "p. 40, leído en extracto el 25-12-2026: «Without a solid outline, a tattoo will not hold up technically»"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "acuarela/af/072",
+   "seccion": "historia",
+   "tipo": "hecho",
+   "texto": "El San Francisco Chronicle (2024) nombra a Jamie «Sommers» entre los primeros tatuadores de Tattoo City, el estudio que Ed Hardy abrió en San Francisco en septiembre de 1977. Probablemente es Jamie Summers; falta una fuente que una los dos nombres.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:sfchronicle-2024",
+     "rol": "apoya",
+     "lectura": "extracto",
+     "localizador": "párrafo sobre los primeros tatuadores de Tattoo City, leído en extracto el 25-12-2026"
     }
    ],
    "marca_ficha": "⚠️"

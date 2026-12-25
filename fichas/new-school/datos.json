@@ -8,7 +8,7 @@
  ],
  "clase": "estilo",
  "familia": "tradicional",
- "version_ficha": "v5",
+ "version_ficha": "v6",
  "fecha": "2026-12-25",
  "nivel_verificacion": {
   "etiqueta": "Medio-bajo",
@@ -1188,7 +1188,7 @@
   },
   {
    "id": "src:skin-deep-2010-07",
-   "apa": "Skin Deep. (2010, julio). [Crónica de la convención de San José, California]. Skin Deep, (186). [Copia digital en Internet Archive].",
+   "apa": "Skin Deep. (2010, julio). [Crónica de la convención de San José, California, de octubre de 2009]. Skin Deep, (186). [Copia digital en Internet Archive].",
    "anio": 2010,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -1203,7 +1203,7 @@
    "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
    "anio": 2011,
    "clase": "C",
-   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "motivo_clase": "director de una revista del sector; recuerdos escritos en 2011, que él mismo da por falibles",
    "grupo": "rev-ita",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -1220,6 +1220,42 @@
    "tipo": "prensa_sector",
    "idioma": "en",
    "url": "https://archive.org/details/The_Tattoo_Bible_2011-08S370",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1994-lista",
+   "apa": "Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet].",
+   "anio": 1994,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-1995-convenciones",
+   "apa": "Teshima-Miller, L. (1995, 18 de mayo; texto revisado el 25 de marzo). rec.arts.bodyart: Tattoo FAQ part 4/9: Conventions [Mensaje en un foro de Usenet].",
+   "anio": 1995,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.answers/c/Kgxo1OsrdOM",
+   "acceso": "2026-12-25"
+  },
+  {
+   "id": "src:rab-2000-lista",
+   "apa": "Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas].",
+   "anio": 2000,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados, con reseñas de clientes fechadas",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA",
    "acceso": "2026-12-25"
   }
  ],
@@ -1283,7 +1319,7 @@
    "id": "new-school/af/003",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "The Body Art Book, de Jean-Chris Miller (1997), es el libro más antiguo leído que explica la etiqueta: el new school junta otros estilos, estira las posibilidades del pigmento y supone una revolución «not only in style».",
+   "texto": "The Body Art Book, de Jean-Chris Miller (1997, leído en la tirada de 1999), es el libro más antiguo leído que explica la etiqueta: el new school junta otros estilos, estira las posibilidades del pigmento y supone una revolución «not only in style».",
    "origen": "publicada",
    "citas": [
     {
@@ -2808,7 +2844,7 @@
    "id": "new-school/af/071",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "La convención de San José (California) de 2010 tenía un concurso de «best new school».",
+   "texto": "La convención de San José (California) de octubre de 2009, contada por Skin Deep en julio de 2010, tenía un concurso de «best new school».",
    "origen": "publicada",
    "citas": [
     {
@@ -2824,7 +2860,7 @@
    "id": "new-school/af/072",
    "seccion": "historia",
    "tipo": "atribucion",
-   "texto": "La guía The Tattoo Bible (2011) sitúa el desarrollo del new school a finales de los 80 y principios de los 90, y pone a Adrian Lee, de San José (California), como su mejor exponente.",
+   "texto": "La guía The Tattoo Bible (2011) sitúa el desarrollo del new school a finales de los 80 y principios de los 90, y da a Adrian Lee, de San José (California), como quizá su mejor exponente. Usa el nombre también como cajón para lo que no cabe en otras categorías.",
    "origen": "publicada",
    "citas": [
     {
@@ -2840,10 +2876,60 @@
    "id": "new-school/af/073",
    "seccion": "etiqueta",
    "tipo": "hecho",
-   "texto": "En revistas de tatuaje en inglés, «new school» o «new skool» no sale en los 5 números leídos de 1986 a 1989; sí en 3 de 11 de 1997 a 2005, en 69 de 128 de 2010 a 2012 y en 11 de 15 de 2013 a 2016.",
+   "texto": "En revistas de tatuaje en inglés, «new school» o «new skool» no sale en los 5 números leídos de 1986 a 1989; sí en 3 de 11 de 1997 a 2005, en 4 de 10 de 2007 a 2009, en 69 de 128 de 2010 a 2012 y en 10 de 14 de 2013 a 2016.",
    "origen": "medicion_propia",
    "citas": [],
    "marca_ficha": "📏"
+  },
+  {
+   "id": "new-school/af/074",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "«New school» no aparece en el foro rec.arts.bodyart ni en la lista de tatuadores de enero de 1994, ni en la de julio de 2000, ni entre los ejemplos de premios que daba en 1995.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, completa"
+    },
+    {
+     "fuente": "src:rab-1995-convenciones",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "apartado sobre los concursos"
+    },
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista completa"
+    }
+   ],
+   "marca_ficha": "⚠️"
+  },
+  {
+   "id": "new-school/af/075",
+   "seccion": "etiqueta",
+   "tipo": "hecho",
+   "texto": "El foro habla de grafiti sin decir «new school»: «graffiti art» de un tatuador de San Diego, en enero de 1994, y «graffiti style» de la mayor parte del portafolio de otro de Seattle, en una reseña de abril de 1998.",
+   "origen": "publicada",
+   "citas": [
+    {
+     "fuente": "src:rab-2000-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "entrada de Seattle, reseña fechada en 4/98"
+    },
+    {
+     "fuente": "src:rab-1994-lista",
+     "rol": "apoya",
+     "lectura": "parcial",
+     "localizador": "lista de tatuadores, entrada de San Diego"
+    }
+   ],
+   "marca_ficha": "⚠️"
   }
  ]
 }

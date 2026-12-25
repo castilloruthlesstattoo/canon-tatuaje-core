@@ -1,6 +1,6 @@
 # BIOMECÁNICO Y BIO-ORGÁNICO (Biomechanical / Bio-organic)
 
-**Estado:** aprobada por delegación · **Versión:** v5 · 2026-12-25
+**Estado:** aprobada por delegación · **Versión:** v6 · 2026-12-25
 **Nivel de verificación:** historia, medio · maestros, bajo · técnica, bajo (casi todo del sector) · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -179,8 +179,9 @@ Clase A, B o C según la especificación. Lectura: **parcial** = se vieron pasaj
 - Vale, V., y Juno, A. (Eds.). (1989). *Modern primitives*. RE/Search. P. 152. [B · catálogo]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
-- Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [P]
-- Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2003-05 [P]
-- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
-- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]
+- Van Boeckel, R. (1998, julio). Deep inside the Belgian tattoo scene. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [C · parcial]
+- Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [C · parcial]
+- Michaels, G. (2003, mayo). [Crónica de The Round Up, Dallas]. Tattoo, 51. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2003-05 [C · parcial]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [C · parcial]
+- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [C · parcial]
+- Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas]. https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA [C · parcial]

@@ -1,7 +1,7 @@
 # CYBER SIGILISM (Cybersigilism)
 
 **Estado:** aprobada por delegación
-**Versión:** v5 · 2026-12-25 · **Próxima revisión:** diciembre de 2027
+**Versión:** v6 · 2026-12-25 · **Próxima revisión:** diciembre de 2027
 **Nivel de verificación:** nombre, medio · historia, medio-bajo · referentes, bajo · rasgos visuales, medio · técnica y números, bajo · ley, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.

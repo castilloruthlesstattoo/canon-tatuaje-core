@@ -1,7 +1,7 @@
 # REALISMO (Realism)
 
 **Estado:** aprobada por delegación
-**Versión:** v4 · 2026-12-25
+**Versión:** v5 · 2026-12-25
 **Nivel de verificación:** nombre, medio-alto; historia, medio; maestros, medio; España, bajo; técnica, medio-bajo; variantes, bajo; leyes y sentencias, alto
 
 > ✅ dos fuentes independientes, una ajena al sector, u oficial; 📰 solo sector; ⚠️ una fuente; 🔎 pendiente; 🛠 taller; 📏 medición propia; ≠ discutido.
@@ -19,20 +19,20 @@
 
 ## 1. HISTORIA Y MAESTROS
 **El nombre**
-- «Realismo» y «realista» circulan en la academia como estilo o especialidad (Lodder, 2015; Jerrentrup, 2025) ✅.
+- «Realismo» y «realista» circulan en la academia como estilo (Lodder, 2015; Jerrentrup, 2025) ✅.
 - La prensa general escribe «black-and-gray realism» desde 2003 (*Metro Times*) ✅.
 - En el oficio, anuncios de 1986 ofrecen «realistic portraits» ⚠️. Quién acuñó el nombre: 🔎.
 
 **Antes del nombre**
 - **C. 1900.** Tatuadores británicos como Tom Riley copian en la piel cuadros conocidos ✅; en 1899 se habla de retratos de la reina ⚠️.
-- **1901.** Un tatuador copia en la piel la fotografía de un amigo del cliente por 3,50 dólares (*Washington Post*) ⚠️: lo más antiguo localizado con una foto de modelo.
+- **1901.** Un tatuador copia en la piel la fotografía de un amigo del cliente (*Washington Post*) ⚠️: lo más antiguo localizado con una foto de modelo.
 - **1938.** Betty Broadbent, artista de circo, posa con retratos tatuados de famosos, como Lindbergh ✅.
 
 **Del gris chicano al fotorrealismo**
-- **El negro y gris** viene de la aguja única de las cárceles de California, sin fecha probada. Hacia 1975, Good Time Charlie's Tattooland la lleva al estudio en East Los Angeles ✅ (ver Chicano). Las fuentes comparan su detalle con una fotografía ✅, y de ahí salen el retrato y el fotorrealismo ✅ (*Tattoo*, 1986; Martin, 2018).
+- **El negro y gris** viene de la aguja única de las cárceles de California, sin fecha probada. Hacia 1975, Good Time Charlie's Tattooland la lleva al estudio en East Los Angeles ✅ (ver Chicano). Las fuentes comparan su detalle con una fotografía ✅, y de ahí salen el retrato y el fotorrealismo en negro y gris ✅ (*Tattoo*, 1986; Martin, 2018).
 - **Sin inventor:** Sexton (2017) señala a Freddy Negrete ⚠️; Jack Rudy, al taller donde entró ⚠️.
 - **El color tiene otra raíz.** Kari Barba hizo su primer retrato realista en color en 1984 ⚠️. En Nikko Hurtado, *LA Weekly* (2017) ve el color de Filip Leu y Tin-Tin y el detalle de Tyrrell y Negrete ⚠️.
-- **Concursos:** de 1997 a 2001, «Portrait» y «Realistic» se premian aparte ✅; entre los ganadores, Renshaw y **Dawei Zhang** ⚠️.
+- **Concursos:** de 1994 a 2001, «Portrait» y «Realistic» se premian aparte 📰; entre los ganadores, Renshaw y **Dawei Zhang** ⚠️.
 
 **Maestros**
 - **Jack Rudy** (East Los Angeles): pionero del retrato de línea fina ✅.
@@ -137,7 +137,7 @@ Orientativos: no son límites.
 Entre corchetes, clase de la fuente (A, B o C) y nivel de lectura: P, pasajes literales; E, resumen. Ninguna se ha leído íntegra. Localizadores en `datos.json`.
 
 **Academia y documentos de época**
-- Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland]. https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf [P]
+- Martin, C. W. (2018). Tattooed lives: The indelible experience of meaning and identity in body art [Tesis doctoral, Memorial University of Newfoundland]. https://research.library.mun.ca/13443/1/Martin_ChrisWilliam_doctoral.pdf [A · P]
 - Brugnoni, T. (2016). Ink evolution: From freakish to fine art [Tesis doctoral (D.Litt.), Drew University]. https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/CSGS/DLitt/2016/Brugnoni/openaccess/TBrugnoni.pdf [A · P]
 - Eames, I. (2011, 29 de abril). How tattoos move with age. University College London. https://www.ucl.ac.uk/news/2011/apr/how-tattoos-move-age [B · P]
 - Fabiani, C. (2017). Betty Broadbent: "The lady who's different". The Graduate History Review, 6(1), 29-62. https://journals.uvic.ca/index.php/ghr/article/view/16551/7455 [A · P]
@@ -194,11 +194,14 @@ Entre corchetes, clase de la fuente (A, B o C) y nivel de lectura: P, pasajes li
 - Villain Arts. (2026). Tattoo contests [Lista de categorías; página modificada el 24-12-2026]. https://villainarts.com/tattoo-contests/ [C · P]
 
 **Revistas y libros añadidos en la 2.2.0**
-- Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
-- Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [P]
-- Tattoo. (1997). Inkslinger’s Ball [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/inkslingers-ball [P]
-- Tattoo. (1997). Frisco Ink [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/frisco-ink [P]
-- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [P]
-- Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [P]
-- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [P]
-- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [P]
+- Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [C · P]
+- Tattoo. (1986, verano). [Anuncios de estudios]. Tattoo, (5). [Copia digital en Internet Archive]. https://archive.org/details/tattoo_05_1986 [C · P]
+- Tattoo. (1997). Inkslinger’s Ball [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/inkslingers-ball [C · P]
+- Tattoo. (1997). Frisco Ink [Suplemento, con la lista de premios]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/frisco-ink [C · P]
+- Tattoo. (1998). Los Angeles ’98 [Suplemento sobre la convención de la National Tattoo Association]. Tattoo. [Copia digital en Internet Archive]. https://archive.org/details/los-angeles-98 [C · P]
+- Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive]. https://archive.org/details/skin_and_ink_1998.07 [C · P]
+- Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive]. https://archive.org/details/International_Tattoo_Art_2011-02 [C · P]
+- Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive]. https://archive.org/details/The_Tattoo_Bible_2011-08S370 [C · P]
+- Tattoo. (2001, julio). Sun Splash III [Crónica de la convención de San Juan de Puerto Rico, de enero de 2001, con la lista de premios]. Tattoo, (143), 32–38. [Copia digital en Internet Archive]. https://archive.org/details/tattoo-2001-07 [C · P]
+- Tattoo Tour. (1994, 6 de agosto). [Convocatoria de la convención de San Diego, del 6 al 9 de octubre de 1994]. Mensaje en rec.arts.bodyart. https://groups.google.com/g/rec.arts.bodyart/c/fLms-YspEIU [C · P]
+- Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas]. https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA [C · P]

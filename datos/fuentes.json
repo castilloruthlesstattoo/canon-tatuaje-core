@@ -1,5 +1,5 @@
 {
- "version": "2.2.0",
+ "version": "2.3.0",
  "fecha": "2026-12-25",
  "clases": {
   "A": "documento u objeto de época, ley, patente, registro, academia, catálogo de museo o archivo",
@@ -1085,22 +1085,6 @@
    ]
   },
   {
-   "id": "src:bound-2011",
-   "apa": "Bound By Ink. (2011). [Entrevista a un tatuador]. Bound By Ink, (6). [Copia digital en Internet Archive].",
-   "anio": 2011,
-   "clase": "C",
-   "motivo_clase": "revista del sector; documento de época",
-   "grupo": "rev-bound",
-   "tipo": "prensa_sector",
-   "idioma": "en",
-   "url": "https://archive.org/details/Bound_By_Ink_Issue_06_2011",
-   "acceso": "2026-12-25",
-   "lectura": "parcial",
-   "estilos": [
-    "ilustrativo"
-   ]
-  },
-  {
    "id": "src:bowker-sf",
    "apa": "Bowker, J. (Ed.). (s. f.). Om. En The concise Oxford dictionary of world religions. Oxford University Press (vía Encyclopedia.com).",
    "anio": null,
@@ -1161,6 +1145,7 @@
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
+    "tradicional-americano",
     "chicano",
     "fine-line",
     "realismo"
@@ -2536,6 +2521,22 @@
    ]
   },
   {
+   "id": "src:fabiani-2017-tesis",
+   "apa": "Fabiani, C. (2017). (Im)permanent body ink: The fluid meanings of tattoos, deviance, and normativity in twentieth-century American culture [Tesis de máster, University of Victoria].",
+   "anio": 2017,
+   "clase": "B",
+   "motivo_clase": "tesis de máster de historia, no doctoral",
+   "grupo": "fabiani",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://dspace.library.uvic.ca/bitstreams/878135f4-0cde-4b47-8ca3-e07a209ec7cf/download",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
+   ]
+  },
+  {
    "id": "src:famsf-2019",
    "apa": "Fine Arts Museums of San Francisco. (2019). The de Young announces first-ever museum retrospective of renowned tattoo icon Ed Hardy [nota de prensa].",
    "anio": 2019,
@@ -2693,6 +2694,22 @@
    "lectura": "parcial",
    "estilos": [
     "fine-line"
+   ]
+  },
+  {
+   "id": "src:folkstreams-stoney",
+   "apa": "Folkstreams. (s. f.). Stoney Knows How: About the film [Ficha de la película].",
+   "anio": null,
+   "clase": "B",
+   "motivo_clase": "archivo de cine etnográfico; ficha sin firma",
+   "grupo": "govenar",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "https://folkstreams.net/films/stoney-knows-how",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "tradicional-americano"
    ]
   },
   {
@@ -3863,7 +3880,8 @@
    "lectura": "parcial",
    "estilos": [
     "blackwork",
-    "chicano"
+    "chicano",
+    "neotradicional"
    ]
   },
   {
@@ -5034,6 +5052,22 @@
    ]
   },
   {
+   "id": "src:mahony-1992",
+   "apa": "Mahony, A. M. (1992). The art of tattooing and its social relevance [Trabajo de fin de grado, National College of Art and Design, Dublín].",
+   "anio": 1992,
+   "clase": "B",
+   "motivo_clase": "trabajo de fin de grado de una escuela de arte; documento de época",
+   "grupo": "mahony",
+   "tipo": "tesis",
+   "idioma": "en",
+   "url": "https://thesis.ncad.ie/T1212_The%20Art%20of%20Tattooing%20and%20Its%20social%20relevance%20_NC00204544.pdf",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "tradicional-americano"
+   ]
+  },
+  {
    "id": "src:mallick-2020",
    "apa": "Mallick, A. (2020). The custom of marking the body among the Santals of India. En S. T. Kloß (Ed.), Tattoo histories: Transcultural perspectives on the narratives, practices, and representations of tattooing (pp. 176–189). Routledge.",
    "anio": 2020,
@@ -5211,6 +5245,23 @@
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
+    "acuarela"
+   ]
+  },
+  {
+   "id": "src:mccabe-1994",
+   "apa": "McCabe, M. (1994). Flash and flashbacks: The enduring art of tattoo. Folk Art, 19(2), 34–41. American Folk Art Museum.",
+   "anio": 1994,
+   "clase": "B",
+   "motivo_clase": "revista de un museo; el autor firma como antropólogo cultural que estudia el tatuaje de Nueva York",
+   "grupo": "mccabe",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://issuu.com/american_folk_art_museum/docs/folkart_19_2_sum1994/42",
+   "acceso": "2026-12-25",
+   "lectura": "extracto",
+   "estilos": [
+    "tradicional-americano",
     "acuarela"
    ]
   },
@@ -6726,11 +6777,11 @@
    "apa": "Osterud, A. K. (entrevistada). (2026, 31 de julio). How Milwaukee changed tattoo history [episodio y transcripción]. En The Look Back. PBS Wisconsin.",
    "anio": 2026,
    "clase": "B",
-   "motivo_clase": "historiadora entrevistada en televisión pública; la transcripción no rotula a quien habla",
+   "motivo_clase": "historiadora entrevistada en televisión pública",
    "grupo": "osterud-pbs",
    "tipo": "documental",
    "idioma": "en",
-   "url": "https://mmingest.pbswi.wisc.edu/Education/6TLB0401.web.txt",
+   "url": "https://pbswisconsin.org/watch/the-look-back/how-milwaukee-changed-tattoo-history-etgalo/",
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
@@ -6856,7 +6907,7 @@
    "apa": "Pfouts, C. (2011, febrero). [Editorial]. International Tattoo Art, 4–6. [Copia digital en Internet Archive].",
    "anio": 2011,
    "clase": "C",
-   "motivo_clase": "director de una revista del sector, que recuerda los años 90",
+   "motivo_clase": "director de una revista del sector; recuerdos escritos en 2011, que él mismo da por falibles",
    "grupo": "rev-ita",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -6975,10 +7026,10 @@
   },
   {
    "id": "src:power-1986",
-   "apa": "Power, B. «Tattoo Bob». (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
+   "apa": "Tattoo Bob [Power Cell Productions]. (1986, verano). Blackwork, the warrior code & horimono. Tattoo, (5), 70–73. [Copia digital en Internet Archive].",
    "anio": 1986,
    "clase": "C",
-   "motivo_clase": "revista del sector; documento de época",
+   "motivo_clase": "revista del sector; documento de época. Lo firma un tatuador que se cuenta entre los maestros de lo que describe",
    "grupo": "rev-tattoo",
    "tipo": "prensa_sector",
    "idioma": "en",
@@ -7106,6 +7157,95 @@
    "lectura": "parcial",
    "estilos": [
     "tradicional-americano"
+   ]
+  },
+  {
+   "id": "src:rab-1992",
+   "apa": "Mensaje en rec.arts.bodyart. (1992, 18 de noviembre). [Foro de Usenet, conservado en un CD-ROM de la época].",
+   "anio": 1992,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-1992",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://discmaster.textfiles.com/view/28245/NN_1992_27.iso/spool/rec/arts/bodyart/3431",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
+   ]
+  },
+  {
+   "id": "src:rab-1994-lista",
+   "apa": "Teshima-Miller, L. (1994, 25 de enero; texto revisado el 23 de enero). rec.arts.bodyart FAQ part 5/10: Tattoo artist list [Mensaje en un foro de Usenet].",
+   "anio": 1994,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/xWpzcuKSzzU",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork",
+    "fine-line",
+    "ornamental-mandala",
+    "new-school",
+    "acuarela"
+   ]
+  },
+  {
+   "id": "src:rab-1994-tour",
+   "apa": "Tattoo Tour. (1994, 6 de agosto). [Convocatoria de la convención de San Diego, del 6 al 9 de octubre de 1994]. Mensaje en rec.arts.bodyart.",
+   "anio": 1994,
+   "clase": "C",
+   "motivo_clase": "convocatoria de la propia convención, reproducida en un foro",
+   "grupo": "tattoo-tour",
+   "tipo": "convencion",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/fLms-YspEIU",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "tradicional-americano",
+    "realismo"
+   ]
+  },
+  {
+   "id": "src:rab-1995-convenciones",
+   "apa": "Teshima-Miller, L. (1995, 18 de mayo; texto revisado el 25 de marzo). rec.arts.bodyart: Tattoo FAQ part 4/9: Conventions [Mensaje en un foro de Usenet].",
+   "anio": 1995,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados al tatuaje, con fecha",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.answers/c/Kgxo1OsrdOM",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "tradicional-americano",
+    "new-school"
+   ]
+  },
+  {
+   "id": "src:rab-2000-lista",
+   "apa": "Schwarz, S. (Mant.). (2000, 16 de julio; texto revisado el 3 de julio). rec.arts.bodyart: Tattoo FAQ part 5/9: Artist list [Mensaje en un foro de Usenet, con reseñas fechadas].",
+   "anio": 2000,
+   "clase": "C",
+   "motivo_clase": "documento de una comunidad de aficionados, con reseñas de clientes fechadas",
+   "grupo": "rab-faq",
+   "tipo": "guia_sector",
+   "idioma": "en",
+   "url": "https://groups.google.com/g/rec.arts.bodyart/c/q_oJwDm7FyA",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork",
+    "realismo",
+    "new-school",
+    "biomecanico"
    ]
   },
   {
@@ -7966,6 +8106,22 @@
    ]
   },
   {
+   "id": "src:sfchronicle-2024",
+   "apa": "San Francisco Chronicle. (2024, noviembre). Ed Hardy’s S.F. tattoo shop changed the industry forever.",
+   "anio": 2024,
+   "clase": "B",
+   "motivo_clase": "prensa generalista",
+   "grupo": "sfchronicle",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.sfchronicle.com/entertainment/article/ed-hardy-sf-tattoo-shop-closure-19811662.php",
+   "acceso": "2026-12-25",
+   "lectura": "extracto",
+   "estilos": [
+    "acuarela"
+   ]
+  },
+  {
    "id": "src:shcherbak-2022",
    "apa": "Shcherbak, E. (2022, 6 de julio; act. 24-03-2023). Sketch tattoo style. iNKPPL Tattoo Magazine.",
    "anio": 2022,
@@ -8079,7 +8235,7 @@
   },
   {
    "id": "src:skin-deep-2010-07",
-   "apa": "Skin Deep. (2010, julio). [Crónica de la convención de San José, California]. Skin Deep, (186). [Copia digital en Internet Archive].",
+   "apa": "Skin Deep. (2010, julio). [Crónica de la convención de San José, California, de octubre de 2009]. Skin Deep, (186). [Copia digital en Internet Archive].",
    "anio": 2010,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -8175,7 +8331,7 @@
   },
   {
    "id": "src:skin-ink-1998",
-   "apa": "Skin & Ink. (1998, julio). [Entrevista a Igor Mortis, de Hawái, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
+   "apa": "Skin & Ink. (1998, julio). [Reportaje sobre estudios de Hawái, con entrevista a Mike Malone, y noticias de concursos]. Skin & Ink. [Copia digital en Internet Archive].",
    "anio": 1998,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -8545,6 +8701,22 @@
    ]
   },
   {
+   "id": "src:stoney-1981",
+   "apa": "Govenar, A., y Lane, B. (Directores). (1981). Stoney Knows How [Documental, 29 min]. Documentary Arts. Transcripción y ficha en Folkstreams.",
+   "anio": 1981,
+   "clase": "B",
+   "motivo_clase": "documental etnográfico ajeno al sector; recoge a dos tatuadores en conversación",
+   "grupo": "govenar",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "https://www.folkstreams.net/contexts/stoney-knows-how-transcript",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "tradicional-americano"
+   ]
+  },
+  {
    "id": "src:street-2016",
    "apa": "Street, M. (2016, 28 de marzo). The newest tattoo trend is pretty intense. Complex.",
    "anio": 2016,
@@ -8670,6 +8842,7 @@
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
+    "blackwork",
     "fine-line",
     "realismo"
    ]
@@ -8684,6 +8857,38 @@
    "tipo": "prensa_sector",
    "idioma": "en",
    "url": "https://archive.org/details/tattoo_11_1988",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
+   ]
+  },
+  {
+   "id": "src:tattoo-1988-10",
+   "apa": "Tattoo. (1988, invierno). [Reportaje sobre la obra de Gene Bernardo]. Tattoo, (10), 61. [Copia digital en Internet Archive].",
+   "anio": 1988,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_10_1988",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
+   ]
+  },
+  {
+   "id": "src:tattoo-1989",
+   "apa": "Tattoo. (1989, verano). [Perfiles de tatuadores]. Tattoo, (14). [Copia digital en Internet Archive].",
+   "anio": 1989,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo_014_1989",
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
@@ -8742,7 +8947,7 @@
   },
   {
    "id": "src:tattoo-2001-dave",
-   "apa": "Tattoo. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, 61–63. [Copia digital en Internet Archive].",
+   "apa": "Flores, F. (2001, julio). Experience counts [Perfil de Tennessee Dave]. Tattoo, (143), 63–64. [Copia digital en Internet Archive].",
    "anio": 2001,
    "clase": "C",
    "motivo_clase": "revista del sector; documento de época",
@@ -8760,6 +8965,38 @@
    ]
   },
   {
+   "id": "src:tattoo-2001-laminas",
+   "apa": "Tattoo. (2001, julio). [Llamada para enviar láminas]. Tattoo, (143). [Copia digital en Internet Archive].",
+   "anio": 2001,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2001-07",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
+   ]
+  },
+  {
+   "id": "src:tattoo-2001-pr",
+   "apa": "Tattoo. (2001, julio). Sun Splash III [Crónica de la convención de San Juan de Puerto Rico, de enero de 2001, con la lista de premios]. Tattoo, (143), 32–38. [Copia digital en Internet Archive].",
+   "anio": 2001,
+   "clase": "C",
+   "motivo_clase": "revista del sector; documento de época",
+   "grupo": "rev-tattoo",
+   "tipo": "prensa_sector",
+   "idioma": "en",
+   "url": "https://archive.org/details/tattoo-2001-07",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "realismo"
+   ]
+  },
+  {
    "id": "src:tattoo-bible-2011",
    "apa": "Skin Deep. (2011, agosto). The tattoo bible [Guía de «schools», pp. 21–51]. [Copia digital en Internet Archive].",
    "anio": 2011,
@@ -8772,6 +9009,7 @@
    "acceso": "2026-12-25",
    "lectura": "parcial",
    "estilos": [
+    "blackwork",
     "neotradicional",
     "realismo",
     "new-school",
@@ -9784,6 +10022,22 @@
    ]
   },
   {
+   "id": "src:tucker-1981",
+   "apa": "Tucker, M. (1981, mayo). Tattoo: The state of the art. Artforum, 19(9), 42–47.",
+   "anio": 1981,
+   "clase": "B",
+   "motivo_clase": "revista de arte de referencia; la autora fundó el New Museum",
+   "grupo": "tucker",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "https://www.artforum.com/features/tattoo-the-state-of-the-art-214046/",
+   "acceso": "2026-12-25",
+   "lectura": "extracto",
+   "estilos": [
+    "acuarela"
+   ]
+  },
+  {
    "id": "src:twistedsifter-2010",
    "apa": "TwistedSifter. (2010, 24 de mayo). Abstract ink: Tattoos with a twist. https://twistedsifter.com/2010/05/abstract-tattoos-amanda-wachob/",
    "anio": 2010,
@@ -10108,6 +10362,24 @@
    ]
   },
   {
+   "id": "src:velliquette-1998",
+   "apa": "Velliquette, A. M., Murray, J. B., y Creyer, E. H. (1998). The tattoo renaissance: An ethnographic account of symbolic consumer behavior. Advances in Consumer Research, 25, 461–467. (Leído en una copia de la web stevenlaurie.com).",
+   "anio": 1998,
+   "clase": "A",
+   "motivo_clase": "actas académicas de sociología del consumo, con trabajo de campo de 1996",
+   "grupo": "velliquette",
+   "tipo": "articulo",
+   "idioma": "en",
+   "url": "http://www.stevenlaurie.com/wp-content/uploads/2012/01/Tattoo-Subulture-Text.pdf",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "tradicional-americano",
+    "blackwork",
+    "fine-line"
+   ]
+  },
+  {
    "id": "src:vice-2012",
    "apa": "VICE Staff. (2012, 12 de septiembre). Valerie Vargas, part 1 [Serie Tattoo Age]. VICE.",
    "anio": 2012,
@@ -10121,6 +10393,22 @@
    "lectura": "parcial",
    "estilos": [
     "neotradicional"
+   ]
+  },
+  {
+   "id": "src:vice-2012-devita",
+   "apa": "VICE. (2012, noviembre). Tattoo Age: Thom deVita, part 1 [Presentación de la serie documental].",
+   "anio": 2012,
+   "clase": "B",
+   "motivo_clase": "medio generalista; presentación sin firma de una serie con entrevistas",
+   "grupo": "vice",
+   "tipo": "documental",
+   "idioma": "en",
+   "url": "https://www.vice.com/en/article/thom-devita-part-1/",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
    ]
   },
   {
@@ -10446,6 +10734,22 @@
    "lectura": "parcial",
    "estilos": [
     "tradicional-americano"
+   ]
+  },
+  {
+   "id": "src:wolfe-2018",
+   "apa": "Wolfe, J. (2018, 5 de mayo). Thom DeVita, 85, dies; revolutionized the art of tattooing. The New York Times. (Leído en la reproducción de WRAL).",
+   "anio": 2018,
+   "clase": "B",
+   "motivo_clase": "obituario de prensa generalista, con firma",
+   "grupo": "nyt",
+   "tipo": "prensa",
+   "idioma": "en",
+   "url": "https://www.wral.com/archive/17532546/",
+   "acceso": "2026-12-25",
+   "lectura": "parcial",
+   "estilos": [
+    "blackwork"
    ]
   },
   {

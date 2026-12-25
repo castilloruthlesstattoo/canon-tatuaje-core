@@ -37,9 +37,9 @@ These are the points we could not settle.
 
 | Sheet | What we need to know |
 |---|---|
-| American traditional | Is there dated flash by Coleman, Dietzel, Grimm or Collins that can be measured? |
+| American traditional | Is there dated flash by Coleman, Dietzel, Grimm or Collins that can be measured? Who was already saying “old school” before 1980? |
 | Japanese | What changes in the origins after reading Van Gulik, Poysden and Bratt, and Thompson? Are *irezumi*, *horimono* and *wabori* used correctly? |
-| Blackwork | When does *blackwork* take on today's meaning? In 1986 it meant prison black and gray. |
+| Blackwork | When does *blackwork* take on today's meaning? In 1986 it was colourless, single-needle work; by July 2000 a newsgroup pairs it with “tribal”. What happened in between? Are there black pieces by Thom DeVita or Cliff Raven dated before 1977? |
 | Chicano | Who is missing? What do the Negrete and Hardy memoirs change? Does the community recognise itself in this account? |
 | Gothic / Blackletter | Are there tattoos or flash with blackletter from before 1938? |
 | Neo-traditional | Who used the word before December 2008, and for what? |
@@ -47,7 +47,7 @@ These are the points we could not settle.
 | Ornamental | Who lived it between 1990 and 2010 and can tell it with dated pieces? |
 | Realism | Who took realism into colour between 1984 and 2000? |
 | New school | A piece or magazine from 1990–1996 that uses the label? |
-| Watercolor | A piece dated before 2009? |
+| Watercolor | A piece dated before 2009? Are there photos of Jamie Summers’ tattoos from around 1980, described as having no outline? |
 | Trash Polka | A document from before 2007 that does not come from its authors? |
 | Biomechanical | Who put Giger on skin between 1975 and 1988? |
 | Cyber sigilism | Dated posts from 2016–2021 in Berlin, Los Angeles, New York or Russia? |
